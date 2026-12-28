@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em Pará (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais do Pará tiveram receita líquida de vendas de R$ 168,5 bilhões, 2,6% do Brasil e a 10ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 127,2 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram extração de minerais metálicos (57,4%), fabricação de produtos alimentícios (16,0%) e metalurgia (12,9%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Pará variou -7,3% contra o mês anterior, com ajuste sazonal, -19,8% contra o mesmo mês do ano anterior e -5,7% em 12 meses.
+description: Em 2024, as unidades locais industriais do Pará tiveram receita líquida de vendas de R$ 168,5 bilhões, 2,6% do Brasil e a 10ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 127,2 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram extração de minerais metálicos (57,4%), fabricação de produtos alimentícios (16,0%) e metalurgia (12,9%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Pará variou +2,8% contra o mês anterior, com ajuste sazonal, -8,6% contra o mesmo mês do ano anterior e -7,7% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/PA
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/PA — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em Pará
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/PA)[Indústria](https://atlasmercados.com.br/economia/industria/uf/PA)[Construção](https://atlasmercados.com.br/economia/construcao/uf/PA)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/PA)
 
-> Em 2024, as unidades locais industriais do Pará tiveram receita líquida de vendas de R$ 168,5 bilhões, 2,6% do Brasil e a 10ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 127,2 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram extração de minerais metálicos (57,4%), fabricação de produtos alimentícios (16,0%) e metalurgia (12,9%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Pará variou -7,3% contra o mês anterior, com ajuste sazonal, -19,8% contra o mesmo mês do ano anterior e -5,7% em 12 meses.
+> Em 2024, as unidades locais industriais do Pará tiveram receita líquida de vendas de R$ 168,5 bilhões, 2,6% do Brasil e a 10ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 127,2 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram extração de minerais metálicos (57,4%), fabricação de produtos alimentícios (16,0%) e metalurgia (12,9%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Pará variou +2,8% contra o mês anterior, com ajuste sazonal, -8,6% contra o mesmo mês do ano anterior e -7,7% em 12 meses.
 
 - Receita líquida de vendas · R$ 168,5 bi · 2,6% do Brasil (calc.) · 10ª de 27 UFs
 
@@ -53,27 +53,27 @@ Indústria extrativa e de transformação em Pará
 | 09 Atividades de apoio à extração de minerais | 0,0% | R$ 2,3 mi |
 | 26 Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | 0,0% | R$ 365 mil |
 
-## Pulso mensal — produção industrial — Pará · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Pará · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | -7,3% | -19,8% | -5,7% | 106,9 |
-| Indústrias extrativas | +0,0% | -21,5% | -6,7% | 106,0 |
-| Indústrias de transformação | +0,0% | -9,1% | -0,4% | 112,1 |
-| Fabricação de produtos alimentícios | +0,0% | -19,0% | +1,0% | 96,7 |
-| Fabricação de bebidas | +0,0% | -1,2% | -4,9% | 109,8 |
+| Indústria geral | +2,8% | -8,6% | -7,7% | 115,6 |
+| Indústrias extrativas | +0,0% | -9,3% | -8,7% | 114,6 |
+| Indústrias de transformação | +0,0% | -4,8% | -2,4% | 121,3 |
+| Fabricação de produtos alimentícios | +0,0% | -19,1% | -5,0% | 118,0 |
+| Fabricação de bebidas | +0,0% | -0,3% | -6,6% | 118,8 |
 | Fabricação de produtos do fumo | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos têxteis | +0,0% | +0,0% | +0,0% | — |
 | Confecção de artigos do vestuário e acessórios | +0,0% | +0,0% | +0,0% | — |
 | Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de madeira | +0,0% | -3,3% | -1,4% | 111,7 |
-| Fabricação de celulose, papel e produtos de papel | +0,0% | +30,2% | +17,6% | 32,3 |
+| Fabricação de produtos de madeira | +0,0% | -16,2% | -5,4% | 106,3 |
+| Fabricação de celulose, papel e produtos de papel | +0,0% | +24,2% | +23,9% | 30,8 |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de borracha e de material plástico | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de minerais não metálicos | +0,0% | -17,2% | -5,8% | 83,3 |
-| Metalurgia | +0,0% | -3,3% | +0,0% | 140,0 |
+| Fabricação de produtos de minerais não metálicos | +0,0% | +21,6% | -5,1% | 94,1 |
+| Metalurgia | +0,0% | +6,5% | +0,7% | 143,9 |
 | Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | +0,0% | +0,0% | — |

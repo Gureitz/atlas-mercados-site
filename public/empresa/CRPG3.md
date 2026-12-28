@@ -1,6 +1,6 @@
 ---
 title: TRONOX PIGMENTOS DO BRASIL S.A. (CRPG3) — análise financeira | Atlas Mercados
-description: TRONOX PIGMENTOS DO BRASIL S.A. (CRPG3) teve receita líquida de R$ 793,1 milhões e prejuízo líquido de R$ 66,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 368,7 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,65 sobre o último exercício. Em 2025, distribuiu R$ 2,5 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
+description: TRONOX PIGMENTOS DO BRASIL S.A. (CRPG3) teve receita líquida de R$ 793,1 milhões e prejuízo líquido de R$ 66,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 304,7 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,53 sobre o último exercício. Em 2025, distribuiu R$ 2,5 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/CRPG3
 ---
 <!-- https://atlasmercados.com.br/empresa/CRPG3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ TR
 
 TRONOX PIGMENTOS DO BRASIL S.A.
 
-CRPG3, CRPG5, CRPG6 · CD_CVM 11398 · Petroquímicos e Borracha · BA · DFP 16a · ITR 16a · último pregão 23/10/2026
+CRPG3, CRPG5, CRPG6 · CD_CVM 11398 · Petroquímicos e Borracha · BA · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/CRPG3?base=con) [Individual](https://atlasmercados.com.br/empresa/CRPG3?base=ind)
 
-> TRONOX PIGMENTOS DO BRASIL S.A. (CRPG3) teve receita líquida de R$ 793,1 milhões e prejuízo líquido de R$ 66,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 368,7 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,65 sobre o último exercício. Em 2025, distribuiu R$ 2,5 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
+> TRONOX PIGMENTOS DO BRASIL S.A. (CRPG3) teve receita líquida de R$ 793,1 milhões e prejuízo líquido de R$ 66,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 304,7 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,53 sobre o último exercício. Em 2025, distribuiu R$ 2,5 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 793,1 mi · 2025
 
@@ -98,9 +98,9 @@ DRE · DFP · individual · 2025 · 42 linhas · R$
 
 P/L atual 193,1× mediana 9,3× faixa 3,5× – 208,6× acima da mediana
 
-P/VPA atual 0,6× mediana 1,2× faixa 0,4× – 4,2× abaixo da mediana
+P/VPA atual 0,4× mediana 1,1× faixa 0,4× – 4,2× abaixo da mediana
 
-Dividend Yield atual 0,8% mediana 2,4% faixa 0,5% – 20,0% abaixo da mediana
+Dividend Yield atual 1,2% mediana 2,3% faixa 0,5% – 20,0% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

@@ -1,6 +1,6 @@
 ---
 title: CIA ENERG CEARA - COELCE (COCE3) — análise financeira | Atlas Mercados
-description: CIA ENERG CEARA - COELCE (COCE3) teve receita líquida de R$ 9,2 bilhões e lucro líquido de R$ 394,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,1 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,8 e P/VPA de 0,56 sobre o último exercício. Em 2025, distribuiu R$ 63,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 4,1 milhões de consumidores em 09/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: CIA ENERG CEARA - COELCE (COCE3) teve receita líquida de R$ 9,2 bilhões e lucro líquido de R$ 394,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,7 e P/VPA de 0,48 sobre o último exercício. Em 2025, distribuiu R$ 63,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 4,1 milhões de consumidores em 09/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/COCE3
 ---
 <!-- https://atlasmercados.com.br/empresa/COCE3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ CI
 
 CIA ENERG CEARA - COELCE
 
-COCE3, COCE5, COCE6 · CD_CVM 14869 · Energia Elétrica · CE · DFP 16a · ITR 16a · último pregão 23/10/2026
+COCE3, COCE5, COCE6 · CD_CVM 14869 · Energia Elétrica · CE · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/COCE3?base=con) [Individual](https://atlasmercados.com.br/empresa/COCE3?base=ind)
 
-> CIA ENERG CEARA - COELCE (COCE3) teve receita líquida de R$ 9,2 bilhões e lucro líquido de R$ 394,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,1 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,8 e P/VPA de 0,56 sobre o último exercício. Em 2025, distribuiu R$ 63,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 4,1 milhões de consumidores em 09/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> CIA ENERG CEARA - COELCE (COCE3) teve receita líquida de R$ 9,2 bilhões e lucro líquido de R$ 394,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,7 e P/VPA de 0,48 sobre o último exercício. Em 2025, distribuiu R$ 63,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 4,1 milhões de consumidores em 09/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 9,2 bi · 2025
 
@@ -107,11 +107,11 @@ DRE · DFP · individual · 2025 · 35 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 7,2× mediana 7,2× faixa 4,2× – 22,6× acima da mediana
+P/L atual 6,2× mediana 7,1× faixa 4,2× – 22,6× abaixo da mediana
 
 P/VPA atual 0,5× mediana 0,9× faixa 0,4× – 1,9× abaixo da mediana
 
-Dividend Yield atual 2,1% mediana 3,7% faixa 2,1% – 7,3% abaixo da mediana
+Dividend Yield atual 2,4% mediana 3,6% faixa 2,2% – 7,3% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

@@ -1,6 +1,6 @@
 ---
 title: Produção de petróleo e gás natural por campo e mês (ANP) — dados em Parquet e CSV — Atlas Mercados
-description: Produção de petróleo e gás natural por campo e mês (ANP): 5.075 linhas, de 2025-01-01 a 2026-08-01, em Parquet e CSV (dado oficial como publicado), coletado em 26/10/2026.
+description: Produção de petróleo e gás natural por campo e mês (ANP): 5.690 linhas, de 2025-01-01 a 2026-09-01, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/anp_producao
 ---
 <!-- https://atlasmercados.com.br/dados/anp_producao — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/anp_producao
 
 ANP · dado oficial como publicado · anp_producao
 
-> Produção de petróleo e gás natural por campo e mês (ANP): 5.075 linhas, de 2025-01-01 a 2026-08-01, em Parquet e CSV (dado oficial como publicado), coletado em 26/10/2026.
+> Produção de petróleo e gás natural por campo e mês (ANP): 5.690 linhas, de 2025-01-01 a 2026-09-01, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
-- Linhas · 5.075 · 11 colunas
+- Linhas · 5.690 · 11 colunas
 
-- Período · 2025-01-01 – 2026-08-01 · cobertura temporal
+- Período · 2025-01-01 – 2026-09-01 · cobertura temporal
 
-- Coletado em · 2026-10-26 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 0,2 MB · baixar
 
@@ -51,7 +51,7 @@ import pandas as pd df = pd.read_csv("https://atlasmercados.com.br/dados/anp_pro
 
 | Fonte | Período | Linhas |
 |---|---|---|
-| t/producao_poco ANP — produção de petróleo e gás por campo e mês | 2025-01-01–2026-08-01 | 5.075 |
+| t/producao_poco ANP — produção de petróleo e gás por campo e mês | 2025-01-01–2026-09-01 | 5.690 |
 
 ## Como citar
 

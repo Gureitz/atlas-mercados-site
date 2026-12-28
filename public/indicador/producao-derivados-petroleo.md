@@ -1,29 +1,29 @@
 ---
-title: Produção de derivados do petróleo e biocombustíveis — variação contra o mesmo mês do ano anterior: -1,0% (agosto de 2026) — Atlas Mercados
-description: A produção de derivados do petróleo e biocombustíveis variou -1,0% em agosto de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de -1,0%. Um ano antes, em agosto de 2025, a variação contra o mesmo mês era de -4,4%.
+title: Produção de derivados do petróleo e biocombustíveis — variação contra o mesmo mês do ano anterior: 0,7% (outubro de 2026) — Atlas Mercados
+description: A produção de derivados do petróleo e biocombustíveis variou 0,7% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de 0,5%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de -11,1%.
 url: https://atlasmercados.com.br/indicador/producao-derivados-petroleo
 ---
 <!-- https://atlasmercados.com.br/indicador/producao-derivados-petroleo — versão Markdown da página -->
 
 # Produção de derivados do petróleo e biocombustíveis — variação contra o mesmo mês do ano anterior
 
-IBGE · mensal · setembro de 2024 a agosto de 2026 · 24 observações · coletado em 18/10/2026
+IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · coletado em 28/12/2026
 
-> A produção de derivados do petróleo e biocombustíveis variou -1,0% em agosto de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de -1,0%. Um ano antes, em agosto de 2025, a variação contra o mesmo mês era de -4,4%.
+> A produção de derivados do petróleo e biocombustíveis variou 0,7% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de 0,5%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de -11,1%.
 
-- Último · -1,0% · agosto de 2026
+- Último · 0,7% · outubro de 2026
 
-- Anterior · 0,9% · julho de 2026
+- Anterior · -4,5% · setembro de 2026
 
-- Um ano antes · -4,4% · agosto de 2025
+- Um ano antes · -11,1% · outubro de 2025
 
 - Máximo da série · 13,5% · abril de 2026
 
 - Mínimo da série · -11,1% · outubro de 2025
 
-- Próxima leitura · 05/11/2026 · calendário do IBGE
+- Próxima leitura · 07/01/2027 · calendário do IBGE
 
-## Série histórica — Produção de derivados do petróleo e biocombustíveis — variação contra o mesmo mês do ano anterior · mensal · setembro de 2024 a agosto de 2026
+## Série histórica — Produção de derivados do petróleo e biocombustíveis — variação contra o mesmo mês do ano anterior · mensal · novembro de 2024 a outubro de 2026
 
 Variação contra o mesmo mês do ano anterior, do índice de produção física da Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888, base média de 2022 = 100). O índice, a variação acumulada no ano e em 12 meses estão na tabela da página e no arquivo de dados; o IBGE revisa os meses recentes. Índice mede direção e ritmo, não tamanho: o tamanho do setor está em /economia.
 
@@ -31,8 +31,10 @@ Variação contra o mesmo mês do ano anterior, do índice de produção física
 
 | Período | Produção de derivados do petróleo e biocombustíveis — variação contra o mesmo mês do ano anterior | Acumulado em 12 meses | Número-índice (2022 = 100) |
 |---|---|---|---|
-| agosto de 2026 | -1,0% | -1,0% | 115,60 |
-| julho de 2026 | 0,9% | -1,3% | 115,47 |
+| outubro de 2026 | 0,7% | 0,5% | 107,31 |
+| setembro de 2026 | -4,5% | -0,6% | 107,75 |
+| agosto de 2026 | -1,0% | -1,0% | 115,59 |
+| julho de 2026 | 0,9% | -1,3% | 115,48 |
 | junho de 2026 | 0,7% | -2,0% | 106,97 |
 | maio de 2026 | 5,9% | -3,1% | 114,44 |
 | abril de 2026 | 13,5% | -4,0% | 108,25 |
@@ -53,8 +55,6 @@ Variação contra o mesmo mês do ano anterior, do índice de produção física
 | janeiro de 2025 | -1,1% | 0,9% | 92,41 |
 | dezembro de 2024 | 0,6% | 1,6% | 100,20 |
 | novembro de 2024 | -3,0% | 2,1% | 104,56 |
-| outubro de 2024 | 2,6% | 3,3% | 119,94 |
-| setembro de 2024 | 3,7% | 4,0% | 122,47 |
 
 Fonte. IBGE — Pesquisa Industrial Mensal – Produção Física (PIM-PF), SIDRA tabela 8888, categoria 129326. O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://sidra.ibge.gov.br/tabela/8888](https://sidra.ibge.gov.br/tabela/8888). Licença: [CC BY 4.0 (compilação Atlas Mercados; dado público do IBGE)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Série completa: [JSON](https://atlasmercados.com.br/indicador/producao-derivados-petroleo.json) · [CSV](https://atlasmercados.com.br/indicador/producao-derivados-petroleo.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

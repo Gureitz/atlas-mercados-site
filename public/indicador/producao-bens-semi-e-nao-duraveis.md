@@ -1,29 +1,29 @@
 ---
-title: Produção de bens semiduráveis e não duráveis — variação contra o mês anterior: -1,7% (agosto de 2026) — Atlas Mercados
-description: A produção de bens de consumo semiduráveis e não duráveis variou -1,7% em agosto de 2026 em relação ao mês anterior, com ajuste sazonal, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8887); contra o mesmo mês do ano anterior, a variação foi de -4,5%, e no acumulado de 12 meses, de 0,1%.
+title: Produção de bens semiduráveis e não duráveis — variação contra o mês anterior: 0,4% (outubro de 2026) — Atlas Mercados
+description: A produção de bens de consumo semiduráveis e não duráveis variou 0,4% em outubro de 2026 em relação ao mês anterior, com ajuste sazonal, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8887); contra o mesmo mês do ano anterior, a variação foi de -6,6%, e no acumulado de 12 meses, de -0,9%.
 url: https://atlasmercados.com.br/indicador/producao-bens-semi-e-nao-duraveis
 ---
 <!-- https://atlasmercados.com.br/indicador/producao-bens-semi-e-nao-duraveis — versão Markdown da página -->
 
 # Produção de bens semiduráveis e não duráveis — variação contra o mês anterior
 
-IBGE · mensal · setembro de 2024 a agosto de 2026 · 24 observações · coletado em 18/10/2026
+IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · coletado em 28/12/2026
 
-> A produção de bens de consumo semiduráveis e não duráveis variou -1,7% em agosto de 2026 em relação ao mês anterior, com ajuste sazonal, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8887); contra o mesmo mês do ano anterior, a variação foi de -4,5%, e no acumulado de 12 meses, de 0,1%.
+> A produção de bens de consumo semiduráveis e não duráveis variou 0,4% em outubro de 2026 em relação ao mês anterior, com ajuste sazonal, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8887); contra o mesmo mês do ano anterior, a variação foi de -6,6%, e no acumulado de 12 meses, de -0,9%.
 
-- Último · -1,7% · agosto de 2026
+- Último · 0,4% · outubro de 2026
 
-- Anterior · 0,2% · julho de 2026
+- Anterior · -1,4% · setembro de 2026
 
-- Um ano antes · 1,7% · agosto de 2025
+- Um ano antes · 0,7% · outubro de 2025
 
-- Máximo da série · 3,1% · março de 2025
+- Máximo da série · 3,0% · março de 2025
 
 - Mínimo da série · -3,4% · junho de 2026
 
-- Próxima leitura · 05/11/2026 · calendário do IBGE
+- Próxima leitura · 07/01/2027 · calendário do IBGE
 
-## Série histórica — Produção de bens semiduráveis e não duráveis — variação contra o mês anterior · mensal · setembro de 2024 a agosto de 2026
+## Série histórica — Produção de bens semiduráveis e não duráveis — variação contra o mês anterior · mensal · novembro de 2024 a outubro de 2026
 
 Variação contra o mês anterior, com ajuste sazonal, do índice de produção física da Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8887, base média de 2022 = 100). O índice, a variação acumulada no ano e em 12 meses estão na tabela da página e no arquivo de dados; o IBGE revisa os meses recentes. Índice mede direção e ritmo, não tamanho: o tamanho do setor está em /economia.
 
@@ -31,30 +31,30 @@ Variação contra o mês anterior, com ajuste sazonal, do índice de produção 
 
 | Período | Produção de bens semiduráveis e não duráveis — variação contra o mês anterior | Contra o mesmo mês do ano anterior | Acumulado em 12 meses | Número-índice (2022 = 100) |
 |---|---|---|---|---|
-| agosto de 2026 | -1,7% | -4,5% | 0,1% | 107,35 |
-| julho de 2026 | 0,2% | -2,4% | 0,1% | 108,38 |
-| junho de 2026 | -3,4% | 0,3% | -0,1% | 100,45 |
-| maio de 2026 | -1,9% | -1,2% | -0,8% | 104,00 |
-| abril de 2026 | -0,3% | 3,5% | -0,8% | 98,57 |
-| março de 2026 | 0,3% | 4,9% | -1,5% | 101,47 |
-| fevereiro de 2026 | 0,4% | -0,3% | -1,6% | 90,45 |
-| janeiro de 2026 | 1,1% | 1,2% | -1,6% | 93,99 |
-| dezembro de 2025 | -0,8% | 4,8% | -1,7% | 94,93 |
-| novembro de 2025 | 0,4% | -0,3% | -2,1% | 105,19 |
-| outubro de 2025 | 1,1% | -1,4% | -2,3% | 115,84 |
-| setembro de 2025 | -0,5% | -0,9% | -1,8% | 113,68 |
-| agosto de 2025 | 1,7% | -4,8% | -1,5% | 112,43 |
-| julho de 2025 | 0,0% | -3,7% | -1,0% | 111,05 |
+| outubro de 2026 | 0,4% | -6,6% | -0,9% | 108,24 |
+| setembro de 2026 | -1,4% | -6,5% | -0,4% | 106,29 |
+| agosto de 2026 | -1,7% | -4,4% | 0,1% | 107,54 |
+| julho de 2026 | 0,1% | -2,4% | 0,1% | 108,42 |
+| junho de 2026 | -3,4% | 0,3% | -0,1% | 100,47 |
+| maio de 2026 | -1,8% | -1,2% | -0,8% | 104,01 |
+| abril de 2026 | -0,4% | 3,5% | -0,8% | 98,54 |
+| março de 2026 | 0,2% | 4,9% | -1,5% | 101,43 |
+| fevereiro de 2026 | 0,3% | -0,4% | -1,7% | 90,39 |
+| janeiro de 2026 | 1,1% | 1,1% | -1,6% | 93,97 |
+| dezembro de 2025 | -1,0% | 4,8% | -1,7% | 94,93 |
+| novembro de 2025 | 0,3% | -0,3% | -2,1% | 105,19 |
+| outubro de 2025 | 0,7% | -1,4% | -2,3% | 115,84 |
+| setembro de 2025 | 0,4% | -0,9% | -1,8% | 113,68 |
+| agosto de 2025 | 1,5% | -4,8% | -1,5% | 112,43 |
+| julho de 2025 | -0,1% | -3,7% | -1,0% | 111,05 |
 | junho de 2025 | 0,0% | -7,9% | -0,2% | 100,16 |
 | maio de 2025 | -0,5% | -2,0% | 1,0% | 105,26 |
 | abril de 2025 | -3,1% | -5,4% | 1,3% | 95,21 |
-| março de 2025 | 3,1% | 3,5% | 2,5% | 96,74 |
+| março de 2025 | 3,0% | 3,5% | 2,5% | 96,74 |
 | fevereiro de 2025 | -1,1% | 0,3% | 2,0% | 90,74 |
 | janeiro de 2025 | 2,5% | 0,5% | 2,3% | 92,92 |
-| dezembro de 2024 | -1,8% | -1,9% | 2,5% | 90,56 |
+| dezembro de 2024 | -1,9% | -1,9% | 2,5% | 90,56 |
 | novembro de 2024 | -2,4% | -2,3% | 2,5% | 105,51 |
-| outubro de 2024 | -1,3% | 4,1% | 3,1% | 117,51 |
-| setembro de 2024 | 0,3% | 2,5% | 3,1% | 114,67 |
 
 Fonte. IBGE — Pesquisa Industrial Mensal – Produção Física (PIM-PF), SIDRA tabela 8887, categoria 129305. O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://sidra.ibge.gov.br/tabela/8887](https://sidra.ibge.gov.br/tabela/8887). Licença: [CC BY 4.0 (compilação Atlas Mercados; dado público do IBGE)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Série completa: [JSON](https://atlasmercados.com.br/indicador/producao-bens-semi-e-nao-duraveis.json) · [CSV](https://atlasmercados.com.br/indicador/producao-bens-semi-e-nao-duraveis.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

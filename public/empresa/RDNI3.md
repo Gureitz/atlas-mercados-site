@@ -1,19 +1,19 @@
 ---
 title: RNI NEGÓCIOS IMOBILIÁRIOS S.A. (RDNI3) — análise financeira | Atlas Mercados
-description: RNI NEGÓCIOS IMOBILIÁRIOS S.A. (RDNI3) teve receita líquida de R$ 349,3 milhões e prejuízo líquido de R$ 199,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 125,9 milhões, margem EBITDA de -36,0% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 16/12/2025, segundo o COTAHIST).
+description: RNI NEGÓCIOS IMOBILIÁRIOS S.A. (RDNI3) teve receita líquida de R$ 349,3 milhões e prejuízo líquido de R$ 199,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 125,9 milhões, margem EBITDA de -36,0% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 16/12/2025, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/RDNI3
 ---
 <!-- https://atlasmercados.com.br/empresa/RDNI3 — versão Markdown da página -->
 
 RN
 
-RNI NEGÓCIOS IMOBILIÁRIOS S.A. sem pregão em 90 dias
+RNI NEGÓCIOS IMOBILIÁRIOS S.A. registro cancelada na CVM sem pregão em 90 dias
 
 RDNI3 · CD_CVM 20451 · Construção Civil, Mat. Constr. e Decoração · SP · DFP 16a · ITR 16a · último pregão 16/12/2025
 
 [Consolidado](https://atlasmercados.com.br/empresa/RDNI3?base=con) [Individual](https://atlasmercados.com.br/empresa/RDNI3?base=ind)
 
-> RNI NEGÓCIOS IMOBILIÁRIOS S.A. (RDNI3) teve receita líquida de R$ 349,3 milhões e prejuízo líquido de R$ 199,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 125,9 milhões, margem EBITDA de -36,0% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 16/12/2025, segundo o COTAHIST).
+> RNI NEGÓCIOS IMOBILIÁRIOS S.A. (RDNI3) teve receita líquida de R$ 349,3 milhões e prejuízo líquido de R$ 199,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 125,9 milhões, margem EBITDA de -36,0% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 16/12/2025, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
 - Receita líq. · R$ 349,3 mi · 2025
 
@@ -98,9 +98,9 @@ DRE · DFP · consolidado · 2025 · 44 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 28,3× mediana 25,6× faixa 6,5× – 392,3× acima da mediana
+P/L atual 10,0× mediana 37,4× faixa 10,0× – 257,0× abaixo da mediana
 
-P/VPA atual 0,4× mediana 0,4× faixa 0,2× – 0,8× abaixo da mediana
+P/VPA atual 0,5× mediana 0,5× faixa 0,3× – 0,8× acima da mediana
 
 Dividend Yield atual 1,2% mediana 0,7% faixa 0,1% – 3,5% acima da mediana
 

@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em Espírito Santo (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais do Espírito Santo tiveram receita líquida de vendas de R$ 119,3 bilhões, 1,9% do Brasil e a 13ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 144,6 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram extração de minerais metálicos (22,5%), metalurgia (21,8%) e fabricação de produtos alimentícios (11,9%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Espírito Santo variou -2,5% contra o mês anterior, com ajuste sazonal, +8,0% contra o mesmo mês do ano anterior e +19,4% em 12 meses.
+description: Em 2024, as unidades locais industriais do Espírito Santo tiveram receita líquida de vendas de R$ 119,3 bilhões, 1,9% do Brasil e a 13ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 144,6 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram extração de minerais metálicos (22,5%), metalurgia (21,8%) e fabricação de produtos alimentícios (11,9%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Espírito Santo variou +4,6% contra o mês anterior, com ajuste sazonal, +6,8% contra o mesmo mês do ano anterior e +16,2% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/ES
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/ES — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em Espírito Santo
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/ES)[Indústria](https://atlasmercados.com.br/economia/industria/uf/ES)[Construção](https://atlasmercados.com.br/economia/construcao/uf/ES)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/ES)
 
-> Em 2024, as unidades locais industriais do Espírito Santo tiveram receita líquida de vendas de R$ 119,3 bilhões, 1,9% do Brasil e a 13ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 144,6 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram extração de minerais metálicos (22,5%), metalurgia (21,8%) e fabricação de produtos alimentícios (11,9%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Espírito Santo variou -2,5% contra o mês anterior, com ajuste sazonal, +8,0% contra o mesmo mês do ano anterior e +19,4% em 12 meses.
+> Em 2024, as unidades locais industriais do Espírito Santo tiveram receita líquida de vendas de R$ 119,3 bilhões, 1,9% do Brasil e a 13ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 144,6 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram extração de minerais metálicos (22,5%), metalurgia (21,8%) e fabricação de produtos alimentícios (11,9%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Espírito Santo variou +4,6% contra o mês anterior, com ajuste sazonal, +6,8% contra o mesmo mês do ano anterior e +16,2% em 12 meses.
 
 - Receita líquida de vendas · R$ 119,3 bi · 1,9% do Brasil (calc.) · 13ª de 27 UFs
 
@@ -53,27 +53,27 @@ Indústria extrativa e de transformação em Espírito Santo
 | 13 Fabricação de produtos têxteis | 0,1% | R$ 120,5 mi |
 | 26 Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | 0,1% | R$ 84,7 mi |
 
-## Pulso mensal — produção industrial — Espírito Santo · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Espírito Santo · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | -2,5% | +8,0% | +19,4% | 144,1 |
-| Indústrias extrativas | +0,0% | +9,6% | +29,5% | 170,6 |
-| Indústrias de transformação | +0,0% | +4,0% | -0,7% | 103,1 |
-| Fabricação de produtos alimentícios | +0,0% | -2,9% | -2,2% | 102,5 |
+| Indústria geral | +4,6% | +6,8% | +16,2% | 139,5 |
+| Indústrias extrativas | +0,0% | +7,7% | +23,7% | 164,5 |
+| Indústrias de transformação | +0,0% | +4,7% | +0,6% | 101,0 |
+| Fabricação de produtos alimentícios | +0,0% | -3,3% | -2,5% | 98,9 |
 | Fabricação de bebidas | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos do fumo | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos têxteis | +0,0% | +0,0% | +0,0% | — |
 | Confecção de artigos do vestuário e acessórios | +0,0% | +0,0% | +0,0% | — |
 | Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de madeira | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de celulose, papel e produtos de papel | +0,0% | +0,0% | -7,3% | 105,2 |
+| Fabricação de celulose, papel e produtos de papel | +0,0% | +17,5% | -5,4% | 97,8 |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de borracha e de material plástico | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de minerais não metálicos | +0,0% | +7,3% | +1,4% | 94,7 |
-| Metalurgia | +0,0% | +6,9% | +1,4% | 108,4 |
+| Fabricação de produtos de minerais não metálicos | +0,0% | +2,8% | +2,4% | 92,7 |
+| Metalurgia | +0,0% | +5,5% | +3,3% | 108,9 |
 | Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | +0,0% | +0,0% | — |

@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Rio Grande do Norte (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços do Rio Grande do Norte tiveram receita bruta de serviços de R$ 24,2 bilhões, 0,6% do Brasil e a 18ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 178,2 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (38,3%), serviços prestados principalmente às famílias (22,5%) e transportes, serviços auxiliares aos transportes e correio (14,9%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Rio Grande do Norte variou -1,1% contra o mês anterior, com ajuste sazonal, +0,3% contra o mesmo mês do ano anterior e +1,2% em 12 meses.
+description: Em 2024, as empresas de serviços do Rio Grande do Norte tiveram receita bruta de serviços de R$ 24,2 bilhões, 0,6% do Brasil e a 18ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 178,2 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (38,3%), serviços prestados principalmente às famílias (22,5%) e transportes, serviços auxiliares aos transportes e correio (14,9%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Rio Grande do Norte variou -1,7% contra o mês anterior, com ajuste sazonal, -5,3% contra o mesmo mês do ano anterior e -0,1% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/RN
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/RN — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Rio Grande do Norte
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/RN)[Indústria](https://atlasmercados.com.br/economia/industria/uf/RN)[Construção](https://atlasmercados.com.br/economia/construcao/uf/RN)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/RN)
 
-> Em 2024, as empresas de serviços do Rio Grande do Norte tiveram receita bruta de serviços de R$ 24,2 bilhões, 0,6% do Brasil e a 18ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 178,2 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (38,3%), serviços prestados principalmente às famílias (22,5%) e transportes, serviços auxiliares aos transportes e correio (14,9%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Rio Grande do Norte variou -1,1% contra o mês anterior, com ajuste sazonal, +0,3% contra o mesmo mês do ano anterior e +1,2% em 12 meses.
+> Em 2024, as empresas de serviços do Rio Grande do Norte tiveram receita bruta de serviços de R$ 24,2 bilhões, 0,6% do Brasil e a 18ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 178,2 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (38,3%), serviços prestados principalmente às famílias (22,5%) e transportes, serviços auxiliares aos transportes e correio (14,9%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Rio Grande do Norte variou -1,7% contra o mês anterior, com ajuste sazonal, -5,3% contra o mesmo mês do ano anterior e -0,1% em 12 meses.
 
 - Receita bruta de serviços · R$ 24,2 bi · 0,6% do Brasil (calc.) · 18ª de 27 UFs
 
@@ -35,11 +35,11 @@ Serviços empresariais não financeiros em Rio Grande do Norte
 | 5 Atividades imobiliárias | 3,3% | R$ 808,9 mi |
 | 6 Serviços de manutenção e reparação | 1,3% | R$ 319,1 mi |
 
-## Pulso mensal — volume de serviços — Rio Grande do Norte · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Rio Grande do Norte · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | -1,1% | +0,3% | +1,2% | 114,4 |
+| Total | -1,7% | -5,3% | -0,1% | 112,9 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

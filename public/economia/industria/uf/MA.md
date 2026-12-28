@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em Maranhão (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais do Maranhão tiveram receita líquida de vendas de R$ 43,2 bilhões, 0,7% do Brasil e a 16ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 47,3 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram metalurgia (27,6%), fabricação de produtos químicos (18,6%) e fabricação de produtos alimentícios (14,6%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Maranhão variou +0,0% contra o mês anterior, com ajuste sazonal, -11,2% contra o mesmo mês do ano anterior e -5,7% em 12 meses.
+description: Em 2024, as unidades locais industriais do Maranhão tiveram receita líquida de vendas de R$ 43,2 bilhões, 0,7% do Brasil e a 16ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 47,3 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram metalurgia (27,6%), fabricação de produtos químicos (18,6%) e fabricação de produtos alimentícios (14,6%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Maranhão variou +0,0% contra o mês anterior, com ajuste sazonal, -9,7% contra o mesmo mês do ano anterior e -6,6% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/MA
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/MA — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em Maranhão
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/MA)[Indústria](https://atlasmercados.com.br/economia/industria/uf/MA)[Construção](https://atlasmercados.com.br/economia/construcao/uf/MA)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/MA)
 
-> Em 2024, as unidades locais industriais do Maranhão tiveram receita líquida de vendas de R$ 43,2 bilhões, 0,7% do Brasil e a 16ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 47,3 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram metalurgia (27,6%), fabricação de produtos químicos (18,6%) e fabricação de produtos alimentícios (14,6%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Maranhão variou +0,0% contra o mês anterior, com ajuste sazonal, -11,2% contra o mesmo mês do ano anterior e -5,7% em 12 meses.
+> Em 2024, as unidades locais industriais do Maranhão tiveram receita líquida de vendas de R$ 43,2 bilhões, 0,7% do Brasil e a 16ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 47,3 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram metalurgia (27,6%), fabricação de produtos químicos (18,6%) e fabricação de produtos alimentícios (14,6%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Maranhão variou +0,0% contra o mês anterior, com ajuste sazonal, -9,7% contra o mesmo mês do ano anterior e -6,6% em 12 meses.
 
 - Receita líquida de vendas · R$ 43,2 bi · 0,7% do Brasil (calc.) · 16ª de 27 UFs
 
@@ -50,27 +50,27 @@ Indústria extrativa e de transformação em Maranhão
 | 13 Fabricação de produtos têxteis | 0,0% | R$ 13,6 mi |
 | 16 Fabricação de produtos de madeira | 0,0% | R$ 7,5 mi |
 
-## Pulso mensal — produção industrial — Maranhão · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Maranhão · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | +0,0% | -11,2% | -5,7% | 84,8 |
-| Indústrias extrativas | +0,0% | -30,7% | -54,3% | 18,9 |
-| Indústrias de transformação | +0,0% | -10,6% | -2,2% | 93,4 |
-| Fabricação de produtos alimentícios | +0,0% | -39,4% | -20,0% | 67,9 |
-| Fabricação de bebidas | +0,0% | +2,7% | +3,3% | 106,5 |
+| Indústria geral | +0,0% | -9,7% | -6,6% | 88,6 |
+| Indústrias extrativas | +0,0% | -37,5% | -42,4% | 16,1 |
+| Indústrias de transformação | +0,0% | -8,9% | -4,7% | 98,1 |
+| Fabricação de produtos alimentícios | +0,0% | -35,9% | -26,9% | 74,8 |
+| Fabricação de bebidas | +0,0% | +8,0% | +6,7% | 119,7 |
 | Fabricação de produtos do fumo | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos têxteis | +0,0% | +0,0% | +0,0% | — |
 | Confecção de artigos do vestuário e acessórios | +0,0% | +0,0% | +0,0% | — |
 | Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de madeira | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de celulose, papel e produtos de papel | +0,0% | +13,6% | +2,0% | 110,4 |
+| Fabricação de celulose, papel e produtos de papel | +0,0% | -5,6% | -1,8% | 104,7 |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de borracha e de material plástico | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de minerais não metálicos | +0,0% | -10,5% | -0,7% | 97,0 |
-| Metalurgia | +0,0% | -9,9% | +3,2% | 93,9 |
+| Fabricação de produtos de minerais não metálicos | +0,0% | -12,7% | -4,2% | 99,2 |
+| Metalurgia | +0,0% | +0,5% | +2,6% | 101,0 |
 | Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | +0,0% | +0,0% | — |

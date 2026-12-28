@@ -1,6 +1,6 @@
 ---
 title: Energia no Brasil — geração por fonte e UF, distribuidoras e produção de petróleo e gás (ANEEL, ANP) — Atlas Mercados
-description: O Brasil tinha 220,7 GW de capacidade de geração em operação em 01/10/2026, segundo o SIGA da ANEEL (potência fiscalizada): hídrica 50,0%, eólica 15,8%, fóssil 14,4% e solar 10,7% (participações são cálculo do site). As 103 distribuidoras atendiam 96,6 milhões de consumidores em 08/2026 e faturaram 459 TWh na tarifa de uso da rede em 12 meses — 43,7% dessa energia foi de consumidores livres (cálculo do site) —, segundo o SAMP da ANEEL. O Brasil produziu em média 5,45 milhões de barris de óleo equivalente por dia de 09/2025 a 08/2026 (4,18 milhões de barris de petróleo e condensado e 202 milhões de m³ de gás por dia), 95,6% no mar, segundo a produção por poço publicada pela ANP; pela participação nos contratos, as listadas produziram PETR3 3,40 milhões, PRIO3 156,0 mil, BRAV3 80,6 mil, ENEV3 41,0 mil boe/d (cálculo do site).
+description: O Brasil tinha 220,7 GW de capacidade de geração em operação em 01/10/2026, segundo o SIGA da ANEEL (potência fiscalizada): hídrica 50,0%, eólica 15,8%, fóssil 14,4% e solar 10,7% (participações são cálculo do site). As 103 distribuidoras atendiam 96,6 milhões de consumidores em 08/2026 e faturaram 459 TWh na tarifa de uso da rede em 12 meses — 43,7% dessa energia foi de consumidores livres (cálculo do site) —, segundo o SAMP da ANEEL. O Brasil produziu em média 5,48 milhões de barris de óleo equivalente por dia de 10/2025 a 09/2026 (4,21 milhões de barris de petróleo e condensado e 203 milhões de m³ de gás por dia), 95,6% no mar, segundo a produção por poço publicada pela ANP; pela participação nos contratos, as listadas produziram PETR3 3,41 milhões, PRIO3 163,0 mil, BRAV3 79,7 mil, ENEV3 38,2 mil boe/d (cálculo do site).
 url: https://atlasmercados.com.br/energia
 ---
 <!-- https://atlasmercados.com.br/energia — versão Markdown da página -->
@@ -9,7 +9,7 @@ url: https://atlasmercados.com.br/energia
 
 ANEEL — SIGA (usinas, 01/10/2026) · SAMP (mercado das distribuidoras, 08/2026) · composição societária dos agentes · [JSON](https://atlasmercados.com.br/energia.json)
 
-> O Brasil tinha 220,7 GW de capacidade de geração em operação em 01/10/2026, segundo o SIGA da ANEEL (potência fiscalizada): hídrica 50,0%, eólica 15,8%, fóssil 14,4% e solar 10,7% (participações são cálculo do site). As 103 distribuidoras atendiam 96,6 milhões de consumidores em 08/2026 e faturaram 459 TWh na tarifa de uso da rede em 12 meses — 43,7% dessa energia foi de consumidores livres (cálculo do site) —, segundo o SAMP da ANEEL. O Brasil produziu em média 5,45 milhões de barris de óleo equivalente por dia de 09/2025 a 08/2026 (4,18 milhões de barris de petróleo e condensado e 202 milhões de m³ de gás por dia), 95,6% no mar, segundo a produção por poço publicada pela ANP; pela participação nos contratos, as listadas produziram PETR3 3,40 milhões, PRIO3 156,0 mil, BRAV3 80,6 mil, ENEV3 41,0 mil boe/d (cálculo do site).
+> O Brasil tinha 220,7 GW de capacidade de geração em operação em 01/10/2026, segundo o SIGA da ANEEL (potência fiscalizada): hídrica 50,0%, eólica 15,8%, fóssil 14,4% e solar 10,7% (participações são cálculo do site). As 103 distribuidoras atendiam 96,6 milhões de consumidores em 08/2026 e faturaram 459 TWh na tarifa de uso da rede em 12 meses — 43,7% dessa energia foi de consumidores livres (cálculo do site) —, segundo o SAMP da ANEEL. O Brasil produziu em média 5,48 milhões de barris de óleo equivalente por dia de 10/2025 a 09/2026 (4,21 milhões de barris de petróleo e condensado e 203 milhões de m³ de gás por dia), 95,6% no mar, segundo a produção por poço publicada pela ANP; pela participação nos contratos, as listadas produziram PETR3 3,41 milhões, PRIO3 163,0 mil, BRAV3 79,7 mil, ENEV3 38,2 mil boe/d (cálculo do site).
 
 - Capacidade em operação · 220,7 GW · potência fiscalizada · 4.372 usinas de 1 MW ou mais
 
@@ -81,7 +81,7 @@ Por tipo: UHE 103,2 GW · UTE 49,9 GW · EOL 34,9 GW · UFV 23,6 GW · PCH 6,1 G
 | CEEB3 CIA ELETRICIDADE EST. DA BAHIA - C | — | — | — | 6.978.010 | 21,9 TWh | COELBA |
 | ENEV3 ENEVA S.A | 6.332 MW | 5.968 MW | 2.720 MWm | — | — |  |
 | PETR3 PETROLEO BRASILEIRO S.A. PETROBRAS | 5.359 MW | 5.641 MW | 2.229 MWm | — | — |  |
-| LIGT3 LIGHT S.A. - EM RECUPERAÇÃO JUDICI | 872 MW | 1.152 MW | 594 MWm | 4.103.251 | 22,3 TWh | LIGHT SESA |
+| LIGT3 LIGHT S.A. | 872 MW | 1.152 MW | 594 MWm | 4.103.251 | 22,3 TWh | LIGHT SESA |
 | REDE3 REDE ENERGIA PARTICIPAÇÕES S.A. | 3 MW | 3 MW | — | 4.544.478 | 21,6 TWh | EMT, EMS, ESS, ETO |
 | COCE3 CIA ENERGETICA DO CEARA - COELCE | — | — | — | 4.118.685 | 13,4 TWh | ENEL CE |
 | CLSC3 CENTRAIS ELET DE SANTA CATARINA S. | — | 24 MW | — | 3.544.645 | 26,8 TWh | CELESC |
@@ -239,13 +239,13 @@ Controlada = participação efetiva de 50% ou mais, contada a 100% (a régua das
 
 ## Petróleo e gás
 
-ANP — produção por poço (mar, mensal até 08/2026; terra, 9 meses com dado na janela) · campos × concessionários
+ANP — produção por poço (mar, mensal até 09/2026; terra, 11 meses com dado na janela) · campos × concessionários
 
-- Produção total · 5,45 mi boe/d · média 09/2025 a 08/2026
+- Produção total · 5,48 mi boe/d · média 10/2025 a 09/2026
 
-- Petróleo e condensado · 4,18 mi bbl/d · média diária
+- Petróleo e condensado · 4,21 mi bbl/d · média diária
 
-- Gás natural · 202 mi m³/d · associado + não associado
+- Gás natural · 203 mi m³/d · associado + não associado
 
 - No mar · 95,6% · da produção em boe (calc.)
 
@@ -253,11 +253,11 @@ ANP — produção por poço (mar, mensal até 08/2026; terra, 9 meses com dado 
 
 | Companhia | Produção | Petróleo | Gás |
 |---|---|---|---|
-| PETR3 PETROLEO BRASILEIRO S.A. PET | 3.396 mil boe/d | 2.615 mil bbl/d | 124.084 mil m³/d |
-| PRIO3 PRIO S.A. | 156 mil boe/d | 147 mil bbl/d | 1.511 mil m³/d |
-| BRAV3 BRAVA ENERGIA S.A. | 81 mil boe/d | 64 mil bbl/d | 2.668 mil m³/d |
-| ENEV3 ENEVA S.A | 41 mil boe/d | 0 mil bbl/d | 6.476 mil m³/d |
-| RECV3 PETRORECÔNCAVO S.A. | 25 mil boe/d | 14 mil bbl/d | 1.674 mil m³/d |
+| PETR3 PETROLEO BRASILEIRO S.A. PET | 3.408 mil boe/d | 2.624 mil bbl/d | 124.689 mil m³/d |
+| PRIO3 PRIO S.A. | 163 mil boe/d | 153 mil bbl/d | 1.531 mil m³/d |
+| BRAV3 BRAVA ENERGIA S.A. | 80 mil boe/d | 63 mil bbl/d | 2.671 mil m³/d |
+| ENEV3 ENEVA S.A | 38 mil boe/d | 0 mil bbl/d | 6.029 mil m³/d |
+| RECV3 PETRORECÔNCAVO S.A. | 24 mil boe/d | 14 mil bbl/d | 1.626 mil m³/d |
 
 Produção do campo × participação do grupo no contrato (working interest). Produção total do poço: o gás inclui o reinjetado e o consumido na operação, então sai acima da produção "comercial" que as companhias divulgam.
 
@@ -265,21 +265,21 @@ Produção do campo × participação do grupo no contrato (working interest). P
 
 | Campo | UF | Produção | Operador |
 |---|---|---|---|
-| TUPI mar | Rio de Janeiro | 1.045 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
-| MERO mar | Rio de Janeiro | 944 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
-| BÚZIOS_ECO mar | Rio de Janeiro | 850 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
-| BÚZIOS mar | Rio de Janeiro | 300 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
-| JUBARTE mar | Espírito Santo | 215 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
-| SAPINHOÁ mar | São Paulo | 142 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
-| BERBIGÃO mar | Rio de Janeiro | 128 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
-| SÉPIA_ECO mar | Rio de Janeiro | 111 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
+| TUPI mar | Rio de Janeiro | 1.043 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
+| MERO mar | Rio de Janeiro | 952 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
+| BÚZIOS_ECO mar | Rio de Janeiro | 861 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
+| BÚZIOS mar | Rio de Janeiro | 304 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
+| JUBARTE mar | Espírito Santo | 214 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
+| SAPINHOÁ mar | São Paulo | 141 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
+| BERBIGÃO mar | Rio de Janeiro | 127 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
+| SÉPIA_ECO mar | Rio de Janeiro | 110 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
+| PEREGRINO mar | Rio de Janeiro | 91 mil boe/d | PRIO TIGRIS S.A |
 | ITAPU mar | Rio de Janeiro | 86 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
 | MARLIM mar | Rio de Janeiro | 83 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
-| PEREGRINO mar | Rio de Janeiro | 83 mil boe/d | PRIO TIGRIS S.A |
 | ATAPU_ECO mar | Rio de Janeiro | 83 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
-| RONCADOR mar | Rio de Janeiro | 83 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
+| RONCADOR mar | Rio de Janeiro | 82 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
 | ITAPU_ECO mar | Rio de Janeiro | 80 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
-| MARLIM SUL mar | Rio de Janeiro | 75 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
+| MARLIM SUL mar | Rio de Janeiro | 76 mil boe/d | PETRÓLEO BRASILEIRO S.A. - PETRO |
 
 Fonte e método. ANEEL, dados abertos: SIGA (empreendimentos de geração — potência fiscalizada das usinas em operação, fonte, UF e proprietários com participação), SAMP (mercado declarado pelas distribuidoras — número de consumidores e energia faturada na TUSD) e composição societária dos agentes (Polímero). Consumidores = mercado regular, sistemas isolados e sistema de compensação da geração distribuída, em que quem gera a própria energia é faturado à parte; parte desses consumidores aparece nos dois registros, então a soma pode passar um pouco do real (87,7 milhões sem a GD). Energia = TUSD de cativos e livres em 12 meses, sem a energia compensada. A ligação de cada usina e distribuidora a um grupo listado é cálculo do site: a fatia direta de cada sócio sai das declarações à ANEEL e a participação efetiva é o produto pelos caminhos da cadeia. ANP, dados abertos: produção por poço (mar e terra) somada por campo, atribuída a cada empresa pela participação dos concessionários do grupo no contrato do campo (relação campo × concessionários e grupo econômico, da ANP); barril equivalente pela regra da ANP (1.000 m³ de gás = 1 m³ de óleo = 6,2898 barris); média diária por ambiente sobre os meses com dado (o arquivo do 2º trimestre de 2026 em terra não traz abril). Não é recomendação de nada.
 

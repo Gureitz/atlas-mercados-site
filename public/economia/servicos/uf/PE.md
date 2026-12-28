@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Pernambuco (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços de Pernambuco tiveram receita bruta de serviços de R$ 81,9 bilhões, 2,1% do Brasil e a 10ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 479,0 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (32,4%), transportes, serviços auxiliares aos transportes e correio (27,1%) e serviços prestados principalmente às famílias (17,3%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Pernambuco variou +0,0% contra o mês anterior, com ajuste sazonal, -0,7% contra o mesmo mês do ano anterior e +0,2% em 12 meses.
+description: Em 2024, as empresas de serviços de Pernambuco tiveram receita bruta de serviços de R$ 81,9 bilhões, 2,1% do Brasil e a 10ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 479,0 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (32,4%), transportes, serviços auxiliares aos transportes e correio (27,1%) e serviços prestados principalmente às famílias (17,3%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Pernambuco variou -1,6% contra o mês anterior, com ajuste sazonal, -2,4% contra o mesmo mês do ano anterior e -0,1% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/PE
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/PE — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Pernambuco
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/PE)[Indústria](https://atlasmercados.com.br/economia/industria/uf/PE)[Construção](https://atlasmercados.com.br/economia/construcao/uf/PE)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/PE)
 
-> Em 2024, as empresas de serviços de Pernambuco tiveram receita bruta de serviços de R$ 81,9 bilhões, 2,1% do Brasil e a 10ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 479,0 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (32,4%), transportes, serviços auxiliares aos transportes e correio (27,1%) e serviços prestados principalmente às famílias (17,3%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Pernambuco variou +0,0% contra o mês anterior, com ajuste sazonal, -0,7% contra o mesmo mês do ano anterior e +0,2% em 12 meses.
+> Em 2024, as empresas de serviços de Pernambuco tiveram receita bruta de serviços de R$ 81,9 bilhões, 2,1% do Brasil e a 10ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 479,0 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (32,4%), transportes, serviços auxiliares aos transportes e correio (27,1%) e serviços prestados principalmente às famílias (17,3%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Pernambuco variou -1,6% contra o mês anterior, com ajuste sazonal, -2,4% contra o mesmo mês do ano anterior e -0,1% em 12 meses.
 
 - Receita bruta de serviços · R$ 81,9 bi · 2,1% do Brasil (calc.) · 10ª de 27 UFs
 
@@ -35,24 +35,24 @@ Serviços empresariais não financeiros em Pernambuco
 | 5 Atividades imobiliárias | 4,1% | R$ 3,3 bi |
 | 6 Serviços de manutenção e reparação | 1,1% | R$ 920,4 mi |
 
-## Pulso mensal — volume de serviços — Pernambuco · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Pernambuco · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | +0,0% | -0,7% | +0,2% | 106,9 |
+| Total | -1,6% | -2,4% | -0,1% | 109,4 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 
-## Volume de serviços por atividade — Pernambuco · agosto de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
+## Volume de serviços por atividade — Pernambuco · outubro de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Serviços prestados às famílias | +0,0% | -1,2% | -2,3% | 101,8 |
-| Serviços de informação e comunicação | +0,0% | +10,4% | +4,5% | 127,3 |
-| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -5,1% | -2,4% | 106,4 |
-| Total | +0,0% | -0,7% | +0,2% | 106,9 |
-| Serviços profissionais, administrativos e complementares | +0,0% | -0,8% | +2,5% | 102,2 |
-| Outros serviços | +0,0% | -4,5% | -0,3% | 83,0 |
+| Serviços prestados às famílias | +0,0% | -4,1% | -3,2% | 99,1 |
+| Serviços de informação e comunicação | +0,0% | +10,2% | +6,2% | 131,4 |
+| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -10,3% | -4,3% | 106,7 |
+| Total | -1,6% | -2,4% | -0,1% | 109,4 |
+| Serviços profissionais, administrativos e complementares | +0,0% | +4,5% | +3,8% | 110,6 |
+| Outros serviços | +0,0% | -11,5% | -2,2% | 81,7 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

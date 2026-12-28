@@ -1,6 +1,6 @@
 ---
 title: Lavouras e pecuária em Sergipe (2025) — Atlas Mercados
-description: Em 2025, as lavouras de Sergipe tiveram valor da produção de R$ 3,1 bilhões, 0,3% do Brasil e a 23ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são milho em grão (46,2%), laranja (16,5%) e cana-de-açúcar (9,6%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) de Sergipe em 2026 foi estimada em 808,5 mil toneladas, 26,9% abaixo da estimativa de dezembro para a safra de 2025.
+description: Em 2025, as lavouras de Sergipe tiveram valor da produção de R$ 3,1 bilhões, 0,3% do Brasil e a 23ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são milho em grão (46,2%), laranja (16,5%) e cana-de-açúcar (9,6%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) de Sergipe em 2026 foi estimada em 711,5 mil toneladas, 35,7% abaixo da estimativa de dezembro para a safra de 2025.
 url: https://atlasmercados.com.br/economia/agropecuaria/uf/SE
 ---
 <!-- https://atlasmercados.com.br/economia/agropecuaria/uf/SE — versão Markdown da página -->
@@ -13,7 +13,7 @@ Lavouras e pecuária em Sergipe
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/SE)[Indústria](https://atlasmercados.com.br/economia/industria/uf/SE)[Construção](https://atlasmercados.com.br/economia/construcao/uf/SE)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/SE)
 
-> Em 2025, as lavouras de Sergipe tiveram valor da produção de R$ 3,1 bilhões, 0,3% do Brasil e a 23ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são milho em grão (46,2%), laranja (16,5%) e cana-de-açúcar (9,6%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) de Sergipe em 2026 foi estimada em 808,5 mil toneladas, 26,9% abaixo da estimativa de dezembro para a safra de 2025.
+> Em 2025, as lavouras de Sergipe tiveram valor da produção de R$ 3,1 bilhões, 0,3% do Brasil e a 23ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são milho em grão (46,2%), laranja (16,5%) e cana-de-açúcar (9,6%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) de Sergipe em 2026 foi estimada em 711,5 mil toneladas, 35,7% abaixo da estimativa de dezembro para a safra de 2025.
 
 - Valor da produção das lavouras · R$ 3,1 bi · 0,3% do Brasil (calc.) · 23ª de 27 UFs
 
@@ -39,16 +39,16 @@ Lavouras e pecuária em Sergipe
 | Milho verde | 0,4% | R$ 12,7 mi |
 | Tangerina | 0,4% | R$ 12,3 mi |
 
-## Safra de 2026 — estimativa — Sergipe · LSPA de setembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
+## Safra de 2026 — estimativa — Sergipe · LSPA de novembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
 
 | Produto | Produção estimada | Mês anterior | Dezembro de 2025 estimativa da safra 2025 | Área colhida | Rendimento |
 |---|---|---|---|---|---|
-| Cereais, leguminosas e oleaginosas | 808,5 mil toneladas | 822,3 mil toneladas | 1,1 milhão de toneladas | 174,7 mil ha | — |
+| Cereais, leguminosas e oleaginosas | 711,5 mil toneladas | 808,5 mil toneladas | 1,1 milhão de toneladas | 170,7 mil ha | — |
 | Cana-de-açúcar | 2,1 milhões de toneladas | 2,1 milhões de toneladas | 2,2 milhões de toneladas | 39,0 mil ha | 54.510 kg/ha |
-| Milho (2ª Safra) | 771,6 mil toneladas | 785,3 mil toneladas | 1,1 milhão de toneladas | 167,4 mil ha | 4.610 kg/ha |
-| Laranja | 413,5 mil toneladas | 386,7 mil toneladas | 401,8 mil toneladas | 29,0 mil ha | 14.237 kg/ha |
+| Milho (2ª Safra) | 678,2 mil toneladas | 771,6 mil toneladas | 1,1 milhão de toneladas | 164,1 mil ha | 4.134 kg/ha |
+| Laranja | 413,5 mil toneladas | 413,5 mil toneladas | 401,8 mil toneladas | 29,0 mil ha | 14.237 kg/ha |
 | Mandioca | 180,0 mil toneladas | 180,0 mil toneladas | 175,7 mil toneladas | 13,2 mil ha | 13.682 kg/ha |
-| Arroz | 33,9 mil toneladas | 34,0 mil toneladas | 49,9 mil toneladas | 4,5 mil ha | 7.485 kg/ha |
+| Arroz | 30,3 mil toneladas | 33,9 mil toneladas | 49,9 mil toneladas | 3,8 mil ha | 7.998 kg/ha |
 | Amendoim (2ª Safra) | 2,1 mil toneladas | 2,1 mil toneladas | 1,9 mil toneladas | 980 ha | 2.100 kg/ha |
 | Feijão (2ª Safra) | 989 toneladas | 989 toneladas | 1,3 mil toneladas | 1,8 mil ha | 535 kg/ha |
 

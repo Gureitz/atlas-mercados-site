@@ -1,6 +1,6 @@
 ---
 title: Visão geral do mercado — Atlas Mercados
-description: A maior companhia aberta brasileira por valor de mercado é PETROLEO BRASILEIRO S.A. PETROBRAS (PETR3), com R$ 805,1 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM). O acervo reúne as demonstrações financeiras de 1.229 companhias abertas registradas na CVM, de 2010 a 2026; as 286 negociadas na B3 nos últimos 90 dias somaram receita líquida de R$ 5,11 trilhões no último exercício de cada uma (soma simples: holding e controlada listadas contam as duas); o PIB e o tamanho de cada setor por segmento e UF vêm do IBGE, o comércio exterior do MDIC e a macro, o crédito e as expectativas de mercado, do Banco Central.
+description: A maior companhia aberta brasileira por valor de mercado é PETROLEO BRASILEIRO S.A. PETROBRAS (PETR3), com R$ 568,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). O acervo reúne as demonstrações financeiras de 1.235 companhias abertas registradas na CVM, de 2010 a 2026; as 303 negociadas na B3 nos últimos 90 dias somaram receita líquida de R$ 5,14 trilhões no último exercício de cada uma (soma simples: holding e controlada listadas contam as duas); o PIB e o tamanho de cada setor por segmento e UF vêm do IBGE, o comércio exterior do MDIC e a macro, o crédito e as expectativas de mercado, do Banco Central.
 url: https://atlasmercados.com.br/
 ---
 <!-- https://atlasmercados.com.br/ — versão Markdown da página -->
@@ -9,19 +9,19 @@ url: https://atlasmercados.com.br/
 
 Companhias abertas BR · panorama a partir da CVM · último exercício disponível de cada uma
 
-> A maior companhia aberta brasileira por valor de mercado é PETROLEO BRASILEIRO S.A. PETROBRAS (PETR3), com R$ 805,1 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM). O acervo reúne as demonstrações financeiras de 1.229 companhias abertas registradas na CVM, de 2010 a 2026; as 286 negociadas na B3 nos últimos 90 dias somaram receita líquida de R$ 5,11 trilhões no último exercício de cada uma (soma simples: holding e controlada listadas contam as duas); o PIB e o tamanho de cada setor por segmento e UF vêm do IBGE, o comércio exterior do MDIC e a macro, o crédito e as expectativas de mercado, do Banco Central.
+> A maior companhia aberta brasileira por valor de mercado é PETROLEO BRASILEIRO S.A. PETROBRAS (PETR3), com R$ 568,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). O acervo reúne as demonstrações financeiras de 1.235 companhias abertas registradas na CVM, de 2010 a 2026; as 303 negociadas na B3 nos últimos 90 dias somaram receita líquida de R$ 5,14 trilhões no último exercício de cada uma (soma simples: holding e controlada listadas contam as duas); o PIB e o tamanho de cada setor por segmento e UF vêm do IBGE, o comércio exterior do MDIC e a macro, o crédito e as expectativas de mercado, do Banco Central.
 
-- Companhias · 1.229 · emissores na base CVM
+- Companhias · 1.235 · emissores na base CVM
 
-- Receita agregada · R$ 5,1 tri · soma das 286 negociadas · DFP
+- Receita agregada · R$ 5,1 tri · soma das 303 negociadas · DFP
 
-- Lucro agregado · R$ 399,0 bi · soma do lucro líquido
+- Lucro agregado · R$ 389,8 bi · soma do lucro líquido
 
-- Selic · 13,65% · efetiva a.a. · 2026-10-16
+- Selic · 13,65% · efetiva a.a. · 2026-12-24
 
-- IPCA · 4,58% · 12 meses · 2026-09-01
+- IPCA · 4,82% · 12 meses · 2026-11-01
 
-- Câmbio USD · R$ 5,08 · PTAX venda · 2026-10-16
+- Câmbio USD · R$ 5,68 · PTAX venda · 2026-12-24
 
 ## Macro global — PIB nominal · World Bank
 
@@ -39,15 +39,15 @@ Companhias abertas BR · panorama a partir da CVM · último exercício disponí
 
 [abrir mapa-múndi →](https://atlasmercados.com.br/mapa)
 
-## Maiores companhias — por valor de mercado · B3 × CVM · preço de 2026-10-23
+## Maiores companhias — por valor de mercado · B3 × CVM · preço de 2026-12-23
 
-[1 PETR3 PETROLEO BRASILEIRO S.A. PETROBRAS R$ 805,1 bi](https://atlasmercados.com.br/empresa/PETR3) [2 ITUB3 ITAU UNIBANCO HOLDING S.A. R$ 559,9 bi](https://atlasmercados.com.br/empresa/ITUB3) [3 BPAC11 BCO BTG PACTUAL S.A. R$ 330,8 bi](https://atlasmercados.com.br/empresa/BPAC11) [4 VALE3 VALE S.A. R$ 263,4 bi](https://atlasmercados.com.br/empresa/VALE3) [5 ABEV3 AMBEV S.A. R$ 262,9 bi](https://atlasmercados.com.br/empresa/ABEV3) [6 BBDC3 BCO BRADESCO S.A. R$ 203,5 bi](https://atlasmercados.com.br/empresa/BBDC3) [7 WEGE3 WEG S.A. R$ 179,4 bi](https://atlasmercados.com.br/empresa/WEGE3) [8 ITSA3 ITAÚSA S.A. R$ 174,3 bi](https://atlasmercados.com.br/empresa/ITSA3) [9 AXIA3 AXIA ENERGIA S.A. R$ 169,2 bi](https://atlasmercados.com.br/empresa/AXIA3)
+[1 PETR3 PETROLEO BRASILEIRO S.A. PETROBRAS R$ 568,5 bi](https://atlasmercados.com.br/empresa/PETR3) [2 ITUB3 ITAU UNIBANCO HOLDING S.A. R$ 460,4 bi](https://atlasmercados.com.br/empresa/ITUB3) [3 VALE3 VALE S.A. R$ 234,5 bi](https://atlasmercados.com.br/empresa/VALE3) [4 ABEV3 AMBEV S.A. R$ 232,1 bi](https://atlasmercados.com.br/empresa/ABEV3) [5 BPAC11 BCO BTG PACTUAL S.A. R$ 218,9 bi](https://atlasmercados.com.br/empresa/BPAC11) [6 WEGE3 WEG S.A. R$ 197,7 bi](https://atlasmercados.com.br/empresa/WEGE3) [7 ITSA3 ITAÚSA S.A. R$ 145,0 bi](https://atlasmercados.com.br/empresa/ITSA3) [8 BBDC3 BCO BRADESCO S.A. R$ 144,5 bi](https://atlasmercados.com.br/empresa/BBDC3) [9 AXIA3 AXIA ENERGIA S.A. R$ 143,6 bi](https://atlasmercados.com.br/empresa/AXIA3)
 
 ## Mapa de calor setorial — receita líquida agregada · top 16 · área ∝ receita
 
 [Bancos R$ 1,3 tri](https://atlasmercados.com.br/screener?setor=Bancos)
 
-[Comércio (Atacado e Varejo) R$ 729,5 bi](https://atlasmercados.com.br/screener?setor=Com%C3%A9rcio%20%28Atacado%20e%20Varejo%29)
+[Comércio (Atacado e Varejo) R$ 735,6 bi](https://atlasmercados.com.br/screener?setor=Com%C3%A9rcio%20%28Atacado%20e%20Varejo%29)
 
 [Petróleo e Gás R$ 526,9 bi](https://atlasmercados.com.br/screener?setor=Petr%C3%B3leo%20e%20G%C3%A1s)
 
@@ -57,7 +57,7 @@ Companhias abertas BR · panorama a partir da CVM · último exercício disponí
 
 [Extração Mineral R$ 240,4 bi](https://atlasmercados.com.br/screener?setor=Extra%C3%A7%C3%A3o%20Mineral)
 
-[Metalurgia e Siderurgia R$ 158,4 bi](https://atlasmercados.com.br/screener?setor=Metalurgia%20e%20Siderurgia)
+[Metalurgia e Siderurgia R$ 158,9 bi](https://atlasmercados.com.br/screener?setor=Metalurgia%20e%20Siderurgia)
 
 [Serviços Transporte e Logística R$ 153,5 bi](https://atlasmercados.com.br/screener?setor=Servi%C3%A7os%20Transporte%20e%20Log%C3%ADstica)
 
@@ -65,9 +65,9 @@ Companhias abertas BR · panorama a partir da CVM · último exercício disponí
 
 [Emp. Adm. Part. - Energia Elétrica R$ 145,1 bi](https://atlasmercados.com.br/screener?setor=Emp.%20Adm.%20Part.%20-%20Energia%20El%C3%A9trica)
 
-[Serviços Médicos R$ 113,6 bi](https://atlasmercados.com.br/screener?setor=Servi%C3%A7os%20M%C3%A9dicos)
+[Serviços Médicos R$ 119,3 bi](https://atlasmercados.com.br/screener?setor=Servi%C3%A7os%20M%C3%A9dicos)
 
-[Máquinas, Equipamentos, Veículos e Peças R$ 106,9 bi](https://atlasmercados.com.br/screener?setor=M%C3%A1quinas%2C%20Equipamentos%2C%20Ve%C3%ADculos%20e%20Pe%C3%A7as)
+[Máquinas, Equipamentos, Veículos e Peças R$ 107,0 bi](https://atlasmercados.com.br/screener?setor=M%C3%A1quinas%2C%20Equipamentos%2C%20Ve%C3%ADculos%20e%20Pe%C3%A7as)
 
 [Telecomunicações R$ 89,6 bi](https://atlasmercados.com.br/screener?setor=Telecomunica%C3%A7%C3%B5es)
 

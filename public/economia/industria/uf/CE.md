@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em Ceará (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais do Ceará tiveram receita líquida de vendas de R$ 97,2 bilhões, 1,5% do Brasil e a 15ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 251,8 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (19,6%), fabricação de produtos alimentícios (17,6%) e metalurgia (15,0%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Ceará variou -3,6% contra o mês anterior, com ajuste sazonal, -7,8% contra o mesmo mês do ano anterior e -2,4% em 12 meses.
+description: Em 2024, as unidades locais industriais do Ceará tiveram receita líquida de vendas de R$ 97,2 bilhões, 1,5% do Brasil e a 15ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 251,8 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (19,6%), fabricação de produtos alimentícios (17,6%) e metalurgia (15,0%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Ceará variou -6,8% contra o mês anterior, com ajuste sazonal, -11,8% contra o mesmo mês do ano anterior e -4,4% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/CE
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/CE — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em Ceará
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/CE)[Indústria](https://atlasmercados.com.br/economia/industria/uf/CE)[Construção](https://atlasmercados.com.br/economia/construcao/uf/CE)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/CE)
 
-> Em 2024, as unidades locais industriais do Ceará tiveram receita líquida de vendas de R$ 97,2 bilhões, 1,5% do Brasil e a 15ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 251,8 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (19,6%), fabricação de produtos alimentícios (17,6%) e metalurgia (15,0%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Ceará variou -3,6% contra o mês anterior, com ajuste sazonal, -7,8% contra o mesmo mês do ano anterior e -2,4% em 12 meses.
+> Em 2024, as unidades locais industriais do Ceará tiveram receita líquida de vendas de R$ 97,2 bilhões, 1,5% do Brasil e a 15ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 251,8 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (19,6%), fabricação de produtos alimentícios (17,6%) e metalurgia (15,0%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Ceará variou -6,8% contra o mês anterior, com ajuste sazonal, -11,8% contra o mesmo mês do ano anterior e -4,4% em 12 meses.
 
 - Receita líquida de vendas · R$ 97,2 bi · 1,5% do Brasil (calc.) · 15ª de 27 UFs
 
@@ -54,37 +54,37 @@ Indústria extrativa e de transformação em Ceará
 | 09 Atividades de apoio à extração de minerais | 0,0% | R$ 3,1 mi |
 | 12 Fabricação de produtos do fumo | 0,0% | R$ 579 mil |
 
-## Pulso mensal — produção industrial — Ceará · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Ceará · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | -3,6% | -7,8% | -2,4% | 101,4 |
+| Indústria geral | -6,8% | -11,8% | -4,4% | 102,0 |
 | Indústrias extrativas | +0,0% | +0,0% | +0,0% | — |
-| Indústrias de transformação | +0,0% | -7,8% | -2,4% | 101,4 |
-| Fabricação de produtos alimentícios | +0,0% | +1,3% | +0,7% | 103,9 |
-| Fabricação de bebidas | +0,0% | -1,5% | -6,0% | 105,5 |
+| Indústrias de transformação | +0,0% | -11,8% | -4,4% | 102,0 |
+| Fabricação de produtos alimentícios | +0,0% | -5,7% | -2,2% | 99,2 |
+| Fabricação de bebidas | +0,0% | +3,6% | -1,1% | 111,2 |
 | Fabricação de produtos do fumo | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos têxteis | +0,0% | -26,9% | -18,1% | 124,9 |
-| Confecção de artigos do vestuário e acessórios | +0,0% | -9,0% | -7,1% | 78,7 |
-| Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | -21,6% | -5,8% | 115,0 |
+| Fabricação de produtos têxteis | +0,0% | -25,6% | -19,0% | 117,8 |
+| Confecção de artigos do vestuário e acessórios | +0,0% | -19,7% | -9,3% | 84,2 |
+| Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | -18,9% | -7,7% | 118,7 |
 | Fabricação de produtos de madeira | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de celulose, papel e produtos de papel | +0,0% | +0,0% | +0,0% | — |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -2,5% | +16,0% | 100,0 |
+| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -10,6% | +12,1% | 98,0 |
 | Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de borracha e de material plástico | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de minerais não metálicos | +0,0% | +1,9% | +5,1% | 112,2 |
-| Metalurgia | +0,0% | -14,5% | -1,4% | 124,6 |
-| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | +0,1% | +13,3% | 100,0 |
+| Fabricação de produtos de minerais não metálicos | +0,0% | +2,9% | +5,6% | 111,7 |
+| Metalurgia | +0,0% | -21,9% | -10,5% | 120,5 |
+| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | +9,8% | +14,1% | 124,5 |
 | Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | +12,2% | -17,6% | 53,0 |
+| Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | +6,4% | -10,5% | 59,1 |
 | Fabricação de máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de veículos automotores, reboques e carrocerias | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de outros equipamentos de transporte, exceto veículos automotores | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de móveis | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos diversos | +0,0% | +0,0% | +0,0% | — |
 | Manutenção, reparação e instalação de máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos químicos | +0,0% | +19,6% | +2,8% | 98,6 |
+| Fabricação de produtos químicos | +0,0% | -13,4% | -6,3% | 91,2 |
 
 Índice de produção física: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

@@ -75,16 +75,16 @@ A fonte não divulga este recorte para Goiás: na PAC regional só São Paulo, M
 
 Classes CNAE que a PAC coloca neste agrupamento (abertas só para o Brasil): [47.4](https://atlasmercados.com.br/mercados/47.4), [4753+4756](https://atlasmercados.com.br/mercados/4753+4756), [4754+4757+4759](https://atlasmercados.com.br/mercados/4754+4757+4759), [4755](https://atlasmercados.com.br/mercados/4755), [47.6](https://atlasmercados.com.br/mercados/47.6), [47.7](https://atlasmercados.com.br/mercados/47.7).
 
-## Pulso mensal · PMC — Goiás · até 08/2026 · atividades da PMC que correspondem a esta categoria
+## Pulso mensal · PMC — Goiás · até 10/2026 · atividades da PMC que correspondem a esta categoria
 
 | Atividade (PMC) | Volume · acum. 12 m | Receita nominal · acum. 12 m | Volume · vs mesmo mês | Índice de volume (2022 = 100) | Concordância |
 |---|---|---|---|---|---|
-| Móveis e eletrodomésticos | +8,2% | +5,4% | -3,8% | 101,8 | parcial 4.4 não separa móveis e eletro de farmácia e material de construção |
-| Móveis | +15,4% | +16,1% | +4,1% | 103,2 | parcial 4.4 não separa móveis de farmácia e material de construção |
-| Eletrodomésticos | +7,2% | +2,8% | -5,7% | 103,3 | parcial 4.4 não separa eletro de farmácia e material de construção |
-| Farmacêuticos, médicos, perfumaria e cosméticos | +3,1% | +7,2% | -7,5% | 125,8 | parcial 4.4 não separa farmácia de móveis e material de construção |
-| Livros, jornais, revistas e papelaria | -1,4% | +1,1% | +2,7% | 90,2 | parcial 4.4 não separa livros de farmácia e material de construção |
-| Material de construção ampliado | +3,3% | +9,6% | -1,1% | 102,0 | parcial 4.4 não separa material de construção de farmácia e móveis |
+| Móveis e eletrodomésticos | +6,9% | +5,0% | +7,0% | 167,5 | parcial 4.4 não separa móveis e eletro de farmácia e material de construção |
+| Móveis | +14,2% | +15,6% | +2,1% | 106,8 | parcial 4.4 não separa móveis de farmácia e material de construção |
+| Eletrodomésticos | +5,8% | +2,4% | +7,6% | 185,5 | parcial 4.4 não separa eletro de farmácia e material de construção |
+| Farmacêuticos, médicos, perfumaria e cosméticos | -0,6% | +3,2% | -10,9% | 122,5 | parcial 4.4 não separa farmácia de móveis e material de construção |
+| Livros, jornais, revistas e papelaria | -0,3% | +2,4% | -0,9% | 82,9 | parcial 4.4 não separa livros de farmácia e material de construção |
+| Material de construção ampliado | +1,5% | +8,2% | -11,2% | 98,8 | parcial 4.4 não separa material de construção de farmácia e móveis |
 
 Fonte. IBGE, Pesquisa Anual de Comércio (SIDRA t/1407, t/1418, t/10645, t/10648, t/10653) e Pesquisa Mensal de Comércio (t/8880, t/8882, t/8883), como publicado; "Mil Reais" convertido para R$. Receita bruta de revenda = vendas de mercadorias antes de deduções; VAB = valor adicionado a preços básicos; os dois não se somam. Share e somas de UFs são calculados nesta página e marcados "(calc.)". A estimativa por UF é camada derivada, em arquivo próprio. Não é recomendação de nada.
 

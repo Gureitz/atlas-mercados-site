@@ -1,57 +1,57 @@
 ---
-title: Mercado de trabalho por UF — desemprego, renda e informalidade (2º trimestre de 2026) — Atlas Mercados
-description: No 2º trimestre de 2026, a taxa de desocupação no Brasil foi de 5,4%, segundo a PNAD Contínua do IBGE (tabela 4099), contra 5,8% um ano antes; entre as UFs, a menor foi a de Santa Catarina (2,1%) e a maior, a do Amapá (9,8%). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.738 (tabela 5436), a informalidade, de 37,4% dos ocupados e havia 103,1 milhões de pessoas ocupadas (tabela 4093).
+title: Mercado de trabalho por UF — desemprego, renda e informalidade (3º trimestre de 2026) — Atlas Mercados
+description: No 3º trimestre de 2026, a taxa de desocupação no Brasil foi de 5,2%, segundo a PNAD Contínua do IBGE (tabela 4099), contra 5,6% um ano antes; entre as UFs, a menor foi a de Santa Catarina (2,2%) e a maior, a de Pernambuco (8,6%). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.790 (tabela 5436), a informalidade, de 37,5% dos ocupados e havia 103,6 milhões de pessoas ocupadas (tabela 4093).
 url: https://atlasmercados.com.br/trabalho
 ---
 <!-- https://atlasmercados.com.br/trabalho — versão Markdown da página -->
 
 # Mercado de trabalho no Brasil e por UF
 
-PNAD Contínua trimestral (IBGE) · 2º trimestre de 2026 · [JSON](https://atlasmercados.com.br/trabalho.json) · [desemprego mensal (trimestre móvel)](https://atlasmercados.com.br/indicador/desemprego)
+PNAD Contínua trimestral (IBGE) · 3º trimestre de 2026 · [JSON](https://atlasmercados.com.br/trabalho.json) · [desemprego mensal (trimestre móvel)](https://atlasmercados.com.br/indicador/desemprego)
 
-> No 2º trimestre de 2026, a taxa de desocupação no Brasil foi de 5,4%, segundo a PNAD Contínua do IBGE (tabela 4099), contra 5,8% um ano antes; entre as UFs, a menor foi a de Santa Catarina (2,1%) e a maior, a do Amapá (9,8%). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.738 (tabela 5436), a informalidade, de 37,4% dos ocupados e havia 103,1 milhões de pessoas ocupadas (tabela 4093).
+> No 3º trimestre de 2026, a taxa de desocupação no Brasil foi de 5,2%, segundo a PNAD Contínua do IBGE (tabela 4099), contra 5,6% um ano antes; entre as UFs, a menor foi a de Santa Catarina (2,2%) e a maior, a de Pernambuco (8,6%). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.790 (tabela 5436), a informalidade, de 37,5% dos ocupados e havia 103,6 milhões de pessoas ocupadas (tabela 4093).
 
-- Taxa de desocupação · 5,4% · 2º trimestre de 2025: 5,8%
+- Taxa de desocupação · 5,2% · 3º trimestre de 2025: 5,6%
 
-- Subutilização · 12,9% · taxa composta
+- Subutilização · 13,0% · taxa composta
 
-- Informalidade · 37,4% · dos ocupados
+- Informalidade · 37,5% · dos ocupados
 
-- Rendimento médio real · R$ 3.738 · 2º trimestre de 2025: R$ 3.635
+- Rendimento médio real · R$ 3.790 · 3º trimestre de 2025: R$ 3.660
 
-- Pessoas ocupadas · 103.057.000 · força de trabalho 108.919.000
+- Pessoas ocupadas · 103.638.000 · força de trabalho 109.266.000
 
-## Desocupação por UF — 2º trimestre de 2026 · t/4099
+## Desocupação por UF — 3º trimestre de 2026 · t/4099
 
 | # | UF | Desocupação | Rendimento | Informalidade |
 |---|---|---|---|---|
-| 1 | Santa Catarina | 2,1% | R$ 4.372 | 25,4% |
-| 2 | Mato Grosso | 2,2% | R$ 4.137 | 34,1% |
-| 3 | Espírito Santo | 2,3% | R$ 3.637 | 40,0% |
-| 4 | Rondônia | 2,6% | R$ 3.799 | 42,0% |
-| 5 | Mato Grosso do Sul | 2,7% | R$ 3.840 | 29,2% |
-| 6 | Paraná | 3,1% | R$ 4.204 | 30,5% |
-| 7 | Minas Gerais | 3,8% | R$ 3.463 | 36,5% |
-| 8 | Goiás | 4,0% | R$ 3.946 | 36,1% |
-| 9 | Tocantins | 4,1% | R$ 3.498 | 37,8% |
-| 10 | Rio Grande do Sul | 4,2% | R$ 4.169 | 29,6% |
-| 11 | Roraima | 5,0% | R$ 3.568 | 42,7% |
-| 12 | Paraíba | 5,4% | R$ 2.799 | 45,8% |
-| 13 | São Paulo | 5,4% | R$ 4.447 | 30,1% |
-| 14 | Rio Grande do Norte | 5,6% | R$ 2.861 | 41,3% |
-| 15 | Maranhão | 6,0% | R$ 2.284 | 56,9% |
-| 16 | Pará | 6,2% | R$ 2.593 | 55,9% |
-| 17 | Distrito Federal | 6,5% | R$ 6.171 | 28,7% |
-| 18 | Acre | 6,6% | R$ 3.149 | 43,7% |
-| 19 | Ceará | 6,6% | R$ 2.727 | 48,7% |
-| 20 | Rio de Janeiro | 7,1% | R$ 4.158 | 37,1% |
-| 21 | Amazonas | 7,5% | R$ 2.771 | 51,7% |
-| 22 | Sergipe | 7,9% | R$ 3.042 | 47,3% |
-| 23 | Alagoas | 7,9% | R$ 2.578 | 43,4% |
-| 24 | Pernambuco | 8,3% | R$ 2.771 | 45,4% |
-| 25 | Piauí | 8,3% | R$ 2.547 | 49,5% |
-| 26 | Bahia | 9,1% | R$ 2.563 | 50,7% |
-| 27 | Amapá | 9,8% | R$ 3.134 | 44,5% |
+| 1 | Santa Catarina | 2,2% | R$ 4.498 | 25,7% |
+| 2 | Mato Grosso do Sul | 2,3% | R$ 3.913 | 31,8% |
+| 3 | Mato Grosso | 2,6% | R$ 4.334 | 34,4% |
+| 4 | Espírito Santo | 3,0% | R$ 3.684 | 38,8% |
+| 5 | Paraná | 3,0% | R$ 4.231 | 30,8% |
+| 6 | Rondônia | 3,3% | R$ 3.573 | 42,8% |
+| 7 | Minas Gerais | 4,0% | R$ 3.551 | 35,4% |
+| 8 | Tocantins | 4,1% | R$ 3.480 | 39,2% |
+| 9 | Rio Grande do Sul | 4,3% | R$ 4.216 | 29,1% |
+| 10 | Goiás | 4,5% | R$ 3.814 | 35,7% |
+| 11 | Rio Grande do Norte | 4,5% | R$ 2.978 | 40,5% |
+| 12 | Paraíba | 4,5% | R$ 2.934 | 44,8% |
+| 13 | Roraima | 5,0% | R$ 3.438 | 42,6% |
+| 14 | Distrito Federal | 5,4% | R$ 6.306 | 26,7% |
+| 15 | São Paulo | 5,4% | R$ 4.543 | 29,9% |
+| 16 | Ceará | 5,7% | R$ 2.835 | 50,5% |
+| 17 | Pará | 5,7% | R$ 2.584 | 58,0% |
+| 18 | Maranhão | 6,0% | R$ 2.280 | 56,9% |
+| 19 | Acre | 6,3% | R$ 3.107 | 44,6% |
+| 20 | Amazonas | 6,4% | R$ 2.828 | 50,9% |
+| 21 | Piauí | 6,8% | R$ 2.677 | 49,6% |
+| 22 | Alagoas | 6,8% | R$ 2.609 | 43,1% |
+| 23 | Rio de Janeiro | 6,9% | R$ 4.086 | 37,2% |
+| 24 | Bahia | 7,1% | R$ 2.688 | 51,2% |
+| 25 | Sergipe | 7,4% | R$ 2.921 | 47,7% |
+| 26 | Amapá | 7,9% | R$ 3.139 | 45,1% |
+| 27 | Pernambuco | 8,6% | R$ 2.754 | 46,1% |
 
 Fonte. IBGE, PNAD Contínua trimestral (SIDRA t/4099, t/4093, t/5436, t/5434), como publicado; "Mil pessoas" convertido para pessoas. Pesquisa amostral: as UFs menores têm margem de erro maior (coeficientes de variação nas tabelas da fonte). A taxa mensal do site (/indicador/desemprego) é o trimestre móvel; aqui é o trimestre do calendário. Não é recomendação de nada.
 

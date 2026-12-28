@@ -1,6 +1,6 @@
 ---
-title: Desemprego e renda de Rondônia (2º trimestre de 2026) — Atlas Mercados
-description: No 2º trimestre de 2026, a taxa de desocupação de Rondônia foi de 2,6%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 2,3% (+0,3 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.799 (10º maior entre as UFs), a informalidade, de 42,0% dos ocupados e Rondônia tinha 823 mil pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 391.878 pessoas assalariadas em empresas e organizações formais de Rondônia em 2024, 30,4% delas em administração pública, defesa e seguridade social e 23,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (21,9%) e comércio, reparação de veículos automotores e motocicletas (20,8%) (tabela 5434).
+title: Desemprego e renda de Rondônia (3º trimestre de 2026) — Atlas Mercados
+description: No 3º trimestre de 2026, a taxa de desocupação de Rondônia foi de 3,3%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 2,6% (+0,7 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.573 (11º maior entre as UFs), a informalidade, de 42,8% dos ocupados e Rondônia tinha 830 mil pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 391.878 pessoas assalariadas em empresas e organizações formais de Rondônia em 2024, 30,4% delas em administração pública, defesa e seguridade social e 23,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (21,0%) e comércio, reparação de veículos automotores e motocicletas (20,6%) (tabela 5434).
 url: https://atlasmercados.com.br/trabalho/uf/RO
 ---
 <!-- https://atlasmercados.com.br/trabalho/uf/RO — versão Markdown da página -->
@@ -9,35 +9,36 @@ RO
 
 Mercado de trabalho de Rondônia
 
-[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 2º trimestre de 2026 · [economia de Rondônia](https://atlasmercados.com.br/economia/industria/uf/RO)
+[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 3º trimestre de 2026 · [economia de Rondônia](https://atlasmercados.com.br/economia/industria/uf/RO)
 
-> No 2º trimestre de 2026, a taxa de desocupação de Rondônia foi de 2,6%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 2,3% (+0,3 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.799 (10º maior entre as UFs), a informalidade, de 42,0% dos ocupados e Rondônia tinha 823 mil pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 391.878 pessoas assalariadas em empresas e organizações formais de Rondônia em 2024, 30,4% delas em administração pública, defesa e seguridade social e 23,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (21,9%) e comércio, reparação de veículos automotores e motocicletas (20,8%) (tabela 5434).
+> No 3º trimestre de 2026, a taxa de desocupação de Rondônia foi de 3,3%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 2,6% (+0,7 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.573 (11º maior entre as UFs), a informalidade, de 42,8% dos ocupados e Rondônia tinha 830 mil pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 391.878 pessoas assalariadas em empresas e organizações formais de Rondônia em 2024, 30,4% delas em administração pública, defesa e seguridade social e 23,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (21,0%) e comércio, reparação de veículos automotores e motocicletas (20,6%) (tabela 5434).
 
-- Taxa de desocupação · 2,6% · Brasil 5,4% · 4ª menor de 27
+- Taxa de desocupação · 3,3% · Brasil 5,2% · 6ª menor de 27
 
-- Subutilização · 6,0% · taxa composta
+- Subutilização · 6,7% · taxa composta
 
-- Informalidade · 42,0% · dos ocupados
+- Informalidade · 42,8% · dos ocupados
 
-- Rendimento médio real · R$ 3.799 · habitual, todos os trabalhos
+- Rendimento médio real · R$ 3.573 · habitual, todos os trabalhos
 
-- Pessoas ocupadas · 823.000 · força de trabalho 845.000
+- Pessoas ocupadas · 830.000 · força de trabalho 858.000
 
-## Ocupados por atividade — 2º trimestre de 2026 · trabalho principal · t/5434
+## Ocupados por atividade — 3º trimestre de 2026 · trabalho principal · t/5434
 
 | Atividade | Share (calc.) | Pessoas |
 |---|---|---|
-| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 21,9% | 180.000 |
-| Comércio, reparação de veículos automotores e motocicletas | 20,8% | 171.000 |
-| Agricultura, pecuária, produção florestal, pesca e aquicultura | 13,4% | 110.000 |
-| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 9,4% | 77.000 |
-| Indústria geral | 8,9% | 73.000 |
-| Indústria de transformação | 7,4% | 61.000 |
+| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 21,0% | 174.000 |
+| Comércio, reparação de veículos automotores e motocicletas | 20,6% | 171.000 |
+| Agricultura, pecuária, produção florestal, pesca e aquicultura | 14,1% | 117.000 |
+| Indústria geral | 9,9% | 82.000 |
+| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 9,0% | 75.000 |
+| Indústria de transformação | 8,1% | 67.000 |
 | Construção | 6,9% | 57.000 |
-| Outros serviços | 5,1% | 42.000 |
-| Transporte, armazenagem e correio | 5,1% | 42.000 |
-| Serviços domésticos | 4,9% | 40.000 |
-| Alojamento e alimentação | 3,9% | 32.000 |
+| Serviços domésticos | 5,5% | 46.000 |
+| Transporte, armazenagem e correio | 4,8% | 40.000 |
+| Outros serviços | 4,5% | 37.000 |
+| Alojamento e alimentação | 3,7% | 31.000 |
+| Atividades mal definidas |  | 0 |
 
 "Indústria de transformação" é parte de "Indústria geral".
 
@@ -71,22 +72,22 @@ CEMPRE (anual, cadastro) e PNAD Contínua (trimestral, amostra) medem coisas dif
 
 | Trimestre | Desocupação | Informalidade | Rendimento médio real | Ocupados |
 |---|---|---|---|---|
-| 2º trimestre de 2026 | 2,6% | 42,0% | R$ 3.799 | 823.000 |
-| 1º trimestre de 2026 | 3,7% | 41,3% | R$ 3.572 | 813.000 |
-| 4º trimestre de 2025 | 2,6% | 43,5% | R$ 3.621 | 799.000 |
-| 3º trimestre de 2025 | 2,6% | 45,0% | R$ 3.323 | 780.000 |
-| 2º trimestre de 2025 | 2,3% | 47,7% | R$ 3.313 | 802.000 |
-| 1º trimestre de 2025 | 3,1% | 48,3% | R$ 3.187 | 800.000 |
-| 4º trimestre de 2024 | 2,8% | 47,7% | R$ 3.321 | 803.000 |
-| 3º trimestre de 2024 | 2,1% | 44,6% | R$ 3.350 | 799.000 |
-| 2º trimestre de 2024 | 3,2% | 45,1% | R$ 3.340 | 799.000 |
-| 1º trimestre de 2024 | 3,7% | 44,5% | R$ 3.075 | 791.000 |
-| 4º trimestre de 2023 | 3,7% | 44,7% | R$ 3.077 | 760.000 |
-| 3º trimestre de 2023 | 2,3% | 45,5% | R$ 3.106 | 785.000 |
-| 2º trimestre de 2023 | 2,3% | 48,9% | R$ 2.952 | 775.000 |
-| 1º trimestre de 2023 | 3,1% | 48,4% | R$ 2.993 | 752.000 |
-| 4º trimestre de 2022 | 3,1% | 49,0% | R$ 3.053 | 782.000 |
-| 3º trimestre de 2022 | 3,9% | 48,0% | R$ 2.883 | 808.000 |
+| 3º trimestre de 2026 | 3,3% | 42,8% | R$ 3.573 | 830.000 |
+| 2º trimestre de 2026 | 2,6% | 42,0% | R$ 3.794 | 823.000 |
+| 1º trimestre de 2026 | 3,7% | 41,3% | R$ 3.567 | 813.000 |
+| 4º trimestre de 2025 | 2,6% | 43,5% | R$ 3.616 | 799.000 |
+| 3º trimestre de 2025 | 2,6% | 45,0% | R$ 3.318 | 780.000 |
+| 2º trimestre de 2025 | 2,3% | 47,7% | R$ 3.308 | 802.000 |
+| 1º trimestre de 2025 | 3,1% | 48,3% | R$ 3.183 | 800.000 |
+| 4º trimestre de 2024 | 2,8% | 47,7% | R$ 3.317 | 803.000 |
+| 3º trimestre de 2024 | 2,1% | 44,6% | R$ 3.345 | 799.000 |
+| 2º trimestre de 2024 | 3,2% | 45,1% | R$ 3.335 | 799.000 |
+| 1º trimestre de 2024 | 3,7% | 44,5% | R$ 3.071 | 791.000 |
+| 4º trimestre de 2023 | 3,7% | 44,7% | R$ 3.073 | 760.000 |
+| 3º trimestre de 2023 | 2,3% | 45,5% | R$ 3.102 | 785.000 |
+| 2º trimestre de 2023 | 2,3% | 48,9% | R$ 2.948 | 775.000 |
+| 1º trimestre de 2023 | 3,1% | 48,4% | R$ 2.989 | 752.000 |
+| 4º trimestre de 2022 | 3,1% | 49,0% | R$ 3.049 | 782.000 |
 
 Fonte. IBGE, PNAD Contínua trimestral (SIDRA t/4099, t/4093, t/5436, t/5434), como publicado; "Mil pessoas" convertido para pessoas. Pesquisa amostral: as UFs menores têm margem de erro maior (coeficientes de variação nas tabelas da fonte). A taxa mensal do site (/indicador/desemprego) é o trimestre móvel; aqui é o trimestre do calendário. Não é recomendação de nada.
 

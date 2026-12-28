@@ -1,6 +1,6 @@
 ---
 title: UNIPAR CARBOCLORO S.A. (UNIP3) — análise financeira | Atlas Mercados
-description: UNIPAR CARBOCLORO S.A. (UNIP3) teve receita líquida de R$ 5,1 bilhões e lucro líquido de R$ 481,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,1 bilhão, margem EBITDA de 21,6% sobre a receita. O valor de mercado era de R$ 6,7 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,8 e P/VPA de 3,67 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 155 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: UNIPAR CARBOCLORO S.A. (UNIP3) teve receita líquida de R$ 5,1 bilhões e lucro líquido de R$ 481,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,1 bilhão, margem EBITDA de 21,6% sobre a receita. O valor de mercado era de R$ 4,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,8 e P/VPA de 2,64 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 155 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/UNIP3
 ---
 <!-- https://atlasmercados.com.br/empresa/UNIP3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ UN
 
 UNIPAR CARBOCLORO S.A.
 
-UNIP3, UNIP5, UNIP6 · CD_CVM 11592 · Petroquímicos e Borracha · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+UNIP3, UNIP5, UNIP6 · CD_CVM 11592 · Petroquímicos e Borracha · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/UNIP3?base=con) [Individual](https://atlasmercados.com.br/empresa/UNIP3?base=ind)
 
-> UNIPAR CARBOCLORO S.A. (UNIP3) teve receita líquida de R$ 5,1 bilhões e lucro líquido de R$ 481,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,1 bilhão, margem EBITDA de 21,6% sobre a receita. O valor de mercado era de R$ 6,7 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,8 e P/VPA de 3,67 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 155 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> UNIPAR CARBOCLORO S.A. (UNIP3) teve receita líquida de R$ 5,1 bilhões e lucro líquido de R$ 481,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,1 bilhão, margem EBITDA de 21,6% sobre a receita. O valor de mercado era de R$ 4,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,8 e P/VPA de 2,64 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 155 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 5,1 bi · 2025
 
@@ -116,11 +116,11 @@ DRE · DFP · consolidado · 2025 · 38 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 25,6× mediana 9,9× faixa 3,8× – 143,6× acima da mediana
+P/L atual 17,4× mediana 10,0× faixa 3,8× – 134,2× acima da mediana
 
-P/VPA atual 3,3× mediana 3,0× faixa 1,8× – 5,5× acima da mediana
+P/VPA atual 2,3× mediana 3,0× faixa 1,8× – 5,6× abaixo da mediana
 
-Dividend Yield atual 20,3% mediana 5,7% faixa 0,7% – 21,2% acima da mediana
+Dividend Yield atual 29,0% mediana 5,9% faixa 0,7% – 29,0% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

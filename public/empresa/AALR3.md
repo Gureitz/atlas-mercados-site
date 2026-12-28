@@ -1,6 +1,6 @@
 ---
 title: ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A. (AALR3) — análise financeira | Atlas Mercados
-description: ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A. (AALR3) teve receita líquida de R$ 1,2 bilhão e prejuízo líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 952,3 milhões, margem EBITDA de -82,5% sobre a receita. O valor de mercado era de R$ 470,8 milhões em 05/08/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2015 a 2025.
+description: ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A. (AALR3) teve receita líquida de R$ 1,2 bilhão e prejuízo líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 952,3 milhões, margem EBITDA de -82,5% sobre a receita. O valor de mercado era de R$ 73,1 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2015 a 2025.
 url: https://atlasmercados.com.br/empresa/AALR3
 ---
 <!-- https://atlasmercados.com.br/empresa/AALR3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ AL
 
 ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A.
 
-AALR3 · CD_CVM 24058 · Serviços Médicos · SP · DFP 11a · ITR 10a · último pregão 05/08/2026
+AALR3 · CD_CVM 24058 · Serviços Médicos · SP · DFP 11a · ITR 11a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/AALR3?base=con) [Individual](https://atlasmercados.com.br/empresa/AALR3?base=ind)
 
-> ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A. (AALR3) teve receita líquida de R$ 1,2 bilhão e prejuízo líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 952,3 milhões, margem EBITDA de -82,5% sobre a receita. O valor de mercado era de R$ 470,8 milhões em 05/08/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2015 a 2025.
+> ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A. (AALR3) teve receita líquida de R$ 1,2 bilhão e prejuízo líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 952,3 milhões, margem EBITDA de -82,5% sobre a receita. O valor de mercado era de R$ 73,1 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2015 a 2025.
 
 - Receita líq. · R$ 1,2 bi · 2025
 
@@ -84,9 +84,9 @@ DRE · DFP · consolidado · 2025 · 30 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 1.156,1× mediana 47,4× faixa 17,6× – 1.184,7× acima da mediana
+P/L atual 55,0× mediana 55,0× faixa 21,1× – 145,7× acima da mediana
 
-P/VPA atual 0,6× mediana 1,2× faixa 0,6× – 3,0× abaixo da mediana
+P/VPA atual 0,6× mediana 1,2× faixa 0,6× – 3,1× abaixo da mediana
 
 Dividend Yield atual 0,2% mediana 0,3% faixa 0,2% – 0,6% abaixo da mediana
 

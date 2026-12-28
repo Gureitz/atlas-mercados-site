@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Tocantins (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços do Tocantins tiveram receita bruta de serviços de R$ 9,2 bilhões, 0,2% do Brasil e a 24ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 37,9 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (37,6%), serviços profissionais, administrativos e complementares (24,2%) e serviços de informação e comunicação (12,7%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Tocantins variou -7,4% contra o mês anterior, com ajuste sazonal, -21,2% contra o mesmo mês do ano anterior e -5,8% em 12 meses.
+description: Em 2024, as empresas de serviços do Tocantins tiveram receita bruta de serviços de R$ 9,2 bilhões, 0,2% do Brasil e a 24ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 37,9 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (37,6%), serviços profissionais, administrativos e complementares (24,2%) e serviços de informação e comunicação (12,7%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Tocantins variou +2,2% contra o mês anterior, com ajuste sazonal, -8,0% contra o mesmo mês do ano anterior e -8,3% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/TO
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/TO — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Tocantins
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/TO)[Indústria](https://atlasmercados.com.br/economia/industria/uf/TO)[Construção](https://atlasmercados.com.br/economia/construcao/uf/TO)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/TO)
 
-> Em 2024, as empresas de serviços do Tocantins tiveram receita bruta de serviços de R$ 9,2 bilhões, 0,2% do Brasil e a 24ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 37,9 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (37,6%), serviços profissionais, administrativos e complementares (24,2%) e serviços de informação e comunicação (12,7%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Tocantins variou -7,4% contra o mês anterior, com ajuste sazonal, -21,2% contra o mesmo mês do ano anterior e -5,8% em 12 meses.
+> Em 2024, as empresas de serviços do Tocantins tiveram receita bruta de serviços de R$ 9,2 bilhões, 0,2% do Brasil e a 24ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 37,9 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (37,6%), serviços profissionais, administrativos e complementares (24,2%) e serviços de informação e comunicação (12,7%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Tocantins variou +2,2% contra o mês anterior, com ajuste sazonal, -8,0% contra o mesmo mês do ano anterior e -8,3% em 12 meses.
 
 - Receita bruta de serviços · R$ 9,2 bi · 0,2% do Brasil (calc.) · 24ª de 27 UFs
 
@@ -35,11 +35,11 @@ Serviços empresariais não financeiros em Tocantins
 | 7 Outras atividades de serviços | 2,2% | R$ 203,4 mi |
 | 6 Serviços de manutenção e reparação | 1,2% | R$ 107,3 mi |
 
-## Pulso mensal — volume de serviços — Tocantins · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Tocantins · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | -7,4% | -21,2% | -5,8% | 106,5 |
+| Total | +2,2% | -8,0% | -8,3% | 105,7 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

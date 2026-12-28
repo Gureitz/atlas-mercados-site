@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Paraíba (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços da Paraíba tiveram receita bruta de serviços de R$ 19,2 bilhões, 0,5% do Brasil e a 20ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 157,8 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (33,7%), serviços prestados principalmente às famílias (19,6%) e transportes, serviços auxiliares aos transportes e correio (19,4%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços da Paraíba variou +0,0% contra o mês anterior, com ajuste sazonal, +5,1% contra o mesmo mês do ano anterior e +3,9% em 12 meses.
+description: Em 2024, as empresas de serviços da Paraíba tiveram receita bruta de serviços de R$ 19,2 bilhões, 0,5% do Brasil e a 20ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 157,8 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (33,7%), serviços prestados principalmente às famílias (19,6%) e transportes, serviços auxiliares aos transportes e correio (19,4%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços da Paraíba variou -1,4% contra o mês anterior, com ajuste sazonal, -0,5% contra o mesmo mês do ano anterior e +3,1% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/PB
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/PB — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Paraíba
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/PB)[Indústria](https://atlasmercados.com.br/economia/industria/uf/PB)[Construção](https://atlasmercados.com.br/economia/construcao/uf/PB)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/PB)
 
-> Em 2024, as empresas de serviços da Paraíba tiveram receita bruta de serviços de R$ 19,2 bilhões, 0,5% do Brasil e a 20ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 157,8 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (33,7%), serviços prestados principalmente às famílias (19,6%) e transportes, serviços auxiliares aos transportes e correio (19,4%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços da Paraíba variou +0,0% contra o mês anterior, com ajuste sazonal, +5,1% contra o mesmo mês do ano anterior e +3,9% em 12 meses.
+> Em 2024, as empresas de serviços da Paraíba tiveram receita bruta de serviços de R$ 19,2 bilhões, 0,5% do Brasil e a 20ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 157,8 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (33,7%), serviços prestados principalmente às famílias (19,6%) e transportes, serviços auxiliares aos transportes e correio (19,4%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços da Paraíba variou -1,4% contra o mês anterior, com ajuste sazonal, -0,5% contra o mesmo mês do ano anterior e +3,1% em 12 meses.
 
 - Receita bruta de serviços · R$ 19,2 bi · 0,5% do Brasil (calc.) · 20ª de 27 UFs
 
@@ -35,11 +35,11 @@ Serviços empresariais não financeiros em Paraíba
 | 5 Atividades imobiliárias | 2,7% | R$ 513,1 mi |
 | 6 Serviços de manutenção e reparação | 1,9% | R$ 361,5 mi |
 
-## Pulso mensal — volume de serviços — Paraíba · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Paraíba · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | +0,0% | +5,1% | +3,9% | 121,4 |
+| Total | -1,4% | -0,5% | +3,1% | 125,8 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

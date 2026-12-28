@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Ceará (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços do Ceará tiveram receita bruta de serviços de R$ 70,9 bilhões, 1,9% do Brasil e a 12ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 457,3 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (30,7%), transportes, serviços auxiliares aos transportes e correio (22,7%) e serviços prestados principalmente às famílias (16,7%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Ceará variou -3,1% contra o mês anterior, com ajuste sazonal, -8,0% contra o mesmo mês do ano anterior e -2,4% em 12 meses.
+description: Em 2024, as empresas de serviços do Ceará tiveram receita bruta de serviços de R$ 70,9 bilhões, 1,9% do Brasil e a 12ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 457,3 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (30,7%), transportes, serviços auxiliares aos transportes e correio (22,7%) e serviços prestados principalmente às famílias (16,7%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Ceará variou -2,4% contra o mês anterior, com ajuste sazonal, -7,3% contra o mesmo mês do ano anterior e -3,9% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/CE
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/CE — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Ceará
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/CE)[Indústria](https://atlasmercados.com.br/economia/industria/uf/CE)[Construção](https://atlasmercados.com.br/economia/construcao/uf/CE)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/CE)
 
-> Em 2024, as empresas de serviços do Ceará tiveram receita bruta de serviços de R$ 70,9 bilhões, 1,9% do Brasil e a 12ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 457,3 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (30,7%), transportes, serviços auxiliares aos transportes e correio (22,7%) e serviços prestados principalmente às famílias (16,7%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Ceará variou -3,1% contra o mês anterior, com ajuste sazonal, -8,0% contra o mesmo mês do ano anterior e -2,4% em 12 meses.
+> Em 2024, as empresas de serviços do Ceará tiveram receita bruta de serviços de R$ 70,9 bilhões, 1,9% do Brasil e a 12ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 457,3 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (30,7%), transportes, serviços auxiliares aos transportes e correio (22,7%) e serviços prestados principalmente às famílias (16,7%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Ceará variou -2,4% contra o mês anterior, com ajuste sazonal, -7,3% contra o mesmo mês do ano anterior e -3,9% em 12 meses.
 
 - Receita bruta de serviços · R$ 70,9 bi · 1,9% do Brasil (calc.) · 12ª de 27 UFs
 
@@ -35,24 +35,24 @@ Serviços empresariais não financeiros em Ceará
 | 5 Atividades imobiliárias | 5,7% | R$ 4,1 bi |
 | 6 Serviços de manutenção e reparação | 1,3% | R$ 929,8 mi |
 
-## Pulso mensal — volume de serviços — Ceará · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Ceará · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | -3,1% | -8,0% | -2,4% | 102,6 |
+| Total | -2,4% | -7,3% | -3,9% | 105,3 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 
-## Volume de serviços por atividade — Ceará · agosto de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
+## Volume de serviços por atividade — Ceará · outubro de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Serviços prestados às famílias | +0,0% | -5,4% | -3,9% | 95,1 |
-| Serviços de informação e comunicação | +0,0% | -5,2% | -1,5% | 107,2 |
-| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -14,1% | -3,6% | 103,2 |
-| Total | -3,1% | -8,0% | -2,4% | 102,6 |
-| Serviços profissionais, administrativos e complementares | +0,0% | +0,9% | -1,6% | 99,6 |
-| Outros serviços | +0,0% | -21,8% | -0,9% | 112,4 |
+| Serviços prestados às famílias | +0,0% | -5,4% | -4,9% | 96,3 |
+| Serviços de informação e comunicação | +0,0% | -3,7% | -2,7% | 114,7 |
+| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -10,3% | -6,0% | 109,3 |
+| Total | -2,4% | -7,3% | -3,9% | 105,3 |
+| Serviços profissionais, administrativos e complementares | +0,0% | -4,9% | -1,8% | 96,7 |
+| Outros serviços | +0,0% | -14,9% | -5,4% | 113,4 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

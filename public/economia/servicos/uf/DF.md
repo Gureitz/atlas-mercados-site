@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Distrito Federal (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços do Distrito Federal tiveram receita bruta de serviços de R$ 87,0 bilhões, 2,3% do Brasil e a 8ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 435,8 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (37,3%), serviços de informação e comunicação (24,8%) e transportes, serviços auxiliares aos transportes e correio (15,4%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Distrito Federal variou +3,7% contra o mês anterior, com ajuste sazonal, +9,0% contra o mesmo mês do ano anterior e +9,0% em 12 meses.
+description: Em 2024, as empresas de serviços do Distrito Federal tiveram receita bruta de serviços de R$ 87,0 bilhões, 2,3% do Brasil e a 8ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 435,8 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (37,3%), serviços de informação e comunicação (24,8%) e transportes, serviços auxiliares aos transportes e correio (15,4%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Distrito Federal variou -1,1% contra o mês anterior, com ajuste sazonal, +2,2% contra o mesmo mês do ano anterior e +7,0% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/DF
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/DF — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Distrito Federal
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/DF)[Indústria](https://atlasmercados.com.br/economia/industria/uf/DF)[Construção](https://atlasmercados.com.br/economia/construcao/uf/DF)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/DF)
 
-> Em 2024, as empresas de serviços do Distrito Federal tiveram receita bruta de serviços de R$ 87,0 bilhões, 2,3% do Brasil e a 8ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 435,8 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (37,3%), serviços de informação e comunicação (24,8%) e transportes, serviços auxiliares aos transportes e correio (15,4%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Distrito Federal variou +3,7% contra o mês anterior, com ajuste sazonal, +9,0% contra o mesmo mês do ano anterior e +9,0% em 12 meses.
+> Em 2024, as empresas de serviços do Distrito Federal tiveram receita bruta de serviços de R$ 87,0 bilhões, 2,3% do Brasil e a 8ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 435,8 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (37,3%), serviços de informação e comunicação (24,8%) e transportes, serviços auxiliares aos transportes e correio (15,4%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Distrito Federal variou -1,1% contra o mês anterior, com ajuste sazonal, +2,2% contra o mesmo mês do ano anterior e +7,0% em 12 meses.
 
 - Receita bruta de serviços · R$ 87,0 bi · 2,3% do Brasil (calc.) · 8ª de 27 UFs
 
@@ -35,24 +35,24 @@ Serviços empresariais não financeiros em Distrito Federal
 | 7 Outras atividades de serviços | 3,5% | R$ 3,1 bi |
 | 6 Serviços de manutenção e reparação | 1,7% | R$ 1,4 bi |
 
-## Pulso mensal — volume de serviços — Distrito Federal · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Distrito Federal · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | +3,7% | +9,0% | +9,0% | 129,9 |
+| Total | -1,1% | +2,2% | +7,0% | 126,1 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 
-## Volume de serviços por atividade — Distrito Federal · agosto de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
+## Volume de serviços por atividade — Distrito Federal · outubro de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Serviços prestados às famílias | +0,0% | -6,4% | +0,8% | 111,5 |
-| Serviços de informação e comunicação | +0,0% | +20,4% | +21,0% | 163,4 |
-| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -5,9% | +1,6% | 88,6 |
-| Total | +3,7% | +9,0% | +9,0% | 129,9 |
-| Serviços profissionais, administrativos e complementares | +0,0% | +11,7% | +6,6% | 144,9 |
-| Outros serviços | +0,0% | +10,3% | +1,8% | 126,9 |
+| Serviços prestados às famílias | +0,0% | -3,9% | -1,7% | 111,3 |
+| Serviços de informação e comunicação | +0,0% | +16,3% | +19,1% | 170,2 |
+| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -13,5% | -1,6% | 81,6 |
+| Total | -1,1% | +2,2% | +7,0% | 126,1 |
+| Serviços profissionais, administrativos e complementares | +0,0% | +2,2% | +4,3% | 135,0 |
+| Outros serviços | +0,0% | -5,3% | +1,2% | 115,1 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

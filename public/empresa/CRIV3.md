@@ -98,7 +98,7 @@ DRE · DFP · consolidado · 2023 · 42 linhas · R$
 
 P/L atual 19,2× mediana 9,5× faixa 4,9× – 23,2× acima da mediana
 
-P/VPA atual 26,6× mediana 0,6× faixa 0,4× – 26,7× acima da mediana
+P/VPA atual 0,7× mediana 0,6× faixa 0,4× – 0,7× acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Acre (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços do Acre tiveram receita bruta de serviços de R$ 3,7 bilhões, 0,1% do Brasil e a 26ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 29,0 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (43,8%), serviços de informação e comunicação (20,1%) e transportes, serviços auxiliares aos transportes e correio (17,6%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Acre variou +2,6% contra o mês anterior, com ajuste sazonal, +16,2% contra o mesmo mês do ano anterior e +2,6% em 12 meses.
+description: Em 2024, as empresas de serviços do Acre tiveram receita bruta de serviços de R$ 3,7 bilhões, 0,1% do Brasil e a 26ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 29,0 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (43,8%), serviços de informação e comunicação (20,1%) e transportes, serviços auxiliares aos transportes e correio (17,6%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Acre variou -4,1% contra o mês anterior, com ajuste sazonal, +9,0% contra o mesmo mês do ano anterior e +7,1% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/AC
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/AC — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Acre
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/AC)[Indústria](https://atlasmercados.com.br/economia/industria/uf/AC)[Construção](https://atlasmercados.com.br/economia/construcao/uf/AC)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/AC)
 
-> Em 2024, as empresas de serviços do Acre tiveram receita bruta de serviços de R$ 3,7 bilhões, 0,1% do Brasil e a 26ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 29,0 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (43,8%), serviços de informação e comunicação (20,1%) e transportes, serviços auxiliares aos transportes e correio (17,6%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Acre variou +2,6% contra o mês anterior, com ajuste sazonal, +16,2% contra o mesmo mês do ano anterior e +2,6% em 12 meses.
+> Em 2024, as empresas de serviços do Acre tiveram receita bruta de serviços de R$ 3,7 bilhões, 0,1% do Brasil e a 26ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 29,0 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (43,8%), serviços de informação e comunicação (20,1%) e transportes, serviços auxiliares aos transportes e correio (17,6%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Acre variou -4,1% contra o mês anterior, com ajuste sazonal, +9,0% contra o mesmo mês do ano anterior e +7,1% em 12 meses.
 
 - Receita bruta de serviços · R$ 3,7 bi · 0,1% do Brasil (calc.) · 26ª de 27 UFs
 
@@ -35,11 +35,11 @@ Serviços empresariais não financeiros em Acre
 | 6 Serviços de manutenção e reparação | 1,7% | R$ 61,6 mi |
 | 7 Outras atividades de serviços | 1,3% | R$ 47,2 mi |
 
-## Pulso mensal — volume de serviços — Acre · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Acre · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | +2,6% | +16,2% | +2,6% | 117,0 |
+| Total | -4,1% | +9,0% | +7,1% | 121,2 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

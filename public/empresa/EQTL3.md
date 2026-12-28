@@ -1,6 +1,6 @@
 ---
 title: EQUATORIAL S.A. (EQTL3) — análise financeira | Atlas Mercados
-description: EQUATORIAL S.A. (EQTL3) teve receita líquida de R$ 52,1 bilhões e lucro líquido de R$ 2,5 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 11,3 bilhões, margem EBITDA de 21,7% sobre a receita. O valor de mercado era de R$ 61,6 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 24,6 e P/VPA de 2,17 sobre o último exercício. Em 2025, distribuiu R$ 304,5 milhões em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,7 GW de potência fiscalizada (SIGA, 01/10/2026) e as 7 distribuidoras controladas atendiam 15,0 milhões de consumidores no último mês completo de cada uma (SAMP, 08/2026 a 09/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: EQUATORIAL S.A. (EQTL3) teve receita líquida de R$ 52,1 bilhões e lucro líquido de R$ 2,5 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 11,3 bilhões, margem EBITDA de 21,7% sobre a receita. O valor de mercado era de R$ 43,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 26,2 e P/VPA de 1,71 sobre o último exercício. Em 2025, distribuiu R$ 304,5 milhões em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,7 GW de potência fiscalizada (SIGA, 01/10/2026) e as 7 distribuidoras controladas atendiam 15,0 milhões de consumidores no último mês completo de cada uma (SAMP, 08/2026 a 09/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/EQTL3
 ---
 <!-- https://atlasmercados.com.br/empresa/EQTL3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ EQ
 
 EQUATORIAL S.A.
 
-EQTL3 · CD_CVM 20010 · Energia Elétrica · MA · DFP 16a · ITR 16a · último pregão 23/10/2026
+EQTL3 · CD_CVM 20010 · Energia Elétrica · MA · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/EQTL3?base=con) [Individual](https://atlasmercados.com.br/empresa/EQTL3?base=ind)
 
-> EQUATORIAL S.A. (EQTL3) teve receita líquida de R$ 52,1 bilhões e lucro líquido de R$ 2,5 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 11,3 bilhões, margem EBITDA de 21,7% sobre a receita. O valor de mercado era de R$ 61,6 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 24,6 e P/VPA de 2,17 sobre o último exercício. Em 2025, distribuiu R$ 304,5 milhões em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,7 GW de potência fiscalizada (SIGA, 01/10/2026) e as 7 distribuidoras controladas atendiam 15,0 milhões de consumidores no último mês completo de cada uma (SAMP, 08/2026 a 09/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> EQUATORIAL S.A. (EQTL3) teve receita líquida de R$ 52,1 bilhões e lucro líquido de R$ 2,5 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 11,3 bilhões, margem EBITDA de 21,7% sobre a receita. O valor de mercado era de R$ 43,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 26,2 e P/VPA de 1,71 sobre o último exercício. Em 2025, distribuiu R$ 304,5 milhões em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,7 GW de potência fiscalizada (SIGA, 01/10/2026) e as 7 distribuidoras controladas atendiam 15,0 milhões de consumidores no último mês completo de cada uma (SAMP, 08/2026 a 09/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 52,1 bi · 2025
 
@@ -137,11 +137,11 @@ DRE · DFP · consolidado · 2025 · 39 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 34,7× mediana 11,0× faixa 5,3× – 34,7× acima da mediana
+P/L atual 45,7× mediana 14,3× faixa 6,1× – 50,8× acima da mediana
 
-P/VPA atual 2,1× mediana 1,7× faixa 1,3× – 2,5× acima da mediana
+P/VPA atual 1,7× mediana 1,9× faixa 1,5× – 3,0× abaixo da mediana
 
-Dividend Yield atual 0,5% mediana 1,4% faixa 0,5% – 3,5% abaixo da mediana
+Dividend Yield atual 0,7% mediana 1,4% faixa 0,6% – 3,5% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

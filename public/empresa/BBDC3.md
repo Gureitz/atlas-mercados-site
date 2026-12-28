@@ -1,6 +1,6 @@
 ---
 title: BANCO BRADESCO S.A. (BBDC3) — análise financeira | Atlas Mercados
-description: BANCO BRADESCO S.A. (BBDC3) teve receitas da intermediação financeira de R$ 270,2 bilhões e lucro líquido de R$ 23,9 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 203,5 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,5 e P/VPA de 1,14 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+description: BANCO BRADESCO S.A. (BBDC3) teve receitas da intermediação financeira de R$ 270,2 bilhões e lucro líquido de R$ 23,9 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 144,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,1 e P/VPA de 0,81 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BBDC3
 ---
 <!-- https://atlasmercados.com.br/empresa/BBDC3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ BA
 
 BANCO BRADESCO S.A.
 
-BBDC3, BBDC4 · CD_CVM 906 · Bancos · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+BBDC3, BBDC4 · CD_CVM 906 · Bancos · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/BBDC3?base=con) [Individual](https://atlasmercados.com.br/empresa/BBDC3?base=ind)
 
-> BANCO BRADESCO S.A. (BBDC3) teve receitas da intermediação financeira de R$ 270,2 bilhões e lucro líquido de R$ 23,9 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 203,5 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,5 e P/VPA de 1,14 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+> BANCO BRADESCO S.A. (BBDC3) teve receitas da intermediação financeira de R$ 270,2 bilhões e lucro líquido de R$ 23,9 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 144,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,1 e P/VPA de 0,81 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 270,2 bi · 2025
 
@@ -95,11 +95,11 @@ DRE · DFP · consolidado · 2025 · 41 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 9,1× mediana 9,3× faixa 7,7× – 16,8× abaixo da mediana
+P/L atual 5,9× mediana 8,7× faixa 5,3× – 16,8× abaixo da mediana
 
-P/VPA atual 1,5× mediana 1,3× faixa 1,2× – 1,8× acima da mediana
+P/VPA atual 0,8× mediana 1,0× faixa 0,7× – 1,8× abaixo da mediana
 
-Dividend Yield atual 8,8% mediana 8,3% faixa 4,2% – 9,7% acima da mediana
+Dividend Yield atual 8,8% mediana 8,0% faixa 4,2% – 9,7% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

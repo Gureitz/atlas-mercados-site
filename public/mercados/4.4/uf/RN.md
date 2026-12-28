@@ -75,7 +75,7 @@ A fonte não divulga este recorte para Rio Grande do Norte: na PAC regional só 
 
 Classes CNAE que a PAC coloca neste agrupamento (abertas só para o Brasil): [47.4](https://atlasmercados.com.br/mercados/47.4), [4753+4756](https://atlasmercados.com.br/mercados/4753+4756), [4754+4757+4759](https://atlasmercados.com.br/mercados/4754+4757+4759), [4755](https://atlasmercados.com.br/mercados/4755), [47.6](https://atlasmercados.com.br/mercados/47.6), [47.7](https://atlasmercados.com.br/mercados/47.7).
 
-## Pulso mensal · PMC — Rio Grande do Norte · até 08/2026 · atividades da PMC que correspondem a esta categoria
+## Pulso mensal · PMC — Rio Grande do Norte · até 10/2026 · atividades da PMC que correspondem a esta categoria
 
 | Atividade (PMC) | Volume · acum. 12 m | Receita nominal · acum. 12 m | Volume · vs mesmo mês | Índice de volume (2022 = 100) | Concordância |
 |---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 ---
 title: Pesquisa Anual de Serviços — receita, valor adicionado, pessoal e empresas por segmento e UF — dados em Parquet e CSV — Atlas Mercados
-description: Pesquisa Anual de Serviços — receita, valor adicionado, pessoal e empresas por segmento e UF: 3.236 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 20/10/2026.
+description: Pesquisa Anual de Serviços — receita, valor adicionado, pessoal e empresas por segmento e UF: 3.236 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/economia_servicos_pas
 ---
 <!-- https://atlasmercados.com.br/dados/economia_servicos_pas — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/economia_servicos_pas
 
 IBGE · dado oficial como publicado · economia_servicos_pas
 
-> Pesquisa Anual de Serviços — receita, valor adicionado, pessoal e empresas por segmento e UF: 3.236 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 20/10/2026.
+> Pesquisa Anual de Serviços — receita, valor adicionado, pessoal e empresas por segmento e UF: 3.236 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
 - Linhas · 3.236 · 25 colunas
 
 - Período · 2007 – 2024 · cobertura temporal
 
-- Coletado em · 2026-10-20 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 0,1 MB · baixar
 

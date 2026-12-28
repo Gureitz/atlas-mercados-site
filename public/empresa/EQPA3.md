@@ -1,6 +1,6 @@
 ---
 title: EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3) — análise financeira | Atlas Mercados
-description: EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3) teve receita líquida de R$ 12,2 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 11,9 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,7 e P/VPA de 2,30 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 14 MW de potência fiscalizada (SIGA, 01/10/2026) e a distribuidora controlada atendia 3,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3) teve receita líquida de R$ 12,2 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 10,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,4 e P/VPA de 1,93 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 14 MW de potência fiscalizada (SIGA, 01/10/2026) e a distribuidora controlada atendia 3,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/EQPA3
 ---
 <!-- https://atlasmercados.com.br/empresa/EQPA3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ EQ
 
 EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A.
 
-EQPA3, EQPA5, CELP3, CELP5, CELP6, CELP7 · CD_CVM 18309 · Energia Elétrica · PA · DFP 16a · ITR 16a · último pregão 23/10/2026
+EQPA3, EQPA5, CELP3, CELP5, CELP6, CELP7 · CD_CVM 18309 · Energia Elétrica · PA · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/EQPA3?base=con) [Individual](https://atlasmercados.com.br/empresa/EQPA3?base=ind)
 
-> EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3) teve receita líquida de R$ 12,2 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 11,9 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,7 e P/VPA de 2,30 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 14 MW de potência fiscalizada (SIGA, 01/10/2026) e a distribuidora controlada atendia 3,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3) teve receita líquida de R$ 12,2 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 10,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,4 e P/VPA de 1,93 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 14 MW de potência fiscalizada (SIGA, 01/10/2026) e a distribuidora controlada atendia 3,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 12,2 bi · 2025
 
@@ -119,11 +119,11 @@ DRE · DFP · individual · 2025 · 47 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 7,6× mediana 9,1× faixa 5,7× – 16,9× abaixo da mediana
+P/L atual 6,4× mediana 9,0× faixa 5,7× – 16,9× abaixo da mediana
 
-P/VPA atual 2,3× mediana 3,0× faixa 1,9× – 4,8× abaixo da mediana
+P/VPA atual 1,9× mediana 3,0× faixa 1,9× – 4,8× abaixo da mediana
 
-Dividend Yield atual 11,7% mediana 7,4% faixa 1,5% – 15,8% acima da mediana
+Dividend Yield atual 13,9% mediana 7,4% faixa 1,5% – 15,8% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

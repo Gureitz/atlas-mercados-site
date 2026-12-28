@@ -9,7 +9,7 @@ AM
 
 AMPLA ENERGIA E SERVIÇOS S.A.
 
-CBEE3 · CD_CVM 3050 · Energia Elétrica · RJ · DFP 16a · ITR 16a · último pregão 23/10/2026
+CBEE3 · CD_CVM 3050 · Energia Elétrica · RJ · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/CBEE3?base=con) [Individual](https://atlasmercados.com.br/empresa/CBEE3?base=ind)
 

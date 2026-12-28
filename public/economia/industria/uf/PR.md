@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em Paraná (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais do Paraná tiveram receita líquida de vendas de R$ 555,8 bilhões, 8,7% do Brasil e a 4ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 730,6 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (34,5%), fabricação de veículos automotores, reboques e carrocerias (13,5%) e fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (9,4%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Paraná variou +1,0% contra o mês anterior, com ajuste sazonal, -1,3% contra o mesmo mês do ano anterior e -1,4% em 12 meses.
+description: Em 2024, as unidades locais industriais do Paraná tiveram receita líquida de vendas de R$ 555,8 bilhões, 8,7% do Brasil e a 4ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 730,6 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (34,5%), fabricação de veículos automotores, reboques e carrocerias (13,5%) e fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (9,4%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Paraná variou -3,2% contra o mês anterior, com ajuste sazonal, -4,7% contra o mesmo mês do ano anterior e -1,4% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/PR
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/PR — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em Paraná
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/PR)[Indústria](https://atlasmercados.com.br/economia/industria/uf/PR)[Construção](https://atlasmercados.com.br/economia/construcao/uf/PR)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/PR)
 
-> Em 2024, as unidades locais industriais do Paraná tiveram receita líquida de vendas de R$ 555,8 bilhões, 8,7% do Brasil e a 4ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 730,6 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (34,5%), fabricação de veículos automotores, reboques e carrocerias (13,5%) e fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (9,4%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Paraná variou +1,0% contra o mês anterior, com ajuste sazonal, -1,3% contra o mesmo mês do ano anterior e -1,4% em 12 meses.
+> Em 2024, as unidades locais industriais do Paraná tiveram receita líquida de vendas de R$ 555,8 bilhões, 8,7% do Brasil e a 4ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 730,6 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (34,5%), fabricação de veículos automotores, reboques e carrocerias (13,5%) e fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (9,4%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Paraná variou -3,2% contra o mês anterior, com ajuste sazonal, -4,7% contra o mesmo mês do ano anterior e -1,4% em 12 meses.
 
 - Receita líquida de vendas · R$ 555,8 bi · 8,7% do Brasil (calc.) · 4ª de 27 UFs
 
@@ -54,37 +54,37 @@ Indústria extrativa e de transformação em Paraná
 | 12 Fabricação de produtos do fumo | 0,0% | R$ 90,4 mi |
 | 09 Atividades de apoio à extração de minerais | 0,0% | R$ 23,1 mi |
 
-## Pulso mensal — produção industrial — Paraná · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Paraná · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | +1,0% | -1,3% | -1,4% | 112,5 |
+| Indústria geral | -3,2% | -4,7% | -1,4% | 109,0 |
 | Indústrias extrativas | +0,0% | +0,0% | +0,0% | — |
-| Indústrias de transformação | +0,0% | -1,3% | -1,4% | 112,5 |
-| Fabricação de produtos alimentícios | +0,0% | +0,5% | +0,6% | 115,1 |
-| Fabricação de bebidas | +0,0% | +11,0% | -3,4% | 107,1 |
+| Indústrias de transformação | +0,0% | -4,7% | -1,4% | 109,0 |
+| Fabricação de produtos alimentícios | +0,0% | -1,0% | -0,3% | 115,0 |
+| Fabricação de bebidas | +0,0% | -2,2% | -2,1% | 112,9 |
 | Fabricação de produtos do fumo | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos têxteis | +0,0% | +0,0% | +0,0% | — |
 | Confecção de artigos do vestuário e acessórios | +0,0% | +0,0% | +0,0% | — |
 | Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de madeira | +0,0% | +10,0% | -10,4% | 88,0 |
-| Fabricação de celulose, papel e produtos de papel | +0,0% | -8,9% | -1,8% | 98,4 |
+| Fabricação de produtos de madeira | +0,0% | -8,3% | -7,0% | 76,0 |
+| Fabricação de celulose, papel e produtos de papel | +0,0% | -12,6% | -4,4% | 98,5 |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -6,8% | +1,5% | 122,1 |
+| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -7,3% | +1,5% | 107,5 |
 | Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de borracha e de material plástico | +0,0% | -1,9% | -1,4% | 101,9 |
-| Fabricação de produtos de minerais não metálicos | +0,0% | +1,4% | -3,7% | 100,0 |
+| Fabricação de produtos de borracha e de material plástico | +0,0% | -0,2% | +0,1% | 106,3 |
+| Fabricação de produtos de minerais não metálicos | +0,0% | -12,4% | -5,1% | 87,0 |
 | Metalurgia | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | +14,4% | +2,6% | 114,6 |
+| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | +0,3% | +4,2% | 113,2 |
 | Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | -14,5% | -11,9% | 80,1 |
-| Fabricação de máquinas e equipamentos | +0,0% | -7,3% | -5,6% | 97,5 |
-| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | +7,8% | -1,9% | 122,0 |
+| Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | -9,6% | -11,4% | 92,3 |
+| Fabricação de máquinas e equipamentos | +0,0% | -9,3% | -7,3% | 96,6 |
+| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | -10,0% | +1,8% | 107,3 |
 | Fabricação de outros equipamentos de transporte, exceto veículos automotores | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de móveis | +0,0% | -7,6% | +0,1% | 118,9 |
+| Fabricação de móveis | +0,0% | -16,9% | -3,5% | 117,7 |
 | Fabricação de produtos diversos | +0,0% | +0,0% | +0,0% | — |
 | Manutenção, reparação e instalação de máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos químicos | +0,0% | -3,7% | -4,6% | 130,0 |
+| Fabricação de produtos químicos | +0,0% | +15,2% | -4,5% | 145,4 |
 
 Índice de produção física: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

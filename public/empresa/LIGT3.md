@@ -1,6 +1,6 @@
 ---
 title: LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL (LIGT3) — análise financeira | Atlas Mercados
-description: LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL (LIGT3) teve receita líquida de R$ 15,0 bilhões e lucro líquido de R$ 213,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,2 bilhões, margem EBITDA de 14,6% sobre a receita. O valor de mercado era de R$ 1,4 bilhão em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,4 e P/VPA de 0,25 sobre o último exercício. Em 2024, distribuiu R$ 1,2 milhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 872 MW de potência fiscalizada (SIGA, 01/10/2026) e a distribuidora controlada atendia 4,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL (LIGT3) teve receita líquida de R$ 15,0 bilhões e lucro líquido de R$ 213,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,2 bilhões, margem EBITDA de 14,6% sobre a receita. O valor de mercado era de R$ 3,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 18,4 e P/VPA de 0,72 sobre o último exercício. Em 2024, distribuiu R$ 1,2 milhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 872 MW de potência fiscalizada (SIGA, 01/10/2026) e a distribuidora controlada atendia 4,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/LIGT3
 ---
 <!-- https://atlasmercados.com.br/empresa/LIGT3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ LI
 
 LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL
 
-LIGT3 · CD_CVM 19879 · Emp. Adm. Part. - Energia Elétrica · RJ · DFP 16a · ITR 16a · último pregão 23/10/2026
+LIGT3 · CD_CVM 19879 · Emp. Adm. Part. - Energia Elétrica · RJ · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/LIGT3?base=con) [Individual](https://atlasmercados.com.br/empresa/LIGT3?base=ind)
 
-> LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL (LIGT3) teve receita líquida de R$ 15,0 bilhões e lucro líquido de R$ 213,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,2 bilhões, margem EBITDA de 14,6% sobre a receita. O valor de mercado era de R$ 1,4 bilhão em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,4 e P/VPA de 0,25 sobre o último exercício. Em 2024, distribuiu R$ 1,2 milhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 872 MW de potência fiscalizada (SIGA, 01/10/2026) e a distribuidora controlada atendia 4,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL (LIGT3) teve receita líquida de R$ 15,0 bilhões e lucro líquido de R$ 213,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,2 bilhões, margem EBITDA de 14,6% sobre a receita. O valor de mercado era de R$ 3,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 18,4 e P/VPA de 0,72 sobre o último exercício. Em 2024, distribuiu R$ 1,2 milhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 872 MW de potência fiscalizada (SIGA, 01/10/2026) e a distribuidora controlada atendia 4,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 15,0 bi · 2025
 
@@ -112,11 +112,11 @@ DRE · DFP · consolidado · 2025 · 30 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 0,6× mediana 6,0× faixa 0,5× – 11,2× abaixo da mediana
+P/L atual 1,6× mediana 5,5× faixa 0,5× – 11,2× abaixo da mediana
 
-P/VPA atual 0,1× mediana 0,5× faixa 0,1× – 1,1× abaixo da mediana
+P/VPA atual 0,4× mediana 0,4× faixa 0,1× – 1,1× abaixo da mediana
 
-Dividend Yield atual 0,1% mediana 4,5% faixa 0,1% – 10,4% abaixo da mediana
+Dividend Yield atual 0,0% mediana 4,3% faixa 0,0% – 10,4% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

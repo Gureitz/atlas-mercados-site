@@ -13,7 +13,7 @@ url: https://atlasmercados.com.br/companhias/setor/bebidas-e-fumo
 
 | # | Ticker | Companhia | Receita | Lucro líq. | Margem | Valor de mercado | P/L | P/VPA | DY | Exerc. |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | ABEV3 | AMBEV S.A. | R$ 88,2 bi | R$ 16,0 bi | 18,1% | R$ 262,9 bi | 16,4× | 3,0× | 6,6% | 2025 |
+| 1 | ABEV3 | AMBEV S.A. | R$ 88,2 bi | R$ 16,0 bi | 18,1% | R$ 232,1 bi | 15,0× | 2,6× | 7,5% | 2025 |
 
 Setor de atividade do cadastro da CVM, com as holdings do setor ("Emp. Adm. Part.") juntadas a ele. Receita é a conta 3.01 da DRE (nos bancos, receitas da intermediação financeira); valor de mercado é o último preço da B3 × ações informadas à CVM; P/L e P/VPA só com lucro e patrimônio positivos. Veja também os [mercados do IBGE](https://atlasmercados.com.br/mercados), que medem o setor inteiro, não só as listadas.
 

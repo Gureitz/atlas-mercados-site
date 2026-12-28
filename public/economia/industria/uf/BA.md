@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em Bahia (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais da Bahia tiveram receita líquida de vendas de R$ 236,1 bilhões, 3,7% do Brasil e a 7ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 263,5 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (23,0%), fabricação de produtos químicos (21,6%) e fabricação de produtos alimentícios (16,0%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial da Bahia variou +3,7% contra o mês anterior, com ajuste sazonal, -3,0% contra o mesmo mês do ano anterior e -3,3% em 12 meses.
+description: Em 2024, as unidades locais industriais da Bahia tiveram receita líquida de vendas de R$ 236,1 bilhões, 3,7% do Brasil e a 7ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 263,5 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (23,0%), fabricação de produtos químicos (21,6%) e fabricação de produtos alimentícios (16,0%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial da Bahia variou +0,5% contra o mês anterior, com ajuste sazonal, -2,8% contra o mesmo mês do ano anterior e -3,9% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/BA
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/BA — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em Bahia
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/BA)[Indústria](https://atlasmercados.com.br/economia/industria/uf/BA)[Construção](https://atlasmercados.com.br/economia/construcao/uf/BA)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/BA)
 
-> Em 2024, as unidades locais industriais da Bahia tiveram receita líquida de vendas de R$ 236,1 bilhões, 3,7% do Brasil e a 7ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 263,5 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (23,0%), fabricação de produtos químicos (21,6%) e fabricação de produtos alimentícios (16,0%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial da Bahia variou +3,7% contra o mês anterior, com ajuste sazonal, -3,0% contra o mesmo mês do ano anterior e -3,3% em 12 meses.
+> Em 2024, as unidades locais industriais da Bahia tiveram receita líquida de vendas de R$ 236,1 bilhões, 3,7% do Brasil e a 7ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 263,5 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (23,0%), fabricação de produtos químicos (21,6%) e fabricação de produtos alimentícios (16,0%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial da Bahia variou +0,5% contra o mês anterior, com ajuste sazonal, -2,8% contra o mesmo mês do ano anterior e -3,9% em 12 meses.
 
 - Receita líquida de vendas · R$ 236,1 bi · 3,7% do Brasil (calc.) · 7ª de 27 UFs
 
@@ -56,37 +56,37 @@ Indústria extrativa e de transformação em Bahia
 | 18 Impressão e reprodução de gravações | 0,1% | R$ 203,1 mi |
 | 30 Fabricação de outros equipamentos de transporte, exceto veículos automotores | 0,0% | R$ 110,0 mi |
 
-## Pulso mensal — produção industrial — Bahia · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Bahia · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | +3,7% | -3,0% | -3,3% | 105,0 |
-| Indústrias extrativas | +0,0% | -3,6% | +6,1% | 84,8 |
-| Indústrias de transformação | +0,0% | -3,0% | -3,8% | 106,5 |
-| Fabricação de produtos alimentícios | +0,0% | +9,6% | +6,1% | 124,7 |
-| Fabricação de bebidas | +0,0% | -4,3% | -5,0% | 95,6 |
+| Indústria geral | +0,5% | -2,8% | -3,9% | 105,7 |
+| Indústrias extrativas | +0,0% | +3,6% | +3,6% | 87,8 |
+| Indústrias de transformação | +0,0% | -3,2% | -4,3% | 107,1 |
+| Fabricação de produtos alimentícios | +0,0% | -0,1% | +4,6% | 122,4 |
+| Fabricação de bebidas | +0,0% | +3,0% | -3,4% | 106,5 |
 | Fabricação de produtos do fumo | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos têxteis | +0,0% | +0,0% | +0,0% | — |
 | Confecção de artigos do vestuário e acessórios | +0,0% | +0,0% | +0,0% | — |
-| Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | +0,7% | -13,9% | 86,4 |
+| Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | -14,3% | -13,7% | 87,2 |
 | Fabricação de produtos de madeira | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de celulose, papel e produtos de papel | +0,0% | +1,8% | -0,3% | 104,0 |
+| Fabricação de celulose, papel e produtos de papel | +0,0% | +4,2% | +0,4% | 105,7 |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -7,1% | -5,5% | 113,6 |
+| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -3,3% | -6,4% | 116,7 |
 | Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de borracha e de material plástico | +0,0% | -5,8% | -0,8% | 106,2 |
-| Fabricação de produtos de minerais não metálicos | +0,0% | +4,8% | +2,6% | 104,8 |
-| Metalurgia | +0,0% | -19,1% | -7,7% | 65,3 |
+| Fabricação de produtos de borracha e de material plástico | +0,0% | -8,5% | -1,6% | 106,8 |
+| Fabricação de produtos de minerais não metálicos | +0,0% | -2,9% | +1,9% | 97,9 |
+| Metalurgia | +0,0% | -16,7% | -9,8% | 70,7 |
 | Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | -2,2% | -20,7% | 135,9 |
+| Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | -7,6% | -24,1% | 112,6 |
 | Fabricação de máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de veículos automotores, reboques e carrocerias | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de outros equipamentos de transporte, exceto veículos automotores | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de móveis | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos diversos | +0,0% | +0,0% | +0,0% | — |
 | Manutenção, reparação e instalação de máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos químicos | +0,0% | -0,3% | -7,5% | 95,9 |
+| Fabricação de produtos químicos | +0,0% | +0,1% | -5,6% | 92,5 |
 
 Índice de produção física: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

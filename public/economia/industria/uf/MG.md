@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em Minas Gerais (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais de Minas Gerais tiveram receita líquida de vendas de R$ 710,8 bilhões, 11,2% do Brasil e a 2ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 926,1 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (21,8%), metalurgia (16,7%) e extração de minerais metálicos (12,7%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Minas Gerais variou +0,0% contra o mês anterior, com ajuste sazonal, +0,5% contra o mesmo mês do ano anterior e +1,3% em 12 meses.
+description: Em 2024, as unidades locais industriais de Minas Gerais tiveram receita líquida de vendas de R$ 710,8 bilhões, 11,2% do Brasil e a 2ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 926,1 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (21,8%), metalurgia (16,7%) e extração de minerais metálicos (12,7%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Minas Gerais variou -0,4% contra o mês anterior, com ajuste sazonal, -6,7% contra o mesmo mês do ano anterior e +0,0% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/MG
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/MG — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em Minas Gerais
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/MG)[Indústria](https://atlasmercados.com.br/economia/industria/uf/MG)[Construção](https://atlasmercados.com.br/economia/construcao/uf/MG)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/MG)
 
-> Em 2024, as unidades locais industriais de Minas Gerais tiveram receita líquida de vendas de R$ 710,8 bilhões, 11,2% do Brasil e a 2ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 926,1 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (21,8%), metalurgia (16,7%) e extração de minerais metálicos (12,7%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Minas Gerais variou +0,0% contra o mês anterior, com ajuste sazonal, +0,5% contra o mesmo mês do ano anterior e +1,3% em 12 meses.
+> Em 2024, as unidades locais industriais de Minas Gerais tiveram receita líquida de vendas de R$ 710,8 bilhões, 11,2% do Brasil e a 2ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 926,1 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (21,8%), metalurgia (16,7%) e extração de minerais metálicos (12,7%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Minas Gerais variou -0,4% contra o mês anterior, com ajuste sazonal, -6,7% contra o mesmo mês do ano anterior e +0,0% em 12 meses.
 
 - Receita líquida de vendas · R$ 710,8 bi · 11,2% do Brasil (calc.) · 2ª de 27 UFs
 
@@ -53,37 +53,37 @@ Indústria extrativa e de transformação em Minas Gerais
 | 18 Impressão e reprodução de gravações | 0,2% | R$ 1,5 bi |
 | 09 Atividades de apoio à extração de minerais | 0,1% | R$ 699,1 mi |
 
-## Pulso mensal — produção industrial — Minas Gerais · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Minas Gerais · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | +0,0% | +0,5% | +1,3% | 115,9 |
-| Indústrias extrativas | +0,0% | +1,5% | +4,9% | 117,4 |
-| Indústrias de transformação | +0,0% | +0,1% | -0,1% | 115,3 |
-| Fabricação de produtos alimentícios | +0,0% | -1,3% | +0,3% | 116,6 |
-| Fabricação de bebidas | +0,0% | +11,6% | +9,2% | 115,2 |
-| Fabricação de produtos do fumo | +0,0% | -53,0% | -0,9% | 49,9 |
+| Indústria geral | -0,4% | -6,7% | +0,0% | 109,9 |
+| Indústrias extrativas | +0,0% | -8,2% | +2,7% | 111,0 |
+| Indústrias de transformação | +0,0% | -6,1% | -1,1% | 109,4 |
+| Fabricação de produtos alimentícios | +0,0% | -2,2% | -1,1% | 110,7 |
+| Fabricação de bebidas | +0,0% | +4,5% | +9,9% | 130,0 |
+| Fabricação de produtos do fumo | +0,0% | -31,5% | -4,5% | 76,3 |
 | Fabricação de produtos têxteis | +0,0% | +0,0% | +0,0% | — |
 | Confecção de artigos do vestuário e acessórios | +0,0% | +0,0% | +0,0% | — |
 | Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de madeira | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de celulose, papel e produtos de papel | +0,0% | -5,4% | +2,1% | 111,8 |
+| Fabricação de celulose, papel e produtos de papel | +0,0% | -0,6% | -0,6% | 117,5 |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | +3,0% | -0,3% | 134,8 |
+| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -3,0% | +1,0% | 115,7 |
 | Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de borracha e de material plástico | +0,0% | -1,8% | +1,4% | 111,7 |
-| Fabricação de produtos de minerais não metálicos | +0,0% | -4,5% | -5,9% | 98,1 |
-| Metalurgia | +0,0% | +9,1% | +5,7% | 116,7 |
-| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | -10,3% | -8,0% | 104,8 |
+| Fabricação de produtos de borracha e de material plástico | +0,0% | -5,4% | +0,3% | 113,3 |
+| Fabricação de produtos de minerais não metálicos | +0,0% | -9,1% | -5,6% | 93,7 |
+| Metalurgia | +0,0% | -11,5% | +3,4% | 101,3 |
+| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | -11,6% | -9,8% | 103,2 |
 | Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | -20,2% | -15,3% | 85,7 |
-| Fabricação de máquinas e equipamentos | +0,0% | +18,7% | +2,5% | 111,3 |
-| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | +2,7% | +2,6% | 135,2 |
+| Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | -1,6% | -12,4% | 100,5 |
+| Fabricação de máquinas e equipamentos | +0,0% | +1,1% | -1,0% | 108,6 |
+| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | -3,3% | +1,1% | 135,5 |
 | Fabricação de outros equipamentos de transporte, exceto veículos automotores | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de móveis | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos diversos | +0,0% | +0,0% | +0,0% | — |
 | Manutenção, reparação e instalação de máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos químicos | +0,0% | -11,9% | -12,6% | 96,7 |
+| Fabricação de produtos químicos | +0,0% | -11,7% | -13,9% | 102,3 |
 
 Índice de produção física: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

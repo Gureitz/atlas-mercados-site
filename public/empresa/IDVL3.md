@@ -81,7 +81,7 @@ DRE · DFP · consolidado · 2019 · 27 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/VPA atual 0,9× mediana 0,9× faixa 0,3× – 1,1× acima da mediana
+P/VPA atual 0,9× mediana 0,9× faixa 0,4× – 1,1× acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

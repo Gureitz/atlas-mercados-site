@@ -9,7 +9,7 @@ BA
 
 BANCO MERCANTIL DE INVESTIMENTOS S.A.
 
-BMIN3, BMIN4 · CD_CVM 1309 · Bancos · MG · DFP 16a · ITR 16a · último pregão 08/10/2026
+BMIN3, BMIN4 · CD_CVM 1309 · Bancos · MG · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/BMIN3?base=con) [Individual](https://atlasmercados.com.br/empresa/BMIN3?base=ind)
 

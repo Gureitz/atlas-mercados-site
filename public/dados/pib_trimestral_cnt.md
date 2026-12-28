@@ -1,6 +1,6 @@
 ---
 title: Contas Nacionais Trimestrais — PIB e componentes, taxas de volume e valores correntes — dados em Parquet e CSV — Atlas Mercados
-description: Contas Nacionais Trimestrais — PIB e componentes, taxas de volume e valores correntes: 13.542 linhas, de 1996-01 a 2026-06, em Parquet e CSV (dado oficial como publicado), coletado em 16/10/2026.
+description: Contas Nacionais Trimestrais — PIB e componentes, taxas de volume e valores correntes: 13.653 linhas, de 1996-01 a 2026-09, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/pib_trimestral_cnt
 ---
 <!-- https://atlasmercados.com.br/dados/pib_trimestral_cnt — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/pib_trimestral_cnt
 
 IBGE · dado oficial como publicado · pib_trimestral_cnt
 
-> Contas Nacionais Trimestrais — PIB e componentes, taxas de volume e valores correntes: 13.542 linhas, de 1996-01 a 2026-06, em Parquet e CSV (dado oficial como publicado), coletado em 16/10/2026.
+> Contas Nacionais Trimestrais — PIB e componentes, taxas de volume e valores correntes: 13.653 linhas, de 1996-01 a 2026-09, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
-- Linhas · 13.542 · 25 colunas
+- Linhas · 13.653 · 25 colunas
 
-- Período · 1996-01 – 2026-06 · cobertura temporal
+- Período · 1996-01 – 2026-09 · cobertura temporal
 
-- Coletado em · 2026-10-16 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 0,1 MB · baixar
 
@@ -65,8 +65,8 @@ import pandas as pd df = pd.read_csv("https://atlasmercados.com.br/dados/pib_tri
 
 | Fonte | Período | Linhas |
 |---|---|---|
-| t/1846 Contas Nacionais Trimestrais — valores a preços correntes, por setor | 1996-01–2026-06 | 2.806 |
-| t/5932 Contas Nacionais Trimestrais — taxas de variação do índice de volume, por setor | 1996-01–2026-06 | 10.736 |
+| t/1846 Contas Nacionais Trimestrais — valores a preços correntes, por setor | 1996-01–2026-09 | 2.829 |
+| t/5932 Contas Nacionais Trimestrais — taxas de variação do índice de volume, por setor | 1996-01–2026-09 | 10.824 |
 
 ## Como citar
 

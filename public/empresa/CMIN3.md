@@ -1,6 +1,6 @@
 ---
 title: CSN MINERAÇÃO S.A. (CMIN3) — análise financeira | Atlas Mercados
-description: CSN MINERAÇÃO S.A. (CMIN3) teve receita líquida de R$ 18,0 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 27,1 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 16,4 e P/VPA de 4,06 sobre o último exercício. Em 2025, distribuiu R$ 3,4 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 157 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: CSN MINERAÇÃO S.A. (CMIN3) teve receita líquida de R$ 18,0 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 26,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 15,9 e P/VPA de 3,94 sobre o último exercício. Em 2025, distribuiu R$ 3,4 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 157 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CMIN3
 ---
 <!-- https://atlasmercados.com.br/empresa/CMIN3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ CS
 
 CSN MINERAÇÃO S.A.
 
-CMIN3 · CD_CVM 25585 · Extração Mineral · MG · DFP 7a · ITR 7a · último pregão 23/10/2026
+CMIN3 · CD_CVM 25585 · Extração Mineral · MG · DFP 7a · ITR 7a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/CMIN3?base=con) [Individual](https://atlasmercados.com.br/empresa/CMIN3?base=ind)
 
-> CSN MINERAÇÃO S.A. (CMIN3) teve receita líquida de R$ 18,0 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 27,1 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 16,4 e P/VPA de 4,06 sobre o último exercício. Em 2025, distribuiu R$ 3,4 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 157 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> CSN MINERAÇÃO S.A. (CMIN3) teve receita líquida de R$ 18,0 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 26,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 15,9 e P/VPA de 3,94 sobre o último exercício. Em 2025, distribuiu R$ 3,4 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 157 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 18,0 bi · 2025
 
@@ -105,11 +105,11 @@ DRE · DFP · consolidado · 2025 · 32 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 11,6× mediana 8,3× faixa 3,3× – 133,2× acima da mediana
+P/L atual 11,1× mediana 8,6× faixa 3,3× – 133,2× acima da mediana
 
-P/VPA atual 3,7× mediana 2,7× faixa 1,2× – 32,0× acima da mediana
+P/VPA atual 3,5× mediana 2,7× faixa 1,2× – 32,0× acima da mediana
 
-Dividend Yield atual 12,6% mediana 13,9% faixa 1,3% – 287,0% abaixo da mediana
+Dividend Yield atual 13,1% mediana 13,9% faixa 1,3% – 287,0% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

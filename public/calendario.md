@@ -1,58 +1,26 @@
 ---
 title: Calendário de divulgações — IPCA, PIB, PMC, PNAD e outras pesquisas do IBGE — Atlas Mercados
-description: Pelo calendário oficial do IBGE, o IPCA sai em 12/11/2026, o desemprego (PNAD Contínua) em 30/10/2026, a Pesquisa Mensal de Comércio em 13/11/2026 e o PIB trimestral em 02/12/2026; ao todo são 53 divulgações programadas até 23/03/2027. A pesquisa Focus do Banco Central sai toda segunda-feira.
+description: Pelo calendário oficial do IBGE, o IPCA sai em 12/01/2027, o desemprego (PNAD Contínua) em 29/12/2026, a Pesquisa Mensal de Comércio em 15/01/2027 e o PIB trimestral em 02/03/2027; ao todo são 21 divulgações programadas até 23/03/2027. A pesquisa Focus do Banco Central sai toda segunda-feira.
 url: https://atlasmercados.com.br/calendario
 ---
 <!-- https://atlasmercados.com.br/calendario — versão Markdown da página -->
 
 # Calendário de divulgações
 
-IBGE (calendário oficial, API v3) · Banco Central (regras de publicação) · coletado em 18/10/2026 · [JSON](https://atlasmercados.com.br/calendario.json)
+IBGE (calendário oficial, API v3) · Banco Central (regras de publicação) · coletado em 28/12/2026 · [JSON](https://atlasmercados.com.br/calendario.json)
 
-> Pelo calendário oficial do IBGE, o IPCA sai em 12/11/2026, o desemprego (PNAD Contínua) em 30/10/2026, a Pesquisa Mensal de Comércio em 13/11/2026 e o PIB trimestral em 02/12/2026; ao todo são 53 divulgações programadas até 23/03/2027. A pesquisa Focus do Banco Central sai toda segunda-feira.
+> Pelo calendário oficial do IBGE, o IPCA sai em 12/01/2027, o desemprego (PNAD Contínua) em 29/12/2026, a Pesquisa Mensal de Comércio em 15/01/2027 e o PIB trimestral em 02/03/2027; ao todo são 21 divulgações programadas até 23/03/2027. A pesquisa Focus do Banco Central sai toda segunda-feira.
 
-## Próximas divulgações do IBGE — 53 divulgações · horário de Brasília
+## Próximas divulgações do IBGE — 21 divulgações · horário de Brasília
 
 | Data | Hora | Pesquisa | Tipo | No site |
 |---|---|---|---|---|
-| 27/10/2026 | 12:00 | Índice de Preços ao Produtor - Indústrias Extrativas e de Transformação | Divulgação de Indicadores |  |
-| 29/10/2026 | 13:00 | Mapa dos Macrocompartimentos de Relevo do Brasil: Primeiro Nível Taxonômico do Sistema Brasileiro de Classificação de Relevo - SBCR | Produtos da Geociências |  |
-| 30/10/2026 | 12:00 | Pesquisa Nacional por Amostra de Domicílios Contínua Mensal | Divulgação de Indicadores | desemprego |
-| 05/11/2026 | 12:00 | Pesquisa Industrial Mensal: Produção Física - Brasil | Divulgação de Indicadores |  |
-| 11/11/2026 | 12:00 | Pesquisa Mensal de Serviços | Divulgação de Indicadores |  |
-| 11/11/2026 | 12:00 | Pesquisa Industrial Mensal: Produção Física - Regional | Divulgação de Indicadores |  |
-| 12/11/2026 | 12:00 | Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil | Divulgação de Indicadores |  |
-| 12/11/2026 | 12:00 | Índice Nacional de Preços ao Consumidor | Divulgação de Indicadores | INPC |
-| 12/11/2026 | 12:00 | Índice Nacional de Preços ao Consumidor Amplo | Divulgação de Indicadores | IPCA |
-| 13/11/2026 | 12:00 | Pesquisa de Estoques | Divulgação de Indicadores |  |
-| 13/11/2026 | 12:00 | Prognóstico da Safra (1º prognóstico) | Divulgação de Indicadores |  |
-| 13/11/2026 | 12:00 | Levantamento Sistemático da Produção Agrícola | Divulgação de Indicadores | agropecuária |
-| 13/11/2026 | 12:00 | Pesquisa Mensal de Comércio | Divulgação de Indicadores | vendas no varejo · mercados |
-| 18/11/2026 | 12:00 | Pesquisa Nacional por Amostra de Domicílios Contínua Trimestral | Divulgação de Indicadores | trabalho por UF |
-| 19/11/2026 | 12:00 | Pesquisas Trimestrais do Abate de Animais, do Leite, do Couro e da Produção de Ovos de Galinha: Primeiros resultados | Divulgação de Indicadores |  |
-| 26/11/2026 | 12:00 | Índice Nacional de Preços ao Consumidor Amplo 15 | Divulgação de Indicadores | IPCA-15 |
-| 26/11/2026 | 12:00 | Índice de Preços ao Produtor - Indústrias Extrativas e de Transformação | Divulgação de Indicadores |  |
-| 26/11/2026 | 13:00 | Estatísticas de Finanças Públicas e Conta Intermediária de Governo: Brasil | Estudos e Pesquisas Estruturais e Especiais |  |
-| 27/11/2026 | 12:00 | Pesquisa Nacional por Amostra de Domicílios Contínua Mensal | Divulgação de Indicadores | desemprego |
-| 02/12/2026 | 12:00 | Sistema de Contas Nacionais Trimestrais | Divulgação de Indicadores | PIB trimestral · economia |
-| 03/12/2026 | 12:00 | Pesquisa Industrial Mensal: Produção Física - Brasil | Divulgação de Indicadores |  |
-| 08/12/2026 | 12:00 | Pesquisa Mensal de Comércio | Divulgação de Indicadores | vendas no varejo · mercados |
-| 09/12/2026 | 12:00 | Pesquisa Industrial Mensal: Produção Física - Regional | Divulgação de Indicadores |  |
-| 10/12/2026 | 12:00 | Pesquisa Mensal de Serviços | Divulgação de Indicadores |  |
-| 11/12/2026 | 12:00 | Índice Nacional de Preços ao Consumidor | Divulgação de Indicadores | INPC |
-| 11/12/2026 | 12:00 | Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil | Divulgação de Indicadores |  |
-| 11/12/2026 | 12:00 | Índice Nacional de Preços ao Consumidor Amplo | Divulgação de Indicadores | IPCA |
-| 15/12/2026 | 12:00 | Prognóstico da Safra (2º prognóstico) | Divulgação de Indicadores |  |
-| 15/12/2026 | 12:00 | Levantamento Sistemático da Produção Agrícola | Divulgação de Indicadores | agropecuária |
-| 15/12/2026 | 12:00 | Pesquisas Trimestrais do Abate de Animais, do Leite, do Couro e da Produção de Ovos de Galinha | Divulgação de Indicadores |  |
-| 23/12/2026 | 12:00 | Índice Nacional de Preços ao Consumidor Amplo Especial | Divulgação de Indicadores |  |
-| 23/12/2026 | 12:00 | Índice Nacional de Preços ao Consumidor Amplo 15 | Divulgação de Indicadores | IPCA-15 |
 | 29/12/2026 | 12:00 | Pesquisa Nacional por Amostra de Domicílios Contínua Mensal | Divulgação de Indicadores | desemprego |
 | 06/01/2027 | 12:00 | Índice de Preços ao Produtor - Indústrias Extrativas e de Transformação | Divulgação de Indicadores |  |
 | 07/01/2027 | 12:00 | Pesquisa Industrial Mensal: Produção Física - Brasil | Divulgação de Indicadores |  |
-| 12/01/2027 | 12:00 | Índice Nacional de Preços ao Consumidor | Divulgação de Indicadores | INPC |
 | 12/01/2027 | 12:00 | Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil | Divulgação de Indicadores |  |
 | 12/01/2027 | 12:00 | Índice Nacional de Preços ao Consumidor Amplo | Divulgação de Indicadores | IPCA |
+| 12/01/2027 | 12:00 | Índice Nacional de Preços ao Consumidor | Divulgação de Indicadores | INPC |
 | 13/01/2027 | 12:00 | Pesquisa Mensal de Serviços | Divulgação de Indicadores |  |
 | 14/01/2027 | 12:00 | Prognóstico da Safra (3º prognóstico) | Divulgação de Indicadores |  |
 | 14/01/2027 | 12:00 | Levantamento Sistemático da Produção Agrícola | Divulgação de Indicadores | agropecuária |
@@ -81,28 +49,36 @@ IBGE (calendário oficial, API v3) · Banco Central (regras de publicação) · 
 
 |  |  |  |
 |---|---|---|
-| 23/10/2026 | Índice Nacional de Preços ao Consumidor Amplo 15 | IPCA-15 |
-| 22/10/2026 | Contas Econômicas Ambientais - Contas de Ecossistemas: uma abordagem para Unidades de Conservação |  |
-| 16/10/2026 | Pesquisa Nacional por Amostra de Domicílios Contínua: Trabalho de Crianças e Adolescentes de 5 a 17 anos de idade 2025 |  |
-| 15/10/2026 | Elaboração e aplicação de metodologia de priorização de áreas para levantamentos florísticos no Brasil |  |
-| 15/10/2026 | Levantamento Sistemático da Produção Agrícola | agropecuária |
-| 15/10/2026 | Pesquisa Mensal de Comércio | vendas no varejo · mercados |
-| 14/10/2026 | Pesquisa Mensal de Serviços |  |
-| 09/10/2026 | Índice Nacional de Preços ao Consumidor | INPC |
-| 09/10/2026 | Índice Nacional de Preços ao Consumidor Amplo | IPCA |
-| 09/10/2026 | Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil |  |
-| 08/10/2026 | Pesquisa Industrial Mensal: Produção Física - Regional |  |
-| 02/10/2026 | Pesquisa Industrial Mensal: Produção Física - Brasil |  |
-| 30/09/2026 | Produção da Pecuária Municipal - PPM |  |
-| 30/09/2026 | Índice de Preços ao Produtor - Indústrias Extrativas e de Transformação |  |
-| 29/09/2026 | Revista Brasileira de Geografia |  |
-| 29/09/2026 | Pesquisa Nacional por Amostra de Domicílios Contínua Mensal | desemprego |
-| 25/09/2026 | Índice Nacional de Preços ao Consumidor Amplo Especial |  |
-| 25/09/2026 | Índice Nacional de Preços ao Consumidor Amplo 15 | IPCA-15 |
-| 24/09/2026 | Produção da Extração Vegetal e da Silvicultura - PEVS |  |
-| 23/09/2026 | Pesquisa Nacional por Amostra de Domicílios Contínua: Características Adicionais de Mercado de Trabalho 2025 |  |
-| 18/09/2026 | Pessoas com Deficiência e as Desigualdades Sociais no Brasil - 2a edição |  |
-| 17/09/2026 | Pesquisa Agrícola Municipal (PAM) 2025 |  |
+| 23/12/2026 | Índice Nacional de Preços ao Consumidor Amplo 15 | IPCA-15 |
+| 23/12/2026 | Índice Nacional de Preços ao Consumidor Amplo Especial |  |
+| 18/12/2026 | Pesquisa Nacional de Demografia e Saúde: Características gerais, acesso e utilização ao serviço de saúde e violência contra a mulher |  |
+| 16/12/2026 | Pesquisa Nacional por Amostra de Domicílios Contínua: Outras formas de trabalho |  |
+| 16/12/2026 | Pesquisa urbanística do entorno dos domicílios: Seleção dos Setores Censitários |  |
+| 16/12/2026 | Características Urbanísticas do Entorno dos Domicílios 2022: Resultados Experimentais e dados derivados |  |
+| 16/12/2026 | Base Cartográfica Contínua do Estado do Rio de Janeiro, escala 1:25.000, BC25_RJ, versão 2026 |  |
+| 15/12/2026 | Quadro Geográfico de Referência para Produção, Análise e Disseminação de Estatísticas - 3ª Edição |  |
+| 15/12/2026 | Pesquisas Trimestrais do Abate de Animais, do Leite, do Couro e da Produção de Ovos de Galinha |  |
+| 15/12/2026 | Levantamento Sistemático da Produção Agrícola | agropecuária |
+| 15/12/2026 | Prognóstico da Safra (2º prognóstico) |  |
+| 11/12/2026 | Índice Nacional de Preços ao Consumidor | INPC |
+| 11/12/2026 | Índice Nacional de Preços ao Consumidor Amplo | IPCA |
+| 11/12/2026 | Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil |  |
+| 10/12/2026 | Pesquisa Nacional por Amostra de Domicílios Contínua: Turismo |  |
+| 10/12/2026 | Pesquisa Mensal de Serviços |  |
+| 09/12/2026 | Base Cartográfica Contínua do Estado do Rio Grande do Norte, escala 1:100.000, BC100_RN, versão 2026 |  |
+| 09/12/2026 | Estatísticas do Registro Civil |  |
+| 09/12/2026 | Pesquisa Industrial Mensal: Produção Física - Regional |  |
+| 08/12/2026 | Atlas Nacional do Brasil Milton Santos, 2ª edição |  |
+| 08/12/2026 | Pesquisa Mensal de Comércio | vendas no varejo · mercados |
+| 07/12/2026 | Censo Demográfico 2022: Localidades indígenas: Principais características socio-organizativas, acesso a infraestruturas de serviços e hábitos e práticas comunitários |  |
+| 04/12/2026 | Síntese de Indicadores Sociais |  |
+| 03/12/2026 | Grau de Urbanização no Brasil |  |
+| 03/12/2026 | Pesquisa Industrial Mensal: Produção Física - Brasil |  |
+| 02/12/2026 | Sistema de Contas Nacionais Trimestrais | PIB trimestral · economia |
+| 30/11/2026 | Modelo hgeoHNOR2025 para conversão entre altitudes elipsoidais e normais |  |
+| 27/11/2026 | Pesquisa de Orçamentos Familiares - 2024-2025 - Primeiros resultados |  |
+| 27/11/2026 | Tábuas Completas de Mortalidade para o Brasil |  |
+| 27/11/2026 | Pesquisa Nacional por Amostra de Domicílios Contínua Mensal | desemprego |
 
 Fonte. Calendário de divulgações do IBGE (servicodados.ibge.gov.br/api/v3/calendario), como publicado; o IBGE divulga o calendário em blocos de alguns meses e pode alterar datas. As regras do Banco Central vêm das páginas de cada série. Não é recomendação de nada.
 

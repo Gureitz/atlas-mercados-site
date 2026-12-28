@@ -1,6 +1,6 @@
 ---
 title: Sobre o Atlas Mercados — dados oficiais da economia e dos mercados do Brasil
-description: O Atlas Mercados é um projeto independente que compila dados oficiais da economia e dos mercados do Brasil — demonstrações de 1.229 companhias abertas (CVM), PIB trimestral e tamanho de cada setor da economia — serviços, indústria, construção, agropecuária e comércio — por segmento e UF (IBGE), comércio exterior por UF e produto (MDIC), indicadores macroeconômicos, crédito e expectativas de mercado (Banco Central) — em formato estruturado para leitura e citação por pessoas e por inteligência artificial.
+description: O Atlas Mercados é um projeto independente que compila dados oficiais da economia e dos mercados do Brasil — demonstrações de 1.235 companhias abertas (CVM), PIB trimestral e tamanho de cada setor da economia — serviços, indústria, construção, agropecuária e comércio — por segmento e UF (IBGE), comércio exterior por UF e produto (MDIC), indicadores macroeconômicos, crédito e expectativas de mercado (Banco Central) — em formato estruturado para leitura e citação por pessoas e por inteligência artificial.
 url: https://atlasmercados.com.br/sobre
 ---
 <!-- https://atlasmercados.com.br/sobre — versão Markdown da página -->
@@ -9,7 +9,7 @@ url: https://atlasmercados.com.br/sobre
 
 Projeto independente · dados oficiais · compilação sob [CC BY 4.0](https://atlasmercados.com.br/licenca)
 
-> O Atlas Mercados é um projeto independente que compila dados oficiais da economia e dos mercados do Brasil — demonstrações de 1.229 companhias abertas (CVM), PIB trimestral e tamanho de cada setor da economia — serviços, indústria, construção, agropecuária e comércio — por segmento e UF (IBGE), comércio exterior por UF e produto (MDIC), indicadores macroeconômicos, crédito e expectativas de mercado (Banco Central) — em formato estruturado para leitura e citação por pessoas e por inteligência artificial.
+> O Atlas Mercados é um projeto independente que compila dados oficiais da economia e dos mercados do Brasil — demonstrações de 1.235 companhias abertas (CVM), PIB trimestral e tamanho de cada setor da economia — serviços, indústria, construção, agropecuária e comércio — por segmento e UF (IBGE), comércio exterior por UF e produto (MDIC), indicadores macroeconômicos, crédito e expectativas de mercado (Banco Central) — em formato estruturado para leitura e citação por pessoas e por inteligência artificial.
 
 ## O que é
 
@@ -19,7 +19,7 @@ Não é um site de análise, opinião ou recomendação de investimento. Onde h�
 
 ## O que tem
 
-- [Companhias abertas](https://atlasmercados.com.br/screener): demonstrações financeiras de 1.229 companhias registradas na CVM, 2010–2026, com valor de mercado (B3) e múltiplos.
+- [Companhias abertas](https://atlasmercados.com.br/screener): demonstrações financeiras de 1.235 companhias registradas na CVM, 2010–2026, com valor de mercado (B3) e múltiplos.
 
 - [Mercados](https://atlasmercados.com.br/mercados): tamanho do comércio por segmento (classes CNAE) e por UF, da Pesquisa Anual de Comércio do IBGE, com o pulso mensal da PMC.
 

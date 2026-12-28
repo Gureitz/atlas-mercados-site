@@ -1,29 +1,29 @@
 ---
-title: Produção de químicos — variação contra o mesmo mês do ano anterior: -3,8% (agosto de 2026) — Atlas Mercados
-description: A produção de produtos químicos variou -3,8% em agosto de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de -3,1%. Um ano antes, em agosto de 2025, a variação contra o mesmo mês era de -3,0%.
+title: Produção de químicos — variação contra o mesmo mês do ano anterior: -4,6% (outubro de 2026) — Atlas Mercados
+description: A produção de produtos químicos variou -4,6% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de -3,7%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de -1,3%.
 url: https://atlasmercados.com.br/indicador/producao-quimicos
 ---
 <!-- https://atlasmercados.com.br/indicador/producao-quimicos — versão Markdown da página -->
 
 # Produção de químicos — variação contra o mesmo mês do ano anterior
 
-IBGE · mensal · setembro de 2024 a agosto de 2026 · 24 observações · coletado em 18/10/2026
+IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · coletado em 28/12/2026
 
-> A produção de produtos químicos variou -3,8% em agosto de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de -3,1%. Um ano antes, em agosto de 2025, a variação contra o mesmo mês era de -3,0%.
+> A produção de produtos químicos variou -4,6% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de -3,7%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de -1,3%.
 
-- Último · -3,8% · agosto de 2026
+- Último · -4,6% · outubro de 2026
 
-- Anterior · -7,0% · julho de 2026
+- Anterior · -1,8% · setembro de 2026
 
-- Um ano antes · -3,0% · agosto de 2025
+- Um ano antes · -1,3% · outubro de 2025
 
 - Máximo da série · 9,8% · dezembro de 2024
 
 - Mínimo da série · -8,3% · dezembro de 2025
 
-- Próxima leitura · 05/11/2026 · calendário do IBGE
+- Próxima leitura · 07/01/2027 · calendário do IBGE
 
-## Série histórica — Produção de químicos — variação contra o mesmo mês do ano anterior · mensal · setembro de 2024 a agosto de 2026
+## Série histórica — Produção de químicos — variação contra o mesmo mês do ano anterior · mensal · novembro de 2024 a outubro de 2026
 
 Variação contra o mesmo mês do ano anterior, do índice de produção física da Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888, base média de 2022 = 100). O índice, a variação acumulada no ano e em 12 meses estão na tabela da página e no arquivo de dados; o IBGE revisa os meses recentes. Índice mede direção e ritmo, não tamanho: o tamanho do setor está em /economia.
 
@@ -31,12 +31,14 @@ Variação contra o mesmo mês do ano anterior, do índice de produção física
 
 | Período | Produção de químicos — variação contra o mesmo mês do ano anterior | Acumulado em 12 meses | Número-índice (2022 = 100) |
 |---|---|---|---|
-| agosto de 2026 | -3,8% | -3,1% | 104,95 |
-| julho de 2026 | -7,0% | -3,0% | 101,02 |
-| junho de 2026 | -4,7% | -2,2% | 94,32 |
-| maio de 2026 | -0,1% | -1,6% | 92,65 |
+| outubro de 2026 | -4,6% | -3,7% | 107,74 |
+| setembro de 2026 | -1,8% | -3,4% | 106,97 |
+| agosto de 2026 | -4,2% | -3,1% | 104,51 |
+| julho de 2026 | -7,0% | -3,0% | 101,00 |
+| junho de 2026 | -4,7% | -2,2% | 94,35 |
+| maio de 2026 | -0,1% | -1,6% | 92,63 |
 | abril de 2026 | -4,4% | -1,1% | 82,23 |
-| março de 2026 | 1,9% | -0,8% | 91,56 |
+| março de 2026 | 1,9% | -0,8% | 91,57 |
 | fevereiro de 2026 | -6,6% | -0,3% | 83,62 |
 | janeiro de 2026 | -2,1% | 0,6% | 91,42 |
 | dezembro de 2025 | -8,3% | 0,9% | 82,81 |
@@ -53,8 +55,6 @@ Variação contra o mesmo mês do ano anterior, do índice de produção física
 | janeiro de 2025 | 1,8% | 3,3% | 93,38 |
 | dezembro de 2024 | 9,8% | 3,2% | 90,26 |
 | novembro de 2024 | 1,8% | 1,8% | 103,26 |
-| outubro de 2024 | 8,1% | 1,6% | 114,39 |
-| setembro de 2024 | 2,0% | 0,9% | 107,85 |
 
 Fonte. IBGE — Pesquisa Industrial Mensal – Produção Física (PIM-PF), SIDRA tabela 8888, categoria 56689. O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://sidra.ibge.gov.br/tabela/8888](https://sidra.ibge.gov.br/tabela/8888). Licença: [CC BY 4.0 (compilação Atlas Mercados; dado público do IBGE)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Série completa: [JSON](https://atlasmercados.com.br/indicador/producao-quimicos.json) · [CSV](https://atlasmercados.com.br/indicador/producao-quimicos.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

@@ -1,21 +1,21 @@
 ---
-title: IGP-M no mês: 1,57% (setembro de 2026) — Atlas Mercados
-description: O IGP-M de setembro de 2026 foi de 1,57%, segundo a FGV IBRE (série 189 do SGS do Banco Central). Em agosto de 2026 havia sido -0,22%.
+title: IGP-M no mês: 1,24% (novembro de 2026) — Atlas Mercados
+description: O IGP-M de novembro de 2026 foi de 1,24%, segundo a FGV IBRE (série 189 do SGS do Banco Central). Em outubro de 2026 havia sido 1,47%.
 url: https://atlasmercados.com.br/indicador/igp-m
 ---
 <!-- https://atlasmercados.com.br/indicador/igp-m — versão Markdown da página -->
 
 # IGP-M no mês
 
-FGV IBRE · mensal · janeiro de 2015 a setembro de 2026 · 141 observações · coletado em 19/10/2026
+FGV IBRE · mensal · janeiro de 2015 a novembro de 2026 · 143 observações · coletado em 28/12/2026
 
-> O IGP-M de setembro de 2026 foi de 1,57%, segundo a FGV IBRE (série 189 do SGS do Banco Central). Em agosto de 2026 havia sido -0,22%.
+> O IGP-M de novembro de 2026 foi de 1,24%, segundo a FGV IBRE (série 189 do SGS do Banco Central). Em outubro de 2026 havia sido 1,47%.
 
-- Último · 1,57% · setembro de 2026
+- Último · 1,24% · novembro de 2026
 
-- Anterior · -0,22% · agosto de 2026
+- Anterior · 1,47% · outubro de 2026
 
-- Um ano antes · 0,42% · setembro de 2025
+- Um ano antes · 0,27% · novembro de 2025
 
 - Máximo da série · 4,34% · setembro de 2020
 
@@ -23,7 +23,7 @@ FGV IBRE · mensal · janeiro de 2015 a setembro de 2026 · 141 observações ·
 
 - Próxima leitura · mensal, no fim do mês de referência · calendário da fonte
 
-## Série histórica — IGP-M no mês · mensal · janeiro de 2015 a setembro de 2026
+## Série histórica — IGP-M no mês · mensal · janeiro de 2015 a novembro de 2026
 
 Índice Geral de Preços do Mercado, da FGV: média ponderada de preços ao produtor, ao consumidor e da construção; referência de reajuste de aluguéis e contratos.
 
@@ -31,6 +31,8 @@ FGV IBRE · mensal · janeiro de 2015 a setembro de 2026 · 141 observações ·
 
 | Período | IGP-M no mês |
 |---|---|
+| novembro de 2026 | 1,24% |
+| outubro de 2026 | 1,47% |
 | setembro de 2026 | 1,57% |
 | agosto de 2026 | -0,22% |
 | julho de 2026 | -1,16% |
@@ -53,8 +55,6 @@ FGV IBRE · mensal · janeiro de 2015 a setembro de 2026 · 141 observações ·
 | fevereiro de 2025 | 1,06% |
 | janeiro de 2025 | 0,27% |
 | dezembro de 2024 | 0,94% |
-| novembro de 2024 | 1,3% |
-| outubro de 2024 | 1,52% |
 
 Fonte. FGV IBRE, via Banco Central do Brasil — SGS, série 189 (IGP-M no mês). O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json](https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados?formato=json). Licença: [ODbL 1.0 (Portal de Dados Abertos do BCB)](https://opendatacommons.org/licenses/odbl/1-0/). Série completa: [JSON](https://atlasmercados.com.br/indicador/igp-m.json) · [CSV](https://atlasmercados.com.br/indicador/igp-m.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

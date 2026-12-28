@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação no Brasil — tamanho por segmento e por UF (PIA 2024) — Atlas Mercados
-description: Em 2024, as empresas industriais com 5 ou mais pessoas ocupadas tiveram receita líquida de vendas de R$ 6,67 trilhões e valor da transformação industrial de R$ 2,55 trilhões, com 8,3 milhões de pessoas ocupadas, segundo a Pesquisa Industrial Anual do IBGE (tabela 10474); São Paulo concentra 32,6% (tabela 10455). As maiores divisões são fabricação de produtos alimentícios (23,0%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (10,3%) e fabricação de produtos químicos (9,3%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial variou -0,6% contra o mês anterior, com ajuste sazonal, -1,2% contra o mesmo mês do ano anterior e +0,6% em 12 meses.
+description: Em 2024, as empresas industriais com 5 ou mais pessoas ocupadas tiveram receita líquida de vendas de R$ 6,67 trilhões e valor da transformação industrial de R$ 2,55 trilhões, com 8,3 milhões de pessoas ocupadas, segundo a Pesquisa Industrial Anual do IBGE (tabela 10474); São Paulo concentra 32,6% (tabela 10455). As maiores divisões são fabricação de produtos alimentícios (23,0%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (10,3%) e fabricação de produtos químicos (9,3%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial variou -0,2% contra o mês anterior, com ajuste sazonal, -2,8% contra o mesmo mês do ano anterior e -0,1% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria
 ---
 <!-- https://atlasmercados.com.br/economia/industria — versão Markdown da página -->
@@ -11,7 +11,7 @@ url: https://atlasmercados.com.br/economia/industria
 
 [Serviços](https://atlasmercados.com.br/economia/servicos)[Indústria](https://atlasmercados.com.br/economia/industria)[Construção](https://atlasmercados.com.br/economia/construcao)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria)
 
-> Em 2024, as empresas industriais com 5 ou mais pessoas ocupadas tiveram receita líquida de vendas de R$ 6,67 trilhões e valor da transformação industrial de R$ 2,55 trilhões, com 8,3 milhões de pessoas ocupadas, segundo a Pesquisa Industrial Anual do IBGE (tabela 10474); São Paulo concentra 32,6% (tabela 10455). As maiores divisões são fabricação de produtos alimentícios (23,0%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (10,3%) e fabricação de produtos químicos (9,3%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial variou -0,6% contra o mês anterior, com ajuste sazonal, -1,2% contra o mesmo mês do ano anterior e +0,6% em 12 meses.
+> Em 2024, as empresas industriais com 5 ou mais pessoas ocupadas tiveram receita líquida de vendas de R$ 6,67 trilhões e valor da transformação industrial de R$ 2,55 trilhões, com 8,3 milhões de pessoas ocupadas, segundo a Pesquisa Industrial Anual do IBGE (tabela 10474); São Paulo concentra 32,6% (tabela 10455). As maiores divisões são fabricação de produtos alimentícios (23,0%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (10,3%) e fabricação de produtos químicos (9,3%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial variou -0,2% contra o mês anterior, com ajuste sazonal, -2,8% contra o mesmo mês do ano anterior e -0,1% em 12 meses.
 
 ## Por segmento — Brasil · t/10474 · 2024
 
@@ -254,37 +254,37 @@ A pesquisa foi reformulada em 2024 (série nova): compare 2023 com 2024 com cuid
 
 O Brasil desta tabela por UF (t/10455: R$ 6,4 tri) difere do Brasil da tabela por segmento (t/10474: R$ 6,7 tri): são recortes diferentes da mesma pesquisa. A página mostra cada um como publicado e não os mistura.
 
-## Pulso mensal — produção industrial — Brasil · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Brasil · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | -0,6% | -1,2% | +0,6% | 111,7 |
-| Indústrias extrativas | -0,7% | +2,4% | +6,3% | 124,9 |
-| Indústrias de transformação | -0,7% | -1,8% | -0,5% | 109,4 |
-| Fabricação de produtos alimentícios | +1,0% | -1,0% | +1,9% | 117,7 |
-| Fabricação de bebidas | +0,8% | +4,4% | +0,8% | 98,4 |
-| Fabricação de produtos do fumo | -23,4% | -19,6% | +4,0% | 114,5 |
-| Fabricação de produtos têxteis | -0,6% | -6,1% | -2,7% | 112,3 |
-| Confecção de artigos do vestuário e acessórios | -3,3% | -10,6% | -4,9% | 93,2 |
-| Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | -1,3% | -4,0% | -3,6% | 103,1 |
-| Fabricação de produtos de madeira | -0,4% | +11,3% | -4,1% | 100,7 |
-| Fabricação de celulose, papel e produtos de papel | -0,6% | -1,4% | -0,6% | 104,1 |
-| Impressão e reprodução de gravações | +1,1% | -18,0% | -4,2% | 99,1 |
-| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | -0,4% | -1,0% | -1,0% | 115,6 |
-| Fabricação de produtos farmoquímicos e farmacêuticos | -5,5% | -22,3% | +3,7% | 96,8 |
-| Fabricação de produtos de borracha e de material plástico | -1,8% | -4,6% | +0,5% | 107,1 |
-| Fabricação de produtos de minerais não metálicos | -0,8% | +1,0% | +0,3% | 104,0 |
-| Metalurgia | +0,8% | +3,7% | +0,3% | 109,5 |
-| Fabricação de produtos de metal, exceto máquinas e equipamentos | -1,6% | -2,4% | -3,7% | 98,6 |
-| Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | -4,0% | -5,5% | -4,5% | 95,3 |
-| Fabricação de máquinas, aparelhos e materiais elétricos | +1,5% | +9,1% | -1,0% | 108,5 |
-| Fabricação de máquinas e equipamentos | -1,0% | -8,0% | -4,8% | 96,6 |
-| Fabricação de veículos automotores, reboques e carrocerias | -0,4% | +6,6% | +1,5% | 122,9 |
-| Fabricação de outros equipamentos de transporte, exceto veículos automotores | -2,9% | -5,3% | -0,5% | 126,7 |
-| Fabricação de móveis | +0,4% | -3,0% | -2,8% | 109,4 |
-| Fabricação de produtos diversos | +8,4% | -11,6% | +1,2% | 96,2 |
-| Manutenção, reparação e instalação de máquinas e equipamentos | +1,5% | +5,6% | +4,5% | 112,6 |
-| Fabricação de produtos químicos | +0,9% | -3,8% | -3,1% | 104,9 |
+| Indústria geral | -0,2% | -2,8% | -0,1% | 109,9 |
+| Indústrias extrativas | -0,3% | +1,6% | +5,5% | 122,9 |
+| Indústrias de transformação | -0,2% | -3,7% | -1,1% | 107,7 |
+| Fabricação de produtos alimentícios | +0,7% | -4,0% | -0,2% | 115,6 |
+| Fabricação de bebidas | -1,4% | +0,1% | +1,2% | 106,3 |
+| Fabricação de produtos do fumo | -12,2% | -16,0% | +0,8% | 62,3 |
+| Fabricação de produtos têxteis | -1,3% | -10,2% | -5,3% | 111,6 |
+| Confecção de artigos do vestuário e acessórios | -2,8% | -15,0% | -8,0% | 102,6 |
+| Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | -4,7% | -13,0% | -5,3% | 103,1 |
+| Fabricação de produtos de madeira | -2,6% | -3,2% | -2,7% | 94,5 |
+| Fabricação de celulose, papel e produtos de papel | +0,3% | +0,0% | -1,3% | 104,6 |
+| Impressão e reprodução de gravações | +12,4% | +5,7% | -8,4% | 108,6 |
+| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +2,4% | +0,7% | +0,5% | 107,3 |
+| Fabricação de produtos farmoquímicos e farmacêuticos | +0,4% | -4,0% | +1,4% | 97,0 |
+| Fabricação de produtos de borracha e de material plástico | +0,7% | -4,7% | -0,8% | 110,4 |
+| Fabricação de produtos de minerais não metálicos | +0,0% | -3,7% | -0,2% | 100,7 |
+| Metalurgia | -3,4% | -3,9% | +0,1% | 104,4 |
+| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,7% | -1,6% | -3,3% | 103,5 |
+| Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | -3,7% | -17,6% | -7,0% | 90,8 |
+| Fabricação de máquinas, aparelhos e materiais elétricos | -1,9% | +0,2% | -0,1% | 108,5 |
+| Fabricação de máquinas e equipamentos | -1,7% | -12,0% | -7,1% | 96,2 |
+| Fabricação de veículos automotores, reboques e carrocerias | -2,0% | +3,9% | +3,8% | 118,5 |
+| Fabricação de outros equipamentos de transporte, exceto veículos automotores | +4,5% | -3,3% | -2,8% | 129,0 |
+| Fabricação de móveis | -3,4% | -12,3% | -4,0% | 107,6 |
+| Fabricação de produtos diversos | -3,1% | -21,6% | -3,9% | 94,1 |
+| Manutenção, reparação e instalação de máquinas e equipamentos | +0,7% | +7,2% | +4,2% | 114,0 |
+| Fabricação de produtos químicos | -1,2% | -4,6% | -3,7% | 107,7 |
 
 Índice de produção física: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

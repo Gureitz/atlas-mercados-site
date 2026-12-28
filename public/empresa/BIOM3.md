@@ -1,6 +1,6 @@
 ---
 title: BIOMM SA (BIOM3) — análise financeira | Atlas Mercados
-description: BIOMM SA (BIOM3) teve receita líquida de R$ 269,3 milhões e prejuízo líquido de R$ 6,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,3 milhões, margem EBITDA de 1,2% sobre a receita. O valor de mercado era de R$ 807,4 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 2,58 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+description: BIOMM SA (BIOM3) teve receita líquida de R$ 269,3 milhões e prejuízo líquido de R$ 6,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,3 milhões, margem EBITDA de 1,2% sobre a receita. O valor de mercado era de R$ 697,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 2,23 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BIOM3
 ---
 <!-- https://atlasmercados.com.br/empresa/BIOM3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ BI
 
 BIOMM SA
 
-BIOM3 · CD_CVM 19305 · Farmacêutico e Higiene · MG · DFP 16a · ITR 16a · último pregão 23/10/2026
+BIOM3 · CD_CVM 19305 · Farmacêutico e Higiene · MG · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/BIOM3?base=con) [Individual](https://atlasmercados.com.br/empresa/BIOM3?base=ind)
 
-> BIOMM SA (BIOM3) teve receita líquida de R$ 269,3 milhões e prejuízo líquido de R$ 6,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,3 milhões, margem EBITDA de 1,2% sobre a receita. O valor de mercado era de R$ 807,4 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 2,58 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+> BIOMM SA (BIOM3) teve receita líquida de R$ 269,3 milhões e prejuízo líquido de R$ 6,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,3 milhões, margem EBITDA de 1,2% sobre a receita. O valor de mercado era de R$ 697,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 2,23 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 269,3 mi · 2025
 
@@ -84,7 +84,9 @@ DRE · DFP · consolidado · 2025 · 30 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/VPA atual 2,5× mediana 4,3× faixa 2,0× – 20,8× abaixo da mediana
+P/L atual 17,6× mediana 25,8× faixa 17,6× – 35,7× abaixo da mediana
+
+P/VPA atual 2,1× mediana 4,3× faixa 2,0× – 20,8× abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

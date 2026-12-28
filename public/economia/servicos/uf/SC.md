@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Santa Catarina (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços de Santa Catarina tiveram receita bruta de serviços de R$ 189,2 bilhões, 5,0% do Brasil e a 5ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 801,4 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (33,6%), serviços profissionais, administrativos e complementares (26,0%) e serviços prestados principalmente às famílias (15,8%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Santa Catarina variou +0,2% contra o mês anterior, com ajuste sazonal, -0,2% contra o mesmo mês do ano anterior e +1,2% em 12 meses.
+description: Em 2024, as empresas de serviços de Santa Catarina tiveram receita bruta de serviços de R$ 189,2 bilhões, 5,0% do Brasil e a 5ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 801,4 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (33,6%), serviços profissionais, administrativos e complementares (26,0%) e serviços prestados principalmente às famílias (15,8%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Santa Catarina variou -0,2% contra o mês anterior, com ajuste sazonal, -0,1% contra o mesmo mês do ano anterior e +1,0% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/SC
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/SC — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Santa Catarina
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/SC)[Indústria](https://atlasmercados.com.br/economia/industria/uf/SC)[Construção](https://atlasmercados.com.br/economia/construcao/uf/SC)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/SC)
 
-> Em 2024, as empresas de serviços de Santa Catarina tiveram receita bruta de serviços de R$ 189,2 bilhões, 5,0% do Brasil e a 5ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 801,4 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (33,6%), serviços profissionais, administrativos e complementares (26,0%) e serviços prestados principalmente às famílias (15,8%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Santa Catarina variou +0,2% contra o mês anterior, com ajuste sazonal, -0,2% contra o mesmo mês do ano anterior e +1,2% em 12 meses.
+> Em 2024, as empresas de serviços de Santa Catarina tiveram receita bruta de serviços de R$ 189,2 bilhões, 5,0% do Brasil e a 5ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 801,4 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (33,6%), serviços profissionais, administrativos e complementares (26,0%) e serviços prestados principalmente às famílias (15,8%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Santa Catarina variou -0,2% contra o mês anterior, com ajuste sazonal, -0,1% contra o mesmo mês do ano anterior e +1,0% em 12 meses.
 
 - Receita bruta de serviços · R$ 189,2 bi · 5,0% do Brasil (calc.) · 5ª de 27 UFs
 
@@ -35,24 +35,24 @@ Serviços empresariais não financeiros em Santa Catarina
 | 7 Outras atividades de serviços | 3,8% | R$ 7,3 bi |
 | 6 Serviços de manutenção e reparação | 1,3% | R$ 2,4 bi |
 
-## Pulso mensal — volume de serviços — Santa Catarina · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Santa Catarina · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | +0,2% | -0,2% | +1,2% | 120,1 |
+| Total | -0,2% | -0,1% | +1,0% | 122,2 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 
-## Volume de serviços por atividade — Santa Catarina · agosto de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
+## Volume de serviços por atividade — Santa Catarina · outubro de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Serviços prestados às famílias | +0,0% | +0,9% | -4,4% | 105,9 |
-| Serviços de informação e comunicação | +0,0% | +5,7% | +5,8% | 127,3 |
-| Transportes, serviços auxiliares aos transportes e correio | +0,0% | +0,6% | -1,8% | 121,4 |
-| Total | +0,2% | -0,2% | +1,2% | 120,1 |
-| Serviços profissionais, administrativos e complementares | +0,0% | -9,5% | +8,3% | 118,8 |
-| Outros serviços | +0,0% | +0,7% | -4,9% | 105,1 |
+| Serviços prestados às famílias | +0,0% | -4,5% | -4,8% | 110,7 |
+| Serviços de informação e comunicação | +0,0% | +7,8% | +6,1% | 131,1 |
+| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -2,7% | -1,7% | 124,1 |
+| Total | -0,2% | -0,1% | +1,0% | 122,2 |
+| Serviços profissionais, administrativos e complementares | +0,0% | +0,3% | +6,9% | 116,4 |
+| Outros serviços | +0,0% | -3,9% | -5,6% | 104,8 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

@@ -11,7 +11,7 @@ url: https://atlasmercados.com.br/glossario/ipca-inpc-igpm
 
 > O IPCA (IBGE) é a inflação oficial, das famílias com renda de 1 a 40 salários mínimos, e é a referência da meta de inflação; o INPC (IBGE) cobre famílias com renda de 1 a 5 salários mínimos e é usado em reajustes de salários e benefícios; o IGP-M (FGV) mistura preços ao produtor (60%), ao consumidor (30%) e da construção (10%) e reajusta aluguéis e contratos.
 
-O IPCA acumulado em 12 meses estava em 4,58% até setembro de 2026. Por ter peso grande de preços ao produtor e de commodities, o IGP-M oscila mais que o IPCA e pode ficar negativo por meses seguidos.
+O IPCA acumulado em 12 meses estava em 4,82% até novembro de 2026. Por ter peso grande de preços ao produtor e de commodities, o IGP-M oscila mais que o IPCA e pode ficar negativo por meses seguidos.
 
 Veja também: [IPCA 12 meses](https://atlasmercados.com.br/indicador/ipca-12-meses) · [INPC](https://atlasmercados.com.br/indicador/inpc) · [IGP-M](https://atlasmercados.com.br/indicador/igp-m)
 

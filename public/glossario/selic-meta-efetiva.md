@@ -1,6 +1,6 @@
 ---
 title: Selic meta × Selic efetiva — glossário — Atlas Mercados
-description: A Selic meta é a taxa definida pelo Copom nas reuniões de política monetária (série 432 do SGS); a Selic efetiva é a média das operações diárias com títulos públicos no Selic, anualizada (série 1178), e fica normalmente cerca de 0,10 ponto percentual abaixo da meta. A efetiva estava em 13,65% ao ano em 16/10/2026.
+description: A Selic meta é a taxa definida pelo Copom nas reuniões de política monetária (série 432 do SGS); a Selic efetiva é a média das operações diárias com títulos públicos no Selic, anualizada (série 1178), e fica normalmente cerca de 0,10 ponto percentual abaixo da meta. A efetiva estava em 13,65% ao ano em 24/12/2026.
 url: https://atlasmercados.com.br/glossario/selic-meta-efetiva
 ---
 <!-- https://atlasmercados.com.br/glossario/selic-meta-efetiva — versão Markdown da página -->
@@ -9,7 +9,7 @@ url: https://atlasmercados.com.br/glossario/selic-meta-efetiva
 
 [Glossário](https://atlasmercados.com.br/glossario) · Qual a diferença entre a Selic meta e a Selic efetiva?
 
-> A Selic meta é a taxa definida pelo Copom nas reuniões de política monetária (série 432 do SGS); a Selic efetiva é a média das operações diárias com títulos públicos no Selic, anualizada (série 1178), e fica normalmente cerca de 0,10 ponto percentual abaixo da meta. A efetiva estava em 13,65% ao ano em 16/10/2026.
+> A Selic meta é a taxa definida pelo Copom nas reuniões de política monetária (série 432 do SGS); a Selic efetiva é a média das operações diárias com títulos públicos no Selic, anualizada (série 1178), e fica normalmente cerca de 0,10 ponto percentual abaixo da meta. A efetiva estava em 13,65% ao ano em 24/12/2026.
 
 Quem pergunta 'qual a Selic' quase sempre quer a meta; quem calcula rendimento de um dia para o outro usa a efetiva. A página do indicador traz a efetiva com a série desde 2017.
 

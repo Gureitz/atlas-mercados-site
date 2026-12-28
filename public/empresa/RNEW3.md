@@ -1,6 +1,6 @@
 ---
 title: RENOVA ENERGIA S.A. (RNEW3) — análise financeira | Atlas Mercados
-description: RENOVA ENERGIA S.A. (RNEW3) teve receita líquida de R$ 515,0 milhões e prejuízo líquido de R$ 162,2 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 109,8 milhões, margem EBITDA de 21,3% sobre a receita. O valor de mercado era de R$ 380,6 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,32 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 66 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: RENOVA ENERGIA S.A. (RNEW3) teve receita líquida de R$ 515,0 milhões e prejuízo líquido de R$ 162,2 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 109,8 milhões, margem EBITDA de 21,3% sobre a receita. O valor de mercado era de R$ 233,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,20 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 66 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/RNEW3
 ---
 <!-- https://atlasmercados.com.br/empresa/RNEW3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ RE
 
 RENOVA ENERGIA S.A.
 
-RNEW3, RNEW4, RNEW11 · CD_CVM 21636 · Energia Elétrica · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+RNEW3, RNEW4, RNEW11 · CD_CVM 21636 · Energia Elétrica · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/RNEW3?base=con) [Individual](https://atlasmercados.com.br/empresa/RNEW3?base=ind)
 
-> RENOVA ENERGIA S.A. (RNEW3) teve receita líquida de R$ 515,0 milhões e prejuízo líquido de R$ 162,2 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 109,8 milhões, margem EBITDA de 21,3% sobre a receita. O valor de mercado era de R$ 380,6 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,32 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 66 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> RENOVA ENERGIA S.A. (RNEW3) teve receita líquida de R$ 515,0 milhões e prejuízo líquido de R$ 162,2 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 109,8 milhões, margem EBITDA de 21,3% sobre a receita. O valor de mercado era de R$ 233,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,20 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 66 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 515,0 mi · 2025
 
@@ -122,7 +122,7 @@ DRE · DFP · consolidado · 2025 · 46 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/VPA atual 0,3× mediana 0,3× faixa 0,2× – 0,6× acima da mediana
+P/VPA atual 0,2× mediana 0,3× faixa 0,2× – 0,6× abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

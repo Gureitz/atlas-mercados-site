@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros no Brasil — tamanho por segmento e por UF (PAS 2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços empresariais não financeiros tiveram receita bruta de serviços de R$ 3,75 trilhões e ocupavam 15,9 milhões de pessoas em 1,9 milhão de empresas, segundo a Pesquisa Anual de Serviços do IBGE (tabela 10758); São Paulo concentra 43,5% (tabela 10762). Os maiores segmentos são serviços profissionais, administrativos e complementares (29,7%), transportes, serviços auxiliares aos transportes e correio (28,9%) e serviços de informação e comunicação (20,0%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços variou -0,1% contra o mês anterior, com ajuste sazonal, +0,6% contra o mesmo mês do ano anterior e +2,2% em 12 meses.
+description: Em 2024, as empresas de serviços empresariais não financeiros tiveram receita bruta de serviços de R$ 3,75 trilhões e ocupavam 15,9 milhões de pessoas em 1,9 milhão de empresas, segundo a Pesquisa Anual de Serviços do IBGE (tabela 10758); São Paulo concentra 43,5% (tabela 10762). Os maiores segmentos são serviços profissionais, administrativos e complementares (29,7%), transportes, serviços auxiliares aos transportes e correio (28,9%) e serviços de informação e comunicação (20,0%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços variou -0,3% contra o mês anterior, com ajuste sazonal, -1,3% contra o mesmo mês do ano anterior e +1,5% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos
 ---
 <!-- https://atlasmercados.com.br/economia/servicos — versão Markdown da página -->
@@ -11,7 +11,7 @@ url: https://atlasmercados.com.br/economia/servicos
 
 [Serviços](https://atlasmercados.com.br/economia/servicos)[Indústria](https://atlasmercados.com.br/economia/industria)[Construção](https://atlasmercados.com.br/economia/construcao)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria)
 
-> Em 2024, as empresas de serviços empresariais não financeiros tiveram receita bruta de serviços de R$ 3,75 trilhões e ocupavam 15,9 milhões de pessoas em 1,9 milhão de empresas, segundo a Pesquisa Anual de Serviços do IBGE (tabela 10758); São Paulo concentra 43,5% (tabela 10762). Os maiores segmentos são serviços profissionais, administrativos e complementares (29,7%), transportes, serviços auxiliares aos transportes e correio (28,9%) e serviços de informação e comunicação (20,0%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços variou -0,1% contra o mês anterior, com ajuste sazonal, +0,6% contra o mesmo mês do ano anterior e +2,2% em 12 meses.
+> Em 2024, as empresas de serviços empresariais não financeiros tiveram receita bruta de serviços de R$ 3,75 trilhões e ocupavam 15,9 milhões de pessoas em 1,9 milhão de empresas, segundo a Pesquisa Anual de Serviços do IBGE (tabela 10758); São Paulo concentra 43,5% (tabela 10762). Os maiores segmentos são serviços profissionais, administrativos e complementares (29,7%), transportes, serviços auxiliares aos transportes e correio (28,9%) e serviços de informação e comunicação (20,0%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços variou -0,3% contra o mês anterior, com ajuste sazonal, -1,3% contra o mesmo mês do ano anterior e +1,5% em 12 meses.
 
 ## Por segmento — Brasil · t/10758 · 2024
 
@@ -155,47 +155,47 @@ A pesquisa foi reformulada em 2024 (série nova): compare 2023 com 2024 com cuid
 
 O Brasil desta tabela por UF (t/10762: R$ 3,8 tri) difere do Brasil da tabela por segmento (t/10758: R$ 3,7 tri): são recortes diferentes da mesma pesquisa. A página mostra cada um como publicado e não os mistura.
 
-## Pulso mensal — volume de serviços — Brasil · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Brasil · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | -0,1% | +0,6% | +2,2% | 111,3 |
+| Total | -0,3% | -1,3% | +1,5% | 111,6 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 
-## Volume de serviços por atividade — Brasil · agosto de 2026 · PMS · SIDRA t/8688 · índice 2022 = 100
+## Volume de serviços por atividade — Brasil · outubro de 2026 · PMS · SIDRA t/8688 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Serviços prestados às famílias | +2,1% | +4,2% | +1,8% | 113,7 |
-| Serviços de alojamento e alimentação | +2,6% | +5,0% | +2,1% | 116,0 |
-| Serviços de informação e comunicação | +0,0% | +4,3% | +6,0% | 120,1 |
-| Transportes, serviços auxiliares aos transportes e correio | -0,2% | -2,8% | -0,1% | 105,3 |
-| Total | -0,1% | +0,6% | +2,2% | 111,3 |
-| Outros serviços prestados às famílias | -1,4% | -0,7% | +0,1% | 100,3 |
-| Serviços de Tecnologia de Informação e Comunicação (TIC) | +0,2% | +3,8% | +5,8% | 122,0 |
-| Serviços audiovisuais, de edição e agências de notícias | -1,2% | +9,0% | +7,6% | 105,5 |
-| Serviços profissionais, administrativos e complementares | -0,2% | +1,7% | +2,5% | 118,2 |
-| Serviços técnico-profissionais | -0,6% | +2,7% | +5,1% | 136,5 |
-| Serviços administrativos e complementares | +0,4% | +0,9% | +0,5% | 106,6 |
-| Transporte terrestre | -1,4% | -1,9% | +2,0% | 109,0 |
-| Transporte aquaviário | +1,3% | +5,3% | -1,4% | 122,2 |
-| Transporte aéreo | +5,8% | -15,3% | -6,5% | 110,6 |
-| Armazenagem, serviços auxiliares aos transportes e correio | +0,5% | -1,3% | -2,0% | 93,4 |
-| Outros serviços | -1,0% | -2,5% | +0,8% | 96,2 |
-| Telecomunicações | +0,1% | +4,0% | +1,8% | 113,0 |
-| Serviços de Tecnologia da Informação | +0,8% | +3,7% | +9,6% | 131,9 |
-| Alojamento | +0,0% | -0,5% | -1,2% | 102,3 |
-| Alimentação | +0,0% | +6,3% | +3,0% | 119,7 |
-| Aluguéis não imobiliários | -0,7% | +1,9% | -1,2% | 119,7 |
-| Serviços de apoio às atividades empresariais | +0,8% | +0,6% | +1,0% | 102,9 |
-| Rodoviário de cargas | +0,0% | -2,2% | +2,6% | 111,2 |
-| Rodoviário de passageiros | +0,0% | +0,0% | +2,4% | 103,1 |
-| Outros segmentos do transporte terrestre | +0,0% | -3,7% | -0,5% | 109,2 |
-| Esgoto, gestão de resíduos, recuperação de materiais e descontaminação | +0,0% | +4,5% | +2,5% | 112,5 |
-| Atividades auxiliares dos serviços financeiros | +0,0% | -4,0% | +0,9% | 90,2 |
-| Atividades imobiliárias | +0,0% | +6,9% | +0,9% | 122,3 |
-| Outros serviços não especificados anteriormente | +0,0% | -15,2% | -4,2% | 92,4 |
+| Serviços prestados às famílias | -1,7% | +1,4% | +2,2% | 115,1 |
+| Serviços de alojamento e alimentação | -1,5% | +2,0% | +2,2% | 116,9 |
+| Serviços de informação e comunicação | -1,2% | -0,2% | +5,1% | 118,1 |
+| Transportes, serviços auxiliares aos transportes e correio | +1,5% | -3,5% | -1,4% | 105,4 |
+| Total | -0,3% | -1,3% | +1,5% | 111,6 |
+| Outros serviços prestados às famílias | -7,5% | -2,3% | +1,8% | 104,4 |
+| Serviços de Tecnologia de Informação e Comunicação (TIC) | -0,6% | +0,8% | +4,9% | 120,8 |
+| Serviços audiovisuais, de edição e agências de notícias | -3,4% | -8,7% | +6,5% | 97,5 |
+| Serviços profissionais, administrativos e complementares | -1,1% | +0,5% | +2,6% | 120,2 |
+| Serviços técnico-profissionais | -1,7% | +2,1% | +5,1% | 140,9 |
+| Serviços administrativos e complementares | -1,1% | -0,8% | +0,6% | 107,1 |
+| Transporte terrestre | +0,0% | -3,7% | +0,7% | 109,1 |
+| Transporte aquaviário | -2,4% | +11,6% | +1,0% | 123,8 |
+| Transporte aéreo | +7,3% | -14,1% | -11,7% | 113,2 |
+| Armazenagem, serviços auxiliares aos transportes e correio | +1,1% | -1,6% | -2,5% | 92,6 |
+| Outros serviços | +1,7% | -2,9% | -0,2% | 97,7 |
+| Telecomunicações | +0,1% | +2,3% | +2,0% | 112,3 |
+| Serviços de Tecnologia da Informação | -1,0% | -0,5% | +7,7% | 130,2 |
+| Alojamento | +0,0% | -5,1% | -2,1% | 105,6 |
+| Alimentação | +0,0% | +3,9% | +3,4% | 120,0 |
+| Aluguéis não imobiliários | -2,4% | -1,2% | -0,1% | 121,9 |
+| Serviços de apoio às atividades empresariais | -0,7% | -0,6% | +0,8% | 103,0 |
+| Rodoviário de cargas | +0,0% | -5,3% | +0,6% | 110,1 |
+| Rodoviário de passageiros | +0,0% | -2,7% | +2,1% | 103,0 |
+| Outros segmentos do transporte terrestre | +0,0% | +1,4% | -0,7% | 114,1 |
+| Esgoto, gestão de resíduos, recuperação de materiais e descontaminação | +0,0% | +2,6% | +2,6% | 117,4 |
+| Atividades auxiliares dos serviços financeiros | +0,0% | -3,1% | -0,4% | 92,6 |
+| Atividades imobiliárias | +0,0% | -2,5% | +1,1% | 116,4 |
+| Outros serviços não especificados anteriormente | +0,0% | -12,9% | -5,7% | 88,8 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

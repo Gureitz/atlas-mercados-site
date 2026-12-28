@@ -1,19 +1,19 @@
 ---
 title: AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL (AMBP3) — análise financeira | Atlas Mercados
-description: AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL (AMBP3) teve receita líquida de R$ 6,4 bilhões e prejuízo líquido de R$ 172,2 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,8 bilhão, margem EBITDA de 28,0% sobre a receita. A série anual disponível vai de 2019 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 21/10/2025, segundo o COTAHIST).
+description: AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL (AMBP3) teve receita líquida de R$ 6,4 bilhões e prejuízo líquido de R$ 172,2 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,8 bilhão, margem EBITDA de 28,0% sobre a receita. O valor de mercado era de R$ 18,4 milhões em 19/11/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,01 sobre o último exercício. A série anual disponível vai de 2019 a 2024.
 url: https://atlasmercados.com.br/empresa/AMBP3
 ---
 <!-- https://atlasmercados.com.br/empresa/AMBP3 — versão Markdown da página -->
 
 AM
 
-AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL sem pregão em 90 dias
+AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL registro suspenso(a) - decisão adm na CVM
 
-AMBP3 · CD_CVM 24961 · Saneamento, Serv. Água e Gás · SP · DFP 6a · ITR 6a · último pregão 21/10/2025
+AMBP3 · CD_CVM 24961 · Saneamento, Serv. Água e Gás · SP · DFP 6a · ITR 6a · último pregão 19/11/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/AMBP3?base=con) [Individual](https://atlasmercados.com.br/empresa/AMBP3?base=ind)
 
-> AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL (AMBP3) teve receita líquida de R$ 6,4 bilhões e prejuízo líquido de R$ 172,2 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,8 bilhão, margem EBITDA de 28,0% sobre a receita. A série anual disponível vai de 2019 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 21/10/2025, segundo o COTAHIST).
+> AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL (AMBP3) teve receita líquida de R$ 6,4 bilhões e prejuízo líquido de R$ 172,2 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,8 bilhão, margem EBITDA de 28,0% sobre a receita. O valor de mercado era de R$ 18,4 milhões em 19/11/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,01 sobre o último exercício. A série anual disponível vai de 2019 a 2024.
 
 - Receita líq. · R$ 6,4 bi · 2024
 
@@ -84,9 +84,9 @@ DRE · DFP · consolidado · 2024 · 30 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 37,0× mediana 23,8× faixa 14,9× – 105,9× acima da mediana
+P/L atual 38,6× mediana 30,7× faixa 17,5× – 114,6× acima da mediana
 
-P/VPA atual 0,0× mediana 2,6× faixa 0,0× – 11,7× abaixo da mediana
+P/VPA atual 0,0× mediana 2,6× faixa 0,0× – 19,6× abaixo da mediana
 
 Dividend Yield atual 0,1% mediana 0,6% faixa 0,1% – 1,5% abaixo da mediana
 

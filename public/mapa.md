@@ -13,31 +13,31 @@ Brasil (BCB) · Mundo (World Bank · 211 países) · UF (IBGE · 27 estados)
 
 ## Termômetro Brasil — BCB · IBGE · indicadores macro
 
-- Selic (efetiva) · 13,65% a.a. · 2026-10-16
+- Selic (efetiva) · 13,65% a.a. · 2026-12-24
 
-- CDI no mês · 0,51% · 2026-10-01
+- CDI no mês · 0,87% · 2026-12-01
 
-- IPCA 12 meses · 4,58% · 2026-09-01
+- IPCA 12 meses · 4,82% · 2026-11-01
 
-- IPCA no mês · 0,82% · 2026-09-01
+- IPCA no mês · 0,36% · 2026-11-01
 
-- IPCA-15 no mês · 0,70% · 2026-09-01
+- IPCA-15 no mês · 0,67% · 2026-12-01
 
-- INPC no mês · 0,82% · 2026-09-01
+- INPC no mês · 0,41% · 2026-11-01
 
-- IGP-M no mês · 1,57% · 2026-09-01
+- IGP-M no mês · 1,24% · 2026-11-01
 
-- Câmbio USD/BRL · R$ 5,08 · 2026-10-16
+- Câmbio USD/BRL · R$ 5,68 · 2026-12-24
 
-- Câmbio EUR/BRL · R$ 5,71 · 2026-10-16
+- Câmbio EUR/BRL · R$ 6,08 · 2026-12-24
 
-- IBC-Br (atividade) · 110,4 · 2026-08-01
+- IBC-Br (atividade) · 109,9 · 2026-10-01
 
-- Desemprego (PNADC) · 5,30% · 2026-08-01
+- Desemprego (PNADC) · 5,10% · 2026-10-01
 
-- Dívida bruta · 82,9% do PIB · 2026-08-01
+- Dívida bruta · 83,3% do PIB · 2026-10-01
 
-- Reservas internac. · US$ 363 bi · 2026-09-01
+- Reservas internac. · US$ 360 bi · 2026-11-01
 
 ## Mapa global — 60 países × 20 indicadores · World Bank
 

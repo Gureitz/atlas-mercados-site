@@ -9,7 +9,7 @@ CI
 
 CIA DE ELETRICIDADE DO ESTADO DA BAHIA - COELBA
 
-CEEB3, CEEB5, CEEB6 · CD_CVM 14524 · Energia Elétrica · BA · DFP 16a · ITR 16a · último pregão 23/10/2026
+CEEB3, CEEB5, CEEB6 · CD_CVM 14524 · Energia Elétrica · BA · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/CEEB3?base=con) [Individual](https://atlasmercados.com.br/empresa/CEEB3?base=ind)
 

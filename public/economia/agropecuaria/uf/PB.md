@@ -1,6 +1,6 @@
 ---
 title: Lavouras e pecuária em Paraíba (2025) — Atlas Mercados
-description: Em 2025, as lavouras da Paraíba tiveram valor da produção de R$ 3,6 bilhões, 0,4% do Brasil e a 22ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são cana-de-açúcar (29,7%), abacaxi (28,0%) e inhame (7,9%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) da Paraíba em 2026 foi estimada em 116,1 mil toneladas, 300,5% acima da estimativa de dezembro para a safra de 2025.
+description: Em 2025, as lavouras da Paraíba tiveram valor da produção de R$ 3,6 bilhões, 0,4% do Brasil e a 22ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são cana-de-açúcar (29,7%), abacaxi (28,0%) e inhame (7,9%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) da Paraíba em 2026 foi estimada em 45,0 mil toneladas, 55,2% acima da estimativa de dezembro para a safra de 2025.
 url: https://atlasmercados.com.br/economia/agropecuaria/uf/PB
 ---
 <!-- https://atlasmercados.com.br/economia/agropecuaria/uf/PB — versão Markdown da página -->
@@ -13,7 +13,7 @@ Lavouras e pecuária em Paraíba
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/PB)[Indústria](https://atlasmercados.com.br/economia/industria/uf/PB)[Construção](https://atlasmercados.com.br/economia/construcao/uf/PB)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/PB)
 
-> Em 2025, as lavouras da Paraíba tiveram valor da produção de R$ 3,6 bilhões, 0,4% do Brasil e a 22ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são cana-de-açúcar (29,7%), abacaxi (28,0%) e inhame (7,9%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) da Paraíba em 2026 foi estimada em 116,1 mil toneladas, 300,5% acima da estimativa de dezembro para a safra de 2025.
+> Em 2025, as lavouras da Paraíba tiveram valor da produção de R$ 3,6 bilhões, 0,4% do Brasil e a 22ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são cana-de-açúcar (29,7%), abacaxi (28,0%) e inhame (7,9%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) da Paraíba em 2026 foi estimada em 45,0 mil toneladas, 55,2% acima da estimativa de dezembro para a safra de 2025.
 
 - Valor da produção das lavouras · R$ 3,6 bi · 0,4% do Brasil (calc.) · 22ª de 27 UFs
 
@@ -39,24 +39,24 @@ Lavouras e pecuária em Paraíba
 | Milho (em grão) | 0,7% | R$ 26,4 mi |
 | Fava (em grão) | 0,7% | R$ 24,4 mi |
 
-## Safra de 2026 — estimativa — Paraíba · LSPA de setembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
+## Safra de 2026 — estimativa — Paraíba · LSPA de novembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
 
 | Produto | Produção estimada | Mês anterior | Dezembro de 2025 estimativa da safra 2025 | Área colhida | Rendimento |
 |---|---|---|---|---|---|
-| Cereais, leguminosas e oleaginosas | 116,1 mil toneladas | 116,1 mil toneladas | 29,0 mil toneladas | 196,2 mil ha | — |
-| Cana-de-açúcar | 7,2 milhões de toneladas | 7,2 milhões de toneladas | 7,4 milhões de toneladas | 121,4 mil ha | 59.577 kg/ha |
-| Mandioca | 167,6 mil toneladas | 167,6 mil toneladas | 168,1 mil toneladas | 15,8 mil ha | 10.588 kg/ha |
-| Banana | 163,0 mil toneladas | 163,0 mil toneladas | 147,9 mil toneladas | 11,3 mil ha | 14.424 kg/ha |
-| Milho (1ª Safra) | 77,1 mil toneladas | 77,1 mil toneladas | 17,4 mil toneladas | 104,4 mil ha | 739 kg/ha |
-| Feijão (1ª Safra) | 27,9 mil toneladas | 27,9 mil toneladas | 5,8 mil toneladas | 68,0 mil ha | 410 kg/ha |
-| Tomate | 18,3 mil toneladas | 18,3 mil toneladas | 21,8 mil toneladas | 626 ha | 29.182 kg/ha |
-| Feijão (2ª Safra) | 8,1 mil toneladas | 8,1 mil toneladas | 2,3 mil toneladas | 20,6 mil ha | 393 kg/ha |
-| Laranja | 4,2 mil toneladas | 4,2 mil toneladas | 4,5 mil toneladas | 639 ha | 6.649 kg/ha |
-| Arroz | 1,9 mil toneladas | 1,9 mil toneladas | 2,7 mil toneladas | 1,8 mil ha | 1.105 kg/ha |
+| Cereais, leguminosas e oleaginosas | 45,0 mil toneladas | 116,1 mil toneladas | 29,0 mil toneladas | 160,0 mil ha | — |
+| Cana-de-açúcar | 7,5 milhões de toneladas | 7,2 milhões de toneladas | 7,4 milhões de toneladas | 121,4 mil ha | 61.500 kg/ha |
+| Banana | 186,0 mil toneladas | 163,0 mil toneladas | 147,9 mil toneladas | 11,5 mil ha | 16.137 kg/ha |
+| Mandioca | 171,9 mil toneladas | 167,6 mil toneladas | 168,1 mil toneladas | 15,7 mil ha | 10.956 kg/ha |
+| Milho (1ª Safra) | 29,4 mil toneladas | 77,1 mil toneladas | 17,4 mil toneladas | 85,2 mil ha | 345 kg/ha |
+| Tomate | 17,3 mil toneladas | 18,3 mil toneladas | 21,8 mil toneladas | 592 ha | 29.177 kg/ha |
+| Feijão (1ª Safra) | 9,4 mil toneladas | 27,9 mil toneladas | 5,8 mil toneladas | 52,3 mil ha | 179 kg/ha |
+| Laranja | 4,5 mil toneladas | 4,2 mil toneladas | 4,5 mil toneladas | 658 ha | 6.847 kg/ha |
+| Feijão (2ª Safra) | 3,6 mil toneladas | 8,1 mil toneladas | 2,3 mil toneladas | 19,4 mil ha | 184 kg/ha |
+| Arroz | 1,9 mil toneladas | 1,9 mil toneladas | 2,7 mil toneladas | 1,7 mil ha | 1.086 kg/ha |
 | Uva | 1,4 mil toneladas | 1,4 mil toneladas | 1,4 mil toneladas | 72 ha | 18.889 kg/ha |
-| Amendoim (2ª Safra) | 784 toneladas | 784 toneladas | 457 toneladas | 830 ha | 945 kg/ha |
-| Algodão herbáceo | 551 toneladas | 551 toneladas | 693 toneladas | 608 ha | 906 kg/ha |
-| Castanha-de-caju | 449 toneladas | 449 toneladas | 444 toneladas | 1,9 mil ha | 243 kg/ha |
+| Amendoim (2ª Safra) | 685 toneladas | 784 toneladas | 457 toneladas | 833 ha | 822 kg/ha |
+| Castanha-de-caju | 399 toneladas | 449 toneladas | 444 toneladas | 1,8 mil ha | 222 kg/ha |
+| Algodão herbáceo | 207 toneladas | 551 toneladas | 693 toneladas | 530 ha | 391 kg/ha |
 
 Fonte. Produção Agrícola Municipal (PAM) do IBGE, SIDRA t/5457, como publicado; "Mil Reais" convertido para R$. Lavouras temporárias e permanentes (PAM, t/5457) e rebanhos e produção de origem animal (PPM, t/3939 e t/74). O valor da produção é o das lavouras; a pecuária é medida em cabeças e quantidades. A participação no Brasil e a posição entre as UFs são calculadas nesta página. Não é recomendação de nada.
 

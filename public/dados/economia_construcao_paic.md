@@ -1,6 +1,6 @@
 ---
 title: Pesquisa Anual da Indústria da Construção — valor das obras, receita e pessoal por divisão, porte e UF — dados em Parquet e CSV — Atlas Mercados
-description: Pesquisa Anual da Indústria da Construção — valor das obras, receita e pessoal por divisão, porte e UF: 6.802 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 20/10/2026.
+description: Pesquisa Anual da Indústria da Construção — valor das obras, receita e pessoal por divisão, porte e UF: 6.802 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/economia_construcao_paic
 ---
 <!-- https://atlasmercados.com.br/dados/economia_construcao_paic — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/economia_construcao_paic
 
 IBGE · dado oficial como publicado · economia_construcao_paic
 
-> Pesquisa Anual da Indústria da Construção — valor das obras, receita e pessoal por divisão, porte e UF: 6.802 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 20/10/2026.
+> Pesquisa Anual da Indústria da Construção — valor das obras, receita e pessoal por divisão, porte e UF: 6.802 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
 - Linhas · 6.802 · 25 colunas
 
 - Período · 2007 – 2024 · cobertura temporal
 
-- Coletado em · 2026-10-20 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 0,1 MB · baixar
 

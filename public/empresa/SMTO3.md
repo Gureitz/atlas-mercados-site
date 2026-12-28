@@ -1,6 +1,6 @@
 ---
 title: SÃO MARTINHO SA (SMTO3) — análise financeira | Atlas Mercados
-description: SÃO MARTINHO SA (SMTO3) teve receita líquida de R$ 7,4 bilhões e lucro líquido de R$ 836,2 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 7,0 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,4 e P/VPA de 0,95 sobre o último exercício. Em 2026, distribuiu R$ 219,9 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 335 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: SÃO MARTINHO SA (SMTO3) teve receita líquida de R$ 7,4 bilhões e lucro líquido de R$ 836,2 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,6 e P/VPA de 0,75 sobre o último exercício. Em 2026, distribuiu R$ 219,9 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 335 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/SMTO3
 ---
 <!-- https://atlasmercados.com.br/empresa/SMTO3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ SÃ
 
 SÃO MARTINHO SA
 
-SMTO3 · CD_CVM 20516 · Agricultura (Açúcar, Álcool e Cana) · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+SMTO3 · CD_CVM 20516 · Agricultura (Açúcar, Álcool e Cana) · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/SMTO3?base=con) [Individual](https://atlasmercados.com.br/empresa/SMTO3?base=ind)
 
-> SÃO MARTINHO SA (SMTO3) teve receita líquida de R$ 7,4 bilhões e lucro líquido de R$ 836,2 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 7,0 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,4 e P/VPA de 0,95 sobre o último exercício. Em 2026, distribuiu R$ 219,9 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 335 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> SÃO MARTINHO SA (SMTO3) teve receita líquida de R$ 7,4 bilhões e lucro líquido de R$ 836,2 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,6 e P/VPA de 0,75 sobre o último exercício. Em 2026, distribuiu R$ 219,9 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 335 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 7,4 bi · 2026
 
@@ -108,11 +108,11 @@ DRE · DFP · consolidado · 2026 · 30 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 8,4× mediana 10,1× faixa 5,4× – 16,8× abaixo da mediana
+P/L atual 6,6× mediana 10,0× faixa 5,4× – 16,8× abaixo da mediana
 
-P/VPA atual 0,9× mediana 1,7× faixa 0,6× – 3,6× abaixo da mediana
+P/VPA atual 0,7× mediana 1,7× faixa 0,6× – 3,6× abaixo da mediana
 
-Dividend Yield atual 4,4% mediana 4,0% faixa 1,0% – 12,2% acima da mediana
+Dividend Yield atual 5,6% mediana 4,1% faixa 1,0% – 12,2% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

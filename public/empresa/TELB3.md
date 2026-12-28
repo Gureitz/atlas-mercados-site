@@ -1,6 +1,6 @@
 ---
 title: TELEC. BRASILEIRAS S.A. - TELEBRÁS (TELB3) — análise financeira | Atlas Mercados
-description: TELEC. BRASILEIRAS S.A. - TELEBRÁS (TELB3) teve receita líquida de R$ 491,0 milhões e lucro líquido de R$ 140,5 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,7 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 18,9 e P/VPA de 1,51 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+description: TELEC. BRASILEIRAS S.A. - TELEBRÁS (TELB3) teve receita líquida de R$ 491,0 milhões e lucro líquido de R$ 140,5 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,0 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,4 e P/VPA de 0,59 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/TELB3
 ---
 <!-- https://atlasmercados.com.br/empresa/TELB3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ TE
 
 TELEC. BRASILEIRAS S.A. - TELEBRÁS
 
-TELB3, TELB4 · CD_CVM 11258 · Telecomunicações · DF · DFP 16a · ITR 16a · último pregão 23/10/2026
+TELB3, TELB4 · CD_CVM 11258 · Telecomunicações · DF · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/TELB3?base=con) [Individual](https://atlasmercados.com.br/empresa/TELB3?base=ind)
 
-> TELEC. BRASILEIRAS S.A. - TELEBRÁS (TELB3) teve receita líquida de R$ 491,0 milhões e lucro líquido de R$ 140,5 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,7 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 18,9 e P/VPA de 1,51 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+> TELEC. BRASILEIRAS S.A. - TELEBRÁS (TELB3) teve receita líquida de R$ 491,0 milhões e lucro líquido de R$ 140,5 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,0 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,4 e P/VPA de 0,59 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 491,0 mi · 2025
 
@@ -84,9 +84,9 @@ DRE · DFP · individual · 2025 · 30 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 19,3× mediana 30,2× faixa 7,0× – 199,7× abaixo da mediana
+P/L atual 7,6× mediana 24,7× faixa 7,0× – 199,7× abaixo da mediana
 
-P/VPA atual 1,6× mediana 0,8× faixa 0,6× – 6,0× acima da mediana
+P/VPA atual 0,6× mediana 0,8× faixa 0,6× – 6,0× abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

@@ -1,6 +1,6 @@
 ---
 title: Lavouras e pecuária em Minas Gerais (2025) — Atlas Mercados
-description: Em 2025, as lavouras de Minas Gerais tiveram valor da produção de R$ 109,4 bilhões, 11,8% do Brasil e a 3ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são café em grão (45,9%), soja em grão (16,4%) e cana-de-açúcar (11,7%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) de Minas Gerais em 2026 foi estimada em 19,4 milhões de toneladas, 2,8% acima da estimativa de dezembro para a safra de 2025; a de soja, em 9,1 milhões de toneladas; a de milho (1ª e 2ª safras somadas), em 7,6 milhões de toneladas.
+description: Em 2025, as lavouras de Minas Gerais tiveram valor da produção de R$ 109,4 bilhões, 11,8% do Brasil e a 3ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são café em grão (45,9%), soja em grão (16,4%) e cana-de-açúcar (11,7%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) de Minas Gerais em 2026 foi estimada em 19,4 milhões de toneladas, 2,8% acima da estimativa de dezembro para a safra de 2025; a de soja, em 9,1 milhões de toneladas; a de milho (1ª e 2ª safras somadas), em 7,6 milhões de toneladas.
 url: https://atlasmercados.com.br/economia/agropecuaria/uf/MG
 ---
 <!-- https://atlasmercados.com.br/economia/agropecuaria/uf/MG — versão Markdown da página -->
@@ -13,7 +13,7 @@ Lavouras e pecuária em Minas Gerais
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/MG)[Indústria](https://atlasmercados.com.br/economia/industria/uf/MG)[Construção](https://atlasmercados.com.br/economia/construcao/uf/MG)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/MG)
 
-> Em 2025, as lavouras de Minas Gerais tiveram valor da produção de R$ 109,4 bilhões, 11,8% do Brasil e a 3ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são café em grão (45,9%), soja em grão (16,4%) e cana-de-açúcar (11,7%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) de Minas Gerais em 2026 foi estimada em 19,4 milhões de toneladas, 2,8% acima da estimativa de dezembro para a safra de 2025; a de soja, em 9,1 milhões de toneladas; a de milho (1ª e 2ª safras somadas), em 7,6 milhões de toneladas.
+> Em 2025, as lavouras de Minas Gerais tiveram valor da produção de R$ 109,4 bilhões, 11,8% do Brasil e a 3ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são café em grão (45,9%), soja em grão (16,4%) e cana-de-açúcar (11,7%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) de Minas Gerais em 2026 foi estimada em 19,4 milhões de toneladas, 2,8% acima da estimativa de dezembro para a safra de 2025; a de soja, em 9,1 milhões de toneladas; a de milho (1ª e 2ª safras somadas), em 7,6 milhões de toneladas.
 
 - Valor da produção das lavouras · R$ 109,4 bi · 11,8% do Brasil (calc.) · 3ª de 27 UFs
 
@@ -39,7 +39,7 @@ Lavouras e pecuária em Minas Gerais
 | Trigo (em grão) | 0,6% | R$ 627,2 mi |
 | Cenoura | 0,5% | R$ 531,5 mi |
 
-## Safra de 2026 — estimativa — Minas Gerais · LSPA de setembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
+## Safra de 2026 — estimativa — Minas Gerais · LSPA de novembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
 
 | Produto | Produção estimada | Mês anterior | Dezembro de 2025 estimativa da safra 2025 | Área colhida | Rendimento |
 |---|---|---|---|---|---|
@@ -48,23 +48,23 @@ Lavouras e pecuária em Minas Gerais
 | Soja | 9,1 milhões de toneladas | 9,1 milhões de toneladas | 9,2 milhões de toneladas | 2,4 milhões de ha | 3.816 kg/ha |
 | Milho (1ª Safra) | 5,1 milhões de toneladas | 5,1 milhões de toneladas | 4,4 milhões de toneladas | 661,6 mil ha | 7.633 kg/ha |
 | Milho (2ª Safra) | 2,5 milhões de toneladas | 2,5 milhões de toneladas | 2,7 milhões de toneladas | 449,0 mil ha | 5.642 kg/ha |
-| Café arábica | 2,0 milhões de toneladas | 1,9 milhão de toneladas | 1,5 milhão de toneladas | 1,1 milhão de ha | 1.794 kg/ha |
+| Café arábica | 2,1 milhões de toneladas | 2,1 milhões de toneladas | 1,5 milhão de toneladas | 1,1 milhão de ha | 1.833 kg/ha |
 | Sorgo | 1,5 milhão de toneladas | 1,5 milhão de toneladas | 1,4 milhão de toneladas | 385,1 mil ha | 3.872 kg/ha |
 | Laranja | 1,2 milhão de toneladas | 1,2 milhão de toneladas | 1,2 milhão de toneladas | 47,8 mil ha | 26.101 kg/ha |
-| Banana | 895,0 mil toneladas | 878,4 mil toneladas | 872,1 mil toneladas | 53,0 mil ha | 16.895 kg/ha |
-| Mandioca | 591,3 mil toneladas | 552,0 mil toneladas | 628,9 mil toneladas | 40,0 mil ha | 14.769 kg/ha |
+| Banana | 895,0 mil toneladas | 895,0 mil toneladas | 872,1 mil toneladas | 53,0 mil ha | 16.895 kg/ha |
+| Mandioca | 591,3 mil toneladas | 591,3 mil toneladas | 628,9 mil toneladas | 40,0 mil ha | 14.769 kg/ha |
 | Batata - inglesa (2ª Safra) | 563,9 mil toneladas | 563,9 mil toneladas | 606,0 mil toneladas | 15,7 mil ha | 35.948 kg/ha |
 | Tomate | 563,7 mil toneladas | 563,7 mil toneladas | 585,2 mil toneladas | 7,4 mil ha | 76.091 kg/ha |
 | Trigo | 448,4 mil toneladas | 448,4 mil toneladas | 462,3 mil toneladas | 138,0 mil ha | 3.250 kg/ha |
 | Batata - inglesa (3ª Safra) | 403,0 mil toneladas | 403,0 mil toneladas | 488,8 mil toneladas | 10,3 mil ha | 38.967 kg/ha |
 | Batata - inglesa (1ª Safra) | 393,8 mil toneladas | 393,8 mil toneladas | 391,4 mil toneladas | 11,8 mil ha | 33.404 kg/ha |
-| Feijão (3ª Safra) | 208,9 mil toneladas | 177,9 mil toneladas | 146,5 mil toneladas | 73,1 mil ha | 2.859 kg/ha |
-| Algodão herbáceo | 203,9 mil toneladas | 192,4 mil toneladas | 186,8 mil toneladas | 43,0 mil ha | 4.741 kg/ha |
+| Feijão (3ª Safra) | 208,9 mil toneladas | 208,9 mil toneladas | 146,5 mil toneladas | 73,1 mil ha | 2.859 kg/ha |
+| Algodão herbáceo | 203,9 mil toneladas | 203,9 mil toneladas | 186,8 mil toneladas | 43,0 mil ha | 4.741 kg/ha |
 | Feijão (2ª Safra) | 181,1 mil toneladas | 181,1 mil toneladas | 169,0 mil toneladas | 111,7 mil ha | 1.622 kg/ha |
 | Feijão (1ª Safra) | 171,1 mil toneladas | 171,1 mil toneladas | 158,6 mil toneladas | 117,4 mil ha | 1.458 kg/ha |
 | Amendoim (1ª Safra) | 61,1 mil toneladas | 61,1 mil toneladas | 60,8 mil toneladas | 17,4 mil ha | 3.511 kg/ha |
-| Café canephora | 39,0 mil toneladas | 36,1 mil toneladas | 29,4 mil toneladas | 12,5 mil ha | 3.107 kg/ha |
-| Uva | 20,2 mil toneladas | 20,2 mil toneladas | 18,7 mil toneladas | 1,3 mil ha | 15.119 kg/ha |
+| Café canephora | 40,2 mil toneladas | 40,2 mil toneladas | 29,4 mil toneladas | 12,8 mil ha | 3.125 kg/ha |
+| Uva | 19,8 mil toneladas | 19,8 mil toneladas | 18,7 mil toneladas | 1,5 mil ha | 13.239 kg/ha |
 | Aveia | 19,8 mil toneladas | 19,8 mil toneladas | 19,5 mil toneladas | 13,8 mil ha | 1.438 kg/ha |
 | Arroz | 17,9 mil toneladas | 17,9 mil toneladas | 88,7 mil toneladas | 4,9 mil ha | 3.659 kg/ha |
 | Girassol | 10,3 mil toneladas | 10,3 mil toneladas | 9,9 mil toneladas | 5,9 mil ha | 1.754 kg/ha |

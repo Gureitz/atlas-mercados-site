@@ -1,6 +1,6 @@
 ---
-title: Exportações do Brasil no mês: US$ 34,4 bilhões (setembro de 2026) — Atlas Mercados
-description: As exportações brasileiras somaram US$ 34,4 bilhões em setembro de 2026, segundo o Comex Stat do MDIC (US$ FOB); nos 12 meses até lá, US$ 375,0 bilhões. Em setembro de 2025, as exportações do mês haviam somado US$ 30,5 bilhões.
+title: Exportações do Brasil no mês: US$ 33,9 bilhões (setembro de 2026) — Atlas Mercados
+description: As exportações brasileiras somaram US$ 33,9 bilhões em setembro de 2026, segundo o Comex Stat do MDIC (US$ FOB); nos 12 meses até lá, US$ 374,4 bilhões. Em setembro de 2025, as exportações do mês haviam somado US$ 30,5 bilhões.
 url: https://atlasmercados.com.br/indicador/exportacoes
 ---
 <!-- https://atlasmercados.com.br/indicador/exportacoes — versão Markdown da página -->
@@ -9,11 +9,11 @@ url: https://atlasmercados.com.br/indicador/exportacoes
 
 Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) · mensal · janeiro de 1997 a setembro de 2026 · 357 observações · coletado em 18/10/2026
 
-> As exportações brasileiras somaram US$ 34,4 bilhões em setembro de 2026, segundo o Comex Stat do MDIC (US$ FOB); nos 12 meses até lá, US$ 375,0 bilhões. Em setembro de 2025, as exportações do mês haviam somado US$ 30,5 bilhões.
+> As exportações brasileiras somaram US$ 33,9 bilhões em setembro de 2026, segundo o Comex Stat do MDIC (US$ FOB); nos 12 meses até lá, US$ 374,4 bilhões. Em setembro de 2025, as exportações do mês haviam somado US$ 30,5 bilhões.
 
-- Último · US$ 34,4 bilhões · setembro de 2026
+- Último · US$ 33,9 bilhões · setembro de 2026
 
-- Anterior · US$ 32,7 bilhões · agosto de 2026
+- Anterior · US$ 32,6 bilhões · agosto de 2026
 
 - Um ano antes · US$ 30,5 bilhões · setembro de 2025
 
@@ -31,8 +31,8 @@ Valor mensal em dólares (US$ FOB) do comércio exterior brasileiro, do Comex St
 
 | Período | Exportações do Brasil no mês | Acumulado em 12 meses (calc.) |
 |---|---|---|
-| setembro de 2026 | US$ 34,4 bilhões | US$ 375,0 bilhões |
-| agosto de 2026 | US$ 32,7 bilhões | US$ 371,1 bilhões |
+| setembro de 2026 | US$ 33,9 bilhões | US$ 374,4 bilhões |
+| agosto de 2026 | US$ 32,6 bilhões | US$ 371,0 bilhões |
 | julho de 2026 | US$ 33,6 bilhões | US$ 367,9 bilhões |
 | junho de 2026 | US$ 35,5 bilhões | US$ 366,5 bilhões |
 | maio de 2026 | US$ 31,5 bilhões | US$ 360,0 bilhões |

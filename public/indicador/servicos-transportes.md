@@ -1,29 +1,29 @@
 ---
-title: Transportes e correio — variação contra o mesmo mês do ano anterior: -2,8% (agosto de 2026) — Atlas Mercados
-description: O volume de transportes, serviços auxiliares e correio variou -2,8% em agosto de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de -0,1%. Um ano antes, em agosto de 2025, a variação contra o mesmo mês era de 3,1%.
+title: Transportes e correio — variação contra o mesmo mês do ano anterior: -3,5% (outubro de 2026) — Atlas Mercados
+description: O volume de transportes, serviços auxiliares e correio variou -3,5% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de -1,4%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 1,2%.
 url: https://atlasmercados.com.br/indicador/servicos-transportes
 ---
 <!-- https://atlasmercados.com.br/indicador/servicos-transportes — versão Markdown da página -->
 
 # Transportes e correio — variação contra o mesmo mês do ano anterior
 
-IBGE · mensal · setembro de 2024 a agosto de 2026 · 24 observações · coletado em 18/10/2026
+IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · coletado em 28/12/2026
 
-> O volume de transportes, serviços auxiliares e correio variou -2,8% em agosto de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de -0,1%. Um ano antes, em agosto de 2025, a variação contra o mesmo mês era de 3,1%.
+> O volume de transportes, serviços auxiliares e correio variou -3,5% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de -1,4%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 1,2%.
 
-- Último · -2,8% · agosto de 2026
+- Último · -3,5% · outubro de 2026
 
-- Anterior · -2,6% · julho de 2026
+- Anterior · -4,2% · setembro de 2026
 
-- Um ano antes · 3,1% · agosto de 2025
+- Um ano antes · 1,2% · outubro de 2025
 
-- Máximo da série · 7,2% · outubro de 2024
+- Máximo da série · 6,0% · setembro de 2025
 
-- Mínimo da série · -3,9% · maio de 2026
+- Mínimo da série · -4,2% · setembro de 2026
 
-- Próxima leitura · 11/11/2026 · calendário do IBGE
+- Próxima leitura · 13/01/2027 · calendário do IBGE
 
-## Série histórica — Transportes e correio — variação contra o mesmo mês do ano anterior · mensal · setembro de 2024 a agosto de 2026
+## Série histórica — Transportes e correio — variação contra o mesmo mês do ano anterior · mensal · novembro de 2024 a outubro de 2026
 
 Variação contra o mesmo mês do ano anterior, do índice de volume de serviços da Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688, base média de 2022 = 100). O índice, a variação acumulada no ano e em 12 meses estão na tabela da página e no arquivo de dados; o IBGE revisa os meses recentes. Índice mede direção e ritmo, não tamanho: o tamanho do setor está em /economia.
 
@@ -31,13 +31,15 @@ Variação contra o mesmo mês do ano anterior, do índice de volume de serviço
 
 | Período | Transportes e correio — variação contra o mesmo mês do ano anterior | Acumulado em 12 meses | Número-índice (2022 = 100) |
 |---|---|---|---|
-| agosto de 2026 | -2,8% | -0,1% | 105,31 |
-| julho de 2026 | -2,6% | 0,4% | 106,25 |
-| junho de 2026 | -2,4% | 1,0% | 101,81 |
-| maio de 2026 | -3,9% | 1,5% | 100,92 |
+| outubro de 2026 | -3,5% | -1,4% | 105,44 |
+| setembro de 2026 | -4,2% | -1,0% | 103,86 |
+| agosto de 2026 | -2,6% | -0,1% | 105,50 |
+| julho de 2026 | -2,7% | 0,4% | 106,21 |
+| junho de 2026 | -2,5% | 1,0% | 101,78 |
+| maio de 2026 | -3,9% | 1,5% | 100,90 |
 | abril de 2026 | -1,3% | 2,1% | 99,14 |
 | março de 2026 | 2,4% | 2,3% | 101,37 |
-| fevereiro de 2026 | -2,4% | 2,2% | 91,98 |
+| fevereiro de 2026 | -2,4% | 2,2% | 91,99 |
 | janeiro de 2026 | 1,3% | 2,6% | 96,38 |
 | dezembro de 2025 | 1,0% | 2,5% | 104,03 |
 | novembro de 2025 | 2,8% | 2,6% | 102,88 |
@@ -53,8 +55,6 @@ Variação contra o mesmo mês do ano anterior, do índice de volume de serviço
 | janeiro de 2025 | -0,8% | -0,9% | 95,13 |
 | dezembro de 2024 | 3,2% | -0,6% | 103,02 |
 | novembro de 2024 | 1,7% | -1,4% | 100,06 |
-| outubro de 2024 | 7,2% | -1,9% | 107,91 |
-| setembro de 2024 | -0,8% | -2,5% | 102,20 |
 
 Fonte. IBGE — Pesquisa Mensal de Serviços (PMS), SIDRA tabela 8688, categoria 106876. O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://sidra.ibge.gov.br/tabela/8688](https://sidra.ibge.gov.br/tabela/8688). Licença: [CC BY 4.0 (compilação Atlas Mercados; dado público do IBGE)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Série completa: [JSON](https://atlasmercados.com.br/indicador/servicos-transportes.json) · [CSV](https://atlasmercados.com.br/indicador/servicos-transportes.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

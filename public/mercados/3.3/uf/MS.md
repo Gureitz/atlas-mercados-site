@@ -73,7 +73,7 @@ A fonte não divulga este recorte para Mato Grosso do Sul: na PAC regional só S
 
 - Soma das 6 UFs (calc.)R$ 476,8 bi
 
-## Pulso mensal · PMC — Mato Grosso do Sul · até 08/2026 · atividades da PMC que correspondem a esta categoria
+## Pulso mensal · PMC — Mato Grosso do Sul · até 10/2026 · atividades da PMC que correspondem a esta categoria
 
 | Atividade (PMC) | Volume · acum. 12 m | Receita nominal · acum. 12 m | Volume · vs mesmo mês | Índice de volume (2022 = 100) | Concordância |
 |---|---|---|---|---|---|

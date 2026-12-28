@@ -1,6 +1,6 @@
 ---
 title: BANCO DA AMAZÔNIA S.A. (BAZA3) — análise financeira | Atlas Mercados
-description: BANCO DA AMAZÔNIA S.A. (BAZA3) teve receitas da intermediação financeira de R$ 6,4 bilhões e lucro líquido de R$ 1,1 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 4,3 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,9 e P/VPA de 0,60 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+description: BANCO DA AMAZÔNIA S.A. (BAZA3) teve receitas da intermediação financeira de R$ 6,4 bilhões e lucro líquido de R$ 1,1 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,0 e P/VPA de 0,47 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BAZA3
 ---
 <!-- https://atlasmercados.com.br/empresa/BAZA3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ BA
 
 BANCO DA AMAZÔNIA S.A.
 
-BAZA3 · CD_CVM 922 · Bancos · PA · DFP 16a · ITR 16a · último pregão 23/10/2026
+BAZA3 · CD_CVM 922 · Bancos · PA · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/BAZA3?base=con) [Individual](https://atlasmercados.com.br/empresa/BAZA3?base=ind)
 
-> BANCO DA AMAZÔNIA S.A. (BAZA3) teve receitas da intermediação financeira de R$ 6,4 bilhões e lucro líquido de R$ 1,1 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 4,3 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,9 e P/VPA de 0,60 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+> BANCO DA AMAZÔNIA S.A. (BAZA3) teve receitas da intermediação financeira de R$ 6,4 bilhões e lucro líquido de R$ 1,1 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,0 e P/VPA de 0,47 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 6,4 bi · 2025
 
@@ -92,9 +92,9 @@ DRE · DFP · individual · 2025 · 38 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 4,9× mediana 3,6× faixa 1,4× – 4,9× acima da mediana
+P/L atual 3,8× mediana 3,6× faixa 1,4× – 4,7× acima da mediana
 
-P/VPA atual 0,6× mediana 0,6× faixa 0,4× – 1,0× abaixo da mediana
+P/VPA atual 0,5× mediana 0,6× faixa 0,4× – 1,0× abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

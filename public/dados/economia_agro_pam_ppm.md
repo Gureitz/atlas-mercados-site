@@ -1,6 +1,6 @@
 ---
 title: Produção Agrícola e da Pecuária Municipal — quantidade, área e valor por produto e UF — dados em Parquet e CSV — Atlas Mercados
-description: Produção Agrícola e da Pecuária Municipal — quantidade, área e valor por produto e UF: 139.832 linhas, de 2015 a 2025, em Parquet e CSV (dado oficial como publicado), coletado em 16/10/2026.
+description: Produção Agrícola e da Pecuária Municipal — quantidade, área e valor por produto e UF: 139.832 linhas, de 2015 a 2025, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/economia_agro_pam_ppm
 ---
 <!-- https://atlasmercados.com.br/dados/economia_agro_pam_ppm — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/economia_agro_pam_ppm
 
 IBGE · dado oficial como publicado · economia_agro_pam_ppm
 
-> Produção Agrícola e da Pecuária Municipal — quantidade, área e valor por produto e UF: 139.832 linhas, de 2015 a 2025, em Parquet e CSV (dado oficial como publicado), coletado em 16/10/2026.
+> Produção Agrícola e da Pecuária Municipal — quantidade, área e valor por produto e UF: 139.832 linhas, de 2015 a 2025, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
 - Linhas · 139.832 · 25 colunas
 
 - Período · 2015 – 2025 · cobertura temporal
 
-- Coletado em · 2026-10-16 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 0,8 MB · baixar
 

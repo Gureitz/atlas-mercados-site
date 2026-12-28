@@ -1,6 +1,6 @@
 ---
 title: BANCO MERCANTIL BRASIL SA (BMEB3) — análise financeira | Atlas Mercados
-description: BANCO MERCANTIL BRASIL SA (BMEB3) teve receitas da intermediação financeira de R$ 8,3 bilhões e lucro líquido de R$ 640,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 8,6 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,4 e P/VPA de 3,67 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+description: BANCO MERCANTIL BRASIL SA (BMEB3) teve receitas da intermediação financeira de R$ 8,3 bilhões e lucro líquido de R$ 640,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,1 e P/VPA de 2,46 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BMEB3
 ---
 <!-- https://atlasmercados.com.br/empresa/BMEB3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ BA
 
 BANCO MERCANTIL BRASIL SA
 
-BMEB3, BMEB4 · CD_CVM 1325 · Bancos · MG · DFP 16a · ITR 16a · último pregão 23/10/2026
+BMEB3, BMEB4 · CD_CVM 1325 · Bancos · MG · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/BMEB3?base=con) [Individual](https://atlasmercados.com.br/empresa/BMEB3?base=ind)
 
-> BANCO MERCANTIL BRASIL SA (BMEB3) teve receitas da intermediação financeira de R$ 8,3 bilhões e lucro líquido de R$ 640,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 8,6 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,4 e P/VPA de 3,67 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+> BANCO MERCANTIL BRASIL SA (BMEB3) teve receitas da intermediação financeira de R$ 8,3 bilhões e lucro líquido de R$ 640,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,1 e P/VPA de 2,46 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 8,3 bi · 2025
 
@@ -92,9 +92,9 @@ DRE · DFP · consolidado · 2025 · 38 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 6,1× mediana 5,9× faixa 4,7× – 9,0× acima da mediana
+P/L atual 6,8× mediana 6,5× faixa 4,8× – 13,9× acima da mediana
 
-P/VPA atual 58,9× mediana 1,1× faixa 0,7× – 58,9× acima da mediana
+P/VPA atual 1,8× mediana 1,1× faixa 0,7× – 3,7× acima da mediana
 
 Dividend Yield atual 3,8% mediana 4,0% faixa 2,5% – 5,3% abaixo da mediana
 

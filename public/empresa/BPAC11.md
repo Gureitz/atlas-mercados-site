@@ -1,6 +1,6 @@
 ---
 title: BANCO BTG PACTUAL S/A (BPAC11) — análise financeira | Atlas Mercados
-description: BANCO BTG PACTUAL S/A (BPAC11) teve receitas da intermediação financeira de R$ 28,1 bilhões e lucro líquido de R$ 16,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 330,8 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 19,8 e P/VPA de 4,12 sobre o último exercício. Em 2025, distribuiu R$ 4,7 bilhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 139 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: BANCO BTG PACTUAL S/A (BPAC11) teve receitas da intermediação financeira de R$ 28,1 bilhões e lucro líquido de R$ 16,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 218,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,7 e P/VPA de 2,98 sobre o último exercício. Em 2025, distribuiu R$ 4,7 bilhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 139 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/BPAC11
 ---
 <!-- https://atlasmercados.com.br/empresa/BPAC11 — versão Markdown da página -->
@@ -9,11 +9,11 @@ BA
 
 BANCO BTG PACTUAL S/A
 
-BPAC11, BPAC3, BPAC5 · CD_CVM 22616 · Bancos · RJ · DFP 16a · ITR 16a · último pregão 23/10/2026
+BPAC11, BPAC3, BPAC5 · CD_CVM 22616 · Bancos · RJ · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/BPAC11?base=con) [Individual](https://atlasmercados.com.br/empresa/BPAC11?base=ind)
 
-> BANCO BTG PACTUAL S/A (BPAC11) teve receitas da intermediação financeira de R$ 28,1 bilhões e lucro líquido de R$ 16,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 330,8 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 19,8 e P/VPA de 4,12 sobre o último exercício. Em 2025, distribuiu R$ 4,7 bilhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 139 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> BANCO BTG PACTUAL S/A (BPAC11) teve receitas da intermediação financeira de R$ 28,1 bilhões e lucro líquido de R$ 16,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 218,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,7 e P/VPA de 2,98 sobre o último exercício. Em 2025, distribuiu R$ 4,7 bilhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 139 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 28,1 bi · 2025
 
@@ -103,11 +103,11 @@ DRE · DFP · consolidado · 2025 · 29 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 17,2× mediana 18,0× faixa 10,5× – 145,5× abaixo da mediana
+P/L atual 11,9× mediana 16,3× faixa 10,5× – 145,5× abaixo da mediana
 
-P/VPA atual 3,7× mediana 3,1× faixa 1,9× – 21,3× acima da mediana
+P/VPA atual 2,6× mediana 3,3× faixa 2,1× – 21,6× abaixo da mediana
 
-Dividend Yield atual 1,4% mediana 1,5% faixa 0,2% – 2,7% abaixo da mediana
+Dividend Yield atual 2,2% mediana 1,5% faixa 0,2% – 2,7% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

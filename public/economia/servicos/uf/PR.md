@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Paraná (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços do Paraná tiveram receita bruta de serviços de R$ 218,7 bilhões, 5,7% do Brasil e a 4ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 1,0 milhão de pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (34,6%), serviços profissionais, administrativos e complementares (32,4%) e serviços de informação e comunicação (14,8%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Paraná variou +1,0% contra o mês anterior, com ajuste sazonal, +0,8% contra o mesmo mês do ano anterior e +1,1% em 12 meses.
+description: Em 2024, as empresas de serviços do Paraná tiveram receita bruta de serviços de R$ 218,7 bilhões, 5,7% do Brasil e a 4ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 1,0 milhão de pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (34,6%), serviços profissionais, administrativos e complementares (32,4%) e serviços de informação e comunicação (14,8%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Paraná variou +1,5% contra o mês anterior, com ajuste sazonal, +0,1% contra o mesmo mês do ano anterior e +1,1% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/PR
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/PR — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Paraná
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/PR)[Indústria](https://atlasmercados.com.br/economia/industria/uf/PR)[Construção](https://atlasmercados.com.br/economia/construcao/uf/PR)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/PR)
 
-> Em 2024, as empresas de serviços do Paraná tiveram receita bruta de serviços de R$ 218,7 bilhões, 5,7% do Brasil e a 4ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 1,0 milhão de pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (34,6%), serviços profissionais, administrativos e complementares (32,4%) e serviços de informação e comunicação (14,8%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Paraná variou +1,0% contra o mês anterior, com ajuste sazonal, +0,8% contra o mesmo mês do ano anterior e +1,1% em 12 meses.
+> Em 2024, as empresas de serviços do Paraná tiveram receita bruta de serviços de R$ 218,7 bilhões, 5,7% do Brasil e a 4ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 1,0 milhão de pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (34,6%), serviços profissionais, administrativos e complementares (32,4%) e serviços de informação e comunicação (14,8%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Paraná variou +1,5% contra o mês anterior, com ajuste sazonal, +0,1% contra o mesmo mês do ano anterior e +1,1% em 12 meses.
 
 - Receita bruta de serviços · R$ 218,7 bi · 5,7% do Brasil (calc.) · 4ª de 27 UFs
 
@@ -35,24 +35,24 @@ Serviços empresariais não financeiros em Paraná
 | 5 Atividades imobiliárias | 2,9% | R$ 6,3 bi |
 | 6 Serviços de manutenção e reparação | 1,0% | R$ 2,3 bi |
 
-## Pulso mensal — volume de serviços — Paraná · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Paraná · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | +1,0% | +0,8% | +1,1% | 124,8 |
+| Total | +1,5% | +0,1% | +1,1% | 125,0 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 
-## Volume de serviços por atividade — Paraná · agosto de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
+## Volume de serviços por atividade — Paraná · outubro de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Serviços prestados às famílias | +0,0% | +3,0% | -2,4% | 114,0 |
-| Serviços de informação e comunicação | +0,0% | +5,4% | +3,5% | 120,4 |
-| Transportes, serviços auxiliares aos transportes e correio | +0,0% | +1,2% | +1,9% | 126,9 |
-| Total | +1,0% | +0,8% | +1,1% | 124,8 |
-| Serviços profissionais, administrativos e complementares | +0,0% | +0,6% | -0,3% | 130,2 |
-| Outros serviços | +0,0% | -18,4% | -3,3% | 112,0 |
+| Serviços prestados às famílias | +0,0% | +2,3% | -2,1% | 116,7 |
+| Serviços de informação e comunicação | +0,0% | +9,4% | +4,3% | 126,3 |
+| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -2,0% | +1,3% | 125,9 |
+| Total | +1,5% | +0,1% | +1,1% | 125,0 |
+| Serviços profissionais, administrativos e complementares | +0,0% | +1,4% | +1,2% | 130,2 |
+| Outros serviços | +0,0% | -19,6% | -8,0% | 99,4 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

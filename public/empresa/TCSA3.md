@@ -1,6 +1,6 @@
 ---
 title: TECNISA S/A (TCSA3) — análise financeira | Atlas Mercados
-description: TECNISA S/A (TCSA3) teve receita líquida de R$ 214,5 milhões e prejuízo líquido de R$ 100,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 10,5 milhões, margem EBITDA de -4,9% sobre a receita. O valor de mercado era de R$ 62,6 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,21 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+description: TECNISA S/A (TCSA3) teve receita líquida de R$ 214,5 milhões e prejuízo líquido de R$ 100,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 10,5 milhões, margem EBITDA de -4,9% sobre a receita. O valor de mercado era de R$ 438,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,54 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/TCSA3
 ---
 <!-- https://atlasmercados.com.br/empresa/TCSA3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ TE
 
 TECNISA S/A
 
-TCSA3 · CD_CVM 20435 · Construção Civil, Mat. Constr. e Decoração · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+TCSA3 · CD_CVM 20435 · Construção Civil, Mat. Constr. e Decoração · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/TCSA3?base=con) [Individual](https://atlasmercados.com.br/empresa/TCSA3?base=ind)
 
-> TECNISA S/A (TCSA3) teve receita líquida de R$ 214,5 milhões e prejuízo líquido de R$ 100,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 10,5 milhões, margem EBITDA de -4,9% sobre a receita. O valor de mercado era de R$ 62,6 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,21 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+> TECNISA S/A (TCSA3) teve receita líquida de R$ 214,5 milhões e prejuízo líquido de R$ 100,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 10,5 milhões, margem EBITDA de -4,9% sobre a receita. O valor de mercado era de R$ 438,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,54 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 214,5 mi · 2025
 
@@ -93,9 +93,9 @@ DRE · DFP · consolidado · 2025 · 39 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 11,8× mediana 14,3× faixa 7,7× – 111,4× abaixo da mediana
+P/L atual 13,0× mediana 16,1× faixa 8,3× – 245,2× abaixo da mediana
 
-P/VPA atual 0,2× mediana 0,3× faixa 0,2× – 1,0× abaixo da mediana
+P/VPA atual 1,8× mediana 0,4× faixa 0,2× – 1,8× acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

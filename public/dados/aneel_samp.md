@@ -1,6 +1,6 @@
 ---
 title: Mercado das distribuidoras de energia — consumidores, energia e receitas por mês (ANEEL, SAMP) — dados em Parquet e CSV — Atlas Mercados
-description: Mercado das distribuidoras de energia — consumidores, energia e receitas por mês (ANEEL, SAMP): 1.079.868 linhas, de 2024-01-01 a 2026-09-01, em Parquet e CSV (dado oficial como publicado), coletado em 26/10/2026.
+description: Mercado das distribuidoras de energia — consumidores, energia e receitas por mês (ANEEL, SAMP): 1.079.868 linhas, de 2024-01-01 a 2026-09-01, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/aneel_samp
 ---
 <!-- https://atlasmercados.com.br/dados/aneel_samp — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/aneel_samp
 
 ANEEL · dado oficial como publicado · aneel_samp
 
-> Mercado das distribuidoras de energia — consumidores, energia e receitas por mês (ANEEL, SAMP): 1.079.868 linhas, de 2024-01-01 a 2026-09-01, em Parquet e CSV (dado oficial como publicado), coletado em 26/10/2026.
+> Mercado das distribuidoras de energia — consumidores, energia e receitas por mês (ANEEL, SAMP): 1.079.868 linhas, de 2024-01-01 a 2026-09-01, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
 - Linhas · 1.079.868 · 10 colunas
 
 - Período · 2024-01-01 – 2026-09-01 · cobertura temporal
 
-- Coletado em · 2026-10-26 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 6,1 MB · baixar
 

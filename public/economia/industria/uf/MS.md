@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em Mato Grosso do Sul (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais de Mato Grosso do Sul tiveram receita líquida de vendas de R$ 108,4 bilhões, 1,7% do Brasil e a 14ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 116,5 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de produtos alimentícios (48,1%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (13,9%) e fabricação de celulose, papel e produtos de papel (11,0%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Mato Grosso do Sul variou +0,0% contra o mês anterior, com ajuste sazonal, +3,8% contra o mesmo mês do ano anterior e -0,5% em 12 meses.
+description: Em 2024, as unidades locais industriais de Mato Grosso do Sul tiveram receita líquida de vendas de R$ 108,4 bilhões, 1,7% do Brasil e a 14ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 116,5 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de produtos alimentícios (48,1%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (13,9%) e fabricação de celulose, papel e produtos de papel (11,0%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Mato Grosso do Sul variou +0,0% contra o mês anterior, com ajuste sazonal, +5,0% contra o mesmo mês do ano anterior e +4,4% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/MS
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/MS — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em Mato Grosso do Sul
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/MS)[Indústria](https://atlasmercados.com.br/economia/industria/uf/MS)[Construção](https://atlasmercados.com.br/economia/construcao/uf/MS)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/MS)
 
-> Em 2024, as unidades locais industriais de Mato Grosso do Sul tiveram receita líquida de vendas de R$ 108,4 bilhões, 1,7% do Brasil e a 14ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 116,5 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de produtos alimentícios (48,1%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (13,9%) e fabricação de celulose, papel e produtos de papel (11,0%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Mato Grosso do Sul variou +0,0% contra o mês anterior, com ajuste sazonal, +3,8% contra o mesmo mês do ano anterior e -0,5% em 12 meses.
+> Em 2024, as unidades locais industriais de Mato Grosso do Sul tiveram receita líquida de vendas de R$ 108,4 bilhões, 1,7% do Brasil e a 14ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 116,5 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de produtos alimentícios (48,1%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (13,9%) e fabricação de celulose, papel e produtos de papel (11,0%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Mato Grosso do Sul variou +0,0% contra o mês anterior, com ajuste sazonal, +5,0% contra o mesmo mês do ano anterior e +4,4% em 12 meses.
 
 - Receita líquida de vendas · R$ 108,4 bi · 1,7% do Brasil (calc.) · 14ª de 27 UFs
 
@@ -52,23 +52,23 @@ Indústria extrativa e de transformação em Mato Grosso do Sul
 | 21 Fabricação de produtos farmoquímicos e farmacêuticos | 0,0% | R$ 48,5 mi |
 | 12 Fabricação de produtos do fumo | 0,0% | R$ 1,9 mi |
 
-## Pulso mensal — produção industrial — Mato Grosso do Sul · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Mato Grosso do Sul · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | +0,0% | +3,8% | -0,5% | 104,0 |
-| Indústrias extrativas | +0,0% | +15,7% | -7,9% | 67,9 |
-| Indústrias de transformação | +0,0% | +3,4% | -0,2% | 106,0 |
-| Fabricação de produtos alimentícios | +0,0% | +6,4% | +9,3% | 133,6 |
+| Indústria geral | +0,0% | +5,0% | +4,4% | 97,9 |
+| Indústrias extrativas | +0,0% | -7,3% | -5,4% | 53,9 |
+| Indústrias de transformação | +0,0% | +5,5% | +4,7% | 100,3 |
+| Fabricação de produtos alimentícios | +0,0% | +4,2% | +10,6% | 128,9 |
 | Fabricação de bebidas | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos do fumo | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos têxteis | +0,0% | +0,0% | +0,0% | — |
 | Confecção de artigos do vestuário e acessórios | +0,0% | +0,0% | +0,0% | — |
 | Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de madeira | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de celulose, papel e produtos de papel | +0,0% | -0,5% | -1,3% | 101,8 |
+| Fabricação de celulose, papel e produtos de papel | +0,0% | +16,2% | +2,2% | 103,3 |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | +2,7% | -30,2% | 58,4 |
+| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -22,5% | -13,2% | 37,9 |
 | Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de borracha e de material plástico | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de minerais não metálicos | +0,0% | +0,0% | +0,0% | — |

@@ -1,29 +1,29 @@
 ---
-title: Crédito a pessoas físicas (saldo): R$ 4,67 trilhões (agosto de 2026) — Atlas Mercados
-description: O saldo da carteira de crédito a pessoas físicas era de R$ 4,67 trilhões em agosto de 2026, segundo o Banco Central do Brasil (SGS, série 20541); um ano antes, em agosto de 2025, era de R$ 4,23 trilhões.
+title: Crédito a pessoas físicas (saldo): R$ 4,72 trilhões (outubro de 2026) — Atlas Mercados
+description: O saldo da carteira de crédito a pessoas físicas era de R$ 4,72 trilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20541); um ano antes, em outubro de 2025, era de R$ 4,33 trilhões.
 url: https://atlasmercados.com.br/indicador/credito-pessoas-fisicas
 ---
 <!-- https://atlasmercados.com.br/indicador/credito-pessoas-fisicas — versão Markdown da página -->
 
 # Crédito a pessoas físicas (saldo)
 
-Banco Central do Brasil · mensal · janeiro de 2011 a agosto de 2026 · 188 observações · coletado em 19/10/2026
+Banco Central do Brasil · mensal · janeiro de 2011 a outubro de 2026 · 190 observações · coletado em 28/12/2026
 
-> O saldo da carteira de crédito a pessoas físicas era de R$ 4,67 trilhões em agosto de 2026, segundo o Banco Central do Brasil (SGS, série 20541); um ano antes, em agosto de 2025, era de R$ 4,23 trilhões.
+> O saldo da carteira de crédito a pessoas físicas era de R$ 4,72 trilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20541); um ano antes, em outubro de 2025, era de R$ 4,33 trilhões.
 
-- Último · R$ 4,67 trilhões · agosto de 2026
+- Último · R$ 4,72 trilhões · outubro de 2026
 
-- Anterior · R$ 4,63 trilhões · julho de 2026
+- Anterior · R$ 4,69 trilhões · setembro de 2026
 
-- Um ano antes · R$ 4,23 trilhões · agosto de 2025
+- Um ano antes · R$ 4,33 trilhões · outubro de 2025
 
-- Máximo da série · R$ 4,67 trilhões · agosto de 2026
+- Máximo da série · R$ 4,72 trilhões · outubro de 2026
 
 - Mínimo da série · R$ 785,2 bilhões · janeiro de 2011
 
 - Próxima leitura · mensal, cerca de 30 dias após o mês de referência · calendário da fonte
 
-## Série histórica — Crédito a pessoas físicas (saldo) · mensal · janeiro de 2011 a agosto de 2026
+## Série histórica — Crédito a pessoas físicas (saldo) · mensal · janeiro de 2011 a outubro de 2026
 
 Saldo em final de período das operações de crédito contratadas no Sistema Financeiro Nacional. Inclui operações contratadas no segmento de crédito livre e no segmento de crédito direcionado. Série 20541 do SGS do Banco Central: Saldo da carteira de crédito - Pessoas físicas - Total.
 
@@ -31,7 +31,9 @@ Saldo em final de período das operações de crédito contratadas no Sistema Fi
 
 | Período | Crédito a pessoas físicas (saldo) |
 |---|---|
-| agosto de 2026 | R$ 4,67 trilhões |
+| outubro de 2026 | R$ 4,72 trilhões |
+| setembro de 2026 | R$ 4,69 trilhões |
+| agosto de 2026 | R$ 4,68 trilhões |
 | julho de 2026 | R$ 4,63 trilhões |
 | junho de 2026 | R$ 4,60 trilhões |
 | maio de 2026 | R$ 4,60 trilhões |
@@ -53,8 +55,6 @@ Saldo em final de período das operações de crédito contratadas no Sistema Fi
 | janeiro de 2025 | R$ 4,01 trilhões |
 | dezembro de 2024 | R$ 3,97 trilhões |
 | novembro de 2024 | R$ 3,93 trilhões |
-| outubro de 2024 | R$ 3,88 trilhões |
-| setembro de 2024 | R$ 3,83 trilhões |
 
 Fonte. Banco Central do Brasil (Estatísticas monetárias e de crédito) — SGS, série 20541 (Crédito a pessoas físicas (saldo)). O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://api.bcb.gov.br/dados/serie/bcdata.sgs.20541/dados?formato=json](https://api.bcb.gov.br/dados/serie/bcdata.sgs.20541/dados?formato=json). Licença: [ODbL 1.0 (Portal de Dados Abertos do BCB)](https://opendatacommons.org/licenses/odbl/1-0/). Série completa: [JSON](https://atlasmercados.com.br/indicador/credito-pessoas-fisicas.json) · [CSV](https://atlasmercados.com.br/indicador/credito-pessoas-fisicas.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

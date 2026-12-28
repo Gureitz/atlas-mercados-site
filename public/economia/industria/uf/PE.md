@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em Pernambuco (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais de Pernambuco tiveram receita líquida de vendas de R$ 143,6 bilhões, 2,3% do Brasil e a 11ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 213,0 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de veículos automotores, reboques e carrocerias (23,1%), fabricação de produtos alimentícios (19,2%) e fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (15,8%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Pernambuco variou -2,5% contra o mês anterior, com ajuste sazonal, -0,7% contra o mesmo mês do ano anterior e +10,0% em 12 meses.
+description: Em 2024, as unidades locais industriais de Pernambuco tiveram receita líquida de vendas de R$ 143,6 bilhões, 2,3% do Brasil e a 11ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 213,0 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de veículos automotores, reboques e carrocerias (23,1%), fabricação de produtos alimentícios (19,2%) e fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (15,8%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Pernambuco variou -6,5% contra o mês anterior, com ajuste sazonal, -14,3% contra o mesmo mês do ano anterior e +7,0% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/PE
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/PE — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em Pernambuco
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/PE)[Indústria](https://atlasmercados.com.br/economia/industria/uf/PE)[Construção](https://atlasmercados.com.br/economia/construcao/uf/PE)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/PE)
 
-> Em 2024, as unidades locais industriais de Pernambuco tiveram receita líquida de vendas de R$ 143,6 bilhões, 2,3% do Brasil e a 11ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 213,0 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de veículos automotores, reboques e carrocerias (23,1%), fabricação de produtos alimentícios (19,2%) e fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (15,8%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Pernambuco variou -2,5% contra o mês anterior, com ajuste sazonal, -0,7% contra o mesmo mês do ano anterior e +10,0% em 12 meses.
+> Em 2024, as unidades locais industriais de Pernambuco tiveram receita líquida de vendas de R$ 143,6 bilhões, 2,3% do Brasil e a 11ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 213,0 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de veículos automotores, reboques e carrocerias (23,1%), fabricação de produtos alimentícios (19,2%) e fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (15,8%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Pernambuco variou -6,5% contra o mês anterior, com ajuste sazonal, -14,3% contra o mesmo mês do ano anterior e +7,0% em 12 meses.
 
 - Receita líquida de vendas · R$ 143,6 bi · 2,3% do Brasil (calc.) · 11ª de 27 UFs
 
@@ -52,37 +52,37 @@ Indústria extrativa e de transformação em Pernambuco
 | 26 Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | 0,0% | R$ 62,8 mi |
 | 12 Fabricação de produtos do fumo | 0,0% | R$ 233 mil |
 
-## Pulso mensal — produção industrial — Pernambuco · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Pernambuco · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | -2,5% | -0,7% | +10,0% | 108,3 |
+| Indústria geral | -6,5% | -14,3% | +7,0% | 103,9 |
 | Indústrias extrativas | +0,0% | +0,0% | +0,0% | — |
-| Indústrias de transformação | +0,0% | -0,7% | +10,0% | 108,3 |
-| Fabricação de produtos alimentícios | +0,0% | +1,3% | -1,2% | 91,9 |
-| Fabricação de bebidas | +0,0% | +8,5% | +0,4% | 101,7 |
+| Indústrias de transformação | +0,0% | -14,3% | +7,0% | 103,9 |
+| Fabricação de produtos alimentícios | +0,0% | +1,6% | -0,1% | 114,9 |
+| Fabricação de bebidas | +0,0% | -1,6% | +0,9% | 110,7 |
 | Fabricação de produtos do fumo | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos têxteis | +0,0% | +0,0% | +0,0% | — |
 | Confecção de artigos do vestuário e acessórios | +0,0% | +0,0% | +0,0% | — |
 | Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de madeira | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de celulose, papel e produtos de papel | +0,0% | -1,0% | +0,7% | 103,9 |
+| Fabricação de celulose, papel e produtos de papel | +0,0% | +7,7% | +1,6% | 113,5 |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | +19,8% | +48,2% | 161,8 |
+| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -7,4% | +40,8% | 125,0 |
 | Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de borracha e de material plástico | +0,0% | -3,6% | +2,0% | 103,4 |
-| Fabricação de produtos de minerais não metálicos | +0,0% | +17,3% | +3,7% | 90,9 |
-| Metalurgia | +0,0% | -52,1% | -5,7% | 63,0 |
-| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | -4,6% | -9,0% | 87,6 |
+| Fabricação de produtos de borracha e de material plástico | +0,0% | -0,8% | +2,7% | 98,3 |
+| Fabricação de produtos de minerais não metálicos | +0,0% | -3,8% | +0,9% | 79,5 |
+| Metalurgia | +0,0% | -55,2% | -14,8% | 58,6 |
+| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | +1,2% | -7,3% | 90,7 |
 | Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | -5,4% | -12,2% | 128,3 |
+| Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | -24,6% | -11,5% | 121,2 |
 | Fabricação de máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | -24,3% | +1,8% | 92,3 |
-| Fabricação de outros equipamentos de transporte, exceto veículos automotores | +0,0% | +0,0% | +42,6% | 122,3 |
+| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | -35,3% | -6,1% | 96,5 |
+| Fabricação de outros equipamentos de transporte, exceto veículos automotores | +0,0% | -22,4% | +21,5% | 122,3 |
 | Fabricação de móveis | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos diversos | +0,0% | +0,0% | +0,0% | — |
 | Manutenção, reparação e instalação de máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos químicos | +0,0% | +7,5% | +8,4% | 99,3 |
+| Fabricação de produtos químicos | +0,0% | -22,6% | +8,6% | 74,6 |
 
 Índice de produção física: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

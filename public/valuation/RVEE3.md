@@ -11,7 +11,7 @@ RV
 
 REVEE S.A. Emp. Adm. Part. - Brinquedos e Lazer B3 · CVM
 
-RVEE3 · 14 linhas × 11 períodos · BRL · CVM
+RVEE3 · 14 linhas × 12 períodos · BRL · CVM
 
 [Projetar →](https://atlasmercados.com.br/projecao/RVEE3) [Trimestral](https://atlasmercados.com.br/valuation/RVEE3?p=tri) [Anual](https://atlasmercados.com.br/valuation/RVEE3?p=anual) [Tudo](https://atlasmercados.com.br/valuation/RVEE3?p=tudo)
 
@@ -21,25 +21,25 @@ Receita = volume × preço (driver específico não mapeado)
 
 ## Grade de dados — série reportada pela companhia, agrupada pelo papel no modelo
 
-| Linha | 4T2023 | 1T2024 | 2T2024 | 3T2024 | 4T2024 | 1T2025 | 2T2025 | 3T2025 | 4T2025 | 1T2026 | 2T2026 |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| ReceitaTotal e composição |  |  |  |  |  |  |  |  |  |  |  |
-| Receita líquidaBRL | — | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 337 mil | R$ 396 mil | R$ 401 mil | R$ 282 mil | R$ 933 mil |
-| ResultadoDa receita ao lucro |  |  |  |  |  |  |  |  |  |  |  |
-| Custo dos produtos/serviços vendidosBRL | — | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | -R$ 5,9 mi | R$ 0 | -R$ 4 mil |
-| Lucro brutoBRL | — | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 337 mil | R$ 396 mil | -R$ 5,5 mi | R$ 282 mil | R$ 929 mil |
-| Despesas operacionaisBRL | — | R$ 27 mil | -R$ 72 mil | -R$ 11 mil | -R$ 57 mil | R$ 0 | -R$ 3,2 mi | R$ 34,1 mi | -R$ 1,2 mi | -R$ 4,3 mi | -R$ 34,5 mi |
-| EBITBRL | — | R$ 27 mil | -R$ 72 mil | -R$ 11 mil | -R$ 57 mil | R$ 0 | -R$ 2,8 mi | R$ 34,5 mi | -R$ 6,7 mi | -R$ 4,0 mi | -R$ 33,5 mi |
-| Resultado financeiro líquidoBRL | — | R$ 0 | R$ 0 | -R$ 2 mil | R$ 0 | R$ 0 | R$ 103 mil | R$ 187 mil | R$ 625 mil | R$ 367 mil | R$ 222 mil |
-| Resultado antes dos impostos (LAIR)BRL | — | R$ 27 mil | -R$ 72 mil | -R$ 13 mil | -R$ 57 mil | R$ 0 | -R$ 2,7 mi | R$ 34,6 mi | -R$ 6,1 mi | -R$ 3,6 mi | -R$ 33,3 mi |
-| IR e CSLLBRL | — | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | -R$ 13,7 mi | -R$ 118 mil | -R$ 60 mil | -R$ 232 mil |
-| Lucro líquidoBRL | — | R$ 27 mil | -R$ 72 mil | -R$ 13 mil | -R$ 57 mil | R$ 0 | -R$ 2,7 mi | R$ 20,9 mi | -R$ 6,2 mi | -R$ 3,7 mi | -R$ 33,5 mi |
-| Fluxo de caixa operacionalBRL | R$ 0 | -R$ 27 mil | -R$ 49 mil | -R$ 16 mil | -R$ 23 mil | R$ 0 | -R$ 1,9 mi | R$ 27,4 mi | R$ 15,5 mi | R$ 175,9 mi | -R$ 190,2 mi |
-| Patrimônio e estrutura |  |  |  |  |  |  |  |  |  |  |  |
-| CaixaBRL | R$ 1 mil | R$ 1 mil | R$ 7 mil | R$ 12 mil | R$ 0 | R$ 0 | R$ 333 mil | R$ 13,5 mi | R$ 9,9 mi | R$ 373 mil | R$ 1,1 mi |
-| Ativo totalBRL | R$ 1 mil | R$ 1 mil | R$ 7 mil | R$ 12 mil | R$ 0 | R$ 0 | R$ 143,7 mi | R$ 176,6 mi | R$ 171,0 mi | R$ 342,9 mi | R$ 143,6 mi |
-| Dívida bruta (empréstimos e financiamentos)BRL | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 |
-| Patrimônio líquidoBRL | R$ 1 mil | -R$ 26 mil | -R$ 98 mil | -R$ 111 mil | R$ 0 | R$ 0 | R$ 117,3 mi | R$ 138,2 mi | R$ 132,0 mi | R$ 69,5 mi | R$ 36,5 mi |
+| Linha | 4T2023 | 1T2024 | 2T2024 | 3T2024 | 4T2024 | 1T2025 | 2T2025 | 3T2025 | 4T2025 | 1T2026 | 2T2026 | 3T2026 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ReceitaTotal e composição |  |  |  |  |  |  |  |  |  |  |  |  |
+| Receita líquidaBRL | — | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 337 mil | R$ 396 mil | R$ 401 mil | R$ 282 mil | R$ 933 mil | R$ 1,3 mi |
+| ResultadoDa receita ao lucro |  |  |  |  |  |  |  |  |  |  |  |  |
+| Custo dos produtos/serviços vendidosBRL | — | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | -R$ 5,9 mi | R$ 0 | -R$ 4 mil | -R$ 5 mil |
+| Lucro brutoBRL | — | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 337 mil | R$ 396 mil | -R$ 5,5 mi | R$ 282 mil | R$ 929 mil | R$ 1,3 mi |
+| Despesas operacionaisBRL | — | R$ 27 mil | -R$ 72 mil | -R$ 11 mil | -R$ 57 mil | R$ 0 | -R$ 3,2 mi | R$ 34,1 mi | -R$ 1,2 mi | -R$ 4,3 mi | -R$ 34,5 mi | -R$ 14,1 mi |
+| EBITBRL | — | R$ 27 mil | -R$ 72 mil | -R$ 11 mil | -R$ 57 mil | R$ 0 | -R$ 2,8 mi | R$ 34,5 mi | -R$ 6,7 mi | -R$ 4,0 mi | -R$ 33,5 mi | -R$ 12,8 mi |
+| Resultado financeiro líquidoBRL | — | R$ 0 | R$ 0 | -R$ 2 mil | R$ 0 | R$ 0 | R$ 103 mil | R$ 187 mil | R$ 625 mil | R$ 367 mil | R$ 222 mil | R$ 416 mil |
+| Resultado antes dos impostos (LAIR)BRL | — | R$ 27 mil | -R$ 72 mil | -R$ 13 mil | -R$ 57 mil | R$ 0 | -R$ 2,7 mi | R$ 34,6 mi | -R$ 6,1 mi | -R$ 3,6 mi | -R$ 33,3 mi | -R$ 12,4 mi |
+| IR e CSLLBRL | — | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | -R$ 13,7 mi | -R$ 118 mil | -R$ 60 mil | -R$ 232 mil | -R$ 168 mil |
+| Lucro líquidoBRL | — | R$ 27 mil | -R$ 72 mil | -R$ 13 mil | -R$ 57 mil | R$ 0 | -R$ 2,7 mi | R$ 20,9 mi | -R$ 6,2 mi | -R$ 3,7 mi | -R$ 33,5 mi | -R$ 12,5 mi |
+| Fluxo de caixa operacionalBRL | R$ 0 | -R$ 27 mil | -R$ 49 mil | -R$ 16 mil | -R$ 23 mil | R$ 0 | -R$ 1,9 mi | R$ 27,4 mi | R$ 15,5 mi | R$ 175,9 mi | -R$ 190,2 mi | R$ 8,2 mi |
+| Patrimônio e estrutura |  |  |  |  |  |  |  |  |  |  |  |  |
+| CaixaBRL | R$ 1 mil | R$ 1 mil | R$ 7 mil | R$ 12 mil | R$ 0 | R$ 0 | R$ 333 mil | R$ 13,5 mi | R$ 9,9 mi | R$ 373 mil | R$ 1,1 mi | R$ 2,1 mi |
+| Ativo totalBRL | R$ 1 mil | R$ 1 mil | R$ 7 mil | R$ 12 mil | R$ 0 | R$ 0 | R$ 143,7 mi | R$ 176,6 mi | R$ 171,0 mi | R$ 342,9 mi | R$ 143,6 mi | R$ 144,6 mi |
+| Dívida bruta (empréstimos e financiamentos)BRL | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 | R$ 0 |
+| Patrimônio líquidoBRL | R$ 1 mil | -R$ 26 mil | -R$ 98 mil | -R$ 111 mil | R$ 0 | R$ 0 | R$ 117,3 mi | R$ 138,2 mi | R$ 132,0 mi | R$ 69,5 mi | R$ 36,5 mi | R$ 36,0 mi |
 
 ## Ponte até o lucro — estrutura do modelo
 

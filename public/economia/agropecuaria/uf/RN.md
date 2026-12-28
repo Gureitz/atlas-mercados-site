@@ -1,6 +1,6 @@
 ---
 title: Lavouras e pecuária em Rio Grande do Norte (2025) — Atlas Mercados
-description: Em 2025, as lavouras do Rio Grande do Norte tiveram valor da produção de R$ 3,9 bilhões, 0,4% do Brasil e a 20ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são cana-de-açúcar (19,4%), banana cacho (18,6%) e melão (18,5%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Rio Grande do Norte em 2026 foi estimada em 53,8 mil toneladas, 162,3% acima da estimativa de dezembro para a safra de 2025.
+description: Em 2025, as lavouras do Rio Grande do Norte tiveram valor da produção de R$ 3,9 bilhões, 0,4% do Brasil e a 20ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são cana-de-açúcar (19,4%), banana cacho (18,6%) e melão (18,5%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Rio Grande do Norte em 2026 foi estimada em 49,8 mil toneladas, 142,4% acima da estimativa de dezembro para a safra de 2025.
 url: https://atlasmercados.com.br/economia/agropecuaria/uf/RN
 ---
 <!-- https://atlasmercados.com.br/economia/agropecuaria/uf/RN — versão Markdown da página -->
@@ -13,7 +13,7 @@ Lavouras e pecuária em Rio Grande do Norte
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/RN)[Indústria](https://atlasmercados.com.br/economia/industria/uf/RN)[Construção](https://atlasmercados.com.br/economia/construcao/uf/RN)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/RN)
 
-> Em 2025, as lavouras do Rio Grande do Norte tiveram valor da produção de R$ 3,9 bilhões, 0,4% do Brasil e a 20ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são cana-de-açúcar (19,4%), banana cacho (18,6%) e melão (18,5%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Rio Grande do Norte em 2026 foi estimada em 53,8 mil toneladas, 162,3% acima da estimativa de dezembro para a safra de 2025.
+> Em 2025, as lavouras do Rio Grande do Norte tiveram valor da produção de R$ 3,9 bilhões, 0,4% do Brasil e a 20ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são cana-de-açúcar (19,4%), banana cacho (18,6%) e melão (18,5%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Rio Grande do Norte em 2026 foi estimada em 49,8 mil toneladas, 142,4% acima da estimativa de dezembro para a safra de 2025.
 
 - Valor da produção das lavouras · R$ 3,9 bi · 0,4% do Brasil (calc.) · 20ª de 27 UFs
 
@@ -39,20 +39,20 @@ Lavouras e pecuária em Rio Grande do Norte
 | Abóbora | 0,8% | R$ 30,8 mi |
 | Feijão (em grão) | 0,7% | R$ 28,7 mi |
 
-## Safra de 2026 — estimativa — Rio Grande do Norte · LSPA de setembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
+## Safra de 2026 — estimativa — Rio Grande do Norte · LSPA de novembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
 
 | Produto | Produção estimada | Mês anterior | Dezembro de 2025 estimativa da safra 2025 | Área colhida | Rendimento |
 |---|---|---|---|---|---|
-| Cereais, leguminosas e oleaginosas | 53,8 mil toneladas | 54,6 mil toneladas | 20,5 mil toneladas | 85,5 mil ha | — |
-| Cana-de-açúcar | 5,3 milhões de toneladas | 3,3 milhões de toneladas | 5,1 milhões de toneladas | 75,1 mil ha | 69.929 kg/ha |
-| Mandioca | 245,2 mil toneladas | 236,6 mil toneladas | 442,0 mil toneladas | 26,0 mil ha | 9.434 kg/ha |
-| Banana | 227,6 mil toneladas | 228,1 mil toneladas | 231,3 mil toneladas | 8,0 mil ha | 28.442 kg/ha |
-| Milho (1ª Safra) | 35,9 mil toneladas | 35,9 mil toneladas | 13,1 mil toneladas | 49,2 mil ha | 730 kg/ha |
-| Castanha-de-caju | 20,2 mil toneladas | 20,3 mil toneladas | 24,9 mil toneladas | 59,5 mil ha | 340 kg/ha |
-| Feijão (1ª Safra) | 15,9 mil toneladas | 16,6 mil toneladas | 5,5 mil toneladas | 34,8 mil ha | 456 kg/ha |
-| Tomate | 7,2 mil toneladas | 7,2 mil toneladas | 5,6 mil toneladas | 256 ha | 28.160 kg/ha |
-| Algodão herbáceo | 2,0 mil toneladas | 2,0 mil toneladas | 1,4 mil toneladas | 1,1 mil ha | 1.766 kg/ha |
-| Arroz | 813 toneladas | 813 toneladas | 989 toneladas | 276 ha | 2.946 kg/ha |
+| Cereais, leguminosas e oleaginosas | 49,8 mil toneladas | 51,2 mil toneladas | 20,5 mil toneladas | 80,7 mil ha | — |
+| Cana-de-açúcar | 5,2 milhões de toneladas | 5,4 milhões de toneladas | 5,1 milhões de toneladas | 77,9 mil ha | 67.102 kg/ha |
+| Banana | 226,7 mil toneladas | 226,6 mil toneladas | 231,3 mil toneladas | 8,0 mil ha | 28.307 kg/ha |
+| Mandioca | 222,7 mil toneladas | 246,8 mil toneladas | 442,0 mil toneladas | 24,1 mil ha | 9.244 kg/ha |
+| Milho (1ª Safra) | 32,9 mil toneladas | 33,8 mil toneladas | 13,1 mil toneladas | 45,2 mil ha | 727 kg/ha |
+| Castanha-de-caju | 23,7 mil toneladas | 22,4 mil toneladas | 24,9 mil toneladas | 59,6 mil ha | 397 kg/ha |
+| Feijão (1ª Safra) | 14,8 mil toneladas | 15,3 mil toneladas | 5,5 mil toneladas | 34,0 mil ha | 437 kg/ha |
+| Tomate | 7,1 mil toneladas | 7,1 mil toneladas | 5,6 mil toneladas | 252 ha | 28.310 kg/ha |
+| Algodão herbáceo | 2,0 mil toneladas | 2,0 mil toneladas | 1,4 mil toneladas | 1,2 mil ha | 1.712 kg/ha |
+| Arroz | 782 toneladas | 791 toneladas | 989 toneladas | 261 ha | 2.996 kg/ha |
 | Feijão (2ª Safra) | 56 toneladas | 56 toneladas | 90 toneladas | 50 ha | 1.120 kg/ha |
 | Laranja | 48 toneladas | 48 toneladas | 184 toneladas | 8 ha | 6.000 kg/ha |
 

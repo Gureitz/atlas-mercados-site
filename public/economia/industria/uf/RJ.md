@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em Rio de Janeiro (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais do Rio de Janeiro tiveram receita líquida de vendas de R$ 562,4 bilhões, 8,8% do Brasil e a 3ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 405,9 mil pessoas ocupadas. Os maiores segmentos são extração de petróleo e gás natural (29,6%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (21,6%) e metalurgia (10,2%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Rio de Janeiro variou +1,1% contra o mês anterior, com ajuste sazonal, +8,3% contra o mesmo mês do ano anterior e +6,8% em 12 meses.
+description: Em 2024, as unidades locais industriais do Rio de Janeiro tiveram receita líquida de vendas de R$ 562,4 bilhões, 8,8% do Brasil e a 3ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 405,9 mil pessoas ocupadas. Os maiores segmentos são extração de petróleo e gás natural (29,6%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (21,6%) e metalurgia (10,2%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Rio de Janeiro variou -1,2% contra o mês anterior, com ajuste sazonal, +4,7% contra o mesmo mês do ano anterior e +7,0% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/RJ
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/RJ — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em Rio de Janeiro
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/RJ)[Indústria](https://atlasmercados.com.br/economia/industria/uf/RJ)[Construção](https://atlasmercados.com.br/economia/construcao/uf/RJ)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/RJ)
 
-> Em 2024, as unidades locais industriais do Rio de Janeiro tiveram receita líquida de vendas de R$ 562,4 bilhões, 8,8% do Brasil e a 3ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 405,9 mil pessoas ocupadas. Os maiores segmentos são extração de petróleo e gás natural (29,6%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (21,6%) e metalurgia (10,2%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Rio de Janeiro variou +1,1% contra o mês anterior, com ajuste sazonal, +8,3% contra o mesmo mês do ano anterior e +6,8% em 12 meses.
+> Em 2024, as unidades locais industriais do Rio de Janeiro tiveram receita líquida de vendas de R$ 562,4 bilhões, 8,8% do Brasil e a 3ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 405,9 mil pessoas ocupadas. Os maiores segmentos são extração de petróleo e gás natural (29,6%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (21,6%) e metalurgia (10,2%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Rio de Janeiro variou -1,2% contra o mês anterior, com ajuste sazonal, +4,7% contra o mesmo mês do ano anterior e +7,0% em 12 meses.
 
 - Receita líquida de vendas · R$ 562,4 bi · 8,8% do Brasil (calc.) · 3ª de 27 UFs
 
@@ -55,37 +55,37 @@ Indústria extrativa e de transformação em Rio de Janeiro
 | 16 Fabricação de produtos de madeira | 0,0% | R$ 160,5 mi |
 | 12 Fabricação de produtos do fumo | 0,0% | R$ 87,4 mi |
 
-## Pulso mensal — produção industrial — Rio de Janeiro · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Rio de Janeiro · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | +1,1% | +8,3% | +6,8% | 126,0 |
-| Indústrias extrativas | +0,0% | +15,3% | +12,6% | 139,9 |
-| Indústrias de transformação | +0,0% | +0,1% | +0,1% | 110,9 |
-| Fabricação de produtos alimentícios | +0,0% | -4,6% | -2,1% | 106,4 |
-| Fabricação de bebidas | +0,0% | +6,9% | -0,1% | 98,5 |
+| Indústria geral | -1,2% | +4,7% | +7,0% | 123,4 |
+| Indústrias extrativas | +0,0% | +7,8% | +12,5% | 133,6 |
+| Indústrias de transformação | +0,0% | +0,9% | +0,3% | 112,4 |
+| Fabricação de produtos alimentícios | +0,0% | -6,2% | -4,6% | 110,3 |
+| Fabricação de bebidas | +0,0% | +5,3% | +1,9% | 109,8 |
 | Fabricação de produtos do fumo | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos têxteis | +0,0% | +0,0% | +0,0% | — |
-| Confecção de artigos do vestuário e acessórios | +0,0% | +20,6% | +15,1% | 117,2 |
+| Confecção de artigos do vestuário e acessórios | +0,0% | +15,8% | +19,5% | 106,0 |
 | Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de madeira | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de celulose, papel e produtos de papel | +0,0% | +0,0% | +0,0% | — |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -13,1% | -6,1% | 96,4 |
-| Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +3,7% | +10,1% | 128,9 |
-| Fabricação de produtos de borracha e de material plástico | +0,0% | -7,0% | -2,2% | 83,1 |
-| Fabricação de produtos de minerais não metálicos | +0,0% | +1,7% | +1,7% | 121,1 |
-| Metalurgia | +0,0% | -10,3% | -13,9% | 90,7 |
-| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | +0,8% | +3,4% | 98,9 |
+| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -9,6% | -7,6% | 91,7 |
+| Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +0,3% | +6,4% | 142,9 |
+| Fabricação de produtos de borracha e de material plástico | +0,0% | -2,7% | -2,4% | 85,8 |
+| Fabricação de produtos de minerais não metálicos | +0,0% | -8,4% | +0,0% | 108,4 |
+| Metalurgia | +0,0% | -7,6% | -14,2% | 88,5 |
+| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | +2,2% | +3,9% | 104,5 |
 | Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de máquinas e equipamentos | +0,0% | -0,4% | +11,0% | 119,9 |
-| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | +21,4% | +5,6% | 143,9 |
-| Fabricação de outros equipamentos de transporte, exceto veículos automotores | +0,0% | -31,0% | +2,7% | 130,7 |
+| Fabricação de máquinas e equipamentos | +0,0% | +5,1% | +20,4% | 121,3 |
+| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | +15,8% | +7,0% | 142,6 |
+| Fabricação de outros equipamentos de transporte, exceto veículos automotores | +0,0% | -5,3% | -2,8% | 179,4 |
 | Fabricação de móveis | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos diversos | +0,0% | +0,0% | +0,0% | — |
-| Manutenção, reparação e instalação de máquinas e equipamentos | +0,0% | +4,1% | +8,5% | 141,5 |
-| Fabricação de produtos químicos | +0,0% | +29,3% | +11,2% | 146,7 |
+| Manutenção, reparação e instalação de máquinas e equipamentos | +0,0% | +4,2% | +7,9% | 143,4 |
+| Fabricação de produtos químicos | +0,0% | +22,3% | +18,0% | 158,2 |
 
 Índice de produção física: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

@@ -1,21 +1,21 @@
 ---
-title: Reservas internacionais: US$ 362,8 bilhões (setembro de 2026) — Atlas Mercados
-description: As reservas internacionais do Brasil somavam US$ 362,8 bilhões em setembro de 2026, segundo o Banco Central do Brasil (SGS, série 3546). Um ano antes, em setembro de 2025, eram US$ 356,6 bilhões.
+title: Reservas internacionais: US$ 359,8 bilhões (novembro de 2026) — Atlas Mercados
+description: As reservas internacionais do Brasil somavam US$ 359,8 bilhões em novembro de 2026, segundo o Banco Central do Brasil (SGS, série 3546). Um ano antes, em novembro de 2025, eram US$ 360,6 bilhões.
 url: https://atlasmercados.com.br/indicador/reservas-internacionais
 ---
 <!-- https://atlasmercados.com.br/indicador/reservas-internacionais — versão Markdown da página -->
 
 # Reservas internacionais
 
-Banco Central do Brasil · mensal · janeiro de 2015 a setembro de 2026 · 141 observações · coletado em 19/10/2026
+Banco Central do Brasil · mensal · janeiro de 2015 a novembro de 2026 · 143 observações · coletado em 28/12/2026
 
-> As reservas internacionais do Brasil somavam US$ 362,8 bilhões em setembro de 2026, segundo o Banco Central do Brasil (SGS, série 3546). Um ano antes, em setembro de 2025, eram US$ 356,6 bilhões.
+> As reservas internacionais do Brasil somavam US$ 359,8 bilhões em novembro de 2026, segundo o Banco Central do Brasil (SGS, série 3546). Um ano antes, em novembro de 2025, eram US$ 360,6 bilhões.
 
-- Último · US$ 362,8 bilhões · setembro de 2026
+- Último · US$ 359,8 bilhões · novembro de 2026
 
-- Anterior · US$ 372,6 bilhões · agosto de 2026
+- Anterior · US$ 365,0 bilhões · outubro de 2026
 
-- Um ano antes · US$ 356,6 bilhões · setembro de 2025
+- Um ano antes · US$ 360,6 bilhões · novembro de 2025
 
 - Máximo da série · US$ 388,1 bilhões · junho de 2019
 
@@ -23,7 +23,7 @@ Banco Central do Brasil · mensal · janeiro de 2015 a setembro de 2026 · 141 o
 
 - Próxima leitura · mensal; a série diária existe no SGS · calendário da fonte
 
-## Série histórica — Reservas internacionais · mensal · janeiro de 2015 a setembro de 2026
+## Série histórica — Reservas internacionais · mensal · janeiro de 2015 a novembro de 2026
 
 Reservas internacionais do Brasil (conceito liquidez), posição no fim do mês.
 
@@ -31,6 +31,8 @@ Reservas internacionais do Brasil (conceito liquidez), posição no fim do mês.
 
 | Período | Reservas internacionais |
 |---|---|
+| novembro de 2026 | US$ 359,8 bilhões |
+| outubro de 2026 | US$ 365,0 bilhões |
 | setembro de 2026 | US$ 362,8 bilhões |
 | agosto de 2026 | US$ 372,6 bilhões |
 | julho de 2026 | US$ 369,7 bilhões |
@@ -53,8 +55,6 @@ Reservas internacionais do Brasil (conceito liquidez), posição no fim do mês.
 | fevereiro de 2025 | US$ 332,5 bilhões |
 | janeiro de 2025 | US$ 328,3 bilhões |
 | dezembro de 2024 | US$ 329,7 bilhões |
-| novembro de 2024 | US$ 363,0 bilhões |
-| outubro de 2024 | US$ 366,1 bilhões |
 
 Fonte. Banco Central do Brasil — SGS, série 3546 (Reservas internacionais). O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://api.bcb.gov.br/dados/serie/bcdata.sgs.3546/dados?formato=json](https://api.bcb.gov.br/dados/serie/bcdata.sgs.3546/dados?formato=json). Licença: [ODbL 1.0 (Portal de Dados Abertos do BCB)](https://opendatacommons.org/licenses/odbl/1-0/). Série completa: [JSON](https://atlasmercados.com.br/indicador/reservas-internacionais.json) · [CSV](https://atlasmercados.com.br/indicador/reservas-internacionais.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

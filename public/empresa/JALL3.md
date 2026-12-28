@@ -1,6 +1,6 @@
 ---
 title: JALLES MACHADO S.A. (JALL3) — análise financeira | Atlas Mercados
-description: JALLES MACHADO S.A. (JALL3) teve receita líquida de R$ 2,1 bilhões e lucro líquido de R$ 9,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 9,2 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 968,5 e P/VPA de 4,58 sobre o último exercício. Em 2026, distribuiu R$ 2,4 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 41 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: JALLES MACHADO S.A. (JALL3) teve receita líquida de R$ 2,1 bilhões e lucro líquido de R$ 9,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 646,5 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 68,1 e P/VPA de 0,32 sobre o último exercício. Em 2026, distribuiu R$ 2,4 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 41 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/JALL3
 ---
 <!-- https://atlasmercados.com.br/empresa/JALL3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ JA
 
 JALLES MACHADO S.A.
 
-JALL3 · CD_CVM 25496 · Agricultura (Açúcar, Álcool e Cana) · GO · DFP 7a · ITR 7a · último pregão 23/10/2026
+JALL3 · CD_CVM 25496 · Agricultura (Açúcar, Álcool e Cana) · GO · DFP 7a · ITR 7a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/JALL3?base=con) [Individual](https://atlasmercados.com.br/empresa/JALL3?base=ind)
 
-> JALLES MACHADO S.A. (JALL3) teve receita líquida de R$ 2,1 bilhões e lucro líquido de R$ 9,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 9,2 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 968,5 e P/VPA de 4,58 sobre o último exercício. Em 2026, distribuiu R$ 2,4 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 41 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> JALLES MACHADO S.A. (JALL3) teve receita líquida de R$ 2,1 bilhões e lucro líquido de R$ 9,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 646,5 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 68,1 e P/VPA de 0,32 sobre o último exercício. Em 2026, distribuiu R$ 2,4 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 41 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 2,1 bi · 2026
 
@@ -112,11 +112,11 @@ DRE · DFP · consolidado · 2026 · 38 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 753,9× mediana 8,8× faixa 2,6× – 843,3× acima da mediana
+P/L atual 74,9× mediana 8,8× faixa 2,6× – 843,3× acima da mediana
 
-P/VPA atual 4,7× mediana 1,2× faixa 0,4× – 4,7× acima da mediana
+P/VPA atual 0,3× mediana 1,1× faixa 0,3× – 4,0× abaixo da mediana
 
-Dividend Yield atual 0,2% mediana 2,1% faixa 0,1% – 10,7% abaixo da mediana
+Dividend Yield atual 2,4% mediana 2,2% faixa 0,1% – 10,7% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

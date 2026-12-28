@@ -9,7 +9,7 @@ NO
 
 NORDON INDUSTRIAS METALURGICAS S.A.
 
-NORD3 · CD_CVM 9083 · Metalurgia e Siderurgia · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+NORD3 · CD_CVM 9083 · Metalurgia e Siderurgia · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/NORD3?base=con) [Individual](https://atlasmercados.com.br/empresa/NORD3?base=ind)
 

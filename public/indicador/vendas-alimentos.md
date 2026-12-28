@@ -1,29 +1,29 @@
 ---
-title: Vendas de hiper, supermercados e alimentos (volume, 12 meses): 1,0% (agosto de 2026) — Atlas Mercados
-description: O volume de vendas de hiper, supermercados, produtos alimentícios, bebidas e fumo variou 1,0% no acumulado de 12 meses até agosto de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de 0,5%. Um ano antes, até agosto de 2025, o acumulado era 1,6%.
+title: Vendas de hiper, supermercados e alimentos (volume, 12 meses): 1,5% (outubro de 2026) — Atlas Mercados
+description: O volume de vendas de hiper, supermercados, produtos alimentícios, bebidas e fumo variou 1,5% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de 3,9%. Um ano antes, até outubro de 2025, o acumulado era 1,0%.
 url: https://atlasmercados.com.br/indicador/vendas-alimentos
 ---
 <!-- https://atlasmercados.com.br/indicador/vendas-alimentos — versão Markdown da página -->
 
 # Vendas de hiper, supermercados e alimentos (volume, 12 meses)
 
-IBGE · mensal · setembro de 2024 a agosto de 2026 · 24 observações · coletado em 15/10/2026
+IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · coletado em 28/12/2026
 
-> O volume de vendas de hiper, supermercados, produtos alimentícios, bebidas e fumo variou 1,0% no acumulado de 12 meses até agosto de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de 0,5%. Um ano antes, até agosto de 2025, o acumulado era 1,6%.
+> O volume de vendas de hiper, supermercados, produtos alimentícios, bebidas e fumo variou 1,5% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de 3,9%. Um ano antes, até outubro de 2025, o acumulado era 1,0%.
 
-- Último · 1,0% · agosto de 2026
+- Último · 1,5% · outubro de 2026
 
-- Anterior · 0,9% · julho de 2026
+- Anterior · 1,2% · setembro de 2026
 
-- Um ano antes · 1,6% · agosto de 2025
+- Um ano antes · 1,0% · outubro de 2025
 
-- Máximo da série · 5,2% · outubro de 2024
+- Máximo da série · 5,2% · novembro de 2024
 
 - Mínimo da série · 0,5% · maio de 2026
 
-- Próxima leitura · 13/11/2026 · calendário do IBGE
+- Próxima leitura · 15/01/2027 · calendário do IBGE
 
-## Série histórica — Vendas de hiper, supermercados e alimentos (volume, 12 meses) · mensal · setembro de 2024 a agosto de 2026
+## Série histórica — Vendas de hiper, supermercados e alimentos (volume, 12 meses) · mensal · novembro de 2024 a outubro de 2026
 
 Variação do volume de vendas de hiper, supermercados, produtos alimentícios, bebidas e fumo no acumulado de 12 meses, contra os 12 meses anteriores, pela Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882, variável 11711, atividade 90672 da classificação 85). O índice de volume (média de 2022 = 100) e a variação contra o mesmo mês do ano anterior estão na tabela da página.
 
@@ -31,7 +31,9 @@ Variação do volume de vendas de hiper, supermercados, produtos alimentícios, 
 
 | Período | Vendas de hiper, supermercados e alimentos (volume, 12 meses) | Índice de volume (2022 = 100) | Volume vs mesmo mês do ano anterior |
 |---|---|---|---|
-| agosto de 2026 | 1,0% | 111,25 | 0,5% |
+| outubro de 2026 | 1,5% | 114,70 | 3,9% |
+| setembro de 2026 | 1,2% | 106,49 | 1,6% |
+| agosto de 2026 | 1,0% | 111,30 | 0,5% |
 | julho de 2026 | 0,9% | 110,20 | 2,9% |
 | junho de 2026 | 0,7% | 105,12 | 2,1% |
 | maio de 2026 | 0,5% | 108,98 | -0,4% |
@@ -53,8 +55,6 @@ Variação do volume de vendas de hiper, supermercados, produtos alimentícios, 
 | janeiro de 2025 | 4,3% | 104,99 | 2,8% |
 | dezembro de 2024 | 4,6% | 127,21 | -0,8% |
 | novembro de 2024 | 5,2% | 112,93 | 5,4% |
-| outubro de 2024 | 5,2% | 110,40 | 5,7% |
-| setembro de 2024 | 4,9% | 105,47 | 0,7% |
 
 Fonte. IBGE — Pesquisa Mensal de Comércio, SIDRA tabela 8882 (atividade 90672, volume, Brasil). O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://sidra.ibge.gov.br/tabela/8882](https://sidra.ibge.gov.br/tabela/8882). Licença: [CC BY 4.0 (compilação Atlas Mercados; dado público do IBGE)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Série completa: [JSON](https://atlasmercados.com.br/indicador/vendas-alimentos.json) · [CSV](https://atlasmercados.com.br/indicador/vendas-alimentos.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

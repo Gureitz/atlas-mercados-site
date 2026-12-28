@@ -1,19 +1,19 @@
 ---
 title: EMAE - EMPRESA METROP.AGUAS ENERGIA S.A. (EMAE4) — análise financeira | Atlas Mercados
-description: EMAE - EMPRESA METROP.AGUAS ENERGIA S.A. (EMAE4) teve receita líquida de R$ 476,9 milhões e prejuízo líquido de R$ 133,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 327,1 milhões, margem EBITDA de -68,6% sobre a receita. O valor de mercado era de R$ 1,6 bilhão em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 2,62 sobre o último exercício. Em 2024, distribuiu R$ 29,9 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 961 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: EMAE - EMPRESA METROP.AGUAS ENERGIA S.A. (EMAE4) teve receita líquida de R$ 476,9 milhões e prejuízo líquido de R$ 133,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 327,1 milhões, margem EBITDA de -68,6% sobre a receita. O valor de mercado era de R$ 2,2 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 3,66 sobre o último exercício. Em 2024, distribuiu R$ 29,9 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. O registro de companhia aberta consta como cancelado no cadastro da CVM. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 961 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/EMAE4
 ---
 <!-- https://atlasmercados.com.br/empresa/EMAE4 — versão Markdown da página -->
 
 EM
 
-EMAE - EMPRESA METROP.AGUAS ENERGIA S.A.
+EMAE - EMPRESA METROP.AGUAS ENERGIA S.A. registro cancelada na CVM
 
 EMAE4, EMAE3 · CD_CVM 16993 · Energia Elétrica · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/EMAE4?base=con) [Individual](https://atlasmercados.com.br/empresa/EMAE4?base=ind)
 
-> EMAE - EMPRESA METROP.AGUAS ENERGIA S.A. (EMAE4) teve receita líquida de R$ 476,9 milhões e prejuízo líquido de R$ 133,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 327,1 milhões, margem EBITDA de -68,6% sobre a receita. O valor de mercado era de R$ 1,6 bilhão em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 2,62 sobre o último exercício. Em 2024, distribuiu R$ 29,9 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 961 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> EMAE - EMPRESA METROP.AGUAS ENERGIA S.A. (EMAE4) teve receita líquida de R$ 476,9 milhões e prejuízo líquido de R$ 133,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 327,1 milhões, margem EBITDA de -68,6% sobre a receita. O valor de mercado era de R$ 2,2 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 3,66 sobre o último exercício. Em 2024, distribuiu R$ 29,9 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. O registro de companhia aberta consta como cancelado no cadastro da CVM. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 961 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 476,9 mi · 2025
 
@@ -116,9 +116,9 @@ DRE · DFP · consolidado · 2025 · 39 linhas · R$
 
 P/L atual 4,8× mediana 14,4× faixa 4,8× – 43,1× abaixo da mediana
 
-P/VPA atual 2,3× mediana 1,8× faixa 0,9× – 4,6× acima da mediana
+P/VPA atual 3,2× mediana 1,8× faixa 0,9× – 4,6× acima da mediana
 
-Dividend Yield atual 1,9% mediana 2,0% faixa 0,8% – 7,9% abaixo da mediana
+Dividend Yield atual 1,4% mediana 2,0% faixa 0,8% – 7,9% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

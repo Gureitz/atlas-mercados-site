@@ -1,6 +1,6 @@
 ---
-title: Desemprego e renda do Maranhão (2º trimestre de 2026) — Atlas Mercados
-description: No 2º trimestre de 2026, a taxa de desocupação do Maranhão foi de 6,0%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 6,6% (−0,6 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 2.284 (27º maior entre as UFs), a informalidade, de 56,9% dos ocupados e o Maranhão tinha 2,73 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 920.176 pessoas assalariadas em empresas e organizações formais do Maranhão em 2024, 30,1% delas em administração pública, defesa e seguridade social e 19,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (22,7%) e comércio, reparação de veículos automotores e motocicletas (21,3%) (tabela 5434).
+title: Desemprego e renda do Maranhão (3º trimestre de 2026) — Atlas Mercados
+description: No 3º trimestre de 2026, a taxa de desocupação do Maranhão foi de 6,0%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 6,1% (−0,1 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 2.280 (27º maior entre as UFs), a informalidade, de 56,9% dos ocupados e o Maranhão tinha 2,77 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 920.176 pessoas assalariadas em empresas e organizações formais do Maranhão em 2024, 30,1% delas em administração pública, defesa e seguridade social e 19,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (23,2%) e comércio, reparação de veículos automotores e motocicletas (21,5%) (tabela 5434).
 url: https://atlasmercados.com.br/trabalho/uf/MA
 ---
 <!-- https://atlasmercados.com.br/trabalho/uf/MA — versão Markdown da página -->
@@ -9,35 +9,35 @@ MA
 
 Mercado de trabalho do Maranhão
 
-[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 2º trimestre de 2026 · [economia do Maranhão](https://atlasmercados.com.br/economia/industria/uf/MA)
+[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 3º trimestre de 2026 · [economia do Maranhão](https://atlasmercados.com.br/economia/industria/uf/MA)
 
-> No 2º trimestre de 2026, a taxa de desocupação do Maranhão foi de 6,0%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 6,6% (−0,6 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 2.284 (27º maior entre as UFs), a informalidade, de 56,9% dos ocupados e o Maranhão tinha 2,73 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 920.176 pessoas assalariadas em empresas e organizações formais do Maranhão em 2024, 30,1% delas em administração pública, defesa e seguridade social e 19,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (22,7%) e comércio, reparação de veículos automotores e motocicletas (21,3%) (tabela 5434).
+> No 3º trimestre de 2026, a taxa de desocupação do Maranhão foi de 6,0%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 6,1% (−0,1 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 2.280 (27º maior entre as UFs), a informalidade, de 56,9% dos ocupados e o Maranhão tinha 2,77 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 920.176 pessoas assalariadas em empresas e organizações formais do Maranhão em 2024, 30,1% delas em administração pública, defesa e seguridade social e 19,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (23,2%) e comércio, reparação de veículos automotores e motocicletas (21,5%) (tabela 5434).
 
-- Taxa de desocupação · 6,0% · Brasil 5,4% · 15ª menor de 27
+- Taxa de desocupação · 6,0% · Brasil 5,2% · 18ª menor de 27
 
-- Subutilização · 22,7% · taxa composta
+- Subutilização · 21,7% · taxa composta
 
 - Informalidade · 56,9% · dos ocupados
 
-- Rendimento médio real · R$ 2.284 · habitual, todos os trabalhos
+- Rendimento médio real · R$ 2.280 · habitual, todos os trabalhos
 
-- Pessoas ocupadas · 2.729.000 · força de trabalho 2.904.000
+- Pessoas ocupadas · 2.771.000 · força de trabalho 2.949.000
 
-## Ocupados por atividade — 2º trimestre de 2026 · trabalho principal · t/5434
+## Ocupados por atividade — 3º trimestre de 2026 · trabalho principal · t/5434
 
 | Atividade | Share (calc.) | Pessoas |
 |---|---|---|
-| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 22,7% | 619.000 |
-| Comércio, reparação de veículos automotores e motocicletas | 21,3% | 582.000 |
-| Agricultura, pecuária, produção florestal, pesca e aquicultura | 13,0% | 354.000 |
-| Construção | 8,9% | 244.000 |
-| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 7,0% | 190.000 |
-| Serviços domésticos | 6,0% | 165.000 |
-| Alojamento e alimentação | 5,9% | 161.000 |
-| Indústria geral | 5,6% | 152.000 |
-| Outros serviços | 5,2% | 142.000 |
-| Transporte, armazenagem e correio | 4,4% | 120.000 |
-| Indústria de transformação | 4,1% | 113.000 |
+| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 23,2% | 643.000 |
+| Comércio, reparação de veículos automotores e motocicletas | 21,5% | 595.000 |
+| Agricultura, pecuária, produção florestal, pesca e aquicultura | 12,9% | 357.000 |
+| Construção | 9,5% | 262.000 |
+| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 6,7% | 185.000 |
+| Serviços domésticos | 6,1% | 168.000 |
+| Indústria geral | 6,0% | 167.000 |
+| Alojamento e alimentação | 5,5% | 152.000 |
+| Outros serviços | 4,6% | 127.000 |
+| Indústria de transformação | 4,5% | 125.000 |
+| Transporte, armazenagem e correio | 4,2% | 116.000 |
 
 "Indústria de transformação" é parte de "Indústria geral".
 
@@ -71,22 +71,22 @@ CEMPRE (anual, cadastro) e PNAD Contínua (trimestral, amostra) medem coisas dif
 
 | Trimestre | Desocupação | Informalidade | Rendimento médio real | Ocupados |
 |---|---|---|---|---|
-| 2º trimestre de 2026 | 6,0% | 56,9% | R$ 2.284 | 2.729.000 |
-| 1º trimestre de 2026 | 6,9% | 57,6% | R$ 2.304 | 2.657.000 |
-| 4º trimestre de 2025 | 5,6% | 57,3% | R$ 2.217 | 2.722.000 |
-| 3º trimestre de 2025 | 6,1% | 57,0% | R$ 2.286 | 2.712.000 |
-| 2º trimestre de 2025 | 6,6% | 56,2% | R$ 2.266 | 2.615.000 |
-| 1º trimestre de 2025 | 8,1% | 58,3% | R$ 2.211 | 2.570.000 |
-| 4º trimestre de 2024 | 6,9% | 56,6% | R$ 2.226 | 2.597.000 |
-| 3º trimestre de 2024 | 7,6% | 55,4% | R$ 2.274 | 2.617.000 |
-| 2º trimestre de 2024 | 7,3% | 55,4% | R$ 2.291 | 2.543.000 |
-| 1º trimestre de 2024 | 8,5% | 57,4% | R$ 2.108 | 2.441.000 |
-| 4º trimestre de 2023 | 7,2% | 57,7% | R$ 2.068 | 2.575.000 |
-| 3º trimestre de 2023 | 6,8% | 57,1% | R$ 2.082 | 2.587.000 |
-| 2º trimestre de 2023 | 8,9% | 56,9% | R$ 2.094 | 2.469.000 |
-| 1º trimestre de 2023 | 10,0% | 56,4% | R$ 2.134 | 2.426.000 |
-| 4º trimestre de 2022 | 8,4% | 57,3% | R$ 2.031 | 2.513.000 |
-| 3º trimestre de 2022 | 9,6% | 59,0% | R$ 1.993 | 2.516.000 |
+| 3º trimestre de 2026 | 6,0% | 56,9% | R$ 2.280 | 2.771.000 |
+| 2º trimestre de 2026 | 6,0% | 56,9% | R$ 2.297 | 2.729.000 |
+| 1º trimestre de 2026 | 6,9% | 57,6% | R$ 2.317 | 2.657.000 |
+| 4º trimestre de 2025 | 5,6% | 57,3% | R$ 2.230 | 2.722.000 |
+| 3º trimestre de 2025 | 6,1% | 57,0% | R$ 2.299 | 2.712.000 |
+| 2º trimestre de 2025 | 6,6% | 56,2% | R$ 2.279 | 2.615.000 |
+| 1º trimestre de 2025 | 8,1% | 58,3% | R$ 2.224 | 2.570.000 |
+| 4º trimestre de 2024 | 6,9% | 56,6% | R$ 2.239 | 2.597.000 |
+| 3º trimestre de 2024 | 7,6% | 55,4% | R$ 2.287 | 2.617.000 |
+| 2º trimestre de 2024 | 7,3% | 55,4% | R$ 2.304 | 2.543.000 |
+| 1º trimestre de 2024 | 8,5% | 57,4% | R$ 2.120 | 2.441.000 |
+| 4º trimestre de 2023 | 7,2% | 57,7% | R$ 2.080 | 2.575.000 |
+| 3º trimestre de 2023 | 6,8% | 57,1% | R$ 2.094 | 2.587.000 |
+| 2º trimestre de 2023 | 8,9% | 56,9% | R$ 2.106 | 2.469.000 |
+| 1º trimestre de 2023 | 10,0% | 56,4% | R$ 2.147 | 2.426.000 |
+| 4º trimestre de 2022 | 8,4% | 57,3% | R$ 2.043 | 2.513.000 |
 
 Fonte. IBGE, PNAD Contínua trimestral (SIDRA t/4099, t/4093, t/5436, t/5434), como publicado; "Mil pessoas" convertido para pessoas. Pesquisa amostral: as UFs menores têm margem de erro maior (coeficientes de variação nas tabelas da fonte). A taxa mensal do site (/indicador/desemprego) é o trimestre móvel; aqui é o trimestre do calendário. Não é recomendação de nada.
 

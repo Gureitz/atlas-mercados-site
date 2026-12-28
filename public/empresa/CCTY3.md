@@ -9,7 +9,7 @@ BE
 
 BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A.
 
-CCTY3 · CD_CVM 27570 · Construção Civil, Mat. Constr. e Decoração · SP · DFP 3a · ITR 2a · último pregão 23/10/2026
+CCTY3 · CD_CVM 27570 · Construção Civil, Mat. Constr. e Decoração · SP · DFP 3a · ITR 2a · último pregão 17/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/CCTY3?base=con) [Individual](https://atlasmercados.com.br/empresa/CCTY3?base=ind)
 

@@ -1,6 +1,6 @@
 ---
 title: WETZEL S.A. (MWET3) — análise financeira | Atlas Mercados
-description: WETZEL S.A. (MWET3) teve receita líquida de R$ 197,6 milhões e prejuízo líquido de R$ 28,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,1 milhões, margem EBITDA de 1,6% sobre a receita. O valor de mercado era de R$ 59,3 milhões em 08/09/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 8,98 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+description: WETZEL S.A. (MWET3) teve receita líquida de R$ 197,6 milhões e prejuízo líquido de R$ 28,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,1 milhões, margem EBITDA de 1,6% sobre a receita. O valor de mercado era de R$ 41,5 milhões em 09/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 6,28 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/MWET3
 ---
 <!-- https://atlasmercados.com.br/empresa/MWET3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ WE
 
 WETZEL S.A.
 
-MWET3, MWET4 · CD_CVM 11991 · Metalurgia e Siderurgia · SC · DFP 16a · ITR 16a · último pregão 08/09/2026
+MWET3, MWET4 · CD_CVM 11991 · Metalurgia e Siderurgia · SC · DFP 16a · ITR 16a · último pregão 09/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/MWET3?base=con) [Individual](https://atlasmercados.com.br/empresa/MWET3?base=ind)
 
-> WETZEL S.A. (MWET3) teve receita líquida de R$ 197,6 milhões e prejuízo líquido de R$ 28,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,1 milhões, margem EBITDA de 1,6% sobre a receita. O valor de mercado era de R$ 59,3 milhões em 08/09/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 8,98 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+> WETZEL S.A. (MWET3) teve receita líquida de R$ 197,6 milhões e prejuízo líquido de R$ 28,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,1 milhões, margem EBITDA de 1,6% sobre a receita. O valor de mercado era de R$ 41,5 milhões em 09/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 6,28 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 197,6 mi · 2025
 
@@ -91,9 +91,9 @@ DRE · DFP · consolidado · 2025 · 37 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 2,3× mediana 0,9× faixa 0,6× – 2,3× acima da mediana
+P/L atual 3,2× mediana 0,9× faixa 0,6× – 3,2× acima da mediana
 
-P/VPA atual 4,7× mediana 2,0× faixa 1,0× – 4,7× acima da mediana
+P/VPA atual 4,7× mediana 2,1× faixa 1,0× – 5,4× acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

@@ -1,6 +1,6 @@
 ---
-title: Desemprego e renda do Espírito Santo (2º trimestre de 2026) — Atlas Mercados
-description: No 2º trimestre de 2026, a taxa de desocupação do Espírito Santo foi de 2,3%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 3,1% (−0,8 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.637 (11º maior entre as UFs), a informalidade, de 40,0% dos ocupados e o Espírito Santo tinha 2,08 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,04 milhão de pessoas assalariadas em empresas e organizações formais do Espírito Santo em 2024, 21,9% delas em comércio e reparação de veículos automotores e motocicletas e 14,7% em administração pública, defesa e seguridade social. As atividades que mais ocupam são comércio, reparação de veículos automotores e motocicletas (18,4%) e administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (17,1%) (tabela 5434).
+title: Desemprego e renda do Espírito Santo (3º trimestre de 2026) — Atlas Mercados
+description: No 3º trimestre de 2026, a taxa de desocupação do Espírito Santo foi de 3,0%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 2,6% (+0,4 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.684 (10º maior entre as UFs), a informalidade, de 38,8% dos ocupados e o Espírito Santo tinha 2,09 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,04 milhão de pessoas assalariadas em empresas e organizações formais do Espírito Santo em 2024, 21,9% delas em comércio e reparação de veículos automotores e motocicletas e 14,7% em administração pública, defesa e seguridade social. As atividades que mais ocupam são comércio, reparação de veículos automotores e motocicletas (18,5%) e administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (17,7%) (tabela 5434).
 url: https://atlasmercados.com.br/trabalho/uf/ES
 ---
 <!-- https://atlasmercados.com.br/trabalho/uf/ES — versão Markdown da página -->
@@ -9,35 +9,36 @@ ES
 
 Mercado de trabalho do Espírito Santo
 
-[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 2º trimestre de 2026 · [economia do Espírito Santo](https://atlasmercados.com.br/economia/industria/uf/ES)
+[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 3º trimestre de 2026 · [economia do Espírito Santo](https://atlasmercados.com.br/economia/industria/uf/ES)
 
-> No 2º trimestre de 2026, a taxa de desocupação do Espírito Santo foi de 2,3%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 3,1% (−0,8 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.637 (11º maior entre as UFs), a informalidade, de 40,0% dos ocupados e o Espírito Santo tinha 2,08 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,04 milhão de pessoas assalariadas em empresas e organizações formais do Espírito Santo em 2024, 21,9% delas em comércio e reparação de veículos automotores e motocicletas e 14,7% em administração pública, defesa e seguridade social. As atividades que mais ocupam são comércio, reparação de veículos automotores e motocicletas (18,4%) e administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (17,1%) (tabela 5434).
+> No 3º trimestre de 2026, a taxa de desocupação do Espírito Santo foi de 3,0%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 2,6% (+0,4 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.684 (10º maior entre as UFs), a informalidade, de 38,8% dos ocupados e o Espírito Santo tinha 2,09 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,04 milhão de pessoas assalariadas em empresas e organizações formais do Espírito Santo em 2024, 21,9% delas em comércio e reparação de veículos automotores e motocicletas e 14,7% em administração pública, defesa e seguridade social. As atividades que mais ocupam são comércio, reparação de veículos automotores e motocicletas (18,5%) e administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (17,7%) (tabela 5434).
 
-- Taxa de desocupação · 2,3% · Brasil 5,4% · 3ª menor de 27
+- Taxa de desocupação · 3,0% · Brasil 5,2% · 4ª menor de 27
 
-- Subutilização · 6,2% · taxa composta
+- Subutilização · 7,4% · taxa composta
 
-- Informalidade · 40,0% · dos ocupados
+- Informalidade · 38,8% · dos ocupados
 
-- Rendimento médio real · R$ 3.637 · habitual, todos os trabalhos
+- Rendimento médio real · R$ 3.684 · habitual, todos os trabalhos
 
-- Pessoas ocupadas · 2.080.000 · força de trabalho 2.129.000
+- Pessoas ocupadas · 2.087.000 · força de trabalho 2.151.000
 
-## Ocupados por atividade — 2º trimestre de 2026 · trabalho principal · t/5434
+## Ocupados por atividade — 3º trimestre de 2026 · trabalho principal · t/5434
 
 | Atividade | Share (calc.) | Pessoas |
 |---|---|---|
-| Comércio, reparação de veículos automotores e motocicletas | 18,4% | 382.000 |
-| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 17,1% | 355.000 |
-| Agricultura, pecuária, produção florestal, pesca e aquicultura | 14,4% | 300.000 |
-| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 11,4% | 237.000 |
-| Indústria geral | 9,7% | 202.000 |
-| Indústria de transformação | 7,8% | 162.000 |
-| Construção | 7,4% | 153.000 |
-| Transporte, armazenagem e correio | 6,2% | 129.000 |
-| Outros serviços | 5,5% | 115.000 |
-| Serviços domésticos | 5,0% | 105.000 |
-| Alojamento e alimentação | 4,9% | 101.000 |
+| Comércio, reparação de veículos automotores e motocicletas | 18,5% | 386.000 |
+| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 17,7% | 369.000 |
+| Agricultura, pecuária, produção florestal, pesca e aquicultura | 14,2% | 297.000 |
+| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 11,5% | 240.000 |
+| Indústria geral | 9,8% | 205.000 |
+| Indústria de transformação | 8,0% | 166.000 |
+| Construção | 7,4% | 154.000 |
+| Transporte, armazenagem e correio | 6,0% | 125.000 |
+| Outros serviços | 5,4% | 112.000 |
+| Serviços domésticos | 4,8% | 101.000 |
+| Alojamento e alimentação | 4,6% | 97.000 |
+| Atividades mal definidas |  | 0 |
 
 "Indústria de transformação" é parte de "Indústria geral".
 
@@ -71,22 +72,22 @@ CEMPRE (anual, cadastro) e PNAD Contínua (trimestral, amostra) medem coisas dif
 
 | Trimestre | Desocupação | Informalidade | Rendimento médio real | Ocupados |
 |---|---|---|---|---|
-| 2º trimestre de 2026 | 2,3% | 40,0% | R$ 3.637 | 2.080.000 |
-| 1º trimestre de 2026 | 3,2% | 38,6% | R$ 3.769 | 2.009.000 |
-| 4º trimestre de 2025 | 2,4% | 37,0% | R$ 3.613 | 2.048.000 |
-| 3º trimestre de 2025 | 2,6% | 38,7% | R$ 3.563 | 2.040.000 |
-| 2º trimestre de 2025 | 3,1% | 38,2% | R$ 3.637 | 2.039.000 |
-| 1º trimestre de 2025 | 4,0% | 37,6% | R$ 3.616 | 2.006.000 |
-| 4º trimestre de 2024 | 4,0% | 38,4% | R$ 3.533 | 2.024.000 |
-| 3º trimestre de 2024 | 4,1% | 38,3% | R$ 3.592 | 2.021.000 |
-| 2º trimestre de 2024 | 4,5% | 39,6% | R$ 3.490 | 2.046.000 |
-| 1º trimestre de 2024 | 5,9% | 39,0% | R$ 3.448 | 2.000.000 |
-| 4º trimestre de 2023 | 5,3% | 37,8% | R$ 3.292 | 2.007.000 |
-| 3º trimestre de 2023 | 5,6% | 39,0% | R$ 3.217 | 1.985.000 |
-| 2º trimestre de 2023 | 6,4% | 38,4% | R$ 3.296 | 1.942.000 |
-| 1º trimestre de 2023 | 7,0% | 38,8% | R$ 3.312 | 1.920.000 |
-| 4º trimestre de 2022 | 7,3% | 38,1% | R$ 3.265 | 1.948.000 |
-| 3º trimestre de 2022 | 7,3% | 38,1% | R$ 3.215 | 1.959.000 |
+| 3º trimestre de 2026 | 3,0% | 38,8% | R$ 3.684 | 2.087.000 |
+| 2º trimestre de 2026 | 2,3% | 40,0% | R$ 3.665 | 2.080.000 |
+| 1º trimestre de 2026 | 3,2% | 38,6% | R$ 3.798 | 2.009.000 |
+| 4º trimestre de 2025 | 2,4% | 37,0% | R$ 3.640 | 2.048.000 |
+| 3º trimestre de 2025 | 2,6% | 38,7% | R$ 3.591 | 2.040.000 |
+| 2º trimestre de 2025 | 3,1% | 38,2% | R$ 3.665 | 2.039.000 |
+| 1º trimestre de 2025 | 4,0% | 37,6% | R$ 3.643 | 2.006.000 |
+| 4º trimestre de 2024 | 4,0% | 38,4% | R$ 3.560 | 2.024.000 |
+| 3º trimestre de 2024 | 4,1% | 38,3% | R$ 3.619 | 2.021.000 |
+| 2º trimestre de 2024 | 4,5% | 39,6% | R$ 3.517 | 2.046.000 |
+| 1º trimestre de 2024 | 5,9% | 39,0% | R$ 3.474 | 2.000.000 |
+| 4º trimestre de 2023 | 5,3% | 37,8% | R$ 3.317 | 2.007.000 |
+| 3º trimestre de 2023 | 5,6% | 39,0% | R$ 3.242 | 1.985.000 |
+| 2º trimestre de 2023 | 6,4% | 38,4% | R$ 3.321 | 1.942.000 |
+| 1º trimestre de 2023 | 7,0% | 38,8% | R$ 3.338 | 1.920.000 |
+| 4º trimestre de 2022 | 7,3% | 38,1% | R$ 3.290 | 1.948.000 |
 
 Fonte. IBGE, PNAD Contínua trimestral (SIDRA t/4099, t/4093, t/5436, t/5434), como publicado; "Mil pessoas" convertido para pessoas. Pesquisa amostral: as UFs menores têm margem de erro maior (coeficientes de variação nas tabelas da fonte). A taxa mensal do site (/indicador/desemprego) é o trimestre móvel; aqui é o trimestre do calendário. Não é recomendação de nada.
 

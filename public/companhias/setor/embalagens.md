@@ -13,7 +13,7 @@ url: https://atlasmercados.com.br/companhias/setor/embalagens
 
 | # | Ticker | Companhia | Receita | Lucro líq. | Margem | Valor de mercado | P/L | P/VPA | DY | Exerc. |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | RANI3 | IRANI PAPEL E EMBALAGEM S.A. | R$ 1,7 bi | R$ 242,1 mi | 14,4% | R$ 1,9 bi | 7,8× | 1,3× | 7,1% | 2025 |
+| 1 | RANI3 | IRANI PAPEL E EMBALAGEM S.A. | R$ 1,7 bi | R$ 242,1 mi | 14,4% | R$ 1,6 bi | 6,8× | 1,1× | 8,2% | 2025 |
 
 Setor de atividade do cadastro da CVM, com as holdings do setor ("Emp. Adm. Part.") juntadas a ele. Receita é a conta 3.01 da DRE (nos bancos, receitas da intermediação financeira); valor de mercado é o último preço da B3 × ações informadas à CVM; P/L e P/VPA só com lucro e patrimônio positivos. Veja também os [mercados do IBGE](https://atlasmercados.com.br/mercados), que medem o setor inteiro, não só as listadas.
 

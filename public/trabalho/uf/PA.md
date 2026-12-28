@@ -1,6 +1,6 @@
 ---
-title: Desemprego e renda do Pará (2º trimestre de 2026) — Atlas Mercados
-description: No 2º trimestre de 2026, a taxa de desocupação do Pará foi de 6,2%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 6,9% (−0,7 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 2.593 (23º maior entre as UFs), a informalidade, de 55,9% dos ocupados e o Pará tinha 3,77 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,43 milhão de pessoas assalariadas em empresas e organizações formais do Pará em 2024, 29,0% delas em administração pública, defesa e seguridade social e 17,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são comércio, reparação de veículos automotores e motocicletas (20,5%) e administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (19,0%) (tabela 5434).
+title: Desemprego e renda do Pará (3º trimestre de 2026) — Atlas Mercados
+description: No 3º trimestre de 2026, a taxa de desocupação do Pará foi de 5,7%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 6,5% (−0,8 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 2.584 (26º maior entre as UFs), a informalidade, de 58,0% dos ocupados e o Pará tinha 3,85 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,43 milhão de pessoas assalariadas em empresas e organizações formais do Pará em 2024, 29,0% delas em administração pública, defesa e seguridade social e 17,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são comércio, reparação de veículos automotores e motocicletas (20,2%) e administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (18,5%) (tabela 5434).
 url: https://atlasmercados.com.br/trabalho/uf/PA
 ---
 <!-- https://atlasmercados.com.br/trabalho/uf/PA — versão Markdown da página -->
@@ -9,36 +9,36 @@ PA
 
 Mercado de trabalho do Pará
 
-[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 2º trimestre de 2026 · [economia do Pará](https://atlasmercados.com.br/economia/industria/uf/PA)
+[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 3º trimestre de 2026 · [economia do Pará](https://atlasmercados.com.br/economia/industria/uf/PA)
 
-> No 2º trimestre de 2026, a taxa de desocupação do Pará foi de 6,2%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 6,9% (−0,7 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 2.593 (23º maior entre as UFs), a informalidade, de 55,9% dos ocupados e o Pará tinha 3,77 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,43 milhão de pessoas assalariadas em empresas e organizações formais do Pará em 2024, 29,0% delas em administração pública, defesa e seguridade social e 17,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são comércio, reparação de veículos automotores e motocicletas (20,5%) e administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (19,0%) (tabela 5434).
+> No 3º trimestre de 2026, a taxa de desocupação do Pará foi de 5,7%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 6,5% (−0,8 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 2.584 (26º maior entre as UFs), a informalidade, de 58,0% dos ocupados e o Pará tinha 3,85 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,43 milhão de pessoas assalariadas em empresas e organizações formais do Pará em 2024, 29,0% delas em administração pública, defesa e seguridade social e 17,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são comércio, reparação de veículos automotores e motocicletas (20,2%) e administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (18,5%) (tabela 5434).
 
-- Taxa de desocupação · 6,2% · Brasil 5,4% · 16ª menor de 27
+- Taxa de desocupação · 5,7% · Brasil 5,2% · 17ª menor de 27
 
-- Subutilização · 19,5% · taxa composta
+- Subutilização · 19,6% · taxa composta
 
-- Informalidade · 55,9% · dos ocupados
+- Informalidade · 58,0% · dos ocupados
 
-- Rendimento médio real · R$ 2.593 · habitual, todos os trabalhos
+- Rendimento médio real · R$ 2.584 · habitual, todos os trabalhos
 
-- Pessoas ocupadas · 3.765.000 · força de trabalho 4.015.000
+- Pessoas ocupadas · 3.847.000 · força de trabalho 4.081.000
 
-## Ocupados por atividade — 2º trimestre de 2026 · trabalho principal · t/5434
+## Ocupados por atividade — 3º trimestre de 2026 · trabalho principal · t/5434
 
 | Atividade | Share (calc.) | Pessoas |
 |---|---|---|
-| Comércio, reparação de veículos automotores e motocicletas | 20,5% | 770.000 |
-| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 19,0% | 715.000 |
-| Agricultura, pecuária, produção florestal, pesca e aquicultura | 13,6% | 513.000 |
-| Indústria geral | 12,0% | 453.000 |
-| Indústria de transformação | 10,0% | 377.000 |
-| Construção | 8,1% | 304.000 |
-| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 6,2% | 232.000 |
-| Alojamento e alimentação | 5,7% | 213.000 |
-| Outros serviços | 5,1% | 191.000 |
-| Serviços domésticos | 5,0% | 187.000 |
-| Transporte, armazenagem e correio | 4,9% | 186.000 |
-| Atividades mal definidas | 0,0% | 1.000 |
+| Comércio, reparação de veículos automotores e motocicletas | 20,2% | 778.000 |
+| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 18,5% | 711.000 |
+| Agricultura, pecuária, produção florestal, pesca e aquicultura | 14,0% | 540.000 |
+| Indústria geral | 11,2% | 431.000 |
+| Indústria de transformação | 9,4% | 360.000 |
+| Construção | 8,4% | 324.000 |
+| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 6,3% | 242.000 |
+| Alojamento e alimentação | 5,5% | 211.000 |
+| Transporte, armazenagem e correio | 5,3% | 205.000 |
+| Outros serviços | 5,3% | 202.000 |
+| Serviços domésticos | 5,3% | 202.000 |
+| Atividades mal definidas | 0,1% | 2.000 |
 
 "Indústria de transformação" é parte de "Indústria geral".
 
@@ -74,22 +74,22 @@ CEMPRE (anual, cadastro) e PNAD Contínua (trimestral, amostra) medem coisas dif
 
 | Trimestre | Desocupação | Informalidade | Rendimento médio real | Ocupados |
 |---|---|---|---|---|
-| 2º trimestre de 2026 | 6,2% | 55,9% | R$ 2.593 | 3.765.000 |
-| 1º trimestre de 2026 | 7,0% | 56,5% | R$ 2.595 | 3.667.000 |
-| 4º trimestre de 2025 | 5,8% | 56,7% | R$ 2.677 | 3.790.000 |
-| 3º trimestre de 2025 | 6,5% | 56,5% | R$ 2.522 | 3.791.000 |
-| 2º trimestre de 2025 | 6,9% | 55,9% | R$ 2.713 | 3.794.000 |
-| 1º trimestre de 2025 | 8,7% | 57,7% | R$ 2.634 | 3.684.000 |
-| 4º trimestre de 2024 | 7,2% | 57,9% | R$ 2.548 | 3.838.000 |
-| 3º trimestre de 2024 | 6,9% | 57,2% | R$ 2.528 | 3.802.000 |
-| 2º trimestre de 2024 | 7,4% | 56,2% | R$ 2.602 | 3.736.000 |
-| 1º trimestre de 2024 | 8,5% | 57,1% | R$ 2.622 | 3.642.000 |
-| 4º trimestre de 2023 | 7,8% | 57,7% | R$ 2.560 | 3.745.000 |
-| 3º trimestre de 2023 | 8,0% | 57,4% | R$ 2.503 | 3.658.000 |
-| 2º trimestre de 2023 | 8,5% | 59,0% | R$ 2.514 | 3.629.000 |
-| 1º trimestre de 2023 | 9,8% | 59,9% | R$ 2.412 | 3.563.000 |
-| 4º trimestre de 2022 | 8,2% | 61,1% | R$ 2.420 | 3.729.000 |
-| 3º trimestre de 2022 | 8,8% | 60,8% | R$ 2.388 | 3.667.000 |
+| 3º trimestre de 2026 | 5,7% | 58,0% | R$ 2.584 | 3.847.000 |
+| 2º trimestre de 2026 | 6,2% | 55,9% | R$ 2.587 | 3.765.000 |
+| 1º trimestre de 2026 | 7,0% | 56,5% | R$ 2.589 | 3.667.000 |
+| 4º trimestre de 2025 | 5,8% | 56,7% | R$ 2.671 | 3.790.000 |
+| 3º trimestre de 2025 | 6,5% | 56,5% | R$ 2.517 | 3.791.000 |
+| 2º trimestre de 2025 | 6,9% | 55,9% | R$ 2.706 | 3.794.000 |
+| 1º trimestre de 2025 | 8,7% | 57,7% | R$ 2.628 | 3.684.000 |
+| 4º trimestre de 2024 | 7,2% | 57,9% | R$ 2.542 | 3.838.000 |
+| 3º trimestre de 2024 | 6,9% | 57,2% | R$ 2.523 | 3.802.000 |
+| 2º trimestre de 2024 | 7,4% | 56,2% | R$ 2.596 | 3.736.000 |
+| 1º trimestre de 2024 | 8,5% | 57,1% | R$ 2.616 | 3.642.000 |
+| 4º trimestre de 2023 | 7,8% | 57,7% | R$ 2.554 | 3.745.000 |
+| 3º trimestre de 2023 | 8,0% | 57,4% | R$ 2.497 | 3.658.000 |
+| 2º trimestre de 2023 | 8,5% | 59,0% | R$ 2.509 | 3.629.000 |
+| 1º trimestre de 2023 | 9,8% | 59,9% | R$ 2.407 | 3.563.000 |
+| 4º trimestre de 2022 | 8,2% | 61,1% | R$ 2.415 | 3.729.000 |
 
 Fonte. IBGE, PNAD Contínua trimestral (SIDRA t/4099, t/4093, t/5436, t/5434), como publicado; "Mil pessoas" convertido para pessoas. Pesquisa amostral: as UFs menores têm margem de erro maior (coeficientes de variação nas tabelas da fonte). A taxa mensal do site (/indicador/desemprego) é o trimestre móvel; aqui é o trimestre do calendário. Não é recomendação de nada.
 

@@ -11,7 +11,7 @@ TE
 
 TEKA TECELAGEM KUEHNRICH SA - EM RECUPERAÇÃO JUDICIAL Projeção
 
-Realizado até 4T2025 · projeção de 40 trimestres (10 anos), de 1T2026 a 4T2035
+Realizado até 2T2026 · projeção de 40 trimestres (10 anos), de 3T2026 a 2T2036
 
 [← Estrutura](https://atlasmercados.com.br/valuation/TEKA3)
 

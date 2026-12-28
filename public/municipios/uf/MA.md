@@ -62,7 +62,7 @@ url: https://atlasmercados.com.br/municipios/uf/MA
 | 47 | Bacabeira | 17.498 | R$ 466,2 mi | R$ 26.645 | 1.812 |
 | 48 | Igarapé do Meio | 14.411 | R$ 464,9 mi | R$ 32.259 | 1.447 |
 | 49 | Bom Jesus das Selvas | 29.620 | R$ 456,8 mi | R$ 15.421 | 2.854 |
-| 50 | Governador Edison Lobão | 19.010 | R$ 448,0 mi | R$ 23.567 | 3.302 |
+| 50 | Ribeirãozinho do Maranhão | 19.010 | R$ 448,0 mi | R$ 23.567 | 3.302 |
 | 51 | São João dos Patos | 25.926 | R$ 444,3 mi | R$ 17.137 | 3.044 |
 | 52 | Trizidela do Vale | 23.137 | R$ 436,5 mi | R$ 18.867 | 2.839 |
 | 53 | Sambaíba | 6.238 | R$ 433,3 mi | R$ 69.468 | 852 |

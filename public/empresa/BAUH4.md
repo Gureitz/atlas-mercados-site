@@ -1,6 +1,6 @@
 ---
 title: EXCELSIOR ALIMENTOS SA. (BAUH4) — análise financeira | Atlas Mercados
-description: EXCELSIOR ALIMENTOS SA. (BAUH4) teve receita líquida de R$ 283,5 milhões e lucro líquido de R$ 22,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 496,6 milhões em 05/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 3,50 sobre o último exercício. Em 2025, distribuiu R$ 5,4 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
+description: EXCELSIOR ALIMENTOS SA. (BAUH4) teve receita líquida de R$ 283,5 milhões e lucro líquido de R$ 22,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 496,1 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 3,49 sobre o último exercício. Em 2025, distribuiu R$ 5,4 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BAUH4
 ---
 <!-- https://atlasmercados.com.br/empresa/BAUH4 — versão Markdown da página -->
@@ -9,11 +9,11 @@ EX
 
 EXCELSIOR ALIMENTOS SA.
 
-BAUH4, BAUH3 · CD_CVM 1570 · Alimentos · RS · DFP 16a · ITR 16a · último pregão 05/10/2026
+BAUH4, BAUH3 · CD_CVM 1570 · Alimentos · RS · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/BAUH4?base=con) [Individual](https://atlasmercados.com.br/empresa/BAUH4?base=ind)
 
-> EXCELSIOR ALIMENTOS SA. (BAUH4) teve receita líquida de R$ 283,5 milhões e lucro líquido de R$ 22,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 496,6 milhões em 05/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 3,50 sobre o último exercício. Em 2025, distribuiu R$ 5,4 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
+> EXCELSIOR ALIMENTOS SA. (BAUH4) teve receita líquida de R$ 283,5 milhões e lucro líquido de R$ 22,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 496,1 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 3,49 sobre o último exercício. Em 2025, distribuiu R$ 5,4 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 283,5 mi · 2025
 
@@ -84,7 +84,7 @@ DRE · DFP · individual · 2025 · 30 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 21,7× mediana 17,7× faixa 16,1× – 23,6× acima da mediana
+P/L atual 21,7× mediana 18,7× faixa 16,1× – 23,6× acima da mediana
 
 P/VPA atual 3,2× mediana 3,5× faixa 3,2× – 4,5× abaixo da mediana
 

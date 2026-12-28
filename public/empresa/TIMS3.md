@@ -1,6 +1,6 @@
 ---
 title: TIM S.A. (TIMS3) — análise financeira | Atlas Mercados
-description: TIM S.A. (TIMS3) teve receita líquida de R$ 26,6 bilhões e lucro líquido de R$ 4,3 bilhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 45,7 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,6 e P/VPA de 1,90 sobre o último exercício. Em 2025, distribuiu R$ 6,1 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2018 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 41 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: TIM S.A. (TIMS3) teve receita líquida de R$ 26,6 bilhões e lucro líquido de R$ 4,3 bilhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 51,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,0 e P/VPA de 2,17 sobre o último exercício. Em 2025, distribuiu R$ 6,1 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2018 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 41 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/TIMS3
 ---
 <!-- https://atlasmercados.com.br/empresa/TIMS3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ TI
 
 TIM S.A.
 
-TIMS3 · CD_CVM 24929 · Telecomunicações · RJ · DFP 8a · ITR 8a · último pregão 23/10/2026
+TIMS3 · CD_CVM 24929 · Telecomunicações · RJ · DFP 8a · ITR 8a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/TIMS3?base=con) [Individual](https://atlasmercados.com.br/empresa/TIMS3?base=ind)
 
-> TIM S.A. (TIMS3) teve receita líquida de R$ 26,6 bilhões e lucro líquido de R$ 4,3 bilhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 45,7 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,6 e P/VPA de 1,90 sobre o último exercício. Em 2025, distribuiu R$ 6,1 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2018 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 41 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> TIM S.A. (TIMS3) teve receita líquida de R$ 26,6 bilhões e lucro líquido de R$ 4,3 bilhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 51,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,0 e P/VPA de 2,17 sobre o último exercício. Em 2025, distribuiu R$ 6,1 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2018 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 41 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 26,6 bi · 2025
 
@@ -100,11 +100,11 @@ DRE · DFP · individual · 2025 · 28 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 10,5× mediana 14,4× faixa 9,3× – 21,5× abaixo da mediana
+P/L atual 12,0× mediana 14,3× faixa 9,3× – 21,5× abaixo da mediana
 
-P/VPA atual 1,8× mediana 1,5× faixa 1,1× – 2,6× acima da mediana
+P/VPA atual 2,1× mediana 1,5× faixa 1,1× – 2,6× acima da mediana
 
-Dividend Yield atual 13,3% mediana 4,0% faixa 3,0% – 13,9% acima da mediana
+Dividend Yield atual 11,7% mediana 4,0% faixa 3,0% – 13,9% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

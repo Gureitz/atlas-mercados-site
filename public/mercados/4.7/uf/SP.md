@@ -124,11 +124,11 @@ Emenda de séries. A PAC foi reformulada em 2024: a barra cinza é a série anti
 
 Classes CNAE que a PAC coloca neste agrupamento (abertas só para o Brasil): [4784](https://atlasmercados.com.br/mercados/4784), [4783+4785+4789](https://atlasmercados.com.br/mercados/4783+4785+4789).
 
-## Pulso mensal · PMC — São Paulo · até 08/2026 · atividades da PMC que correspondem a esta categoria
+## Pulso mensal · PMC — São Paulo · até 10/2026 · atividades da PMC que correspondem a esta categoria
 
 | Atividade (PMC) | Volume · acum. 12 m | Receita nominal · acum. 12 m | Volume · vs mesmo mês | Índice de volume (2022 = 100) | Concordância |
 |---|---|---|---|---|---|
-| Outros artigos de uso pessoal e doméstico | -0,7% | +4,1% | +2,0% | 85,2 | parcial a PAC inclui usados; a PMC inclui joias, relojoaria e ópticas |
+| Outros artigos de uso pessoal e doméstico | +0,1% | +4,9% | +2,5% | 85,9 | parcial a PAC inclui usados; a PMC inclui joias, relojoaria e ópticas |
 
 Fonte. IBGE, Pesquisa Anual de Comércio (SIDRA t/1407, t/1418, t/10645, t/10648, t/10653) e Pesquisa Mensal de Comércio (t/8880, t/8882, t/8883), como publicado; "Mil Reais" convertido para R$. Receita bruta de revenda = vendas de mercadorias antes de deduções; VAB = valor adicionado a preços básicos; os dois não se somam. Share e somas de UFs são calculados nesta página e marcados "(calc.)". A estimativa por UF é camada derivada, em arquivo próprio. Não é recomendação de nada.
 

@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Mato Grosso do Sul (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços de Mato Grosso do Sul tiveram receita bruta de serviços de R$ 38,1 bilhões, 1,0% do Brasil e a 16ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 182,3 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (39,8%), serviços profissionais, administrativos e complementares (21,1%) e serviços prestados principalmente às famílias (12,6%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Mato Grosso do Sul variou +0,9% contra o mês anterior, com ajuste sazonal, -6,9% contra o mesmo mês do ano anterior e +0,1% em 12 meses.
+description: Em 2024, as empresas de serviços de Mato Grosso do Sul tiveram receita bruta de serviços de R$ 38,1 bilhões, 1,0% do Brasil e a 16ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 182,3 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (39,8%), serviços profissionais, administrativos e complementares (21,1%) e serviços prestados principalmente às famílias (12,6%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Mato Grosso do Sul variou -0,2% contra o mês anterior, com ajuste sazonal, -4,4% contra o mesmo mês do ano anterior e -1,5% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/MS
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/MS — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Mato Grosso do Sul
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/MS)[Indústria](https://atlasmercados.com.br/economia/industria/uf/MS)[Construção](https://atlasmercados.com.br/economia/construcao/uf/MS)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/MS)
 
-> Em 2024, as empresas de serviços de Mato Grosso do Sul tiveram receita bruta de serviços de R$ 38,1 bilhões, 1,0% do Brasil e a 16ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 182,3 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (39,8%), serviços profissionais, administrativos e complementares (21,1%) e serviços prestados principalmente às famílias (12,6%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Mato Grosso do Sul variou +0,9% contra o mês anterior, com ajuste sazonal, -6,9% contra o mesmo mês do ano anterior e +0,1% em 12 meses.
+> Em 2024, as empresas de serviços de Mato Grosso do Sul tiveram receita bruta de serviços de R$ 38,1 bilhões, 1,0% do Brasil e a 16ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 182,3 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (39,8%), serviços profissionais, administrativos e complementares (21,1%) e serviços prestados principalmente às famílias (12,6%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Mato Grosso do Sul variou -0,2% contra o mês anterior, com ajuste sazonal, -4,4% contra o mesmo mês do ano anterior e -1,5% em 12 meses.
 
 - Receita bruta de serviços · R$ 38,1 bi · 1,0% do Brasil (calc.) · 16ª de 27 UFs
 
@@ -35,11 +35,11 @@ Serviços empresariais não financeiros em Mato Grosso do Sul
 | 5 Atividades imobiliárias | 2,8% | R$ 1,1 bi |
 | 6 Serviços de manutenção e reparação | 1,8% | R$ 670,0 mi |
 
-## Pulso mensal — volume de serviços — Mato Grosso do Sul · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Mato Grosso do Sul · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | +0,9% | -6,9% | +0,1% | 109,8 |
+| Total | -0,2% | -4,4% | -1,5% | 102,9 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

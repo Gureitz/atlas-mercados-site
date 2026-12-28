@@ -1,6 +1,6 @@
 ---
 title: CIA ESTADUAL DE DISTRIBUIÇÃO DE ENERGIA ELETRICA (CEED3) — análise financeira | Atlas Mercados
-description: CIA ESTADUAL DE DISTRIBUIÇÃO DE ENERGIA ELETRICA (CEED3) teve receita líquida de R$ 6,2 bilhões e prejuízo líquido de R$ 704,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 682,5 milhões em 11/09/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 2,0 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: CIA ESTADUAL DE DISTRIBUIÇÃO DE ENERGIA ELETRICA (CEED3) teve receita líquida de R$ 6,2 bilhões e prejuízo líquido de R$ 704,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 580,2 milhões em 15/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 2,0 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CEED3
 ---
 <!-- https://atlasmercados.com.br/empresa/CEED3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ CI
 
 CIA ESTADUAL DE DISTRIBUIÇÃO DE ENERGIA ELETRICA
 
-CEED3, CEED4 · CD_CVM 20648 · Energia Elétrica · RS · DFP 16a · ITR 16a · último pregão 11/09/2026
+CEED3, CEED4 · CD_CVM 20648 · Energia Elétrica · RS · DFP 16a · ITR 16a · último pregão 15/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/CEED3?base=con) [Individual](https://atlasmercados.com.br/empresa/CEED3?base=ind)
 
-> CIA ESTADUAL DE DISTRIBUIÇÃO DE ENERGIA ELETRICA (CEED3) teve receita líquida de R$ 6,2 bilhões e prejuízo líquido de R$ 704,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 682,5 milhões em 11/09/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 2,0 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> CIA ESTADUAL DE DISTRIBUIÇÃO DE ENERGIA ELETRICA (CEED3) teve receita líquida de R$ 6,2 bilhões e prejuízo líquido de R$ 704,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 580,2 milhões em 15/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 2,0 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 6,2 bi · 2025
 

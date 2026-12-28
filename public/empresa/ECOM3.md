@@ -1,6 +1,6 @@
 ---
 title: ECONOMATICA S.A. (ECOM3) — análise financeira | Atlas Mercados
-description: ECONOMATICA S.A. (ECOM3) teve receita líquida de R$ 22,3 milhões e prejuízo líquido de R$ 86,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 86,2 milhões, margem EBITDA de -386,0% sobre a receita. O valor de mercado era de R$ 57,6 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,43 sobre o último exercício. A série anual disponível vai de 2021 a 2025.
+description: ECONOMATICA S.A. (ECOM3) teve receita líquida de R$ 22,3 milhões e prejuízo líquido de R$ 86,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 86,2 milhões, margem EBITDA de -386,0% sobre a receita. O valor de mercado era de R$ 33,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,29 sobre o último exercício. A série anual disponível vai de 2021 a 2025.
 url: https://atlasmercados.com.br/empresa/ECOM3
 ---
 <!-- https://atlasmercados.com.br/empresa/ECOM3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ EC
 
 ECONOMATICA S.A.
 
-ECOM3, TRAD3 · CD_CVM 26077 · Comunicação e Informática · SP · DFP 5a · ITR 6a · último pregão 23/10/2026
+ECOM3, TRAD3 · CD_CVM 26077 · Comunicação e Informática · SP · DFP 5a · ITR 6a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/ECOM3?base=con) [Individual](https://atlasmercados.com.br/empresa/ECOM3?base=ind)
 
-> ECONOMATICA S.A. (ECOM3) teve receita líquida de R$ 22,3 milhões e prejuízo líquido de R$ 86,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 86,2 milhões, margem EBITDA de -386,0% sobre a receita. O valor de mercado era de R$ 57,6 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,43 sobre o último exercício. A série anual disponível vai de 2021 a 2025.
+> ECONOMATICA S.A. (ECOM3) teve receita líquida de R$ 22,3 milhões e prejuízo líquido de R$ 86,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 86,2 milhões, margem EBITDA de -386,0% sobre a receita. O valor de mercado era de R$ 33,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,29 sobre o último exercício. A série anual disponível vai de 2021 a 2025.
 
 - Receita líq. · R$ 22,3 mi · 2025
 
@@ -84,7 +84,7 @@ DRE · DFP · consolidado · 2025 · 30 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/VPA atual 0,6× mediana 0,8× faixa 0,1× – 3,0× abaixo da mediana
+P/VPA atual 0,3× mediana 0,8× faixa 0,1× – 3,0× abaixo da mediana
 
 Dividend Yield atual 0,0% mediana 0,0% faixa 0,0% – 0,0% acima da mediana
 

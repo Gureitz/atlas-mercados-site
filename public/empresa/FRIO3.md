@@ -1,6 +1,6 @@
 ---
 title: METALFRIO SOLUTIONS S/A (FRIO3) — análise financeira | Atlas Mercados
-description: METALFRIO SOLUTIONS S/A (FRIO3) teve receita líquida de R$ 2,4 bilhões e lucro líquido de R$ 21,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 274,7 milhões, margem EBITDA de 11,4% sobre a receita. O valor de mercado era de R$ 1,3 bilhão em 29/05/2026 (cotação da B3 × ações informadas à CVM), com P/L de 59,6 e P/VPA de 2,85 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 29/05/2026, segundo o COTAHIST).
+description: METALFRIO SOLUTIONS S/A (FRIO3) teve receita líquida de R$ 2,4 bilhões e lucro líquido de R$ 21,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 274,7 milhões, margem EBITDA de 11,4% sobre a receita. O valor de mercado era de R$ 1,3 bilhão em 29/05/2026 (cotação da B3 × ações informadas à CVM), com P/L de 34,8 e P/VPA de 3,38 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 29/05/2026, segundo o COTAHIST).
 url: https://atlasmercados.com.br/empresa/FRIO3
 ---
 <!-- https://atlasmercados.com.br/empresa/FRIO3 — versão Markdown da página -->
@@ -13,7 +13,7 @@ FRIO3 · CD_CVM 20613 · Máquinas, Equipamentos, Veículos e Peças · SP · DF
 
 [Consolidado](https://atlasmercados.com.br/empresa/FRIO3?base=con) [Individual](https://atlasmercados.com.br/empresa/FRIO3?base=ind)
 
-> METALFRIO SOLUTIONS S/A (FRIO3) teve receita líquida de R$ 2,4 bilhões e lucro líquido de R$ 21,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 274,7 milhões, margem EBITDA de 11,4% sobre a receita. O valor de mercado era de R$ 1,3 bilhão em 29/05/2026 (cotação da B3 × ações informadas à CVM), com P/L de 59,6 e P/VPA de 2,85 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 29/05/2026, segundo o COTAHIST).
+> METALFRIO SOLUTIONS S/A (FRIO3) teve receita líquida de R$ 2,4 bilhões e lucro líquido de R$ 21,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 274,7 milhões, margem EBITDA de 11,4% sobre a receita. O valor de mercado era de R$ 1,3 bilhão em 29/05/2026 (cotação da B3 × ações informadas à CVM), com P/L de 34,8 e P/VPA de 3,38 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 29/05/2026, segundo o COTAHIST).
 
 - Receita líq. · R$ 2,4 bi · 2025
 
@@ -91,9 +91,9 @@ DRE · DFP · consolidado · 2025 · 37 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 59,6× mediana 45,7× faixa 4,6× – 311,4× acima da mediana
+P/L atual 34,8× mediana 51,3× faixa 10,0× – 131,0× abaixo da mediana
 
-P/VPA atual 2,9× mediana 3,9× faixa 1,7× – 27,9× abaixo da mediana
+P/VPA atual 3,4× mediana 4,0× faixa 2,4× – 7,2× abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

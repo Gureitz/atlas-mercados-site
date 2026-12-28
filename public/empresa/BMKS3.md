@@ -9,7 +9,7 @@ BI
 
 BICICLETAS MONARK SA
 
-BMKS3 · CD_CVM 1694 · Brinquedos e Lazer · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+BMKS3 · CD_CVM 1694 · Brinquedos e Lazer · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/BMKS3?base=con) [Individual](https://atlasmercados.com.br/empresa/BMKS3?base=ind)
 

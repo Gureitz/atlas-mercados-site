@@ -1,6 +1,6 @@
 ---
 title: COMPANHIA ENERGÉTICA DE BRASÍLIA - CEB (CEBR3) — análise financeira | Atlas Mercados
-description: COMPANHIA ENERGÉTICA DE BRASÍLIA - CEB (CEBR3) teve receita líquida de R$ 510,3 milhões e lucro líquido de R$ 235,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,8 bilhão em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,7 e P/VPA de 1,56 sobre o último exercício. Em 2025, distribuiu R$ 211,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 30 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: COMPANHIA ENERGÉTICA DE BRASÍLIA - CEB (CEBR3) teve receita líquida de R$ 510,3 milhões e lucro líquido de R$ 235,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,8 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,5 e P/VPA de 1,93 sobre o último exercício. Em 2025, distribuiu R$ 211,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 30 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CEBR3
 ---
 <!-- https://atlasmercados.com.br/empresa/CEBR3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ CO
 
 COMPANHIA ENERGÉTICA DE BRASÍLIA - CEB
 
-CEBR3, CEBR5, CEBR6 · CD_CVM 14451 · Energia Elétrica · DF · DFP 16a · ITR 16a · último pregão 23/10/2026
+CEBR3, CEBR5, CEBR6 · CD_CVM 14451 · Energia Elétrica · DF · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/CEBR3?base=con) [Individual](https://atlasmercados.com.br/empresa/CEBR3?base=ind)
 
-> COMPANHIA ENERGÉTICA DE BRASÍLIA - CEB (CEBR3) teve receita líquida de R$ 510,3 milhões e lucro líquido de R$ 235,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,8 bilhão em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,7 e P/VPA de 1,56 sobre o último exercício. Em 2025, distribuiu R$ 211,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 30 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> COMPANHIA ENERGÉTICA DE BRASÍLIA - CEB (CEBR3) teve receita líquida de R$ 510,3 milhões e lucro líquido de R$ 235,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,8 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,5 e P/VPA de 1,93 sobre o último exercício. Em 2025, distribuiu R$ 211,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 30 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 510,3 mi · 2025
 
@@ -127,11 +127,11 @@ DRE · DFP · consolidado · 2025 · 39 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 9,0× mediana 5,8× faixa 0,1× – 35,3× acima da mediana
+P/L atual 10,4× mediana 7,3× faixa 0,1× – 50,0× acima da mediana
 
-P/VPA atual 1,5× mediana 1,0× faixa 0,1× – 3,5× acima da mediana
+P/VPA atual 1,7× mediana 1,3× faixa 0,1× – 4,7× acima da mediana
 
-Dividend Yield atual 11,6% mediana 10,3% faixa 0,7% – 232,5% acima da mediana
+Dividend Yield atual 12,7% mediana 10,8% faixa 0,7% – 232,5% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

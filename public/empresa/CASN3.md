@@ -1,19 +1,19 @@
 ---
 title: CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN (CASN3) — análise financeira | Atlas Mercados
-description: CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN (CASN3) teve receita líquida de R$ 2,2 bilhões e lucro líquido de R$ 387,1 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 143,9 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
+description: CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN (CASN3) teve receita líquida de R$ 2,2 bilhões e lucro líquido de R$ 387,1 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,8 bilhões em 23/11/2026 (cotação da B3 × ações informadas à CVM), com P/L de 14,9 e P/VPA de 2,22 sobre o último exercício. Em 2025, distribuiu R$ 143,9 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/CASN3
 ---
 <!-- https://atlasmercados.com.br/empresa/CASN3 — versão Markdown da página -->
 
 CI
 
-CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN sem pregão em 90 dias
+CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN
 
-CASN3, CASN4 · CD_CVM 16861 · Saneamento, Serv. Água e Gás · SC · DFP 16a · ITR 16a
+CASN3, CASN4 · CD_CVM 16861 · Saneamento, Serv. Água e Gás · SC · DFP 16a · ITR 16a · último pregão 23/11/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/CASN3?base=con) [Individual](https://atlasmercados.com.br/empresa/CASN3?base=ind)
 
-> CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN (CASN3) teve receita líquida de R$ 2,2 bilhões e lucro líquido de R$ 387,1 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 143,9 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
+> CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN (CASN3) teve receita líquida de R$ 2,2 bilhões e lucro líquido de R$ 387,1 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,8 bilhões em 23/11/2026 (cotação da B3 × ações informadas à CVM), com P/L de 14,9 e P/VPA de 2,22 sobre o último exercício. Em 2025, distribuiu R$ 143,9 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 2,2 bi · 2025
 
@@ -87,9 +87,11 @@ DRE · DFP · individual · 2025 · 33 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 107,9× mediana 94,0× faixa 67,0× – 109,4× acima da mediana
+P/L atual 13,8× mediana 80,2× faixa 13,8× – 109,4× abaixo da mediana
 
-P/VPA atual 5,3× mediana 6,7× faixa 5,3× – 8,8× abaixo da mediana
+P/VPA atual 2,0× mediana 5,9× faixa 2,0× – 8,8× abaixo da mediana
+
+Dividend Yield atual 2,5% mediana 0,3% faixa 0,2% – 2,5% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

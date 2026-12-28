@@ -1,29 +1,29 @@
 ---
-title: Transporte rodoviário de cargas — variação contra o mesmo mês do ano anterior: -2,2% (agosto de 2026) — Atlas Mercados
-description: O volume do transporte rodoviário de cargas variou -2,2% em agosto de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de 2,6%. Um ano antes, em agosto de 2025, a variação contra o mesmo mês era de 1,5%.
+title: Transporte rodoviário de cargas — variação contra o mesmo mês do ano anterior: -5,3% (outubro de 2026) — Atlas Mercados
+description: O volume do transporte rodoviário de cargas variou -5,3% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de 0,6%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 3,8%.
 url: https://atlasmercados.com.br/indicador/servicos-transporte-rodoviario-cargas
 ---
 <!-- https://atlasmercados.com.br/indicador/servicos-transporte-rodoviario-cargas — versão Markdown da página -->
 
 # Transporte rodoviário de cargas — variação contra o mesmo mês do ano anterior
 
-IBGE · mensal · setembro de 2024 a agosto de 2026 · 24 observações · coletado em 18/10/2026
+IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · coletado em 28/12/2026
 
-> O volume do transporte rodoviário de cargas variou -2,2% em agosto de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de 2,6%. Um ano antes, em agosto de 2025, a variação contra o mesmo mês era de 1,5%.
+> O volume do transporte rodoviário de cargas variou -5,3% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de 0,6%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 3,8%.
 
-- Último · -2,2% · agosto de 2026
+- Último · -5,3% · outubro de 2026
 
-- Anterior · -2,3% · julho de 2026
+- Anterior · -4,9% · setembro de 2026
 
-- Um ano antes · 1,5% · agosto de 2025
+- Um ano antes · 3,8% · outubro de 2025
 
 - Máximo da série · 9,5% · dezembro de 2025
 
 - Mínimo da série · -8,4% · dezembro de 2024
 
-- Próxima leitura · 11/11/2026 · calendário do IBGE
+- Próxima leitura · 13/01/2027 · calendário do IBGE
 
-## Série histórica — Transporte rodoviário de cargas — variação contra o mesmo mês do ano anterior · mensal · setembro de 2024 a agosto de 2026
+## Série histórica — Transporte rodoviário de cargas — variação contra o mesmo mês do ano anterior · mensal · novembro de 2024 a outubro de 2026
 
 Variação contra o mesmo mês do ano anterior, do índice de volume de serviços da Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688, base média de 2022 = 100). O índice, a variação acumulada no ano e em 12 meses estão na tabela da página e no arquivo de dados; o IBGE revisa os meses recentes. Índice mede direção e ritmo, não tamanho: o tamanho do setor está em /economia.
 
@@ -31,10 +31,12 @@ Variação contra o mesmo mês do ano anterior, do índice de volume de serviço
 
 | Período | Transporte rodoviário de cargas — variação contra o mesmo mês do ano anterior | Acumulado em 12 meses | Número-índice (2022 = 100) |
 |---|---|---|---|
-| agosto de 2026 | -2,2% | 2,6% | 111,25 |
-| julho de 2026 | -2,3% | 2,9% | 114,03 |
-| junho de 2026 | 1,5% | 3,6% | 107,73 |
-| maio de 2026 | -2,4% | 3,6% | 105,23 |
+| outubro de 2026 | -5,3% | 0,6% | 110,14 |
+| setembro de 2026 | -4,9% | 1,4% | 109,84 |
+| agosto de 2026 | -1,9% | 2,6% | 111,53 |
+| julho de 2026 | -2,4% | 2,9% | 113,92 |
+| junho de 2026 | 1,5% | 3,6% | 107,68 |
+| maio de 2026 | -2,5% | 3,6% | 105,18 |
 | abril de 2026 | 0,6% | 3,8% | 100,99 |
 | março de 2026 | 6,0% | 3,4% | 106,11 |
 | fevereiro de 2026 | 1,0% | 2,8% | 99,19 |
@@ -53,8 +55,6 @@ Variação contra o mesmo mês do ano anterior, do índice de volume de serviço
 | janeiro de 2025 | -5,9% | -5,6% | 95,85 |
 | dezembro de 2024 | -8,4% | -4,5% | 96,86 |
 | novembro de 2024 | -5,4% | -3,5% | 103,52 |
-| outubro de 2024 | -0,4% | -2,6% | 112,03 |
-| setembro de 2024 | -5,9% | -2,1% | 107,07 |
 
 Fonte. IBGE — Pesquisa Mensal de Serviços (PMS), SIDRA tabela 8688, categoria 56696. O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://sidra.ibge.gov.br/tabela/8688](https://sidra.ibge.gov.br/tabela/8688). Licença: [CC BY 4.0 (compilação Atlas Mercados; dado público do IBGE)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Série completa: [JSON](https://atlasmercados.com.br/indicador/servicos-transporte-rodoviario-cargas.json) · [CSV](https://atlasmercados.com.br/indicador/servicos-transporte-rodoviario-cargas.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

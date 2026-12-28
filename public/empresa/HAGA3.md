@@ -1,6 +1,6 @@
 ---
 title: HAGA S.A. INDÚSTRIA E COMÉRCIO (HAGA3) — análise financeira | Atlas Mercados
-description: HAGA S.A. INDÚSTRIA E COMÉRCIO (HAGA3) teve receita líquida de R$ 28,5 milhões e lucro líquido de R$ 2,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 26,8 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,5 sobre o último exercício. A série anual disponível vai de 2011 a 2025.
+description: HAGA S.A. INDÚSTRIA E COMÉRCIO (HAGA3) teve receita líquida de R$ 28,5 milhões e lucro líquido de R$ 2,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 22,6 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,5 sobre o último exercício. A série anual disponível vai de 2011 a 2025.
 url: https://atlasmercados.com.br/empresa/HAGA3
 ---
 <!-- https://atlasmercados.com.br/empresa/HAGA3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ HA
 
 HAGA S.A. INDÚSTRIA E COMÉRCIO
 
-HAGA3, HAGA4 · CD_CVM 13366 · Metalurgia e Siderurgia · RJ · DFP 16a · ITR 16a · último pregão 23/10/2026
+HAGA3, HAGA4 · CD_CVM 13366 · Metalurgia e Siderurgia · RJ · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/HAGA3?base=con) [Individual](https://atlasmercados.com.br/empresa/HAGA3?base=ind)
 
-> HAGA S.A. INDÚSTRIA E COMÉRCIO (HAGA3) teve receita líquida de R$ 28,5 milhões e lucro líquido de R$ 2,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 26,8 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,5 sobre o último exercício. A série anual disponível vai de 2011 a 2025.
+> HAGA S.A. INDÚSTRIA E COMÉRCIO (HAGA3) teve receita líquida de R$ 28,5 milhões e lucro líquido de R$ 2,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 22,6 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,5 sobre o último exercício. A série anual disponível vai de 2011 a 2025.
 
 - Receita líq. · R$ 28,5 mi · 2025
 
@@ -82,7 +82,7 @@ DRE · DFP · consolidado · 2025 · 28 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 0,3× mediana 5,4× faixa 0,3× – 21,0× abaixo da mediana
+P/L atual 0,3× mediana 5,3× faixa 0,3× – 21,0× abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

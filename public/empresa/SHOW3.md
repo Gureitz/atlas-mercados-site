@@ -1,19 +1,19 @@
 ---
 title: T4F ENTRETENIMENTO SA (SHOW3) — análise financeira | Atlas Mercados
-description: T4F ENTRETENIMENTO SA (SHOW3) teve receita líquida de R$ 180,8 milhões e prejuízo líquido de R$ 54,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 15,4 milhões, margem EBITDA de -8,5% sobre a receita. O valor de mercado era de R$ 42,1 milhões em 01/09/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,40 sobre o último exercício. A série anual disponível vai de 2010 a 2025. O registro de companhia aberta consta como cancelado no cadastro da CVM.
+description: T4F ENTRETENIMENTO SA (SHOW3) teve receita líquida de R$ 180,8 milhões e prejuízo líquido de R$ 54,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 15,4 milhões, margem EBITDA de -8,5% sobre a receita. O valor de mercado era de R$ 42,1 milhões em 01/09/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,41 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 01/09/2026, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/SHOW3
 ---
 <!-- https://atlasmercados.com.br/empresa/SHOW3 — versão Markdown da página -->
 
 T4
 
-T4F ENTRETENIMENTO SA registro cancelada na CVM
+T4F ENTRETENIMENTO SA registro cancelada na CVM sem pregão em 90 dias
 
 SHOW3 · CD_CVM 22454 · Brinquedos e Lazer · SP · DFP 16a · ITR 16a · último pregão 01/09/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/SHOW3?base=con) [Individual](https://atlasmercados.com.br/empresa/SHOW3?base=ind)
 
-> T4F ENTRETENIMENTO SA (SHOW3) teve receita líquida de R$ 180,8 milhões e prejuízo líquido de R$ 54,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 15,4 milhões, margem EBITDA de -8,5% sobre a receita. O valor de mercado era de R$ 42,1 milhões em 01/09/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,40 sobre o último exercício. A série anual disponível vai de 2010 a 2025. O registro de companhia aberta consta como cancelado no cadastro da CVM.
+> T4F ENTRETENIMENTO SA (SHOW3) teve receita líquida de R$ 180,8 milhões e prejuízo líquido de R$ 54,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 15,4 milhões, margem EBITDA de -8,5% sobre a receita. O valor de mercado era de R$ 42,1 milhões em 01/09/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,41 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 01/09/2026, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
 - Receita líq. · R$ 180,8 mi · 2025
 
@@ -94,9 +94,9 @@ DRE · DFP · consolidado · 2025 · 40 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 1,7× mediana 5,0× faixa 1,7× – 21,9× abaixo da mediana
+P/L atual 1.806,7× mediana 8,8× faixa 1,6× – 2.561,7× acima da mediana
 
-P/VPA atual 0,4× mediana 0,9× faixa 0,3× – 3,4× abaixo da mediana
+P/VPA atual 0,4× mediana 0,9× faixa 0,3× – 3,5× abaixo da mediana
 
 Dividend Yield atual 0,7% mediana 0,8% faixa 0,5% – 9,3% abaixo da mediana
 

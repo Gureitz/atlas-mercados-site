@@ -1,6 +1,6 @@
 ---
 title: Lavouras e pecuária em Amapá (2025) — Atlas Mercados
-description: Em 2025, as lavouras do Amapá tiveram valor da produção de R$ 251,0 milhões, 0,0% do Brasil e a 27ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são açaí (36,8%), mandioca (23,5%) e soja em grão (13,7%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Amapá em 2026 foi estimada em 32,8 mil toneladas, 12,1% acima da estimativa de dezembro para a safra de 2025; a de soja, em 30,5 mil toneladas.
+description: Em 2025, as lavouras do Amapá tiveram valor da produção de R$ 251,0 milhões, 0,0% do Brasil e a 27ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são açaí (36,8%), mandioca (23,5%) e soja em grão (13,7%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Amapá em 2026 foi estimada em 32,8 mil toneladas, 12,1% acima da estimativa de dezembro para a safra de 2025; a de soja, em 30,5 mil toneladas.
 url: https://atlasmercados.com.br/economia/agropecuaria/uf/AP
 ---
 <!-- https://atlasmercados.com.br/economia/agropecuaria/uf/AP — versão Markdown da página -->
@@ -13,7 +13,7 @@ Lavouras e pecuária em Amapá
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/AP)[Indústria](https://atlasmercados.com.br/economia/industria/uf/AP)[Construção](https://atlasmercados.com.br/economia/construcao/uf/AP)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/AP)
 
-> Em 2025, as lavouras do Amapá tiveram valor da produção de R$ 251,0 milhões, 0,0% do Brasil e a 27ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são açaí (36,8%), mandioca (23,5%) e soja em grão (13,7%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Amapá em 2026 foi estimada em 32,8 mil toneladas, 12,1% acima da estimativa de dezembro para a safra de 2025; a de soja, em 30,5 mil toneladas.
+> Em 2025, as lavouras do Amapá tiveram valor da produção de R$ 251,0 milhões, 0,0% do Brasil e a 27ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são açaí (36,8%), mandioca (23,5%) e soja em grão (13,7%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Amapá em 2026 foi estimada em 32,8 mil toneladas, 12,1% acima da estimativa de dezembro para a safra de 2025; a de soja, em 30,5 mil toneladas.
 
 - Valor da produção das lavouras · R$ 251,0 mi · 0,0% do Brasil (calc.) · 27ª de 27 UFs
 
@@ -37,19 +37,19 @@ Lavouras e pecuária em Amapá
 | Mamão | 0,4% | R$ 1,0 mi |
 | Arroz (em casca) | 0,2% | R$ 478 mil |
 
-## Safra de 2026 — estimativa — Amapá · LSPA de setembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
+## Safra de 2026 — estimativa — Amapá · LSPA de novembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
 
 | Produto | Produção estimada | Mês anterior | Dezembro de 2025 estimativa da safra 2025 | Área colhida | Rendimento |
 |---|---|---|---|---|---|
-| Cereais, leguminosas e oleaginosas | 32,8 mil toneladas | 33,3 mil toneladas | 29,3 mil toneladas | 14,0 mil ha | — |
-| Mandioca | 93,0 mil toneladas | 93,2 mil toneladas | 111,1 mil toneladas | 10,7 mil ha | 8.668 kg/ha |
+| Cereais, leguminosas e oleaginosas | 32,8 mil toneladas | 32,8 mil toneladas | 29,3 mil toneladas | 14,0 mil ha | — |
+| Mandioca | 81,5 mil toneladas | 87,9 mil toneladas | 111,1 mil toneladas | 9,7 mil ha | 8.408 kg/ha |
 | Soja | 30,5 mil toneladas | 30,5 mil toneladas | 26,2 mil toneladas | 11,5 mil ha | 2.646 kg/ha |
-| Banana | 14,7 mil toneladas | 14,7 mil toneladas | 15,1 mil toneladas | 1,7 mil ha | 8.769 kg/ha |
-| Cana-de-açúcar | 4,7 mil toneladas | 4,7 mil toneladas | 5,2 mil toneladas | 204 ha | 23.025 kg/ha |
-| Laranja | 2,9 mil toneladas | 2,7 mil toneladas | 3,2 mil toneladas | 449 ha | 6.379 kg/ha |
-| Milho (1ª Safra) | 1,6 mil toneladas | 1,9 mil toneladas | 1,9 mil toneladas | 1,6 mil ha | 968 kg/ha |
-| Feijão (2ª Safra) | 438 toneladas | 630 toneladas | 733 toneladas | 506 ha | 866 kg/ha |
-| Arroz | 320 toneladas | 356 toneladas | 450 toneladas | 363 ha | 882 kg/ha |
+| Banana | 12,0 mil toneladas | 14,0 mil toneladas | 15,1 mil toneladas | 1,5 mil ha | 7.994 kg/ha |
+| Cana-de-açúcar | 3,7 mil toneladas | 4,6 mil toneladas | 5,2 mil toneladas | 177 ha | 21.175 kg/ha |
+| Laranja | 2,8 mil toneladas | 2,8 mil toneladas | 3,2 mil toneladas | 441 ha | 6.420 kg/ha |
+| Milho (1ª Safra) | 1,6 mil toneladas | 1,6 mil toneladas | 1,9 mil toneladas | 1,6 mil ha | 968 kg/ha |
+| Feijão (2ª Safra) | 438 toneladas | 438 toneladas | 733 toneladas | 506 ha | 866 kg/ha |
+| Arroz | 320 toneladas | 320 toneladas | 450 toneladas | 363 ha | 882 kg/ha |
 
 Fonte. Produção Agrícola Municipal (PAM) do IBGE, SIDRA t/5457, como publicado; "Mil Reais" convertido para R$. Lavouras temporárias e permanentes (PAM, t/5457) e rebanhos e produção de origem animal (PPM, t/3939 e t/74). O valor da produção é o das lavouras; a pecuária é medida em cabeças e quantidades. A participação no Brasil e a posição entre as UFs são calculadas nesta página. Não é recomendação de nada.
 

@@ -1,6 +1,6 @@
 ---
 title: ITAÚ UNIBANCO HOLDING S.A. (ITUB3) — análise financeira | Atlas Mercados
-description: ITAÚ UNIBANCO HOLDING S.A. (ITUB3) teve receitas da intermediação financeira de R$ 387,1 bilhões e lucro líquido de R$ 45,8 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 559,9 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,2 e P/VPA de 2,60 sobre o último exercício. Em 2025, distribuiu R$ 49,2 bilhões em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 46 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: ITAÚ UNIBANCO HOLDING S.A. (ITUB3) teve receitas da intermediação financeira de R$ 387,1 bilhões e lucro líquido de R$ 45,8 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 460,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,3 e P/VPA de 2,25 sobre o último exercício. Em 2025, distribuiu R$ 49,2 bilhões em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 46 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/ITUB3
 ---
 <!-- https://atlasmercados.com.br/empresa/ITUB3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ IT
 
 ITAÚ UNIBANCO HOLDING S.A.
 
-ITUB3, ITUB4 · CD_CVM 19348 · Bancos · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+ITUB3, ITUB4 · CD_CVM 19348 · Bancos · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/ITUB3?base=con) [Individual](https://atlasmercados.com.br/empresa/ITUB3?base=ind)
 
-> ITAÚ UNIBANCO HOLDING S.A. (ITUB3) teve receitas da intermediação financeira de R$ 387,1 bilhões e lucro líquido de R$ 45,8 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 559,9 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,2 e P/VPA de 2,60 sobre o último exercício. Em 2025, distribuiu R$ 49,2 bilhões em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 46 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> ITAÚ UNIBANCO HOLDING S.A. (ITUB3) teve receitas da intermediação financeira de R$ 387,1 bilhões e lucro líquido de R$ 45,8 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 460,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,3 e P/VPA de 2,25 sobre o último exercício. Em 2025, distribuiu R$ 49,2 bilhões em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 46 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 387,1 bi · 2025
 
@@ -116,11 +116,11 @@ DRE · DFP · consolidado · 2025 · 40 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 11,7× mediana 8,7× faixa 6,9× – 18,4× acima da mediana
+P/L atual 9,8× mediana 9,1× faixa 7,1× – 15,3× acima da mediana
 
-P/VPA atual 2,5× mediana 1,6× faixa 1,3× – 2,5× acima da mediana
+P/VPA atual 2,1× mediana 1,7× faixa 1,4× – 2,4× acima da mediana
 
-Dividend Yield atual 8,8% mediana 5,0% faixa 2,6% – 12,7% acima da mediana
+Dividend Yield atual 10,7% mediana 5,1% faixa 2,6% – 12,7% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

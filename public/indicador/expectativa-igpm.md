@@ -1,19 +1,19 @@
 ---
-title: Expectativa do mercado para o IGP-M (mediana Focus): 5,26% (16/10/2026) — Atlas Mercados
-description: A mediana das expectativas do mercado para o IGP-M de 2026 era de 5,26% com dados até 16/10/2026, segundo a pesquisa Focus do Banco Central (63 respondentes); quatro semanas antes, em 18/09/2026, era de 4,73%. Para o IGP-M de 2027, a mediana era de 4,0%.
+title: Expectativa do mercado para o IGP-M (mediana Focus): 6,77% (18/12/2026) — Atlas Mercados
+description: A mediana das expectativas do mercado para o IGP-M de 2026 era de 6,77% com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (70 respondentes); quatro semanas antes, em 19/11/2026, era de 6,33%. Para o IGP-M de 2027, a mediana era de 4,73%.
 url: https://atlasmercados.com.br/indicador/expectativa-igpm
 ---
 <!-- https://atlasmercados.com.br/indicador/expectativa-igpm — versão Markdown da página -->
 
 # Expectativa do mercado para o IGP-M (mediana Focus)
 
-Banco Central do Brasil · semanal · 02/01/2015 a 16/10/2026 · 616 observações · coletado em 19/10/2026
+Banco Central do Brasil · semanal · 02/01/2015 a 18/12/2026 · 625 observações · coletado em 28/12/2026
 
-> A mediana das expectativas do mercado para o IGP-M de 2026 era de 5,26% com dados até 16/10/2026, segundo a pesquisa Focus do Banco Central (63 respondentes); quatro semanas antes, em 18/09/2026, era de 4,73%. Para o IGP-M de 2027, a mediana era de 4,0%.
+> A mediana das expectativas do mercado para o IGP-M de 2026 era de 6,77% com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (70 respondentes); quatro semanas antes, em 19/11/2026, era de 6,33%. Para o IGP-M de 2027, a mediana era de 4,73%.
 
-- Último · 5,26% · 16/10/2026
+- Último · 6,77% · 18/12/2026
 
-- Anterior · 5,27% · 09/10/2026
+- Anterior · 6,77% · 11/12/2026
 
 - Um ano antes
 
@@ -23,7 +23,7 @@ Banco Central do Brasil · semanal · 02/01/2015 a 16/10/2026 · 616 observaçõ
 
 - Próxima leitura · semanal, às segundas-feiras (dados até a sexta-feira anterior) · calendário da fonte
 
-## Série histórica — Expectativa do mercado para o IGP-M (mediana Focus) · semanal · 02/01/2015 a 16/10/2026
+## Série histórica — Expectativa do mercado para o IGP-M (mediana Focus) · semanal · 02/01/2015 a 18/12/2026
 
 Mediana das projeções das instituições financeiras e consultorias para o IGP-M de o ano corrente, na pesquisa Focus do Banco Central (API Olinda, ExpectativasMercadoAnuais, base de cálculo de 30 dias — a do Relatório Focus). Uma observação por semana: a última data da semana, como no relatório publicado às segundas-feiras. A série muda de ano de referência em janeiro; a mediana para o ano seguinte e o número de respondentes estão na tabela da página. Média, desvio-padrão, mínimo, máximo e a base de 5 dias úteis estão no arquivo de dados.
 
@@ -31,6 +31,15 @@ Mediana das projeções das instituições financeiras e consultorias para o IGP
 
 | Período | Expectativa do mercado para o IGP-M (mediana Focus) | Mediana para o ano seguinte | Respondentes |
 |---|---|---|---|
+| 18/12/2026 | 6,77% | 4,73% | 70 |
+| 11/12/2026 | 6,77% | 4,7% | 65 |
+| 04/12/2026 | 6,77% | 4,69% | 65 |
+| 27/11/2026 | 6,8% | 4,69% | 65 |
+| 19/11/2026 | 6,33% | 4,52% | 64 |
+| 13/11/2026 | 6,22% | 4,35% | 64 |
+| 06/11/2026 | 6,1% | 4,2% | 65 |
+| 30/10/2026 | 6,05% | 4,21% | 65 |
+| 23/10/2026 | 5,61% | 4,01% | 63 |
 | 16/10/2026 | 5,26% | 4,0% | 63 |
 | 09/10/2026 | 5,27% | 4,11% | 68 |
 | 02/10/2026 | 5,27% | 4,11% | 67 |
@@ -46,15 +55,6 @@ Mediana das projeções das instituições financeiras e consultorias para o IGP
 | 24/07/2026 | 5,42% | 4,16% | 66 |
 | 17/07/2026 | 5,55% | 4,12% | 65 |
 | 10/07/2026 | 5,61% | 4,1% | 64 |
-| 03/07/2026 | 5,68% | 4,1% | 65 |
-| 26/06/2026 | 6,15% | 4,1% | 63 |
-| 19/06/2026 | 6,15% | 4,08% | 68 |
-| 12/06/2026 | 6,22% | 4,04% | 70 |
-| 05/06/2026 | 6,1% | 4,0% | 66 |
-| 29/05/2026 | 6,0% | 4,0% | 67 |
-| 22/05/2026 | 5,91% | 4,0% | 66 |
-| 15/05/2026 | 5,63% | 4,0% | 69 |
-| 08/05/2026 | 5,6% | 4,0% | 68 |
 
 Fonte. Banco Central do Brasil — pesquisa Focus, expectativas de mercado anuais (IGP-M, mediana, base de 30 dias). O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://www.bcb.gov.br/publicacoes/focus](https://www.bcb.gov.br/publicacoes/focus). Licença: [ODbL 1.0 (Portal de Dados Abertos do BCB)](https://opendatacommons.org/licenses/odbl/1-0/). Série completa: [JSON](https://atlasmercados.com.br/indicador/expectativa-igpm.json) · [CSV](https://atlasmercados.com.br/indicador/expectativa-igpm.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

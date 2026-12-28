@@ -1,6 +1,6 @@
 ---
 title: BRAVA ENERGIA S.A. (BRAV3) — análise financeira | Atlas Mercados
-description: BRAVA ENERGIA S.A. (BRAV3) teve receita líquida de R$ 11,6 bilhões e lucro líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,7 bilhões, margem EBITDA de 40,0% sobre a receita. O valor de mercado era de R$ 10,1 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,1 e P/VPA de 0,86 sobre o último exercício. Em 2025, distribuiu R$ 57,4 milhões em dividendos (DMPL). A série anual disponível vai de 2019 a 2025. Pela participação nos contratos dos campos, produziu em média 80,6 mil de barris de óleo equivalente por dia de 09/2025 a 08/2026 (63,8 mil de barris de petróleo e 2,67 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
+description: BRAVA ENERGIA S.A. (BRAV3) teve receita líquida de R$ 11,6 bilhões e lucro líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,7 bilhões, margem EBITDA de 40,0% sobre a receita. O valor de mercado era de R$ 5,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,5 e P/VPA de 0,42 sobre o último exercício. Em 2025, distribuiu R$ 57,4 milhões em dividendos (DMPL). A série anual disponível vai de 2019 a 2025. Pela participação nos contratos dos campos, produziu em média 79,7 mil de barris de óleo equivalente por dia de 10/2025 a 09/2026 (62,9 mil de barris de petróleo e 2,67 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
 url: https://atlasmercados.com.br/empresa/BRAV3
 ---
 <!-- https://atlasmercados.com.br/empresa/BRAV3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ BR
 
 BRAVA ENERGIA S.A.
 
-BRAV3, RRRP3 · CD_CVM 25291 · Petróleo e Gás · RJ · DFP 7a · ITR 7a · último pregão 23/10/2026
+BRAV3, RRRP3 · CD_CVM 25291 · Petróleo e Gás · RJ · DFP 7a · ITR 7a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/BRAV3?base=con) [Individual](https://atlasmercados.com.br/empresa/BRAV3?base=ind)
 
-> BRAVA ENERGIA S.A. (BRAV3) teve receita líquida de R$ 11,6 bilhões e lucro líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,7 bilhões, margem EBITDA de 40,0% sobre a receita. O valor de mercado era de R$ 10,1 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,1 e P/VPA de 0,86 sobre o último exercício. Em 2025, distribuiu R$ 57,4 milhões em dividendos (DMPL). A série anual disponível vai de 2019 a 2025. Pela participação nos contratos dos campos, produziu em média 80,6 mil de barris de óleo equivalente por dia de 09/2025 a 08/2026 (63,8 mil de barris de petróleo e 2,67 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
+> BRAVA ENERGIA S.A. (BRAV3) teve receita líquida de R$ 11,6 bilhões e lucro líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,7 bilhões, margem EBITDA de 40,0% sobre a receita. O valor de mercado era de R$ 5,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,5 e P/VPA de 0,42 sobre o último exercício. Em 2025, distribuiu R$ 57,4 milhões em dividendos (DMPL). A série anual disponível vai de 2019 a 2025. Pela participação nos contratos dos campos, produziu em média 79,7 mil de barris de óleo equivalente por dia de 10/2025 a 09/2026 (62,9 mil de barris de petróleo e 2,67 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
 
 - Receita líq. · R$ 11,6 bi · 2025
 
@@ -37,18 +37,18 @@ BRAV3, RRRP3 · CD_CVM 25291 · Petróleo e Gás · RJ · DFP 7a · ITR 7a · ú
 
 2019202020212022202320242025
 
-## Produção de petróleo e gás — ANP · produção por poço × participação nos contratos (calc.) · 09/2025 a 08/2026
+## Produção de petróleo e gás — ANP · produção por poço × participação nos contratos (calc.) · 10/2025 a 09/2026
 
-- Produção · 81 mil boe/d · média diária
+- Produção · 80 mil boe/d · média diária
 
-- Petróleo e condensado · 64 mil bbl/d · média diária
+- Petróleo e condensado · 63 mil bbl/d · média diária
 
-- Gás natural · 2.668 mil m³/d · média diária
+- Gás natural · 2.671 mil m³/d · média diária
 
 | Maiores campos | Participação no contrato | Produção da companhia |
 |---|---|---|
 | ATLANTA | 80,0% | 25 mil boe/d |
-| PAPA-TERRA | 62,5% | 12 mil boe/d |
+| PAPA-TERRA | 62,5% | 11 mil boe/d |
 | CANTO DO AMARO | 100,0% | 6 mil boe/d |
 | MANATI | 45,0% | 5 mil boe/d |
 | ARGONAUTA | 23,0% | 5 mil boe/d |
@@ -112,11 +112,11 @@ DRE · DFP · consolidado · 2025 · 37 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 185,0× mediana 20,1× faixa 4,1× – 617,6× acima da mediana
+P/L atual 91,7× mediana 20,1× faixa 4,0× – 157,1× acima da mediana
 
-P/VPA atual 0,8× mediana 1,5× faixa 0,5× – 5,6× abaixo da mediana
+P/VPA atual 0,4× mediana 1,5× faixa 0,4× – 5,6× abaixo da mediana
 
-Dividend Yield atual 0,6% mediana 1,0% faixa 0,6% – 1,5% abaixo da mediana
+Dividend Yield atual 1,1% mediana 1,0% faixa 0,6% – 1,5% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

@@ -11,8 +11,8 @@ EM
 
 EMBRAER S.A. Projeção
 
-Realizado até 2T2026 · projeção de 40 trimestres (10 anos), de 3T2026 a 2T2036
+Realizado até 3T2026 · projeção de 40 trimestres (10 anos), de 4T2026 a 3T2036
 
 [← Estrutura](https://atlasmercados.com.br/valuation/EMBJ3)
 
-## Projeção trimestral — 14 premissas · 2 linhas derivadas · realizado em cinza, projetado em azul
+## Projeção trimestral — 13 premissas · 3 linhas derivadas · realizado em cinza, projetado em azul

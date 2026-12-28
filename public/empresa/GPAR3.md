@@ -101,7 +101,7 @@ DRE · DFP · individual · 2025 · 28 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 31,4× mediana 25,7× faixa 12,5× – 81,9× acima da mediana
+P/L atual 21.729,8× mediana 31,5× faixa 12,5× – 21.729,8× acima da mediana
 
 P/VPA atual 1,6× mediana 2,2× faixa 1,3× – 5,2× abaixo da mediana
 

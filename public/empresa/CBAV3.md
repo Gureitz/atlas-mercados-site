@@ -1,6 +1,6 @@
 ---
 title: COMPANHIA BRASILEIRA DE ALUMINIO (CBAV3) — análise financeira | Atlas Mercados
-description: COMPANHIA BRASILEIRA DE ALUMINIO (CBAV3) teve receita líquida de R$ 8,8 bilhões e lucro líquido de R$ 229,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,3 bilhão, margem EBITDA de 15,2% sobre a receita. O valor de mercado era de R$ 7,3 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 31,8 e P/VPA de 1,62 sobre o último exercício. Em 2025, distribuiu R$ 28,7 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,2 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: COMPANHIA BRASILEIRA DE ALUMINIO (CBAV3) teve receita líquida de R$ 8,8 bilhões e lucro líquido de R$ 229,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,3 bilhão, margem EBITDA de 15,2% sobre a receita. O valor de mercado era de R$ 7,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 61,8 e P/VPA de 1,74 sobre o último exercício. Em 2025, distribuiu R$ 28,7 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,2 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CBAV3
 ---
 <!-- https://atlasmercados.com.br/empresa/CBAV3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ CO
 
 COMPANHIA BRASILEIRA DE ALUMINIO
 
-CBAV3 · CD_CVM 25984 · Extração Mineral · SP · DFP 6a · ITR 6a · último pregão 23/10/2026
+CBAV3 · CD_CVM 25984 · Extração Mineral · SP · DFP 6a · ITR 6a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/CBAV3?base=con) [Individual](https://atlasmercados.com.br/empresa/CBAV3?base=ind)
 
-> COMPANHIA BRASILEIRA DE ALUMINIO (CBAV3) teve receita líquida de R$ 8,8 bilhões e lucro líquido de R$ 229,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,3 bilhão, margem EBITDA de 15,2% sobre a receita. O valor de mercado era de R$ 7,3 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 31,8 e P/VPA de 1,62 sobre o último exercício. Em 2025, distribuiu R$ 28,7 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,2 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> COMPANHIA BRASILEIRA DE ALUMINIO (CBAV3) teve receita líquida de R$ 8,8 bilhões e lucro líquido de R$ 229,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,3 bilhão, margem EBITDA de 15,2% sobre a receita. O valor de mercado era de R$ 7,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 61,8 e P/VPA de 1,74 sobre o último exercício. Em 2025, distribuiu R$ 28,7 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,2 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 8,8 bi · 2025
 
@@ -123,11 +123,11 @@ DRE · DFP · consolidado · 2025 · 35 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 10,2× mediana 8,1× faixa 2,5× – 30,9× acima da mediana
+P/L atual 12,5× mediana 12,5× faixa 2,6× – 59,7× acima da mediana
 
-P/VPA atual 1,4× mediana 0,8× faixa 0,4× – 2,2× acima da mediana
+P/VPA atual 1,5× mediana 0,9× faixa 0,4× – 2,3× acima da mediana
 
-Dividend Yield atual 0,4% mediana 2,5% faixa 0,4% – 7,6% abaixo da mediana
+Dividend Yield atual 0,4% mediana 1,1% faixa 0,4% – 7,6% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

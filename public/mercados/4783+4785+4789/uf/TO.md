@@ -95,7 +95,7 @@ Por UF a PAC não abre joias, relógios, usados e outros produtos: este segmento
 
 mercados_derivados.parquet · tipo="derivado" · método rateio_cempre · gerado em 2026-10-15T20:33 · [JSON](https://atlasmercados.com.br/api/mercados/derivados/4783+4785+4789.json)
 
-## Pulso mensal · PMC — Brasil · até 08/2026 · atividades da PMC que correspondem a esta categoria
+## Pulso mensal · PMC — Brasil · até 10/2026 · atividades da PMC que correspondem a esta categoria
 
 | Atividade (PMC) | Volume · acum. 12 m | Receita nominal · acum. 12 m | Volume · vs mesmo mês | Índice de volume (2022 = 100) | Concordância |
 |---|---|---|---|---|---|

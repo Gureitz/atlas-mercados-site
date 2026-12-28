@@ -1,6 +1,6 @@
 ---
 title: Pesquisa Mensal de Comércio — índices de volume e receita por atividade e UF — dados em Parquet e CSV — Atlas Mercados
-description: Pesquisa Mensal de Comércio — índices de volume e receita por atividade e UF: 276.448 linhas, de 2000-01 a 2026-08, em Parquet e CSV (dado oficial como publicado), coletado em 15/10/2026.
+description: Pesquisa Mensal de Comércio — índices de volume e receita por atividade e UF: 277.964 linhas, de 2000-01 a 2026-10, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/mercados_pmc
 ---
 <!-- https://atlasmercados.com.br/dados/mercados_pmc — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/mercados_pmc
 
 IBGE · dado oficial como publicado · mercados_pmc
 
-> Pesquisa Mensal de Comércio — índices de volume e receita por atividade e UF: 276.448 linhas, de 2000-01 a 2026-08, em Parquet e CSV (dado oficial como publicado), coletado em 15/10/2026.
+> Pesquisa Mensal de Comércio — índices de volume e receita por atividade e UF: 277.964 linhas, de 2000-01 a 2026-10, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
-- Linhas · 276.448 · 20 colunas
+- Linhas · 277.964 · 20 colunas
 
-- Período · 2000-01 – 2026-08 · cobertura temporal
+- Período · 2000-01 – 2026-10 · cobertura temporal
 
-- Coletado em · 2026-10-15 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 3,2 MB · baixar
 
@@ -60,9 +60,9 @@ import pandas as pd df = pd.read_csv("https://atlasmercados.com.br/dados/mercado
 
 | Fonte | Período | Linhas |
 |---|---|---|
-| t/8880 PMC — comércio varejista, índice geral, Brasil e UFs | 2000-01–2026-08 | 21.248 |
-| t/8882 PMC — comércio varejista por atividade, Brasil e UFs | 2000-01–2026-08 | 112.288 |
-| t/8883 PMC — comércio varejista ampliado por atividade, Brasil e UFs | 2000-01–2026-08 | 142.912 |
+| t/8880 PMC — comércio varejista, índice geral, Brasil e UFs | 2000-01–2026-10 | 21.364 |
+| t/8882 PMC — comércio varejista por atividade, Brasil e UFs | 2000-01–2026-10 | 112.904 |
+| t/8883 PMC — comércio varejista ampliado por atividade, Brasil e UFs | 2000-01–2026-10 | 143.696 |
 
 ## Como citar
 

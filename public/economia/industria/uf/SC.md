@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em Santa Catarina (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais de Santa Catarina tiveram receita líquida de vendas de R$ 373,8 bilhões, 5,9% do Brasil e a 6ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 765,5 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (23,3%), fabricação de máquinas, aparelhos e materiais elétricos (10,1%) e metalurgia (7,1%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Santa Catarina variou -1,5% contra o mês anterior, com ajuste sazonal, -0,7% contra o mesmo mês do ano anterior e -0,6% em 12 meses.
+description: Em 2024, as unidades locais industriais de Santa Catarina tiveram receita líquida de vendas de R$ 373,8 bilhões, 5,9% do Brasil e a 6ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 765,5 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (23,3%), fabricação de máquinas, aparelhos e materiais elétricos (10,1%) e metalurgia (7,1%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Santa Catarina variou -1,8% contra o mês anterior, com ajuste sazonal, -8,1% contra o mesmo mês do ano anterior e -2,3% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/SC
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/SC — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em Santa Catarina
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/SC)[Indústria](https://atlasmercados.com.br/economia/industria/uf/SC)[Construção](https://atlasmercados.com.br/economia/construcao/uf/SC)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/SC)
 
-> Em 2024, as unidades locais industriais de Santa Catarina tiveram receita líquida de vendas de R$ 373,8 bilhões, 5,9% do Brasil e a 6ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 765,5 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (23,3%), fabricação de máquinas, aparelhos e materiais elétricos (10,1%) e metalurgia (7,1%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Santa Catarina variou -1,5% contra o mês anterior, com ajuste sazonal, -0,7% contra o mesmo mês do ano anterior e -0,6% em 12 meses.
+> Em 2024, as unidades locais industriais de Santa Catarina tiveram receita líquida de vendas de R$ 373,8 bilhões, 5,9% do Brasil e a 6ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 765,5 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (23,3%), fabricação de máquinas, aparelhos e materiais elétricos (10,1%) e metalurgia (7,1%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Santa Catarina variou -1,8% contra o mês anterior, com ajuste sazonal, -8,1% contra o mesmo mês do ano anterior e -2,3% em 12 meses.
 
 - Receita líquida de vendas · R$ 373,8 bi · 5,9% do Brasil (calc.) · 6ª de 27 UFs
 
@@ -54,37 +54,37 @@ Indústria extrativa e de transformação em Santa Catarina
 | 21 Fabricação de produtos farmoquímicos e farmacêuticos | 0,2% | R$ 706,9 mi |
 | 19 Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | 0,1% | R$ 352,2 mi |
 
-## Pulso mensal — produção industrial — Santa Catarina · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Santa Catarina · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | -1,5% | -0,7% | -0,6% | 110,5 |
+| Indústria geral | -1,8% | -8,1% | -2,3% | 111,3 |
 | Indústrias extrativas | +0,0% | +0,0% | +0,0% | — |
-| Indústrias de transformação | +0,0% | -0,7% | -0,6% | 110,5 |
-| Fabricação de produtos alimentícios | +0,0% | +3,9% | +5,2% | 114,7 |
+| Indústrias de transformação | +0,0% | -8,1% | -2,3% | 111,3 |
+| Fabricação de produtos alimentícios | +0,0% | -3,6% | +2,4% | 112,8 |
 | Fabricação de bebidas | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos do fumo | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos têxteis | +0,0% | -2,6% | -1,2% | 110,6 |
-| Confecção de artigos do vestuário e acessórios | +0,0% | -12,8% | -5,4% | 93,1 |
+| Fabricação de produtos têxteis | +0,0% | -9,2% | -3,5% | 116,0 |
+| Confecção de artigos do vestuário e acessórios | +0,0% | -23,7% | -9,5% | 104,9 |
 | Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de madeira | +0,0% | +9,1% | -6,1% | 104,2 |
-| Fabricação de celulose, papel e produtos de papel | +0,0% | +0,4% | +0,8% | 107,6 |
+| Fabricação de produtos de madeira | +0,0% | +0,7% | -4,0% | 106,3 |
+| Fabricação de celulose, papel e produtos de papel | +0,0% | -1,0% | -0,2% | 105,7 |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de borracha e de material plástico | +0,0% | +4,4% | +6,1% | 124,7 |
-| Fabricação de produtos de minerais não metálicos | +0,0% | +5,4% | +3,0% | 105,4 |
-| Metalurgia | +0,0% | +7,1% | -2,5% | 115,8 |
-| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | -13,9% | -8,1% | 110,0 |
+| Fabricação de produtos de borracha e de material plástico | +0,0% | -11,4% | +5,4% | 121,2 |
+| Fabricação de produtos de minerais não metálicos | +0,0% | -11,3% | +0,2% | 99,6 |
+| Metalurgia | +0,0% | +33,0% | +3,6% | 121,0 |
+| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | -6,2% | -10,2% | 111,5 |
 | Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | -2,4% | -1,1% | 131,0 |
-| Fabricação de máquinas e equipamentos | +0,0% | -7,9% | -3,3% | 119,6 |
-| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | +14,3% | -11,2% | 95,0 |
+| Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | -19,2% | -5,9% | 129,0 |
+| Fabricação de máquinas e equipamentos | +0,0% | -9,7% | -5,3% | 114,0 |
+| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | +8,1% | -5,5% | 98,1 |
 | Fabricação de outros equipamentos de transporte, exceto veículos automotores | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de móveis | +0,0% | -11,1% | -14,7% | 67,9 |
+| Fabricação de móveis | +0,0% | -6,9% | -13,2% | 73,5 |
 | Fabricação de produtos diversos | +0,0% | +0,0% | +0,0% | — |
 | Manutenção, reparação e instalação de máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos químicos | +0,0% | -4,1% | +1,4% | 114,6 |
+| Fabricação de produtos químicos | +0,0% | -8,4% | -1,3% | 116,7 |
 
 Índice de produção física: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

@@ -1,6 +1,6 @@
 ---
 title: Importações do Brasil no mês: US$ 26,7 bilhões (setembro de 2026) — Atlas Mercados
-description: As importações brasileiras somaram US$ 26,7 bilhões em setembro de 2026, segundo o Comex Stat do MDIC (US$ FOB); nos 12 meses até lá, US$ 290,9 bilhões. Em setembro de 2025, as importações do mês haviam somado US$ 27,3 bilhões.
+description: As importações brasileiras somaram US$ 26,7 bilhões em setembro de 2026, segundo o Comex Stat do MDIC (US$ FOB); nos 12 meses até lá, US$ 291,0 bilhões. Em setembro de 2025, as importações do mês haviam somado US$ 27,3 bilhões.
 url: https://atlasmercados.com.br/indicador/importacoes
 ---
 <!-- https://atlasmercados.com.br/indicador/importacoes — versão Markdown da página -->
@@ -9,7 +9,7 @@ url: https://atlasmercados.com.br/indicador/importacoes
 
 Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) · mensal · janeiro de 1997 a setembro de 2026 · 357 observações · coletado em 18/10/2026
 
-> As importações brasileiras somaram US$ 26,7 bilhões em setembro de 2026, segundo o Comex Stat do MDIC (US$ FOB); nos 12 meses até lá, US$ 290,9 bilhões. Em setembro de 2025, as importações do mês haviam somado US$ 27,3 bilhões.
+> As importações brasileiras somaram US$ 26,7 bilhões em setembro de 2026, segundo o Comex Stat do MDIC (US$ FOB); nos 12 meses até lá, US$ 291,0 bilhões. Em setembro de 2025, as importações do mês haviam somado US$ 27,3 bilhões.
 
 - Último · US$ 26,7 bilhões · setembro de 2026
 
@@ -31,14 +31,14 @@ Valor mensal em dólares (US$ FOB) do comércio exterior brasileiro, do Comex St
 
 | Período | Importações do Brasil no mês | Acumulado em 12 meses (calc.) |
 |---|---|---|
-| setembro de 2026 | US$ 26,7 bilhões | US$ 290,9 bilhões |
-| agosto de 2026 | US$ 25,8 bilhões | US$ 291,5 bilhões |
-| julho de 2026 | US$ 27,2 bilhões | US$ 289,3 bilhões |
+| setembro de 2026 | US$ 26,7 bilhões | US$ 291,0 bilhões |
+| agosto de 2026 | US$ 25,8 bilhões | US$ 291,6 bilhões |
+| julho de 2026 | US$ 27,2 bilhões | US$ 289,4 bilhões |
 | junho de 2026 | US$ 26,5 bilhões | US$ 287,3 bilhões |
 | maio de 2026 | US$ 24,1 bilhões | US$ 284,0 bilhões |
 | abril de 2026 | US$ 23,7 bilhões | US$ 282,7 bilhões |
 | março de 2026 | US$ 25,3 bilhões | US$ 281,3 bilhões |
-| fevereiro de 2026 | US$ 22,2 bilhões | US$ 276,9 bilhões |
+| fevereiro de 2026 | US$ 22,2 bilhões | US$ 277,0 bilhões |
 | janeiro de 2026 | US$ 20,8 bilhões | US$ 278,0 bilhões |
 | dezembro de 2025 | US$ 21,4 bilhões | US$ 280,2 bilhões |
 | novembro de 2025 | US$ 22,4 bilhões | US$ 279,1 bilhões |

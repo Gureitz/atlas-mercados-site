@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Amazonas (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços do Amazonas tiveram receita bruta de serviços de R$ 45,8 bilhões, 1,2% do Brasil e a 14ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 177,7 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (46,3%), serviços profissionais, administrativos e complementares (29,7%) e serviços prestados principalmente às famílias (10,3%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Amazonas variou -2,8% contra o mês anterior, com ajuste sazonal, -4,0% contra o mesmo mês do ano anterior e -5,6% em 12 meses.
+description: Em 2024, as empresas de serviços do Amazonas tiveram receita bruta de serviços de R$ 45,8 bilhões, 1,2% do Brasil e a 14ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 177,7 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (46,3%), serviços profissionais, administrativos e complementares (29,7%) e serviços prestados principalmente às famílias (10,3%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Amazonas variou +1,0% contra o mês anterior, com ajuste sazonal, -3,3% contra o mesmo mês do ano anterior e -5,3% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/AM
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/AM — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Amazonas
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/AM)[Indústria](https://atlasmercados.com.br/economia/industria/uf/AM)[Construção](https://atlasmercados.com.br/economia/construcao/uf/AM)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/AM)
 
-> Em 2024, as empresas de serviços do Amazonas tiveram receita bruta de serviços de R$ 45,8 bilhões, 1,2% do Brasil e a 14ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 177,7 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (46,3%), serviços profissionais, administrativos e complementares (29,7%) e serviços prestados principalmente às famílias (10,3%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Amazonas variou -2,8% contra o mês anterior, com ajuste sazonal, -4,0% contra o mesmo mês do ano anterior e -5,6% em 12 meses.
+> Em 2024, as empresas de serviços do Amazonas tiveram receita bruta de serviços de R$ 45,8 bilhões, 1,2% do Brasil e a 14ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 177,7 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (46,3%), serviços profissionais, administrativos e complementares (29,7%) e serviços prestados principalmente às famílias (10,3%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Amazonas variou +1,0% contra o mês anterior, com ajuste sazonal, -3,3% contra o mesmo mês do ano anterior e -5,3% em 12 meses.
 
 - Receita bruta de serviços · R$ 45,8 bi · 1,2% do Brasil (calc.) · 14ª de 27 UFs
 
@@ -35,11 +35,11 @@ Serviços empresariais não financeiros em Amazonas
 | 5 Atividades imobiliárias | 0,8% | R$ 378,3 mi |
 | 6 Serviços de manutenção e reparação | 0,6% | R$ 285,1 mi |
 
-## Pulso mensal — volume de serviços — Amazonas · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Amazonas · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | -2,8% | -4,0% | -5,6% | 108,7 |
+| Total | +1,0% | -3,3% | -5,3% | 110,1 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

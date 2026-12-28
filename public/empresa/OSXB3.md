@@ -1,19 +1,19 @@
 ---
 title: OSX BRASIL S.A. - EM RECUPERAÇÃO JUDICIAL (OSXB3) — análise financeira | Atlas Mercados
-description: OSX BRASIL S.A. - EM RECUPERAÇÃO JUDICIAL (OSXB3) teve receita líquida de R$ 82,7 milhões e prejuízo líquido de R$ 1,1 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 242,9 milhões, margem EBITDA de -293,9% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
+description: OSX BRASIL S.A. - EM RECUPERAÇÃO JUDICIAL (OSXB3) teve receita líquida de R$ 82,7 milhões e prejuízo líquido de R$ 1,1 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 242,9 milhões, margem EBITDA de -293,9% sobre a receita. O valor de mercado era de R$ 881.451 em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/OSXB3
 ---
 <!-- https://atlasmercados.com.br/empresa/OSXB3 — versão Markdown da página -->
 
 OS
 
-OSX BRASIL S.A. - EM RECUPERAÇÃO JUDICIAL sem pregão em 90 dias
+OSX BRASIL S.A. - EM RECUPERAÇÃO JUDICIAL
 
-OSXB3 · CD_CVM 21342 · Emp. Adm. Part. - Sem Setor Principal · RJ · DFP 16a · ITR 16a
+OSXB3 · CD_CVM 21342 · Emp. Adm. Part. - Sem Setor Principal · RJ · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/OSXB3?base=con) [Individual](https://atlasmercados.com.br/empresa/OSXB3?base=ind)
 
-> OSX BRASIL S.A. - EM RECUPERAÇÃO JUDICIAL (OSXB3) teve receita líquida de R$ 82,7 milhões e prejuízo líquido de R$ 1,1 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 242,9 milhões, margem EBITDA de -293,9% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
+> OSX BRASIL S.A. - EM RECUPERAÇÃO JUDICIAL (OSXB3) teve receita líquida de R$ 82,7 milhões e prejuízo líquido de R$ 1,1 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 242,9 milhões, margem EBITDA de -293,9% sobre a receita. O valor de mercado era de R$ 881.451 em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 82,7 mi · 2025
 
@@ -90,7 +90,7 @@ DRE · DFP · consolidado · 2025 · 36 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 0,2× mediana 0,2× faixa 0,1× – 0,3× acima da mediana
+P/L atual 0,7× mediana 0,2× faixa 0,1× – 0,8× acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

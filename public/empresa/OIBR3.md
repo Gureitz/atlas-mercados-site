@@ -1,19 +1,19 @@
 ---
-title: OI S.A. - EM RECUPERAÇÃO JUDICIAL (OIBR3) — análise financeira | Atlas Mercados
-description: OI S.A. - EM RECUPERAÇÃO JUDICIAL (OIBR3) teve receita líquida de R$ 2,6 bilhões e prejuízo líquido de R$ 36,4 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 3,9 bilhões, margem EBITDA de -150,9% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
+title: MASSA FALIDA DE OI S.A. (OIBR3) — análise financeira | Atlas Mercados
+description: MASSA FALIDA DE OI S.A. (OIBR3) teve receita líquida de R$ 2,6 bilhões e prejuízo líquido de R$ 36,4 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 3,9 bilhões, margem EBITDA de -150,9% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 24/08/2026, segundo o COTAHIST).
 url: https://atlasmercados.com.br/empresa/OIBR3
 ---
 <!-- https://atlasmercados.com.br/empresa/OIBR3 — versão Markdown da página -->
 
-OI
+MA
 
-OI S.A. - EM RECUPERAÇÃO JUDICIAL sem pregão em 90 dias
+MASSA FALIDA DE OI S.A. sem pregão em 90 dias
 
-OIBR3, OIBR4 · CD_CVM 11312 · Telecomunicações · RJ · DFP 16a · ITR 15a
+OIBR3, OIBR4 · CD_CVM 11312 · Telecomunicações · RJ · DFP 16a · ITR 16a · último pregão 24/08/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/OIBR3?base=con) [Individual](https://atlasmercados.com.br/empresa/OIBR3?base=ind)
 
-> OI S.A. - EM RECUPERAÇÃO JUDICIAL (OIBR3) teve receita líquida de R$ 2,6 bilhões e prejuízo líquido de R$ 36,4 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 3,9 bilhões, margem EBITDA de -150,9% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
+> MASSA FALIDA DE OI S.A. (OIBR3) teve receita líquida de R$ 2,6 bilhões e prejuízo líquido de R$ 36,4 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 3,9 bilhões, margem EBITDA de -150,9% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 24/08/2026, segundo o COTAHIST).
 
 - Receita líq. · R$ 2,6 bi · 2025
 
@@ -97,6 +97,6 @@ DRE · DFP · consolidado · 2025 · 32 linhas · R$
 
 Como citar
 
-Atlas Mercados. OI S.A. - EM RECUPERAÇÃO JUDICIAL — demonstrações financeiras. https://atlasmercados.com.br/empresa/OIBR3. Dados: CVM Dados Abertos — DFP/ITR de OI S.A. - EM RECUPERAÇÃO JUDICIAL (CD_CVM 11312). Acesso em [data de acesso].
+Atlas Mercados. MASSA FALIDA DE OI S.A. — demonstrações financeiras. https://atlasmercados.com.br/empresa/OIBR3. Dados: CVM Dados Abertos — DFP/ITR de MASSA FALIDA DE OI S.A. (CD_CVM 11312). Acesso em [data de acesso].
 
 Identificador da série: cvm:11312 · Permalink: [https://atlasmercados.com.br/empresa/OIBR3](https://atlasmercados.com.br/empresa/OIBR3) · [licença CC BY 4.0](https://atlasmercados.com.br/licenca)

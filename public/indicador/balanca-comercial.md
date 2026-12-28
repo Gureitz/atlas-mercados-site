@@ -1,6 +1,6 @@
 ---
-title: Saldo da balança comercial no mês: US$ 7,7 bilhões (setembro de 2026) — Atlas Mercados
-description: O saldo da balança comercial brasileira — exportações menos importações, em US$ FOB — foi de US$ 7,7 bilhões em setembro de 2026, segundo o Comex Stat do MDIC; nos 12 meses até lá, US$ 84,2 bilhões. Em setembro de 2025, o saldo do mês havia sido de US$ 3,1 bilhões.
+title: Saldo da balança comercial no mês: US$ 7,2 bilhões (setembro de 2026) — Atlas Mercados
+description: O saldo da balança comercial brasileira — exportações menos importações, em US$ FOB — foi de US$ 7,2 bilhões em setembro de 2026, segundo o Comex Stat do MDIC; nos 12 meses até lá, US$ 83,4 bilhões. Em setembro de 2025, o saldo do mês havia sido de US$ 3,1 bilhões.
 url: https://atlasmercados.com.br/indicador/balanca-comercial
 ---
 <!-- https://atlasmercados.com.br/indicador/balanca-comercial — versão Markdown da página -->
@@ -9,11 +9,11 @@ url: https://atlasmercados.com.br/indicador/balanca-comercial
 
 Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) · mensal · janeiro de 1997 a setembro de 2026 · 357 observações · coletado em 18/10/2026
 
-> O saldo da balança comercial brasileira — exportações menos importações, em US$ FOB — foi de US$ 7,7 bilhões em setembro de 2026, segundo o Comex Stat do MDIC; nos 12 meses até lá, US$ 84,2 bilhões. Em setembro de 2025, o saldo do mês havia sido de US$ 3,1 bilhões.
+> O saldo da balança comercial brasileira — exportações menos importações, em US$ FOB — foi de US$ 7,2 bilhões em setembro de 2026, segundo o Comex Stat do MDIC; nos 12 meses até lá, US$ 83,4 bilhões. Em setembro de 2025, o saldo do mês havia sido de US$ 3,1 bilhões.
 
-- Último · US$ 7,7 bilhões · setembro de 2026
+- Último · US$ 7,2 bilhões · setembro de 2026
 
-- Anterior · US$ 6,9 bilhões · agosto de 2026
+- Anterior · US$ 6,8 bilhões · agosto de 2026
 
 - Um ano antes · US$ 3,1 bilhões · setembro de 2025
 
@@ -31,14 +31,14 @@ Valor mensal em dólares (US$ FOB) do comércio exterior brasileiro, do Comex St
 
 | Período | Saldo da balança comercial no mês | Acumulado em 12 meses (calc.) |
 |---|---|---|
-| setembro de 2026 | US$ 7,7 bilhões | US$ 84,2 bilhões |
-| agosto de 2026 | US$ 6,9 bilhões | US$ 79,6 bilhões |
-| julho de 2026 | US$ 6,4 bilhões | US$ 78,6 bilhões |
-| junho de 2026 | US$ 9,0 bilhões | US$ 79,2 bilhões |
-| maio de 2026 | US$ 7,4 bilhões | US$ 76,1 bilhões |
+| setembro de 2026 | US$ 7,2 bilhões | US$ 83,4 bilhões |
+| agosto de 2026 | US$ 6,8 bilhões | US$ 79,4 bilhões |
+| julho de 2026 | US$ 6,4 bilhões | US$ 78,5 bilhões |
+| junho de 2026 | US$ 9,0 bilhões | US$ 79,1 bilhões |
+| maio de 2026 | US$ 7,4 bilhões | US$ 76,0 bilhões |
 | abril de 2026 | US$ 10,6 bilhões | US$ 75,7 bilhões |
 | março de 2026 | US$ 6,5 bilhões | US$ 72,7 bilhões |
-| fevereiro de 2026 | US$ 4,1 bilhões | US$ 74,0 bilhões |
+| fevereiro de 2026 | US$ 4,0 bilhões | US$ 74,0 bilhões |
 | janeiro de 2026 | US$ 3,8 bilhões | US$ 69,5 bilhões |
 | dezembro de 2025 | US$ 9,3 bilhões | US$ 68,1 bilhões |
 | novembro de 2025 | US$ 5,8 bilhões | US$ 63,4 bilhões |

@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Goiás (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços de Goiás tiveram receita bruta de serviços de R$ 84,9 bilhões, 2,2% do Brasil e a 9ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 451,2 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (31,8%), serviços profissionais, administrativos e complementares (30,7%) e serviços de informação e comunicação (12,5%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Goiás variou -0,5% contra o mês anterior, com ajuste sazonal, -4,5% contra o mesmo mês do ano anterior e -0,7% em 12 meses.
+description: Em 2024, as empresas de serviços de Goiás tiveram receita bruta de serviços de R$ 84,9 bilhões, 2,2% do Brasil e a 9ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 451,2 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (31,8%), serviços profissionais, administrativos e complementares (30,7%) e serviços de informação e comunicação (12,5%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Goiás variou -0,8% contra o mês anterior, com ajuste sazonal, -2,2% contra o mesmo mês do ano anterior e -1,3% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/GO
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/GO — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Goiás
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/GO)[Indústria](https://atlasmercados.com.br/economia/industria/uf/GO)[Construção](https://atlasmercados.com.br/economia/construcao/uf/GO)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/GO)
 
-> Em 2024, as empresas de serviços de Goiás tiveram receita bruta de serviços de R$ 84,9 bilhões, 2,2% do Brasil e a 9ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 451,2 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (31,8%), serviços profissionais, administrativos e complementares (30,7%) e serviços de informação e comunicação (12,5%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Goiás variou -0,5% contra o mês anterior, com ajuste sazonal, -4,5% contra o mesmo mês do ano anterior e -0,7% em 12 meses.
+> Em 2024, as empresas de serviços de Goiás tiveram receita bruta de serviços de R$ 84,9 bilhões, 2,2% do Brasil e a 9ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 451,2 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (31,8%), serviços profissionais, administrativos e complementares (30,7%) e serviços de informação e comunicação (12,5%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Goiás variou -0,8% contra o mês anterior, com ajuste sazonal, -2,2% contra o mesmo mês do ano anterior e -1,3% em 12 meses.
 
 - Receita bruta de serviços · R$ 84,9 bi · 2,2% do Brasil (calc.) · 9ª de 27 UFs
 
@@ -35,24 +35,24 @@ Serviços empresariais não financeiros em Goiás
 | 7 Outras atividades de serviços | 5,4% | R$ 4,6 bi |
 | 6 Serviços de manutenção e reparação | 1,6% | R$ 1,4 bi |
 
-## Pulso mensal — volume de serviços — Goiás · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Goiás · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | -0,5% | -4,5% | -0,7% | 108,4 |
+| Total | -0,8% | -2,2% | -1,3% | 106,1 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 
-## Volume de serviços por atividade — Goiás · agosto de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
+## Volume de serviços por atividade — Goiás · outubro de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Serviços prestados às famílias | +0,0% | +3,0% | -3,8% | 113,5 |
-| Serviços de informação e comunicação | +0,0% | -2,0% | +3,8% | 125,2 |
-| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -9,9% | -3,8% | 107,0 |
-| Total | -0,5% | -4,5% | -0,7% | 108,4 |
-| Serviços profissionais, administrativos e complementares | +0,0% | +5,6% | +5,2% | 96,6 |
-| Outros serviços | +0,0% | -6,2% | +1,7% | 96,4 |
+| Serviços prestados às famílias | +0,0% | +1,8% | -2,8% | 104,3 |
+| Serviços de informação e comunicação | +0,0% | +7,9% | +3,9% | 135,6 |
+| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -9,3% | -5,4% | 100,0 |
+| Total | -0,8% | -2,2% | -1,3% | 106,1 |
+| Serviços profissionais, administrativos e complementares | +0,0% | -0,4% | +4,1% | 95,3 |
+| Outros serviços | +0,0% | +7,3% | +3,1% | 101,8 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

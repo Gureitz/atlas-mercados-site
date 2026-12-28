@@ -1,6 +1,6 @@
 ---
 title: MARISA LOJAS SA (AMAR3) — análise financeira | Atlas Mercados
-description: MARISA LOJAS SA (AMAR3) teve receita líquida de R$ 1,5 bilhão e prejuízo líquido de R$ 60,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 410,8 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,83 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+description: MARISA LOJAS SA (AMAR3) teve receita líquida de R$ 1,5 bilhão e prejuízo líquido de R$ 60,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 297,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,33 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/AMAR3
 ---
 <!-- https://atlasmercados.com.br/empresa/AMAR3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ MA
 
 MARISA LOJAS SA
 
-AMAR3 · CD_CVM 22055 · Comércio (Atacado e Varejo) · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+AMAR3 · CD_CVM 22055 · Comércio (Atacado e Varejo) · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/AMAR3?base=con) [Individual](https://atlasmercados.com.br/empresa/AMAR3?base=ind)
 
-> MARISA LOJAS SA (AMAR3) teve receita líquida de R$ 1,5 bilhão e prejuízo líquido de R$ 60,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 410,8 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,83 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+> MARISA LOJAS SA (AMAR3) teve receita líquida de R$ 1,5 bilhão e prejuízo líquido de R$ 60,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 297,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,33 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 1,5 bi · 2025
 
@@ -85,7 +85,7 @@ DRE · DFP · consolidado · 2025 · 31 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/VPA atual 6,7× mediana 1,5× faixa 0,2× – 6,7× acima da mediana
+P/VPA atual 4,9× mediana 1,5× faixa 0,2× – 5,8× acima da mediana
 
 Dividend Yield atual 0,6% mediana 0,4% faixa 0,3% – 0,6% acima da mediana
 

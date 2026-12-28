@@ -1,6 +1,6 @@
 ---
 title: População residente — estimativas anuais e Censo 2022, Brasil e UFs — dados em Parquet e CSV — Atlas Mercados
-description: População residente — estimativas anuais e Censo 2022, Brasil e UFs: 644 linhas, de 2001 a 2026, em Parquet e CSV (dado oficial como publicado), coletado em 16/10/2026.
+description: População residente — estimativas anuais e Censo 2022, Brasil e UFs: 644 linhas, de 2001 a 2026, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/populacao_ibge
 ---
 <!-- https://atlasmercados.com.br/dados/populacao_ibge — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/populacao_ibge
 
 IBGE · dado oficial como publicado · populacao_ibge
 
-> População residente — estimativas anuais e Censo 2022, Brasil e UFs: 644 linhas, de 2001 a 2026, em Parquet e CSV (dado oficial como publicado), coletado em 16/10/2026.
+> População residente — estimativas anuais e Censo 2022, Brasil e UFs: 644 linhas, de 2001 a 2026, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
 - Linhas · 644 · 25 colunas
 
 - Período · 2001 – 2026 · cobertura temporal
 
-- Coletado em · 2026-10-16 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 0,0 MB · baixar
 

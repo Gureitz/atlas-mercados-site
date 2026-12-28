@@ -116,11 +116,11 @@ Por UF a PAC não abre informática e comunicação: este segmento está dentro 
 
 mercados_derivados.parquet · tipo="derivado" · método rateio_cempre · gerado em 2026-10-15T20:33 · [JSON](https://atlasmercados.com.br/api/mercados/derivados/4751+4752.json)
 
-## Pulso mensal · PMC — Brasil · até 08/2026 · atividades da PMC que correspondem a esta categoria
+## Pulso mensal · PMC — Brasil · até 10/2026 · atividades da PMC que correspondem a esta categoria
 
 | Atividade (PMC) | Volume · acum. 12 m | Receita nominal · acum. 12 m | Volume · vs mesmo mês | Índice de volume (2022 = 100) | Concordância |
 |---|---|---|---|---|---|
-| Escritório, informática e comunicação | +15,3% | +13,2% | +9,4% | 60,8 | 1:1 |
+| Escritório, informática e comunicação | +15,5% | +14,9% | +22,9% | 79,0 | 1:1 |
 
 Fonte. IBGE, Pesquisa Anual de Comércio (SIDRA t/1407, t/1418, t/10645, t/10648, t/10653) e Pesquisa Mensal de Comércio (t/8880, t/8882, t/8883), como publicado; "Mil Reais" convertido para R$. Receita bruta de revenda = vendas de mercadorias antes de deduções; VAB = valor adicionado a preços básicos; os dois não se somam. Share e somas de UFs são calculados nesta página e marcados "(calc.)". A estimativa por UF é camada derivada, em arquivo próprio. Não é recomendação de nada.
 

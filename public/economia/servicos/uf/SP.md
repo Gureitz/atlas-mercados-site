@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em São Paulo (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços de São Paulo tiveram receita bruta de serviços de R$ 1,66 trilhão, 43,5% do Brasil e a maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 5,5 milhões de pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (29,4%), serviços de informação e comunicação (25,6%) e transportes, serviços auxiliares aos transportes e correio (22,8%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de São Paulo variou -0,1% contra o mês anterior, com ajuste sazonal, +0,9% contra o mesmo mês do ano anterior e +3,6% em 12 meses.
+description: Em 2024, as empresas de serviços de São Paulo tiveram receita bruta de serviços de R$ 1,66 trilhão, 43,5% do Brasil e a maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 5,5 milhões de pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (29,4%), serviços de informação e comunicação (25,6%) e transportes, serviços auxiliares aos transportes e correio (22,8%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de São Paulo variou -0,6% contra o mês anterior, com ajuste sazonal, -1,7% contra o mesmo mês do ano anterior e +2,6% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/SP
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/SP — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em São Paulo
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/SP)[Indústria](https://atlasmercados.com.br/economia/industria/uf/SP)[Construção](https://atlasmercados.com.br/economia/construcao/uf/SP)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/SP)
 
-> Em 2024, as empresas de serviços de São Paulo tiveram receita bruta de serviços de R$ 1,66 trilhão, 43,5% do Brasil e a maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 5,5 milhões de pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (29,4%), serviços de informação e comunicação (25,6%) e transportes, serviços auxiliares aos transportes e correio (22,8%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de São Paulo variou -0,1% contra o mês anterior, com ajuste sazonal, +0,9% contra o mesmo mês do ano anterior e +3,6% em 12 meses.
+> Em 2024, as empresas de serviços de São Paulo tiveram receita bruta de serviços de R$ 1,66 trilhão, 43,5% do Brasil e a maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 5,5 milhões de pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (29,4%), serviços de informação e comunicação (25,6%) e transportes, serviços auxiliares aos transportes e correio (22,8%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de São Paulo variou -0,6% contra o mês anterior, com ajuste sazonal, -1,7% contra o mesmo mês do ano anterior e +2,6% em 12 meses.
 
 - Receita bruta de serviços · R$ 1,7 tri · 43,5% do Brasil (calc.) · 1ª de 27 UFs
 
@@ -35,24 +35,24 @@ Serviços empresariais não financeiros em São Paulo
 | 5 Atividades imobiliárias | 2,0% | R$ 33,0 bi |
 | 6 Serviços de manutenção e reparação | 0,8% | R$ 12,8 bi |
 
-## Pulso mensal — volume de serviços — São Paulo · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — São Paulo · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | -0,1% | +0,9% | +3,6% | 110,2 |
+| Total | -0,6% | -1,7% | +2,6% | 110,2 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 
-## Volume de serviços por atividade — São Paulo · agosto de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
+## Volume de serviços por atividade — São Paulo · outubro de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Serviços prestados às famílias | +0,0% | +5,2% | +2,5% | 112,3 |
-| Serviços de informação e comunicação | +0,0% | +3,4% | +7,7% | 120,4 |
-| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -1,0% | +0,2% | 95,0 |
-| Total | -0,1% | +0,9% | +3,6% | 110,2 |
-| Serviços profissionais, administrativos e complementares | +0,0% | +1,0% | +4,0% | 127,6 |
-| Outros serviços | +0,0% | -3,4% | +0,8% | 93,5 |
+| Serviços prestados às famílias | +0,0% | +2,0% | +2,5% | 114,8 |
+| Serviços de informação e comunicação | +0,0% | -5,4% | +5,7% | 113,6 |
+| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -2,7% | -0,9% | 95,9 |
+| Total | -0,6% | -1,7% | +2,6% | 110,2 |
+| Serviços profissionais, administrativos e complementares | +0,0% | +1,6% | +3,9% | 130,8 |
+| Outros serviços | +0,0% | -0,4% | +0,1% | 97,8 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

@@ -1,6 +1,6 @@
 ---
 title: Municípios — PIB, valor adicionado e população (IBGE) — dados em Parquet e CSV — Atlas Mercados
-description: Municípios — PIB, valor adicionado e população (IBGE): 55.702 linhas, de 2022 a 2026, em Parquet e CSV (dado oficial como publicado), coletado em 20/10/2026.
+description: Municípios — PIB, valor adicionado e população (IBGE): 55.702 linhas, de 2022 a 2026, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/municipios_ibge
 ---
 <!-- https://atlasmercados.com.br/dados/municipios_ibge — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/municipios_ibge
 
 IBGE · dado oficial como publicado · municipios_ibge
 
-> Municípios — PIB, valor adicionado e população (IBGE): 55.702 linhas, de 2022 a 2026, em Parquet e CSV (dado oficial como publicado), coletado em 20/10/2026.
+> Municípios — PIB, valor adicionado e população (IBGE): 55.702 linhas, de 2022 a 2026, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
 - Linhas · 55.702 · 9 colunas
 
 - Período · 2022 – 2026 · cobertura temporal
 
-- Coletado em · 2026-10-20 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 0,3 MB · baixar
 

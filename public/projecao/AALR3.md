@@ -11,8 +11,8 @@ AA
 
 ALLIANÇA SAÚDE E PARTICIPAÇÕES S.A. Projeção
 
-Realizado até 4T2025 · projeção de 40 trimestres (10 anos), de 1T2026 a 4T2035
+Realizado até 1T2026 · projeção de 40 trimestres (10 anos), de 2T2026 a 1T2036
 
 [← Estrutura](https://atlasmercados.com.br/valuation/AALR3)
 
-## Projeção trimestral — 13 premissas · 3 linhas derivadas · realizado em cinza, projetado em azul
+## Projeção trimestral — 14 premissas · 2 linhas derivadas · realizado em cinza, projetado em azul

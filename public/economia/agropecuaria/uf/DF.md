@@ -1,6 +1,6 @@
 ---
 title: Lavouras e pecuária em Distrito Federal (2025) — Atlas Mercados
-description: Em 2025, as lavouras do Distrito Federal tiveram valor da produção de R$ 1,9 bilhão, 0,2% do Brasil e a 25ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são soja em grão (34,0%), milho em grão (22,9%) e feijão em grão (7,4%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Distrito Federal em 2026 foi estimada em 905,2 mil toneladas, 0,5% abaixo da estimativa de dezembro para a safra de 2025; a de soja, em 360,4 mil toneladas; a de milho (1ª e 2ª safras somadas), em 374,3 mil toneladas.
+description: Em 2025, as lavouras do Distrito Federal tiveram valor da produção de R$ 1,9 bilhão, 0,2% do Brasil e a 25ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são soja em grão (34,0%), milho em grão (22,9%) e feijão em grão (7,4%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Distrito Federal em 2026 foi estimada em 905,2 mil toneladas, 0,5% abaixo da estimativa de dezembro para a safra de 2025; a de soja, em 360,4 mil toneladas; a de milho (1ª e 2ª safras somadas), em 374,3 mil toneladas.
 url: https://atlasmercados.com.br/economia/agropecuaria/uf/DF
 ---
 <!-- https://atlasmercados.com.br/economia/agropecuaria/uf/DF — versão Markdown da página -->
@@ -13,7 +13,7 @@ Lavouras e pecuária em Distrito Federal
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/DF)[Indústria](https://atlasmercados.com.br/economia/industria/uf/DF)[Construção](https://atlasmercados.com.br/economia/construcao/uf/DF)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/DF)
 
-> Em 2025, as lavouras do Distrito Federal tiveram valor da produção de R$ 1,9 bilhão, 0,2% do Brasil e a 25ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são soja em grão (34,0%), milho em grão (22,9%) e feijão em grão (7,4%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Distrito Federal em 2026 foi estimada em 905,2 mil toneladas, 0,5% abaixo da estimativa de dezembro para a safra de 2025; a de soja, em 360,4 mil toneladas; a de milho (1ª e 2ª safras somadas), em 374,3 mil toneladas.
+> Em 2025, as lavouras do Distrito Federal tiveram valor da produção de R$ 1,9 bilhão, 0,2% do Brasil e a 25ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são soja em grão (34,0%), milho em grão (22,9%) e feijão em grão (7,4%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Distrito Federal em 2026 foi estimada em 905,2 mil toneladas, 0,5% abaixo da estimativa de dezembro para a safra de 2025; a de soja, em 360,4 mil toneladas; a de milho (1ª e 2ª safras somadas), em 374,3 mil toneladas.
 
 - Valor da produção das lavouras · R$ 1,9 bi · 0,2% do Brasil (calc.) · 25ª de 27 UFs
 
@@ -39,7 +39,7 @@ Lavouras e pecuária em Distrito Federal
 | Trigo (em grão) | 1,4% | R$ 26,1 mi |
 | Banana (cacho) | 1,2% | R$ 22,0 mi |
 
-## Safra de 2026 — estimativa — Distrito Federal · LSPA de setembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
+## Safra de 2026 — estimativa — Distrito Federal · LSPA de novembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
 
 | Produto | Produção estimada | Mês anterior | Dezembro de 2025 estimativa da safra 2025 | Área colhida | Rendimento |
 |---|---|---|---|---|---|

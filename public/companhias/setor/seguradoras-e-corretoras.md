@@ -13,12 +13,12 @@ url: https://atlasmercados.com.br/companhias/setor/seguradoras-e-corretoras
 
 | # | Ticker | Companhia | Receita | Lucro líq. | Margem | Valor de mercado | P/L | P/VPA | DY | Exerc. |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | PSSA3 | PORTO SEGURO S.A. | R$ 40,9 bi | R$ 3,4 bi | 8,4% | R$ 33,4 bi | 9,7× | 2,1× | 4,5% | 2025 |
-| 2 | IRBR3 | IRB - BRASIL RESSEGUROS S.A. | R$ 5,2 bi | R$ 390,9 mi | 7,5% | R$ 5,5 bi | 14,2× | 1,0× | 0,9% | 2025 |
-| 3 | QUAL3 | QUALICORP CONSULTORIA E CORRETORA DE SEGUROS S.A. | R$ 1,4 bi | R$ 17,0 mi | 1,2% | R$ 633,4 mi | 37,1× | 0,5× | 0,4% | 2025 |
-| 4 | WIZC3 | WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A. | R$ 1,4 bi | R$ 367,7 mi | 26,6% | R$ 1,1 bi | 3,1× | 0,9× | 4,4% | 2025 |
-| 5 | CXSE3 | CAIXA SEGURIDADE PARTICIPAÇÕES S.A. holding | R$ 0 | R$ 4,3 bi | n/d | R$ 64,2 bi | 15,0× | 4,7× | 6,1% | 2025 |
-| 6 | BBSE3 | BB SEGURIDADE PARTICIPAÇÕES S.A. holding | R$ 0 | R$ 9,0 bi | n/d | R$ 84,8 bi | 9,4× | 8,2× | 10,3% | 2025 |
+| 1 | PSSA3 | PORTO SEGURO S.A. | R$ 40,9 bi | R$ 3,4 bi | 8,4% | R$ 25,8 bi | 7,6× | 1,6× | 5,9% | 2025 |
+| 2 | IRBR3 | IRB - BRASIL RESSEGUROS S.A. | R$ 5,2 bi | R$ 390,9 mi | 7,5% | R$ 4,8 bi | 12,2× | 0,9× | 1,0% | 2025 |
+| 3 | QUAL3 | QUALICORP CONSULTORIA E CORRETORA DE SEGUROS S.A. | R$ 1,4 bi | R$ 17,0 mi | 1,2% | R$ 477,1 mi | 44,7× | 0,4× | 0,5% | 2025 |
+| 4 | WIZC3 | WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A. | R$ 1,4 bi | R$ 367,7 mi | 26,6% | R$ 893,9 mi | 4,4× | 1,3× | 5,6% | 2025 |
+| 5 | BBSE3 | BB SEGURIDADE PARTICIPAÇÕES S.A. holding | R$ 0 | R$ 9,0 bi | n/d | R$ 70,4 bi | 7,8× | 6,8× | 12,4% | 2025 |
+| 6 | CXSE3 | CAIXA SEGURIDADE PARTICIPAÇÕES S.A. holding | R$ 0 | R$ 4,3 bi | n/d | R$ 56,5 bi | 13,2× | 4,2× | 6,9% | 2025 |
 
 Setor de atividade do cadastro da CVM, com as holdings do setor ("Emp. Adm. Part.") juntadas a ele. Receita é a conta 3.01 da DRE (nos bancos, receitas da intermediação financeira); valor de mercado é o último preço da B3 × ações informadas à CVM; P/L e P/VPA só com lucro e patrimônio positivos. Veja também os [mercados do IBGE](https://atlasmercados.com.br/mercados), que medem o setor inteiro, não só as listadas.
 

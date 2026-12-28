@@ -1,6 +1,6 @@
 ---
 title: VIBRA ENERGIA S/A (VBBR3) — análise financeira | Atlas Mercados
-description: VIBRA ENERGIA S/A (VBBR3) teve receita líquida de R$ 189,1 bilhões e lucro líquido de R$ 2,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 5,9 bilhões, margem EBITDA de 3,1% sobre a receita. O valor de mercado era de R$ 42,9 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,7 e P/VPA de 2,07 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2016 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,1 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: VIBRA ENERGIA S/A (VBBR3) teve receita líquida de R$ 189,1 bilhões e lucro líquido de R$ 2,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 5,9 bilhões, margem EBITDA de 3,1% sobre a receita. O valor de mercado era de R$ 38,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 19,2 e P/VPA de 1,87 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2016 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,1 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/VBBR3
 ---
 <!-- https://atlasmercados.com.br/empresa/VBBR3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ VI
 
 VIBRA ENERGIA S/A
 
-VBBR3, BRDT3 · CD_CVM 24295 · Comércio (Atacado e Varejo) · RJ · DFP 10a · ITR 10a · último pregão 23/10/2026
+VBBR3, BRDT3 · CD_CVM 24295 · Comércio (Atacado e Varejo) · RJ · DFP 10a · ITR 10a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/VBBR3?base=con) [Individual](https://atlasmercados.com.br/empresa/VBBR3?base=ind)
 
-> VIBRA ENERGIA S/A (VBBR3) teve receita líquida de R$ 189,1 bilhões e lucro líquido de R$ 2,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 5,9 bilhões, margem EBITDA de 3,1% sobre a receita. O valor de mercado era de R$ 42,9 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,7 e P/VPA de 2,07 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2016 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,1 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> VIBRA ENERGIA S/A (VBBR3) teve receita líquida de R$ 189,1 bilhões e lucro líquido de R$ 2,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 5,9 bilhões, margem EBITDA de 3,1% sobre a receita. O valor de mercado era de R$ 38,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 19,2 e P/VPA de 1,87 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2016 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,1 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 189,1 bi · 2025
 
@@ -126,11 +126,11 @@ DRE · DFP · consolidado · 2025 · 38 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 8,5× mediana 8,2× faixa 2,1× – 36,2× acima da mediana
+P/L atual 7,6× mediana 8,0× faixa 2,1× – 36,2× abaixo da mediana
 
-P/VPA atual 1,8× mediana 1,7× faixa 0,9× – 2,9× acima da mediana
+P/VPA atual 1,6× mediana 1,7× faixa 0,9× – 2,9× abaixo da mediana
 
-Dividend Yield atual 2,9% mediana 6,0% faixa 2,8% – 12,5% abaixo da mediana
+Dividend Yield atual 3,2% mediana 6,0% faixa 2,8% – 12,5% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

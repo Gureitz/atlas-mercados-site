@@ -1,6 +1,6 @@
 ---
 title: AZEVEDO & TRAVASSOS ENERGIA S.A. (AZTE3) — análise financeira | Atlas Mercados
-description: AZEVEDO & TRAVASSOS ENERGIA S.A. (AZTE3) teve receita líquida de R$ 2,9 milhões e prejuízo líquido de R$ 9,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 48,8 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,20 sobre o último exercício. A série anual disponível vai de 2024 a 2025.
+description: AZEVEDO & TRAVASSOS ENERGIA S.A. (AZTE3) teve receita líquida de R$ 2,9 milhões e prejuízo líquido de R$ 9,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 24,0 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,10 sobre o último exercício. A série anual disponível vai de 2024 a 2025.
 url: https://atlasmercados.com.br/empresa/AZTE3
 ---
 <!-- https://atlasmercados.com.br/empresa/AZTE3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ AZ
 
 AZEVEDO & TRAVASSOS ENERGIA S.A.
 
-AZTE3 · CD_CVM 27626 · Petróleo e Gás · SP · DFP 3a · ITR 3a · último pregão 23/10/2026
+AZTE3 · CD_CVM 27626 · Petróleo e Gás · SP · DFP 3a · ITR 3a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/AZTE3?base=con) [Individual](https://atlasmercados.com.br/empresa/AZTE3?base=ind)
 
-> AZEVEDO & TRAVASSOS ENERGIA S.A. (AZTE3) teve receita líquida de R$ 2,9 milhões e prejuízo líquido de R$ 9,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 48,8 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,20 sobre o último exercício. A série anual disponível vai de 2024 a 2025.
+> AZEVEDO & TRAVASSOS ENERGIA S.A. (AZTE3) teve receita líquida de R$ 2,9 milhões e prejuízo líquido de R$ 9,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 24,0 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,10 sobre o último exercício. A série anual disponível vai de 2024 a 2025.
 
 - Receita líq. · R$ 2,9 mi · 2025
 
@@ -86,7 +86,7 @@ DRE · DFP · consolidado · 2025 · 32 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/VPA atual 0,2× mediana 0,6× faixa 0,0× – 1,1× abaixo da mediana
+P/VPA atual 0,1× mediana 0,5× faixa 0,0× – 1,1× abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

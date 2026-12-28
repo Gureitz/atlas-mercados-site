@@ -9,7 +9,7 @@ TE
 
 TEKA TECELAGEM KUEHNRICH SA - EM RECUPERAÇÃO JUDICIAL registro suspenso(a) - decisão adm na CVM sem pregão em 90 dias
 
-TEKA3, TEKA4 · CD_CVM 11223 · Têxtil e Vestuário · SC · DFP 16a · ITR 15a
+TEKA3, TEKA4 · CD_CVM 11223 · Têxtil e Vestuário · SC · DFP 16a · ITR 16a
 
 [Consolidado](https://atlasmercados.com.br/empresa/TEKA3?base=con) [Individual](https://atlasmercados.com.br/empresa/TEKA3?base=ind)
 

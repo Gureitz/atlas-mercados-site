@@ -1,19 +1,19 @@
 ---
 title: MANUFATURA DE BRINQUEDOS ESTRELA SA (ESTR3) — análise financeira | Atlas Mercados
-description: MANUFATURA DE BRINQUEDOS ESTRELA SA (ESTR3) teve receita líquida de R$ 150,8 milhões e lucro líquido de R$ 142,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 251,3 milhões, margem EBITDA de 166,6% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 20/05/2026, segundo o COTAHIST).
+description: MANUFATURA DE BRINQUEDOS ESTRELA SA (ESTR3) teve receita líquida de R$ 150,8 milhões e lucro líquido de R$ 142,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 251,3 milhões, margem EBITDA de 166,6% sobre a receita. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/ESTR3
 ---
 <!-- https://atlasmercados.com.br/empresa/ESTR3 — versão Markdown da página -->
 
 MA
 
-MANUFATURA DE BRINQUEDOS ESTRELA SA sem pregão em 90 dias
+MANUFATURA DE BRINQUEDOS ESTRELA SA
 
-ESTR3, ESTR4 · CD_CVM 8427 · Brinquedos e Lazer · SP · DFP 16a · ITR 15a · último pregão 20/05/2026
+ESTR3, ESTR4 · CD_CVM 8427 · Brinquedos e Lazer · SP · DFP 16a · ITR 15a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/ESTR3?base=con) [Individual](https://atlasmercados.com.br/empresa/ESTR3?base=ind)
 
-> MANUFATURA DE BRINQUEDOS ESTRELA SA (ESTR3) teve receita líquida de R$ 150,8 milhões e lucro líquido de R$ 142,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 251,3 milhões, margem EBITDA de 166,6% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 20/05/2026, segundo o COTAHIST).
+> MANUFATURA DE BRINQUEDOS ESTRELA SA (ESTR3) teve receita líquida de R$ 150,8 milhões e lucro líquido de R$ 142,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 251,3 milhões, margem EBITDA de 166,6% sobre a receita. A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 150,8 mi · 2025
 

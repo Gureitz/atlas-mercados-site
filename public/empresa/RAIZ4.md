@@ -1,6 +1,6 @@
 ---
 title: RAÍZEN S.A. (RAIZ4) — análise financeira | Atlas Mercados
-description: RAÍZEN S.A. (RAIZ4) teve receita líquida de R$ 225,8 bilhões e prejuízo líquido de R$ 27,1 bilhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,0 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,3 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: RAÍZEN S.A. (RAIZ4) teve receita líquida de R$ 225,8 bilhões e prejuízo líquido de R$ 27,1 bilhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,1 bilhões em 30/10/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,3 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/RAIZ4
 ---
 <!-- https://atlasmercados.com.br/empresa/RAIZ4 — versão Markdown da página -->
@@ -9,11 +9,11 @@ RA
 
 RAÍZEN S.A.
 
-RAIZ4 · CD_CVM 25917 · Comércio (Atacado e Varejo) · RJ · DFP 7a · ITR 7a · último pregão 23/10/2026
+RAIZ4 · CD_CVM 25917 · Comércio (Atacado e Varejo) · RJ · DFP 7a · ITR 7a · último pregão 30/10/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/RAIZ4?base=con) [Individual](https://atlasmercados.com.br/empresa/RAIZ4?base=ind)
 
-> RAÍZEN S.A. (RAIZ4) teve receita líquida de R$ 225,8 bilhões e prejuízo líquido de R$ 27,1 bilhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,0 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,3 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> RAÍZEN S.A. (RAIZ4) teve receita líquida de R$ 225,8 bilhões e prejuízo líquido de R$ 27,1 bilhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,1 bilhões em 30/10/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,3 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 225,8 bi · 2026
 
@@ -126,11 +126,11 @@ DRE · DFP · consolidado · 2026 · 38 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 23,3× mediana 17,7× faixa 7,1× – 290,6× acima da mediana
+P/L atual 24,8× mediana 18,0× faixa 7,4× – 471,1× acima da mediana
 
-P/VPA atual 0,4× mediana 1,4× faixa 0,4× – 3,4× abaixo da mediana
+P/VPA atual 0,4× mediana 1,5× faixa 0,4× – 3,5× abaixo da mediana
 
-Dividend Yield atual 100,9% mediana 5,8% faixa 0,2% – 188,6% acima da mediana
+Dividend Yield atual 63,6% mediana 6,5% faixa 0,2% – 188,6% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

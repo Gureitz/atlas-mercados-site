@@ -1,6 +1,6 @@
 ---
 title: SENDAS DISTRIBUIDORA S.A. (ASAI3) — análise financeira | Atlas Mercados
-description: SENDAS DISTRIBUIDORA S.A. (ASAI3) teve receita líquida de R$ 77,3 bilhões e lucro líquido de R$ 497,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 18,7 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 37,6 e P/VPA de 3,36 sobre o último exercício. Em 2025, distribuiu R$ 140,0 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 120 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: SENDAS DISTRIBUIDORA S.A. (ASAI3) teve receita líquida de R$ 77,3 bilhões e lucro líquido de R$ 497,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 13,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 26,9 e P/VPA de 2,40 sobre o último exercício. Em 2025, distribuiu R$ 140,0 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 120 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/ASAI3
 ---
 <!-- https://atlasmercados.com.br/empresa/ASAI3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ SE
 
 SENDAS DISTRIBUIDORA S.A.
 
-ASAI3 · CD_CVM 25372 · Comércio (Atacado e Varejo) · SP · DFP 7a · ITR 7a · último pregão 23/10/2026
+ASAI3 · CD_CVM 25372 · Comércio (Atacado e Varejo) · SP · DFP 7a · ITR 7a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/ASAI3?base=con) [Individual](https://atlasmercados.com.br/empresa/ASAI3?base=ind)
 
-> SENDAS DISTRIBUIDORA S.A. (ASAI3) teve receita líquida de R$ 77,3 bilhões e lucro líquido de R$ 497,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 18,7 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 37,6 e P/VPA de 3,36 sobre o último exercício. Em 2025, distribuiu R$ 140,0 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 120 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> SENDAS DISTRIBUIDORA S.A. (ASAI3) teve receita líquida de R$ 77,3 bilhões e lucro líquido de R$ 497,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 13,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 26,9 e P/VPA de 2,40 sobre o último exercício. Em 2025, distribuiu R$ 140,0 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 120 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 77,3 bi · 2025
 
@@ -107,11 +107,11 @@ DRE · DFP · individual · 2025 · 33 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 19,1× mediana 15,5× faixa 2,7× – 25,0× acima da mediana
+P/L atual 13,6× mediana 15,7× faixa 2,9× – 25,0× abaixo da mediana
 
-P/VPA atual 2,9× mediana 3,6× faixa 1,6× – 17,0× abaixo da mediana
+P/VPA atual 2,1× mediana 3,0× faixa 1,6× – 17,0× abaixo da mediana
 
-Dividend Yield atual 0,8% mediana 1,1% faixa 0,6% – 7,3% abaixo da mediana
+Dividend Yield atual 1,1% mediana 1,1% faixa 0,6% – 7,3% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

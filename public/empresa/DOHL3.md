@@ -1,6 +1,6 @@
 ---
 title: DOHLER S.A. (DOHL3) — análise financeira | Atlas Mercados
-description: DOHLER S.A. (DOHL3) teve receita líquida de R$ 623,1 milhões e lucro líquido de R$ 10,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 427,3 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 41,7 e P/VPA de 0,61 sobre o último exercício. Em 2025, distribuiu R$ 3,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
+description: DOHLER S.A. (DOHL3) teve receita líquida de R$ 623,1 milhões e lucro líquido de R$ 10,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 410,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 40,0 e P/VPA de 0,59 sobre o último exercício. Em 2025, distribuiu R$ 3,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/DOHL3
 ---
 <!-- https://atlasmercados.com.br/empresa/DOHL3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ DO
 
 DOHLER S.A.
 
-DOHL3, DOHL4 · CD_CVM 5207 · Têxtil e Vestuário · SC · DFP 16a · ITR 16a · último pregão 23/10/2026
+DOHL3, DOHL4 · CD_CVM 5207 · Têxtil e Vestuário · SC · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/DOHL3?base=con) [Individual](https://atlasmercados.com.br/empresa/DOHL3?base=ind)
 
-> DOHLER S.A. (DOHL3) teve receita líquida de R$ 623,1 milhões e lucro líquido de R$ 10,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 427,3 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 41,7 e P/VPA de 0,61 sobre o último exercício. Em 2025, distribuiu R$ 3,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
+> DOHLER S.A. (DOHL3) teve receita líquida de R$ 623,1 milhões e lucro líquido de R$ 10,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 410,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 40,0 e P/VPA de 0,59 sobre o último exercício. Em 2025, distribuiu R$ 3,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 623,1 mi · 2025
 
@@ -82,11 +82,11 @@ DRE · DFP · individual · 2025 · 28 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 957,5× mediana 26,1× faixa 3,4× – 4.003,1× acima da mediana
+P/L atual 956,8× mediana 26,1× faixa 3,4× – 4.003,1× acima da mediana
 
 P/VPA atual 0,6× mediana 0,6× faixa 0,4× – 3,1× abaixo da mediana
 
-Dividend Yield atual 0,8% mediana 2,2% faixa 0,4% – 7,1% abaixo da mediana
+Dividend Yield atual 0,8% mediana 2,0% faixa 0,4% – 7,1% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

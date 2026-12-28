@@ -1,6 +1,6 @@
 ---
 title: Pesquisa Mensal de Comércio (PMC) — glossário — Atlas Mercados
-description: A Pesquisa Mensal de Comércio (PMC) do IBGE mede, todo mês, o volume e a receita nominal de vendas do varejo e do varejo ampliado (que inclui veículos, material de construção e atacado alimentício), em números-índice com base na média de 2022 = 100; o dado mais recente no site é de 08/2026.
+description: A Pesquisa Mensal de Comércio (PMC) do IBGE mede, todo mês, o volume e a receita nominal de vendas do varejo e do varejo ampliado (que inclui veículos, material de construção e atacado alimentício), em números-índice com base na média de 2022 = 100; o dado mais recente no site é de 10/2026.
 url: https://atlasmercados.com.br/glossario/pmc
 ---
 <!-- https://atlasmercados.com.br/glossario/pmc — versão Markdown da página -->
@@ -9,7 +9,7 @@ url: https://atlasmercados.com.br/glossario/pmc
 
 [Glossário](https://atlasmercados.com.br/glossario) · O que é a Pesquisa Mensal de Comércio (PMC) do IBGE?
 
-> A Pesquisa Mensal de Comércio (PMC) do IBGE mede, todo mês, o volume e a receita nominal de vendas do varejo e do varejo ampliado (que inclui veículos, material de construção e atacado alimentício), em números-índice com base na média de 2022 = 100; o dado mais recente no site é de 08/2026.
+> A Pesquisa Mensal de Comércio (PMC) do IBGE mede, todo mês, o volume e a receita nominal de vendas do varejo e do varejo ampliado (que inclui veículos, material de construção e atacado alimentício), em números-índice com base na média de 2022 = 100; o dado mais recente no site é de 10/2026.
 
 É um índice, não um valor em reais: diz a direção e o ritmo das vendas, nunca o tamanho do mercado (que vem da PAC). A amostra cobre empresas com 20 ou mais pessoas ocupadas.
 

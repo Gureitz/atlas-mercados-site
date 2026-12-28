@@ -1,6 +1,6 @@
 ---
 title: ALFA HOLDINGS S.A. (RPAD3) — análise financeira | Atlas Mercados
-description: ALFA HOLDINGS S.A. (RPAD3) teve receitas da intermediação financeira de R$ 0 e lucro líquido de R$ 82,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 654,5 milhões em 19/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,0 e P/VPA de 0,64 sobre o último exercício. Em 2025, distribuiu R$ 432.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
+description: ALFA HOLDINGS S.A. (RPAD3) teve receitas da intermediação financeira de R$ 0 e lucro líquido de R$ 82,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 739,1 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,0 e P/VPA de 0,73 sobre o último exercício. Em 2025, distribuiu R$ 432.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/RPAD3
 ---
 <!-- https://atlasmercados.com.br/empresa/RPAD3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ AL
 
 ALFA HOLDINGS S.A.
 
-RPAD3, RPAD5, RPAD6 · CD_CVM 9954 · Emp. Adm. Part. - Intermediação Financeira · SP · DFP 16a · ITR 16a · último pregão 19/10/2026
+RPAD3, RPAD5, RPAD6 · CD_CVM 9954 · Emp. Adm. Part. - Intermediação Financeira · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/RPAD3?base=con) [Individual](https://atlasmercados.com.br/empresa/RPAD3?base=ind)
 
-> ALFA HOLDINGS S.A. (RPAD3) teve receitas da intermediação financeira de R$ 0 e lucro líquido de R$ 82,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 654,5 milhões em 19/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,0 e P/VPA de 0,64 sobre o último exercício. Em 2025, distribuiu R$ 432.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
+> ALFA HOLDINGS S.A. (RPAD3) teve receitas da intermediação financeira de R$ 0 e lucro líquido de R$ 82,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 739,1 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,0 e P/VPA de 0,73 sobre o último exercício. Em 2025, distribuiu R$ 432.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 0 · 2025
 
@@ -89,9 +89,9 @@ DRE · DFP · individual · 2025 · 35 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 8,8× mediana 19,2× faixa 6,5× – 47,8× abaixo da mediana
+P/L atual 9,9× mediana 16,7× faixa 6,5× – 47,8× abaixo da mediana
 
-P/VPA atual 0,6× mediana 0,6× faixa 0,4× – 0,7× acima da mediana
+P/VPA atual 0,7× mediana 0,6× faixa 0,4× – 0,7× acima da mediana
 
 Dividend Yield atual 0,1% mediana 1,5% faixa 0,1% – 4,3% abaixo da mediana
 

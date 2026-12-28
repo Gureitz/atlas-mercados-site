@@ -9,7 +9,7 @@ AF
 
 AFLUENTE TRANSMISSÃO DE ENERGIA ELETRICA S/A
 
-AFLT3 · CD_CVM 22179 · Energia Elétrica · RJ · DFP 16a · ITR 16a · último pregão 23/10/2026
+AFLT3 · CD_CVM 22179 · Energia Elétrica · RJ · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/AFLT3?base=con) [Individual](https://atlasmercados.com.br/empresa/AFLT3?base=ind)
 

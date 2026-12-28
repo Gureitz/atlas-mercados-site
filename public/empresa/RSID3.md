@@ -1,19 +1,19 @@
 ---
 title: ROSSI RESIDENCIAL S.A. - EM RECUPERAÇÃO JUDICIAL (RSID3) — análise financeira | Atlas Mercados
-description: ROSSI RESIDENCIAL S.A. - EM RECUPERAÇÃO JUDICIAL (RSID3) teve receita líquida de R$ 25,9 milhões e prejuízo líquido de R$ 155,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 79,1 milhões, margem EBITDA de -305,9% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
+description: ROSSI RESIDENCIAL S.A. - EM RECUPERAÇÃO JUDICIAL (RSID3) teve receita líquida de R$ 25,9 milhões e prejuízo líquido de R$ 155,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 79,1 milhões, margem EBITDA de -305,9% sobre a receita. O valor de mercado era de R$ 35,7 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/RSID3
 ---
 <!-- https://atlasmercados.com.br/empresa/RSID3 — versão Markdown da página -->
 
 RO
 
-ROSSI RESIDENCIAL S.A. - EM RECUPERAÇÃO JUDICIAL registro suspenso(a) - decisão adm na CVM sem pregão em 90 dias
+ROSSI RESIDENCIAL S.A. - EM RECUPERAÇÃO JUDICIAL
 
-RSID3 · CD_CVM 16306 · Construção Civil, Mat. Constr. e Decoração · SP · DFP 16a · ITR 16a
+RSID3 · CD_CVM 16306 · Construção Civil, Mat. Constr. e Decoração · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/RSID3?base=con) [Individual](https://atlasmercados.com.br/empresa/RSID3?base=ind)
 
-> ROSSI RESIDENCIAL S.A. - EM RECUPERAÇÃO JUDICIAL (RSID3) teve receita líquida de R$ 25,9 milhões e prejuízo líquido de R$ 155,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 79,1 milhões, margem EBITDA de -305,9% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
+> ROSSI RESIDENCIAL S.A. - EM RECUPERAÇÃO JUDICIAL (RSID3) teve receita líquida de R$ 25,9 milhões e prejuízo líquido de R$ 155,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 79,1 milhões, margem EBITDA de -305,9% sobre a receita. O valor de mercado era de R$ 35,7 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 25,9 mi · 2025
 
@@ -87,7 +87,7 @@ DRE · DFP · consolidado · 2025 · 33 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 1,1× mediana 1,0× faixa 0,8× – 5,5× acima da mediana
+P/L atual 0,3× mediana 0,9× faixa 0,2× – 13,2× abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

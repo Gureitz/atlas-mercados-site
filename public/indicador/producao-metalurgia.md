@@ -1,29 +1,29 @@
 ---
-title: Produção da metalurgia — variação contra o mesmo mês do ano anterior: 3,7% (agosto de 2026) — Atlas Mercados
-description: A produção da metalurgia variou 3,7% em agosto de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de 0,3%. Um ano antes, em agosto de 2025, a variação contra o mesmo mês era de 0,1%.
+title: Produção da metalurgia — variação contra o mesmo mês do ano anterior: -3,9% (outubro de 2026) — Atlas Mercados
+description: A produção da metalurgia variou -3,9% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de 0,1%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de -1,2%.
 url: https://atlasmercados.com.br/indicador/producao-metalurgia
 ---
 <!-- https://atlasmercados.com.br/indicador/producao-metalurgia — versão Markdown da página -->
 
 # Produção da metalurgia — variação contra o mesmo mês do ano anterior
 
-IBGE · mensal · setembro de 2024 a agosto de 2026 · 24 observações · coletado em 18/10/2026
+IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · coletado em 28/12/2026
 
-> A produção da metalurgia variou 3,7% em agosto de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de 0,3%. Um ano antes, em agosto de 2025, a variação contra o mesmo mês era de 0,1%.
+> A produção da metalurgia variou -3,9% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de 0,1%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de -1,2%.
 
-- Último · 3,7% · agosto de 2026
+- Último · -3,9% · outubro de 2026
 
-- Anterior · 2,4% · julho de 2026
+- Anterior · 1,9% · setembro de 2026
 
-- Um ano antes · 0,1% · agosto de 2025
+- Um ano antes · -1,2% · outubro de 2025
 
-- Máximo da série · 8,7% · outubro de 2024
+- Máximo da série · 7,4% · novembro de 2024
 
 - Mínimo da série · -5,7% · dezembro de 2025
 
-- Próxima leitura · 05/11/2026 · calendário do IBGE
+- Próxima leitura · 07/01/2027 · calendário do IBGE
 
-## Série histórica — Produção da metalurgia — variação contra o mesmo mês do ano anterior · mensal · setembro de 2024 a agosto de 2026
+## Série histórica — Produção da metalurgia — variação contra o mesmo mês do ano anterior · mensal · novembro de 2024 a outubro de 2026
 
 Variação contra o mesmo mês do ano anterior, do índice de produção física da Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888, base média de 2022 = 100). O índice, a variação acumulada no ano e em 12 meses estão na tabela da página e no arquivo de dados; o IBGE revisa os meses recentes. Índice mede direção e ritmo, não tamanho: o tamanho do setor está em /economia.
 
@@ -31,14 +31,16 @@ Variação contra o mesmo mês do ano anterior, do índice de produção física
 
 | Período | Produção da metalurgia — variação contra o mesmo mês do ano anterior | Acumulado em 12 meses | Número-índice (2022 = 100) |
 |---|---|---|---|
-| agosto de 2026 | 3,7% | 0,3% | 109,49 |
-| julho de 2026 | 2,4% | 0,0% | 108,06 |
-| junho de 2026 | 4,0% | -0,3% | 105,35 |
-| maio de 2026 | 1,8% | -0,4% | 105,93 |
-| abril de 2026 | -1,4% | -0,1% | 100,17 |
+| outubro de 2026 | -3,9% | 0,1% | 104,40 |
+| setembro de 2026 | 1,9% | 0,3% | 104,95 |
+| agosto de 2026 | 2,6% | 0,1% | 108,34 |
+| julho de 2026 | 1,7% | -0,1% | 107,31 |
+| junho de 2026 | 3,8% | -0,4% | 105,17 |
+| maio de 2026 | 1,8% | -0,4% | 105,91 |
+| abril de 2026 | -1,4% | -0,1% | 100,16 |
 | março de 2026 | 0,1% | 0,3% | 104,70 |
-| fevereiro de 2026 | -2,3% | 0,7% | 94,09 |
-| janeiro de 2026 | -0,2% | 1,2% | 99,05 |
+| fevereiro de 2026 | -2,3% | 0,7% | 94,06 |
+| janeiro de 2026 | -0,3% | 1,2% | 98,88 |
 | dezembro de 2025 | -5,7% | 1,6% | 79,75 |
 | novembro de 2025 | 1,5% | 2,5% | 105,96 |
 | outubro de 2025 | -1,2% | 3,0% | 108,63 |
@@ -53,8 +55,6 @@ Variação contra o mesmo mês do ano anterior, do índice de produção física
 | janeiro de 2025 | 5,3% | 2,8% | 99,21 |
 | dezembro de 2024 | 6,8% | 2,6% | 84,54 |
 | novembro de 2024 | 7,4% | 2,0% | 104,43 |
-| outubro de 2024 | 8,7% | 0,9% | 109,99 |
-| setembro de 2024 | 6,4% | -0,1% | 103,19 |
 
 Fonte. IBGE — Pesquisa Industrial Mensal – Produção Física (PIM-PF), SIDRA tabela 8888, categoria 129333. O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://sidra.ibge.gov.br/tabela/8888](https://sidra.ibge.gov.br/tabela/8888). Licença: [CC BY 4.0 (compilação Atlas Mercados; dado público do IBGE)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Série completa: [JSON](https://atlasmercados.com.br/indicador/producao-metalurgia.json) · [CSV](https://atlasmercados.com.br/indicador/producao-metalurgia.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

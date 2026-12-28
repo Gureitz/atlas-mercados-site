@@ -122,11 +122,11 @@ Emenda de séries. A PAC foi reformulada em 2024: a barra cinza é a série anti
 
 - Soma das 27 UFs (calc.)R$ 807,1 bi
 
-## Pulso mensal · PMC — Ceará · até 08/2026 · atividades da PMC que correspondem a esta categoria
+## Pulso mensal · PMC — Ceará · até 10/2026 · atividades da PMC que correspondem a esta categoria
 
 | Atividade (PMC) | Volume · acum. 12 m | Receita nominal · acum. 12 m | Volume · vs mesmo mês | Índice de volume (2022 = 100) | Concordância |
 |---|---|---|---|---|---|
-| Veículos, motocicletas, partes e peças ampliado | +7,3% | +9,2% | +14,8% | 134,9 | 1:1 |
+| Veículos, motocicletas, partes e peças ampliado | +5,6% | +6,8% | -1,7% | 125,7 | 1:1 |
 
 Fonte. IBGE, Pesquisa Anual de Comércio (SIDRA t/1407, t/1418, t/10645, t/10648, t/10653) e Pesquisa Mensal de Comércio (t/8880, t/8882, t/8883), como publicado; "Mil Reais" convertido para R$. Receita bruta de revenda = vendas de mercadorias antes de deduções; VAB = valor adicionado a preços básicos; os dois não se somam. Share e somas de UFs são calculados nesta página e marcados "(calc.)". A estimativa por UF é camada derivada, em arquivo próprio. Não é recomendação de nada.
 

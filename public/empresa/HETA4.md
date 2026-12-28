@@ -9,7 +9,7 @@ HE
 
 HERCULES S/A - FABRICA DE TALHERES
 
-HETA4, HETA3 · CD_CVM 6629 · Metalurgia e Siderurgia · SP · DFP 16a · ITR 16a · último pregão 05/10/2026
+HETA4, HETA3 · CD_CVM 6629 · Metalurgia e Siderurgia · SP · DFP 16a · ITR 16a · último pregão 21/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/HETA4?base=con) [Individual](https://atlasmercados.com.br/empresa/HETA4?base=ind)
 

@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Sergipe (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços de Sergipe tiveram receita bruta de serviços de R$ 13,9 bilhões, 0,4% do Brasil e a 21ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 104,5 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (35,1%), transportes, serviços auxiliares aos transportes e correio (20,4%) e serviços prestados principalmente às famílias (18,2%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Sergipe variou -1,7% contra o mês anterior, com ajuste sazonal, -0,7% contra o mesmo mês do ano anterior e +3,7% em 12 meses.
+description: Em 2024, as empresas de serviços de Sergipe tiveram receita bruta de serviços de R$ 13,9 bilhões, 0,4% do Brasil e a 21ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 104,5 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (35,1%), transportes, serviços auxiliares aos transportes e correio (20,4%) e serviços prestados principalmente às famílias (18,2%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Sergipe variou +2,6% contra o mês anterior, com ajuste sazonal, +6,1% contra o mesmo mês do ano anterior e +3,5% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/SE
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/SE — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Sergipe
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/SE)[Indústria](https://atlasmercados.com.br/economia/industria/uf/SE)[Construção](https://atlasmercados.com.br/economia/construcao/uf/SE)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/SE)
 
-> Em 2024, as empresas de serviços de Sergipe tiveram receita bruta de serviços de R$ 13,9 bilhões, 0,4% do Brasil e a 21ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 104,5 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (35,1%), transportes, serviços auxiliares aos transportes e correio (20,4%) e serviços prestados principalmente às famílias (18,2%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Sergipe variou -1,7% contra o mês anterior, com ajuste sazonal, -0,7% contra o mesmo mês do ano anterior e +3,7% em 12 meses.
+> Em 2024, as empresas de serviços de Sergipe tiveram receita bruta de serviços de R$ 13,9 bilhões, 0,4% do Brasil e a 21ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 104,5 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (35,1%), transportes, serviços auxiliares aos transportes e correio (20,4%) e serviços prestados principalmente às famílias (18,2%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Sergipe variou +2,6% contra o mês anterior, com ajuste sazonal, +6,1% contra o mesmo mês do ano anterior e +3,5% em 12 meses.
 
 - Receita bruta de serviços · R$ 13,9 bi · 0,4% do Brasil (calc.) · 21ª de 27 UFs
 
@@ -35,11 +35,11 @@ Serviços empresariais não financeiros em Sergipe
 | 5 Atividades imobiliárias | 2,5% | R$ 344,9 mi |
 | 6 Serviços de manutenção e reparação | 1,5% | R$ 213,5 mi |
 
-## Pulso mensal — volume de serviços — Sergipe · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Sergipe · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | -1,7% | -0,7% | +3,7% | 123,9 |
+| Total | +2,6% | +6,1% | +3,5% | 131,9 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

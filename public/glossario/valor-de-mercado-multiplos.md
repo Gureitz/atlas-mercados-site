@@ -1,6 +1,6 @@
 ---
 title: Valor de mercado, P/L e P/VPA — glossário — Atlas Mercados
-description: Valor de mercado é o último preço de cada ação na B3 vezes a quantidade de ações informada à CVM; o P/L divide o valor de mercado pelo lucro líquido do último exercício e o P/VPA, pelo patrimônio líquido — os dois só quando o denominador é positivo.
+description: Valor de mercado é o último preço de cada ação na B3 vezes a quantidade de ações informada à CVM; o P/L divide o valor de mercado pelo lucro líquido do último exercício atribuído aos controladores e o P/VPA, pelo patrimônio líquido dos controladores — os dois só quando o denominador é positivo.
 url: https://atlasmercados.com.br/glossario/valor-de-mercado-multiplos
 ---
 <!-- https://atlasmercados.com.br/glossario/valor-de-mercado-multiplos — versão Markdown da página -->
@@ -9,7 +9,9 @@ url: https://atlasmercados.com.br/glossario/valor-de-mercado-multiplos
 
 [Glossário](https://atlasmercados.com.br/glossario) · Como o site calcula valor de mercado, P/L e P/VPA?
 
-> Valor de mercado é o último preço de cada ação na B3 vezes a quantidade de ações informada à CVM; o P/L divide o valor de mercado pelo lucro líquido do último exercício e o P/VPA, pelo patrimônio líquido — os dois só quando o denominador é positivo.
+> Valor de mercado é o último preço de cada ação na B3 vezes a quantidade de ações informada à CVM; o P/L divide o valor de mercado pelo lucro líquido do último exercício atribuído aos controladores e o P/VPA, pelo patrimônio líquido dos controladores — os dois só quando o denominador é positivo.
+
+Lucro e patrimônio excluem a parte dos acionistas minoritários das controladas (as linhas "Atribuído a Sócios Não Controladores" e "Participação dos Acionistas Não Controladores" das demonstrações consolidadas), porque o valor de mercado é só das ações da companhia listada.
 
 Uma trava de plausibilidade compara o valor de mercado com o patrimônio para pegar contagens de ações erradas na fonte. Múltiplo sobre lucro ou patrimônio negativo não é mostrado: é ruído com sinal, não informação.
 

@@ -9,7 +9,7 @@ PL
 
 PLASCAR PARTICIPAÇÕES INDUSTRIAIS S.A
 
-PLAS3 · CD_CVM 13471 · Emp. Adm. Part. - Máqs., Equip., Veíc. e Peças · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+PLAS3 · CD_CVM 13471 · Emp. Adm. Part. - Máqs., Equip., Veíc. e Peças · SP · DFP 16a · ITR 16a · último pregão 17/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/PLAS3?base=con) [Individual](https://atlasmercados.com.br/empresa/PLAS3?base=ind)
 

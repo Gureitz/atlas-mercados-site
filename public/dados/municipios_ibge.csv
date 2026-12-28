@@ -3688,13 +3688,13 @@ tabela,ano,municipio_cod,municipio_nome,uf_sigla,chave,unidade,valor,situacao
 5938,2023,2104503,Governador Archer,MA,vab_industria,,,nd
 5938,2023,2104503,Governador Archer,MA,vab_servicos,,,nd
 5938,2023,2104503,Governador Archer,MA,vab_adm_publica,,,nd
-5938,2023,2104552,Governador Edison Lobão,MA,pib,R$,448007000.0,ok
-5938,2023,2104552,Governador Edison Lobão,MA,impostos,,,nd
-5938,2023,2104552,Governador Edison Lobão,MA,vab,,,nd
-5938,2023,2104552,Governador Edison Lobão,MA,vab_agropecuaria,,,nd
-5938,2023,2104552,Governador Edison Lobão,MA,vab_industria,,,nd
-5938,2023,2104552,Governador Edison Lobão,MA,vab_servicos,,,nd
-5938,2023,2104552,Governador Edison Lobão,MA,vab_adm_publica,,,nd
+5938,2023,2104552,Ribeirãozinho do Maranhão,MA,pib,R$,448007000.0,ok
+5938,2023,2104552,Ribeirãozinho do Maranhão,MA,impostos,,,nd
+5938,2023,2104552,Ribeirãozinho do Maranhão,MA,vab,,,nd
+5938,2023,2104552,Ribeirãozinho do Maranhão,MA,vab_agropecuaria,,,nd
+5938,2023,2104552,Ribeirãozinho do Maranhão,MA,vab_industria,,,nd
+5938,2023,2104552,Ribeirãozinho do Maranhão,MA,vab_servicos,,,nd
+5938,2023,2104552,Ribeirãozinho do Maranhão,MA,vab_adm_publica,,,nd
 5938,2023,2104602,Governador Eugênio Barros,MA,pib,R$,195174000.0,ok
 5938,2023,2104602,Governador Eugênio Barros,MA,impostos,,,nd
 5938,2023,2104602,Governador Eugênio Barros,MA,vab,,,nd
@@ -39516,7 +39516,7 @@ tabela,ano,municipio_cod,municipio_nome,uf_sigla,chave,unidade,valor,situacao
 6579,2025,2104305,Godofredo Viana,MA,populacao,Pessoas,10424.0,ok
 6579,2025,2104404,Gonçalves Dias,MA,populacao,Pessoas,17580.0,ok
 6579,2025,2104503,Governador Archer,MA,populacao,Pessoas,10476.0,ok
-6579,2025,2104552,Governador Edison Lobão,MA,populacao,Pessoas,18963.0,ok
+6579,2025,2104552,Ribeirãozinho do Maranhão,MA,populacao,Pessoas,18963.0,ok
 6579,2025,2104602,Governador Eugênio Barros,MA,populacao,Pessoas,14264.0,ok
 6579,2025,2104628,Governador Luiz Rocha,MA,populacao,Pessoas,7216.0,ok
 6579,2025,2104651,Governador Newton Bello,MA,populacao,Pessoas,10993.0,ok
@@ -45087,7 +45087,7 @@ tabela,ano,municipio_cod,municipio_nome,uf_sigla,chave,unidade,valor,situacao
 6579,2026,2104305,Godofredo Viana,MA,populacao,Pessoas,10425.0,ok
 6579,2026,2104404,Gonçalves Dias,MA,populacao,Pessoas,17580.0,ok
 6579,2026,2104503,Governador Archer,MA,populacao,Pessoas,10480.0,ok
-6579,2026,2104552,Governador Edison Lobão,MA,populacao,Pessoas,19010.0,ok
+6579,2026,2104552,Ribeirãozinho do Maranhão,MA,populacao,Pessoas,19010.0,ok
 6579,2026,2104602,Governador Eugênio Barros,MA,populacao,Pessoas,14269.0,ok
 6579,2026,2104628,Governador Luiz Rocha,MA,populacao,Pessoas,7213.0,ok
 6579,2026,2104651,Governador Newton Bello,MA,populacao,Pessoas,11004.0,ok
@@ -50658,7 +50658,7 @@ tabela,ano,municipio_cod,municipio_nome,uf_sigla,chave,unidade,valor,situacao
 4709,2022,2104305,Godofredo Viana,MA,populacao_censo,Pessoas,10186.0,ok
 4709,2022,2104404,Gonçalves Dias,MA,populacao_censo,Pessoas,17206.0,ok
 4709,2022,2104503,Governador Archer,MA,populacao_censo,Pessoas,10231.0,ok
-4709,2022,2104552,Governador Edison Lobão,MA,populacao_censo,Pessoas,18411.0,ok
+4709,2022,2104552,Ribeirãozinho do Maranhão,MA,populacao_censo,Pessoas,18411.0,ok
 4709,2022,2104602,Governador Eugênio Barros,MA,populacao_censo,Pessoas,13930.0,ok
 4709,2022,2104628,Governador Luiz Rocha,MA,populacao_censo,Pessoas,7063.0,ok
 4709,2022,2104651,Governador Newton Bello,MA,populacao_censo,Pessoas,10713.0,ok

@@ -1,6 +1,6 @@
 ---
 title: COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA (CEDO3) — análise financeira | Atlas Mercados
-description: COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA (CEDO3) teve receita líquida de R$ 828,8 milhões e prejuízo líquido de R$ 32,7 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 63,7 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,23 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+description: COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA (CEDO3) teve receita líquida de R$ 828,8 milhões e prejuízo líquido de R$ 32,7 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 58,9 milhões em 22/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,21 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/CEDO3
 ---
 <!-- https://atlasmercados.com.br/empresa/CEDO3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ CO
 
 COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA
 
-CEDO3, CEDO4 · CD_CVM 3077 · Têxtil e Vestuário · MG · DFP 16a · ITR 16a · último pregão 23/10/2026
+CEDO3, CEDO4 · CD_CVM 3077 · Têxtil e Vestuário · MG · DFP 16a · ITR 16a · último pregão 22/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/CEDO3?base=con) [Individual](https://atlasmercados.com.br/empresa/CEDO3?base=ind)
 
-> COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA (CEDO3) teve receita líquida de R$ 828,8 milhões e prejuízo líquido de R$ 32,7 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 63,7 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,23 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+> COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA (CEDO3) teve receita líquida de R$ 828,8 milhões e prejuízo líquido de R$ 32,7 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 58,9 milhões em 22/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,21 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 828,8 mi · 2025
 
@@ -94,7 +94,7 @@ DRE · DFP · individual · 2025 · 40 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 2,2× mediana 3,6× faixa 1,4× – 11.101,3× abaixo da mediana
+P/L atual 2,2× mediana 3,6× faixa 1,4× – 39,7× abaixo da mediana
 
 P/VPA atual 0,2× mediana 0,5× faixa 0,2× – 1,8× abaixo da mediana
 

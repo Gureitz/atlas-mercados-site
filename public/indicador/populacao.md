@@ -7,7 +7,7 @@ url: https://atlasmercados.com.br/indicador/populacao
 
 # População do Brasil
 
-IBGE · anual · 2001 a 2026 · 22 observações · coletado em 16/10/2026
+IBGE · anual · 2001 a 2026 · 22 observações · coletado em 28/12/2026
 
 > A população estimada do Brasil era de 214,21 milhões de pessoas em 2026 (referência 1º de julho), segundo as Estimativas de População do IBGE (SIDRA, tabela 6579); o Censo Demográfico 2022 contou 203.080.756 pessoas.
 

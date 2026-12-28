@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em Rio Grande do Sul (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais do Rio Grande do Sul tiveram receita líquida de vendas de R$ 463,6 bilhões, 7,3% do Brasil e a 5ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 683,4 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (23,8%), fabricação de produtos químicos (10,7%) e fabricação de máquinas e equipamentos (10,4%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Rio Grande do Sul variou -4,5% contra o mês anterior, com ajuste sazonal, -0,8% contra o mesmo mês do ano anterior e +3,8% em 12 meses.
+description: Em 2024, as unidades locais industriais do Rio Grande do Sul tiveram receita líquida de vendas de R$ 463,6 bilhões, 7,3% do Brasil e a 5ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 683,4 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (23,8%), fabricação de produtos químicos (10,7%) e fabricação de máquinas e equipamentos (10,4%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Rio Grande do Sul variou -4,4% contra o mês anterior, com ajuste sazonal, -1,9% contra o mesmo mês do ano anterior e +2,4% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/RS
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/RS — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em Rio Grande do Sul
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/RS)[Indústria](https://atlasmercados.com.br/economia/industria/uf/RS)[Construção](https://atlasmercados.com.br/economia/construcao/uf/RS)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/RS)
 
-> Em 2024, as unidades locais industriais do Rio Grande do Sul tiveram receita líquida de vendas de R$ 463,6 bilhões, 7,3% do Brasil e a 5ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 683,4 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (23,8%), fabricação de produtos químicos (10,7%) e fabricação de máquinas e equipamentos (10,4%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Rio Grande do Sul variou -4,5% contra o mês anterior, com ajuste sazonal, -0,8% contra o mesmo mês do ano anterior e +3,8% em 12 meses.
+> Em 2024, as unidades locais industriais do Rio Grande do Sul tiveram receita líquida de vendas de R$ 463,6 bilhões, 7,3% do Brasil e a 5ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 683,4 mil pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (23,8%), fabricação de produtos químicos (10,7%) e fabricação de máquinas e equipamentos (10,4%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Rio Grande do Sul variou -4,4% contra o mês anterior, com ajuste sazonal, -1,9% contra o mesmo mês do ano anterior e +2,4% em 12 meses.
 
 - Receita líquida de vendas · R$ 463,6 bi · 7,3% do Brasil (calc.) · 5ª de 27 UFs
 
@@ -55,37 +55,37 @@ Indústria extrativa e de transformação em Rio Grande do Sul
 | 05 Extração de carvão mineral | 0,2% | R$ 704,2 mi |
 | 09 Atividades de apoio à extração de minerais | 0,0% | R$ 782 mil |
 
-## Pulso mensal — produção industrial — Rio Grande do Sul · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Rio Grande do Sul · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | -4,5% | -0,8% | +3,8% | 105,4 |
+| Indústria geral | -4,4% | -1,9% | +2,4% | 105,9 |
 | Indústrias extrativas | +0,0% | +0,0% | +0,0% | — |
-| Indústrias de transformação | +0,0% | -0,8% | +3,8% | 105,4 |
-| Fabricação de produtos alimentícios | +0,0% | +4,6% | +8,0% | 108,0 |
-| Fabricação de bebidas | +0,0% | +1,7% | +13,2% | 83,7 |
-| Fabricação de produtos do fumo | +0,0% | -4,7% | +8,7% | 154,4 |
+| Indústrias de transformação | +0,0% | -1,9% | +2,4% | 105,9 |
+| Fabricação de produtos alimentícios | +0,0% | +1,4% | +6,1% | 110,9 |
+| Fabricação de bebidas | +0,0% | -10,7% | +10,4% | 83,8 |
+| Fabricação de produtos do fumo | +0,0% | +6,3% | +5,9% | 59,6 |
 | Fabricação de produtos têxteis | +0,0% | +0,0% | +0,0% | — |
 | Confecção de artigos do vestuário e acessórios | +0,0% | +0,0% | +0,0% | — |
-| Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | -6,4% | -4,1% | 99,5 |
+| Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | -13,0% | -6,4% | 104,2 |
 | Fabricação de produtos de madeira | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de celulose, papel e produtos de papel | +0,0% | -1,1% | +3,9% | 108,5 |
+| Fabricação de celulose, papel e produtos de papel | +0,0% | -12,8% | -0,1% | 107,3 |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | +4,3% | +8,6% | 114,0 |
+| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -2,0% | +8,5% | 114,1 |
 | Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de borracha e de material plástico | +0,0% | -11,0% | -3,1% | 91,9 |
-| Fabricação de produtos de minerais não metálicos | +0,0% | -11,0% | +5,6% | 102,2 |
-| Metalurgia | +0,0% | -7,2% | -10,0% | 98,4 |
-| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | +29,9% | +19,1% | 116,7 |
+| Fabricação de produtos de borracha e de material plástico | +0,0% | -9,3% | -4,5% | 97,4 |
+| Fabricação de produtos de minerais não metálicos | +0,0% | -10,5% | +2,2% | 110,2 |
+| Metalurgia | +0,0% | -6,0% | -9,3% | 107,2 |
+| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | +20,5% | +20,3% | 129,6 |
 | Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de máquinas e equipamentos | +0,0% | -7,2% | -4,1% | 78,4 |
-| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | +7,1% | +5,9% | 107,3 |
+| Fabricação de máquinas e equipamentos | +0,0% | -13,7% | -9,8% | 76,7 |
+| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | +1,8% | +5,1% | 103,4 |
 | Fabricação de outros equipamentos de transporte, exceto veículos automotores | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de móveis | +0,0% | -3,6% | +1,5% | 103,0 |
+| Fabricação de móveis | +0,0% | -18,3% | -2,6% | 104,3 |
 | Fabricação de produtos diversos | +0,0% | +0,0% | +0,0% | — |
 | Manutenção, reparação e instalação de máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos químicos | +0,0% | -19,3% | -7,4% | 106,7 |
+| Fabricação de produtos químicos | +0,0% | +12,2% | -5,6% | 127,3 |
 
 Índice de produção física: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

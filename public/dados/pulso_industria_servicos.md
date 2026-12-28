@@ -1,6 +1,6 @@
 ---
 title: Pulso mensal da indústria e dos serviços — PIM-PF e PMS por atividade e UF — dados em Parquet e CSV — Atlas Mercados
-description: Pulso mensal da indústria e dos serviços — PIM-PF e PMS por atividade e UF: 299.568 linhas, de 2002-01 a 2026-08, em Parquet e CSV (dado oficial como publicado), coletado em 18/10/2026.
+description: Pulso mensal da indústria e dos serviços — PIM-PF e PMS por atividade e UF: 301.326 linhas, de 2002-01 a 2026-10, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/pulso_industria_servicos
 ---
 <!-- https://atlasmercados.com.br/dados/pulso_industria_servicos — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/pulso_industria_servicos
 
 IBGE · dado oficial como publicado · pulso_industria_servicos
 
-> Pulso mensal da indústria e dos serviços — PIM-PF e PMS por atividade e UF: 299.568 linhas, de 2002-01 a 2026-08, em Parquet e CSV (dado oficial como publicado), coletado em 18/10/2026.
+> Pulso mensal da indústria e dos serviços — PIM-PF e PMS por atividade e UF: 301.326 linhas, de 2002-01 a 2026-10, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
-- Linhas · 299.568 · 19 colunas
+- Linhas · 301.326 · 19 colunas
 
-- Período · 2002-01 – 2026-08 · cobertura temporal
+- Período · 2002-01 – 2026-10 · cobertura temporal
 
-- Coletado em · 2026-10-18 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 2,5 MB · baixar
 
@@ -59,11 +59,11 @@ import pandas as pd df = pd.read_csv("https://atlasmercados.com.br/dados/pulso_i
 
 | Fonte | Período | Linhas |
 |---|---|---|
-| t/5906 PMS — volume e receita nominal de serviços, índice geral, Brasil e UFs | 2011-01–2026-08 | 16.280 |
-| t/8688 PMS — volume e receita nominal por atividades de serviços e subdivisões, Brasil | 2011-01–2026-08 | 27.376 |
-| t/8693 PMS — volume e receita nominal por atividades de serviços, UFs | 2011-01–2026-08 | 40.896 |
-| t/8887 PIM-PF — produção física industrial por grandes categorias econômicas, Brasil | 2002-01–2026-08 | 16.512 |
-| t/8888 PIM-PF — produção física industrial por seções e atividades, Brasil e UFs | 2002-01–2026-08 | 198.504 |
+| t/5906 PMS — volume e receita nominal de serviços, índice geral, Brasil e UFs | 2011-01–2026-10 | 16.396 |
+| t/8688 PMS — volume e receita nominal por atividades de serviços e subdivisões, Brasil | 2011-01–2026-10 | 27.608 |
+| t/8693 PMS — volume e receita nominal por atividades de serviços, UFs | 2011-01–2026-10 | 41.184 |
+| t/8887 PIM-PF — produção física industrial por grandes categorias econômicas, Brasil | 2002-01–2026-10 | 16.608 |
+| t/8888 PIM-PF — produção física industrial por seções e atividades, Brasil e UFs | 2002-01–2026-10 | 199.530 |
 
 ## Como citar
 

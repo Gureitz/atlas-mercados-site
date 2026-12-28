@@ -88,9 +88,9 @@ DRE · DFP · consolidado · 2019 · 34 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 21,7× mediana 12,3× faixa 9,1× – 21,7× acima da mediana
+P/L atual 82,8× mediana 44,4× faixa 33,2× – 82,8× acima da mediana
 
-P/VPA atual 0,8× mediana 0,9× faixa 0,6× – 1,2× abaixo da mediana
+P/VPA atual 4,3× mediana 3,5× faixa 3,0× – 4,3× acima da mediana
 
 Dividend Yield atual 0,0% mediana 0,0% faixa 0,0% – 0,0% abaixo da mediana
 

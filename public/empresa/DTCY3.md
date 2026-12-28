@@ -1,6 +1,6 @@
 ---
 title: DTCOM - DIRECT TO COMPANY S.A. (DTCY3) — análise financeira | Atlas Mercados
-description: DTCOM - DIRECT TO COMPANY S.A. (DTCY3) teve receita líquida de R$ 8,0 milhões e prejuízo líquido de R$ 303.000 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 22,3 milhões em 22/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 23,41 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+description: DTCOM - DIRECT TO COMPANY S.A. (DTCY3) teve receita líquida de R$ 8,0 milhões e prejuízo líquido de R$ 303.000 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 17,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 18,73 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/DTCY3
 ---
 <!-- https://atlasmercados.com.br/empresa/DTCY3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ DT
 
 DTCOM - DIRECT TO COMPANY S.A.
 
-DTCY3 · CD_CVM 18597 · Telecomunicações · PR · DFP 16a · ITR 16a · último pregão 22/10/2026
+DTCY3 · CD_CVM 18597 · Telecomunicações · PR · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/DTCY3?base=con) [Individual](https://atlasmercados.com.br/empresa/DTCY3?base=ind)
 
-> DTCOM - DIRECT TO COMPANY S.A. (DTCY3) teve receita líquida de R$ 8,0 milhões e prejuízo líquido de R$ 303.000 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 22,3 milhões em 22/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 23,41 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+> DTCOM - DIRECT TO COMPANY S.A. (DTCY3) teve receita líquida de R$ 8,0 milhões e prejuízo líquido de R$ 303.000 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 17,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 18,73 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 8,0 mi · 2025
 

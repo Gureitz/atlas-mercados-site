@@ -9,7 +9,7 @@ BA
 
 BANCO DO NORDESTE DO BRASIL SA
 
-BNBR3 · CD_CVM 1228 · Bancos · CE · DFP 16a · ITR 16a · último pregão 14/10/2026
+BNBR3 · CD_CVM 1228 · Bancos · CE · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/BNBR3?base=con) [Individual](https://atlasmercados.com.br/empresa/BNBR3?base=ind)
 

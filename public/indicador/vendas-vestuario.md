@@ -1,29 +1,29 @@
 ---
-title: Vendas de vestuário e calçados (volume, 12 meses): -1,8% (agosto de 2026) — Atlas Mercados
-description: O volume de vendas de tecidos, vestuário e calçados variou -1,8% no acumulado de 12 meses até agosto de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de -3,9%. Um ano antes, até agosto de 2025, o acumulado era 4,5%.
+title: Vendas de vestuário e calçados (volume, 12 meses): -1,4% (outubro de 2026) — Atlas Mercados
+description: O volume de vendas de tecidos, vestuário e calçados variou -1,4% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de -0,8%. Um ano antes, até outubro de 2025, o acumulado era 3,3%.
 url: https://atlasmercados.com.br/indicador/vendas-vestuario
 ---
 <!-- https://atlasmercados.com.br/indicador/vendas-vestuario — versão Markdown da página -->
 
 # Vendas de vestuário e calçados (volume, 12 meses)
 
-IBGE · mensal · setembro de 2024 a agosto de 2026 · 24 observações · coletado em 15/10/2026
+IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · coletado em 28/12/2026
 
-> O volume de vendas de tecidos, vestuário e calçados variou -1,8% no acumulado de 12 meses até agosto de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de -3,9%. Um ano antes, até agosto de 2025, o acumulado era 4,5%.
+> O volume de vendas de tecidos, vestuário e calçados variou -1,4% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de -0,8%. Um ano antes, até outubro de 2025, o acumulado era 3,3%.
 
-- Último · -1,8% · agosto de 2026
+- Último · -1,4% · outubro de 2026
 
-- Anterior · -1,5% · julho de 2026
+- Anterior · -1,5% · setembro de 2026
 
-- Um ano antes · 4,5% · agosto de 2025
+- Um ano antes · 3,3% · outubro de 2025
 
 - Máximo da série · 5,5% · junho de 2025
 
 - Mínimo da série · -1,8% · agosto de 2026
 
-- Próxima leitura · 13/11/2026 · calendário do IBGE
+- Próxima leitura · 15/01/2027 · calendário do IBGE
 
-## Série histórica — Vendas de vestuário e calçados (volume, 12 meses) · mensal · setembro de 2024 a agosto de 2026
+## Série histórica — Vendas de vestuário e calçados (volume, 12 meses) · mensal · novembro de 2024 a outubro de 2026
 
 Variação do volume de vendas de tecidos, vestuário e calçados no acumulado de 12 meses, contra os 12 meses anteriores, pela Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882, variável 11711, atividade 90673 da classificação 85). O índice de volume (média de 2022 = 100) e a variação contra o mesmo mês do ano anterior estão na tabela da página.
 
@@ -31,7 +31,9 @@ Variação do volume de vendas de tecidos, vestuário e calçados no acumulado d
 
 | Período | Vendas de vestuário e calçados (volume, 12 meses) | Índice de volume (2022 = 100) | Volume vs mesmo mês do ano anterior |
 |---|---|---|---|
-| agosto de 2026 | -1,8% | 92,19 | -3,9% |
+| outubro de 2026 | -1,4% | 89,78 | -0,8% |
+| setembro de 2026 | -1,5% | 86,13 | 2,7% |
+| agosto de 2026 | -1,8% | 92,26 | -3,9% |
 | julho de 2026 | -1,5% | 94,60 | -5,1% |
 | junho de 2026 | -1,2% | 106,04 | -1,7% |
 | maio de 2026 | -0,5% | 112,70 | 3,6% |
@@ -53,8 +55,6 @@ Variação do volume de vendas de tecidos, vestuário e calçados no acumulado d
 | janeiro de 2025 | 3,0% | 81,86 | 2,4% |
 | dezembro de 2024 | 2,9% | 174,17 | 3,6% |
 | novembro de 2024 | 2,4% | 109,52 | 8,3% |
-| outubro de 2024 | 2,2% | 92,65 | 7,9% |
-| setembro de 2024 | 1,3% | 85,20 | 3,5% |
 
 Fonte. IBGE — Pesquisa Mensal de Comércio, SIDRA tabela 8882 (atividade 90673, volume, Brasil). O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://sidra.ibge.gov.br/tabela/8882](https://sidra.ibge.gov.br/tabela/8882). Licença: [CC BY 4.0 (compilação Atlas Mercados; dado público do IBGE)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Série completa: [JSON](https://atlasmercados.com.br/indicador/vendas-vestuario.json) · [CSV](https://atlasmercados.com.br/indicador/vendas-vestuario.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

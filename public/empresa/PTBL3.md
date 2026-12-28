@@ -9,7 +9,7 @@ PB
 
 PBG S/A
 
-PTBL3 · CD_CVM 13773 · Construção Civil, Mat. Constr. e Decoração · SC · DFP 16a · ITR 16a · último pregão 23/10/2026
+PTBL3 · CD_CVM 13773 · Construção Civil, Mat. Constr. e Decoração · SC · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/PTBL3?base=con) [Individual](https://atlasmercados.com.br/empresa/PTBL3?base=ind)
 
@@ -88,7 +88,7 @@ DRE · DFP · consolidado · 2025 · 34 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 127,1× mediana 10,2× faixa 4,1× – 127,1× acima da mediana
+P/L atual 127,3× mediana 10,2× faixa 4,1× – 127,3× acima da mediana
 
 P/VPA atual 1,3× mediana 2,5× faixa 1,0× – 6,2× abaixo da mediana
 

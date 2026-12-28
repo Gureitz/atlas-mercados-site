@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em Goiás (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais de Goiás tiveram receita líquida de vendas de R$ 215,0 bilhões, 3,4% do Brasil e a 8ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 270,1 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de produtos alimentícios (53,8%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (9,0%) e fabricação de produtos químicos (8,7%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Goiás variou -1,1% contra o mês anterior, com ajuste sazonal, -0,4% contra o mesmo mês do ano anterior e +2,8% em 12 meses.
+description: Em 2024, as unidades locais industriais de Goiás tiveram receita líquida de vendas de R$ 215,0 bilhões, 3,4% do Brasil e a 8ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 270,1 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de produtos alimentícios (53,8%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (9,0%) e fabricação de produtos químicos (8,7%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Goiás variou +0,8% contra o mês anterior, com ajuste sazonal, -11,1% contra o mesmo mês do ano anterior e -0,2% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/GO
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/GO — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em Goiás
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/GO)[Indústria](https://atlasmercados.com.br/economia/industria/uf/GO)[Construção](https://atlasmercados.com.br/economia/construcao/uf/GO)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/GO)
 
-> Em 2024, as unidades locais industriais de Goiás tiveram receita líquida de vendas de R$ 215,0 bilhões, 3,4% do Brasil e a 8ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 270,1 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de produtos alimentícios (53,8%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (9,0%) e fabricação de produtos químicos (8,7%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Goiás variou -1,1% contra o mês anterior, com ajuste sazonal, -0,4% contra o mesmo mês do ano anterior e +2,8% em 12 meses.
+> Em 2024, as unidades locais industriais de Goiás tiveram receita líquida de vendas de R$ 215,0 bilhões, 3,4% do Brasil e a 8ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 270,1 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram fabricação de produtos alimentícios (53,8%), fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (9,0%) e fabricação de produtos químicos (8,7%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de Goiás variou +0,8% contra o mês anterior, com ajuste sazonal, -11,1% contra o mesmo mês do ano anterior e -0,2% em 12 meses.
 
 - Receita líquida de vendas · R$ 215,0 bi · 3,4% do Brasil (calc.) · 8ª de 27 UFs
 
@@ -55,37 +55,37 @@ Indústria extrativa e de transformação em Goiás
 | 30 Fabricação de outros equipamentos de transporte, exceto veículos automotores | 0,0% | R$ 29,0 mi |
 | 12 Fabricação de produtos do fumo | 0,0% | R$ 10,9 mi |
 
-## Pulso mensal — produção industrial — Goiás · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Goiás · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | -1,1% | -0,4% | +2,8% | 135,6 |
-| Indústrias extrativas | +0,0% | -8,9% | +4,3% | 111,7 |
-| Indústrias de transformação | +0,0% | -0,1% | +2,8% | 136,6 |
-| Fabricação de produtos alimentícios | +0,0% | -1,2% | +0,7% | 126,9 |
-| Fabricação de bebidas | +0,0% | -8,4% | -5,7% | 90,2 |
+| Indústria geral | +0,8% | -11,1% | -0,2% | 119,9 |
+| Indústrias extrativas | +0,0% | +10,9% | +4,4% | 94,4 |
+| Indústrias de transformação | +0,0% | -11,7% | -0,4% | 121,1 |
+| Fabricação de produtos alimentícios | +0,0% | -6,5% | -1,1% | 121,8 |
+| Fabricação de bebidas | +0,0% | -4,3% | -4,7% | 104,2 |
 | Fabricação de produtos do fumo | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos têxteis | +0,0% | +0,0% | +0,0% | — |
-| Confecção de artigos do vestuário e acessórios | +0,0% | -34,4% | -15,8% | 91,7 |
+| Confecção de artigos do vestuário e acessórios | +0,0% | -0,5% | -21,4% | 159,1 |
 | Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de madeira | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de celulose, papel e produtos de papel | +0,0% | -3,2% | +4,8% | 101,4 |
+| Fabricação de celulose, papel e produtos de papel | +0,0% | -13,7% | +1,1% | 94,5 |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | +7,9% | +16,4% | 209,5 |
-| Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +7,1% | +15,7% | 127,5 |
+| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -22,8% | +7,8% | 131,1 |
+| Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | -4,2% | +13,8% | 116,8 |
 | Fabricação de produtos de borracha e de material plástico | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos de minerais não metálicos | +0,0% | +0,8% | -8,2% | 119,3 |
-| Metalurgia | +0,0% | +12,3% | +6,7% | 125,3 |
-| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | +17,0% | +8,4% | 111,2 |
+| Fabricação de produtos de minerais não metálicos | +0,0% | +32,1% | +0,5% | 123,5 |
+| Metalurgia | +0,0% | +6,3% | +7,6% | 122,6 |
+| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | -14,7% | +7,6% | 112,1 |
 | Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de máquinas e equipamentos | +0,0% | -94,6% | -20,8% | 6,2 |
-| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | +14,7% | +15,6% | 214,6 |
+| Fabricação de máquinas e equipamentos | +0,0% | -52,9% | -42,0% | 68,9 |
+| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | -3,5% | +13,3% | 197,2 |
 | Fabricação de outros equipamentos de transporte, exceto veículos automotores | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de móveis | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos diversos | +0,0% | +0,0% | +0,0% | — |
 | Manutenção, reparação e instalação de máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos químicos | +0,0% | -4,0% | -8,3% | 128,8 |
+| Fabricação de produtos químicos | +0,0% | -33,1% | -13,0% | 94,4 |
 
 Índice de produção física: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

@@ -1,6 +1,6 @@
 ---
 title: ENGIE BRASIL ENERGIA S.A. (EGIE3) — análise financeira | Atlas Mercados
-description: ENGIE BRASIL ENERGIA S.A. (EGIE3) teve receita líquida de R$ 12,9 bilhões e lucro líquido de R$ 2,9 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 7,7 bilhões, margem EBITDA de 59,6% sobre a receita. O valor de mercado era de R$ 35,2 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,3 e P/VPA de 2,53 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 10,3 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: ENGIE BRASIL ENERGIA S.A. (EGIE3) teve receita líquida de R$ 12,9 bilhões e lucro líquido de R$ 2,9 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 7,7 bilhões, margem EBITDA de 59,6% sobre a receita. O valor de mercado era de R$ 37,1 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 14,4 e P/VPA de 2,91 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 10,3 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/EGIE3
 ---
 <!-- https://atlasmercados.com.br/empresa/EGIE3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ EN
 
 ENGIE BRASIL ENERGIA S.A.
 
-EGIE3 · CD_CVM 17329 · Energia Elétrica · SC · DFP 16a · ITR 16a · último pregão 23/10/2026
+EGIE3 · CD_CVM 17329 · Energia Elétrica · SC · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/EGIE3?base=con) [Individual](https://atlasmercados.com.br/empresa/EGIE3?base=ind)
 
-> ENGIE BRASIL ENERGIA S.A. (EGIE3) teve receita líquida de R$ 12,9 bilhões e lucro líquido de R$ 2,9 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 7,7 bilhões, margem EBITDA de 59,6% sobre a receita. O valor de mercado era de R$ 35,2 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,3 e P/VPA de 2,53 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 10,3 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> ENGIE BRASIL ENERGIA S.A. (EGIE3) teve receita líquida de R$ 12,9 bilhões e lucro líquido de R$ 2,9 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 7,7 bilhões, margem EBITDA de 59,6% sobre a receita. O valor de mercado era de R$ 37,1 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 14,4 e P/VPA de 2,91 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 10,3 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 12,9 bi · 2025
 
@@ -130,11 +130,11 @@ DRE · DFP · consolidado · 2025 · 42 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 8,3× mediana 11,9× faixa 6,6× – 22,9× abaixo da mediana
+P/L atual 9,4× mediana 12,4× faixa 6,6× – 22,9× abaixo da mediana
 
-P/VPA atual 2,2× mediana 3,8× faixa 1,9× – 5,6× abaixo da mediana
+P/VPA atual 2,5× mediana 3,9× faixa 2,0× – 5,6× abaixo da mediana
 
-Dividend Yield atual 3,4% mediana 4,6% faixa 3,0% – 9,1% abaixo da mediana
+Dividend Yield atual 3,2% mediana 4,6% faixa 2,9% – 9,1% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

@@ -75,7 +75,7 @@ A fonte não divulga este recorte para Pará: na PAC regional só São Paulo, Mi
 
 Classes CNAE que a PAC coloca neste agrupamento (abertas só para o Brasil): [4781](https://atlasmercados.com.br/mercados/4781), [4782](https://atlasmercados.com.br/mercados/4782).
 
-## Pulso mensal · PMC — Pará · até 08/2026 · atividades da PMC que correspondem a esta categoria
+## Pulso mensal · PMC — Pará · até 10/2026 · atividades da PMC que correspondem a esta categoria
 
 | Atividade (PMC) | Volume · acum. 12 m | Receita nominal · acum. 12 m | Volume · vs mesmo mês | Índice de volume (2022 = 100) | Concordância |
 |---|---|---|---|---|---|

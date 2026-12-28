@@ -1,6 +1,6 @@
 ---
 title: COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS (CGAS3) — análise financeira | Atlas Mercados
-description: COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS (CGAS3) teve receita líquida de R$ 11,6 bilhões e lucro líquido de R$ 1,5 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 16,4 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,6 e P/VPA de 11,40 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
+description: COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS (CGAS3) teve receita líquida de R$ 11,6 bilhões e lucro líquido de R$ 1,5 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 14,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,4 e P/VPA de 10,12 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/CGAS3
 ---
 <!-- https://atlasmercados.com.br/empresa/CGAS3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ CO
 
 COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS
 
-CGAS3, CGAS5 · CD_CVM 15636 · Emp. Adm. Part. - Saneamento, Serv. Água e Gás · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+CGAS3, CGAS5 · CD_CVM 15636 · Emp. Adm. Part. - Saneamento, Serv. Água e Gás · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/CGAS3?base=con) [Individual](https://atlasmercados.com.br/empresa/CGAS3?base=ind)
 
-> COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS (CGAS3) teve receita líquida de R$ 11,6 bilhões e lucro líquido de R$ 1,5 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 16,4 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,6 e P/VPA de 11,40 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
+> COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS (CGAS3) teve receita líquida de R$ 11,6 bilhões e lucro líquido de R$ 1,5 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 14,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,4 e P/VPA de 10,12 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 11,6 bi · 2025
 
@@ -90,11 +90,11 @@ DRE · DFP · individual · 2025 · 36 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 10,7× mediana 10,4× faixa 5,6× – 47,6× acima da mediana
+P/L atual 9,5× mediana 10,3× faixa 5,6× – 47,6× abaixo da mediana
 
-P/VPA atual 10,3× mediana 14,6× faixa 5,3× – 48,4× abaixo da mediana
+P/VPA atual 9,1× mediana 14,5× faixa 5,3× – 48,4× abaixo da mediana
 
-Dividend Yield atual 7,3% mediana 8,8% faixa 3,1% – 15,0% abaixo da mediana
+Dividend Yield atual 8,2% mediana 8,7% faixa 3,1% – 15,0% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

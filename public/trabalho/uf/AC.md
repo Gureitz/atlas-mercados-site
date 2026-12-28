@@ -1,6 +1,6 @@
 ---
-title: Desemprego e renda do Acre (2º trimestre de 2026) — Atlas Mercados
-description: No 2º trimestre de 2026, a taxa de desocupação do Acre foi de 6,6%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 7,3% (−0,7 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.149 (15º maior entre as UFs), a informalidade, de 43,7% dos ocupados e o Acre tinha 337 mil pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 165.026 pessoas assalariadas em empresas e organizações formais do Acre em 2024, 27,2% delas em administração pública, defesa e seguridade social e 18,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (28,8%) e comércio, reparação de veículos automotores e motocicletas (18,1%) (tabela 5434).
+title: Desemprego e renda do Acre (3º trimestre de 2026) — Atlas Mercados
+description: No 3º trimestre de 2026, a taxa de desocupação do Acre foi de 6,3%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 7,4% (−1,1 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.107 (16º maior entre as UFs), a informalidade, de 44,6% dos ocupados e o Acre tinha 339 mil pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 165.026 pessoas assalariadas em empresas e organizações formais do Acre em 2024, 27,2% delas em administração pública, defesa e seguridade social e 18,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (27,4%) e comércio, reparação de veículos automotores e motocicletas (18,9%) (tabela 5434).
 url: https://atlasmercados.com.br/trabalho/uf/AC
 ---
 <!-- https://atlasmercados.com.br/trabalho/uf/AC — versão Markdown da página -->
@@ -9,35 +9,35 @@ AC
 
 Mercado de trabalho do Acre
 
-[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 2º trimestre de 2026 · [economia do Acre](https://atlasmercados.com.br/economia/industria/uf/AC)
+[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 3º trimestre de 2026 · [economia do Acre](https://atlasmercados.com.br/economia/industria/uf/AC)
 
-> No 2º trimestre de 2026, a taxa de desocupação do Acre foi de 6,6%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 7,3% (−0,7 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.149 (15º maior entre as UFs), a informalidade, de 43,7% dos ocupados e o Acre tinha 337 mil pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 165.026 pessoas assalariadas em empresas e organizações formais do Acre em 2024, 27,2% delas em administração pública, defesa e seguridade social e 18,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (28,8%) e comércio, reparação de veículos automotores e motocicletas (18,1%) (tabela 5434).
+> No 3º trimestre de 2026, a taxa de desocupação do Acre foi de 6,3%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 7,4% (−1,1 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 3.107 (16º maior entre as UFs), a informalidade, de 44,6% dos ocupados e o Acre tinha 339 mil pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 165.026 pessoas assalariadas em empresas e organizações formais do Acre em 2024, 27,2% delas em administração pública, defesa e seguridade social e 18,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (27,4%) e comércio, reparação de veículos automotores e motocicletas (18,9%) (tabela 5434).
 
-- Taxa de desocupação · 6,6% · Brasil 5,4% · 18ª menor de 27
+- Taxa de desocupação · 6,3% · Brasil 5,2% · 19ª menor de 27
 
-- Subutilização · 18,3% · taxa composta
+- Subutilização · 17,8% · taxa composta
 
-- Informalidade · 43,7% · dos ocupados
+- Informalidade · 44,6% · dos ocupados
 
-- Rendimento médio real · R$ 3.149 · habitual, todos os trabalhos
+- Rendimento médio real · R$ 3.107 · habitual, todos os trabalhos
 
-- Pessoas ocupadas · 337.000 · força de trabalho 361.000
+- Pessoas ocupadas · 339.000 · força de trabalho 361.000
 
-## Ocupados por atividade — 2º trimestre de 2026 · trabalho principal · t/5434
+## Ocupados por atividade — 3º trimestre de 2026 · trabalho principal · t/5434
 
 | Atividade | Share (calc.) | Pessoas |
 |---|---|---|
-| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 28,8% | 97.000 |
-| Comércio, reparação de veículos automotores e motocicletas | 18,1% | 61.000 |
-| Agricultura, pecuária, produção florestal, pesca e aquicultura | 11,6% | 39.000 |
-| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 11,6% | 39.000 |
-| Indústria geral | 6,2% | 21.000 |
-| Construção | 5,9% | 20.000 |
-| Indústria de transformação | 5,3% | 18.000 |
-| Serviços domésticos | 5,3% | 18.000 |
+| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 27,4% | 93.000 |
+| Comércio, reparação de veículos automotores e motocicletas | 18,9% | 64.000 |
+| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 12,1% | 41.000 |
+| Agricultura, pecuária, produção florestal, pesca e aquicultura | 11,2% | 38.000 |
+| Indústria geral | 6,8% | 23.000 |
+| Indústria de transformação | 5,9% | 20.000 |
+| Construção | 5,6% | 19.000 |
+| Serviços domésticos | 5,6% | 19.000 |
 | Alojamento e alimentação | 4,7% | 16.000 |
-| Transporte, armazenagem e correio | 4,2% | 14.000 |
-| Outros serviços | 3,9% | 13.000 |
+| Transporte, armazenagem e correio | 3,8% | 13.000 |
+| Outros serviços | 3,5% | 12.000 |
 
 "Indústria de transformação" é parte de "Indústria geral".
 
@@ -71,22 +71,22 @@ CEMPRE (anual, cadastro) e PNAD Contínua (trimestral, amostra) medem coisas dif
 
 | Trimestre | Desocupação | Informalidade | Rendimento médio real | Ocupados |
 |---|---|---|---|---|
-| 2º trimestre de 2026 | 6,6% | 43,7% | R$ 3.149 | 337.000 |
-| 1º trimestre de 2026 | 8,2% | 43,7% | R$ 2.889 | 322.000 |
-| 4º trimestre de 2025 | 6,4% | 45,0% | R$ 3.045 | 325.000 |
-| 3º trimestre de 2025 | 7,4% | 45,6% | R$ 2.890 | 333.000 |
-| 2º trimestre de 2025 | 7,3% | 46,6% | R$ 2.633 | 324.000 |
-| 1º trimestre de 2025 | 8,2% | 46,1% | R$ 2.796 | 311.000 |
-| 4º trimestre de 2024 | 7,3% | 47,0% | R$ 2.773 | 316.000 |
-| 3º trimestre de 2024 | 7,4% | 47,2% | R$ 2.725 | 316.000 |
-| 2º trimestre de 2024 | 7,2% | 46,4% | R$ 2.701 | 308.000 |
-| 1º trimestre de 2024 | 8,9% | 44,3% | R$ 2.758 | 290.000 |
-| 4º trimestre de 2023 | 6,7% | 44,7% | R$ 2.670 | 292.000 |
-| 3º trimestre de 2023 | 6,2% | 45,1% | R$ 2.653 | 298.000 |
-| 2º trimestre de 2023 | 9,2% | 45,1% | R$ 2.710 | 279.000 |
-| 1º trimestre de 2023 | 9,7% | 45,5% | R$ 2.637 | 279.000 |
-| 4º trimestre de 2022 | 9,8% | 46,6% | R$ 2.635 | 299.000 |
-| 3º trimestre de 2022 | 10,0% | 47,1% | R$ 2.705 | 305.000 |
+| 3º trimestre de 2026 | 6,3% | 44,6% | R$ 3.107 | 339.000 |
+| 2º trimestre de 2026 | 6,6% | 43,7% | R$ 3.173 | 337.000 |
+| 1º trimestre de 2026 | 8,2% | 43,7% | R$ 2.910 | 322.000 |
+| 4º trimestre de 2025 | 6,4% | 45,0% | R$ 3.068 | 325.000 |
+| 3º trimestre de 2025 | 7,4% | 45,6% | R$ 2.912 | 333.000 |
+| 2º trimestre de 2025 | 7,3% | 46,6% | R$ 2.653 | 324.000 |
+| 1º trimestre de 2025 | 8,2% | 46,1% | R$ 2.817 | 311.000 |
+| 4º trimestre de 2024 | 7,3% | 47,0% | R$ 2.793 | 316.000 |
+| 3º trimestre de 2024 | 7,4% | 47,2% | R$ 2.745 | 316.000 |
+| 2º trimestre de 2024 | 7,2% | 46,4% | R$ 2.722 | 308.000 |
+| 1º trimestre de 2024 | 8,9% | 44,3% | R$ 2.779 | 290.000 |
+| 4º trimestre de 2023 | 6,7% | 44,7% | R$ 2.690 | 292.000 |
+| 3º trimestre de 2023 | 6,2% | 45,1% | R$ 2.673 | 298.000 |
+| 2º trimestre de 2023 | 9,2% | 45,1% | R$ 2.731 | 279.000 |
+| 1º trimestre de 2023 | 9,7% | 45,5% | R$ 2.657 | 279.000 |
+| 4º trimestre de 2022 | 9,8% | 46,6% | R$ 2.655 | 299.000 |
 
 Fonte. IBGE, PNAD Contínua trimestral (SIDRA t/4099, t/4093, t/5436, t/5434), como publicado; "Mil pessoas" convertido para pessoas. Pesquisa amostral: as UFs menores têm margem de erro maior (coeficientes de variação nas tabelas da fonte). A taxa mensal do site (/indicador/desemprego) é o trimestre móvel; aqui é o trimestre do calendário. Não é recomendação de nada.
 

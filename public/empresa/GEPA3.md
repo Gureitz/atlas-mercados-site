@@ -1,6 +1,6 @@
 ---
 title: RIO PARANAPANEMA ENERGIA SA (GEPA3) — análise financeira | Atlas Mercados
-description: RIO PARANAPANEMA ENERGIA SA (GEPA3) teve receita líquida de R$ 1,3 bilhão e lucro líquido de R$ 250,8 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,5 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,9 e P/VPA de 2,81 sobre o último exercício. Em 2025, distribuiu R$ 604,4 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 2,2 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: RIO PARANAPANEMA ENERGIA SA (GEPA3) teve receita líquida de R$ 1,3 bilhão e lucro líquido de R$ 250,8 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,1 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,3 e P/VPA de 2,49 sobre o último exercício. Em 2025, distribuiu R$ 604,4 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 2,2 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/GEPA3
 ---
 <!-- https://atlasmercados.com.br/empresa/GEPA3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ RI
 
 RIO PARANAPANEMA ENERGIA SA
 
-GEPA3, GEPA4 · CD_CVM 18368 · Energia Elétrica · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+GEPA3, GEPA4 · CD_CVM 18368 · Energia Elétrica · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/GEPA3?base=con) [Individual](https://atlasmercados.com.br/empresa/GEPA3?base=ind)
 
-> RIO PARANAPANEMA ENERGIA SA (GEPA3) teve receita líquida de R$ 1,3 bilhão e lucro líquido de R$ 250,8 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,5 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,9 e P/VPA de 2,81 sobre o último exercício. Em 2025, distribuiu R$ 604,4 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 2,2 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> RIO PARANAPANEMA ENERGIA SA (GEPA3) teve receita líquida de R$ 1,3 bilhão e lucro líquido de R$ 250,8 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,1 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,3 e P/VPA de 2,49 sobre o último exercício. Em 2025, distribuiu R$ 604,4 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 2,2 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 1,3 bi · 2025
 
@@ -140,11 +140,11 @@ DRE · DFP · individual · 2025 · 59 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 15,5× mediana 8,9× faixa 4,9× – 42,5× acima da mediana
+P/L atual 13,8× mediana 9,7× faixa 4,9× – 42,5× acima da mediana
 
-P/VPA atual 2,5× mediana 1,6× faixa 1,1× – 3,0× acima da mediana
+P/VPA atual 2,2× mediana 1,6× faixa 1,1× – 3,0× acima da mediana
 
-Dividend Yield atual 17,3% mediana 12,9% faixa 7,2% – 22,4% acima da mediana
+Dividend Yield atual 19,5% mediana 13,0% faixa 7,2% – 22,4% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

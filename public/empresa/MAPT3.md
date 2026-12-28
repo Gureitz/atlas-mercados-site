@@ -9,7 +9,7 @@ CE
 
 CEMEPE INVESTIMENTOS SA
 
-MAPT3, MAPT4 · CD_CVM 13854 · Emp. Adm. Part. - Sem Setor Principal · RJ · DFP 16a · ITR 16a · último pregão 08/10/2026
+MAPT3, MAPT4 · CD_CVM 13854 · Emp. Adm. Part. - Sem Setor Principal · RJ · DFP 16a · ITR 16a · último pregão 11/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/MAPT3?base=con) [Individual](https://atlasmercados.com.br/empresa/MAPT3?base=ind)
 

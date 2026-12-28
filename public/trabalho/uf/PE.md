@@ -1,6 +1,6 @@
 ---
-title: Desemprego e renda de Pernambuco (2º trimestre de 2026) — Atlas Mercados
-description: No 2º trimestre de 2026, a taxa de desocupação de Pernambuco foi de 8,3%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 10,4% (−2,1 pontos percentuais). No mesmo trimestre, o rendimento médio real habitual era de R$ 2.771 (21º maior entre as UFs), a informalidade, de 45,4% dos ocupados e Pernambuco tinha 3,67 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,84 milhão de pessoas assalariadas em empresas e organizações formais de Pernambuco em 2024, 17,8% delas em administração pública, defesa e seguridade social e 17,4% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (21,6%) e comércio, reparação de veículos automotores e motocicletas (18,8%) (tabela 5434).
+title: Desemprego e renda de Pernambuco (3º trimestre de 2026) — Atlas Mercados
+description: No 3º trimestre de 2026, a taxa de desocupação de Pernambuco foi de 8,6%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 10,0% (−1,4 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 2.754 (22º maior entre as UFs), a informalidade, de 46,1% dos ocupados e Pernambuco tinha 3,71 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,84 milhão de pessoas assalariadas em empresas e organizações formais de Pernambuco em 2024, 17,8% delas em administração pública, defesa e seguridade social e 17,4% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (20,3%) e comércio, reparação de veículos automotores e motocicletas (18,3%) (tabela 5434).
 url: https://atlasmercados.com.br/trabalho/uf/PE
 ---
 <!-- https://atlasmercados.com.br/trabalho/uf/PE — versão Markdown da página -->
@@ -9,36 +9,36 @@ PE
 
 Mercado de trabalho de Pernambuco
 
-[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 2º trimestre de 2026 · [economia de Pernambuco](https://atlasmercados.com.br/economia/industria/uf/PE)
+[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 3º trimestre de 2026 · [economia de Pernambuco](https://atlasmercados.com.br/economia/industria/uf/PE)
 
-> No 2º trimestre de 2026, a taxa de desocupação de Pernambuco foi de 8,3%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 10,4% (−2,1 pontos percentuais). No mesmo trimestre, o rendimento médio real habitual era de R$ 2.771 (21º maior entre as UFs), a informalidade, de 45,4% dos ocupados e Pernambuco tinha 3,67 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,84 milhão de pessoas assalariadas em empresas e organizações formais de Pernambuco em 2024, 17,8% delas em administração pública, defesa e seguridade social e 17,4% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (21,6%) e comércio, reparação de veículos automotores e motocicletas (18,8%) (tabela 5434).
+> No 3º trimestre de 2026, a taxa de desocupação de Pernambuco foi de 8,6%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 10,0% (−1,4 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 2.754 (22º maior entre as UFs), a informalidade, de 46,1% dos ocupados e Pernambuco tinha 3,71 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,84 milhão de pessoas assalariadas em empresas e organizações formais de Pernambuco em 2024, 17,8% delas em administração pública, defesa e seguridade social e 17,4% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (20,3%) e comércio, reparação de veículos automotores e motocicletas (18,3%) (tabela 5434).
 
-- Taxa de desocupação · 8,3% · Brasil 5,4% · 24ª menor de 27
+- Taxa de desocupação · 8,6% · Brasil 5,2% · 27ª menor de 27
 
-- Subutilização · 21,0% · taxa composta
+- Subutilização · 21,2% · taxa composta
 
-- Informalidade · 45,4% · dos ocupados
+- Informalidade · 46,1% · dos ocupados
 
-- Rendimento médio real · R$ 2.771 · habitual, todos os trabalhos
+- Rendimento médio real · R$ 2.754 · habitual, todos os trabalhos
 
-- Pessoas ocupadas · 3.675.000 · força de trabalho 4.009.000
+- Pessoas ocupadas · 3.713.000 · força de trabalho 4.063.000
 
-## Ocupados por atividade — 2º trimestre de 2026 · trabalho principal · t/5434
+## Ocupados por atividade — 3º trimestre de 2026 · trabalho principal · t/5434
 
 | Atividade | Share (calc.) | Pessoas |
 |---|---|---|
-| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 21,6% | 792.000 |
-| Comércio, reparação de veículos automotores e motocicletas | 18,8% | 692.000 |
-| Indústria geral | 10,9% | 401.000 |
-| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 10,1% | 372.000 |
-| Indústria de transformação | 10,0% | 369.000 |
-| Agricultura, pecuária, produção florestal, pesca e aquicultura | 8,4% | 310.000 |
-| Construção | 7,7% | 283.000 |
-| Serviços domésticos | 5,8% | 213.000 |
-| Outros serviços | 5,7% | 210.000 |
-| Alojamento e alimentação | 5,6% | 206.000 |
-| Transporte, armazenagem e correio | 5,3% | 196.000 |
-| Atividades mal definidas | 0,0% | 1.000 |
+| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 20,3% | 752.000 |
+| Comércio, reparação de veículos automotores e motocicletas | 18,3% | 681.000 |
+| Indústria geral | 10,9% | 404.000 |
+| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 10,6% | 394.000 |
+| Indústria de transformação | 10,0% | 371.000 |
+| Agricultura, pecuária, produção florestal, pesca e aquicultura | 9,0% | 334.000 |
+| Construção | 7,9% | 293.000 |
+| Transporte, armazenagem e correio | 6,1% | 227.000 |
+| Alojamento e alimentação | 5,8% | 217.000 |
+| Serviços domésticos | 5,6% | 208.000 |
+| Outros serviços | 5,4% | 201.000 |
+| Atividades mal definidas |  | 0 |
 
 "Indústria de transformação" é parte de "Indústria geral".
 
@@ -74,22 +74,22 @@ CEMPRE (anual, cadastro) e PNAD Contínua (trimestral, amostra) medem coisas dif
 
 | Trimestre | Desocupação | Informalidade | Rendimento médio real | Ocupados |
 |---|---|---|---|---|
-| 2º trimestre de 2026 | 8,3% | 45,4% | R$ 2.771 | 3.675.000 |
-| 1º trimestre de 2026 | 9,2% | 45,6% | R$ 2.899 | 3.718.000 |
-| 4º trimestre de 2025 | 8,8% | 45,9% | R$ 2.836 | 3.768.000 |
-| 3º trimestre de 2025 | 10,0% | 47,6% | R$ 2.750 | 3.731.000 |
-| 2º trimestre de 2025 | 10,4% | 47,5% | R$ 2.866 | 3.764.000 |
-| 1º trimestre de 2025 | 11,6% | 47,8% | R$ 2.833 | 3.686.000 |
-| 4º trimestre de 2024 | 10,3% | 48,7% | R$ 2.706 | 3.849.000 |
-| 3º trimestre de 2024 | 10,6% | 50,1% | R$ 2.520 | 3.773.000 |
-| 2º trimestre de 2024 | 11,6% | 50,1% | R$ 2.498 | 3.671.000 |
-| 1º trimestre de 2024 | 12,4% | 50,3% | R$ 2.302 | 3.615.000 |
-| 4º trimestre de 2023 | 12,0% | 50,8% | R$ 2.341 | 3.625.000 |
-| 3º trimestre de 2023 | 13,3% | 49,3% | R$ 2.370 | 3.547.000 |
-| 2º trimestre de 2023 | 14,2% | 48,2% | R$ 2.371 | 3.533.000 |
-| 1º trimestre de 2023 | 14,1% | 49,1% | R$ 2.358 | 3.570.000 |
-| 4º trimestre de 2022 | 12,3% | 48,5% | R$ 2.378 | 3.639.000 |
-| 3º trimestre de 2022 | 14,0% | 50,7% | R$ 2.169 | 3.610.000 |
+| 3º trimestre de 2026 | 8,6% | 46,1% | R$ 2.754 | 3.713.000 |
+| 2º trimestre de 2026 | 8,3% | 45,4% | R$ 2.778 | 3.675.000 |
+| 1º trimestre de 2026 | 9,2% | 45,6% | R$ 2.906 | 3.718.000 |
+| 4º trimestre de 2025 | 8,8% | 45,9% | R$ 2.842 | 3.768.000 |
+| 3º trimestre de 2025 | 10,0% | 47,6% | R$ 2.757 | 3.731.000 |
+| 2º trimestre de 2025 | 10,4% | 47,5% | R$ 2.873 | 3.764.000 |
+| 1º trimestre de 2025 | 11,6% | 47,8% | R$ 2.840 | 3.686.000 |
+| 4º trimestre de 2024 | 10,3% | 48,7% | R$ 2.713 | 3.849.000 |
+| 3º trimestre de 2024 | 10,6% | 50,1% | R$ 2.526 | 3.773.000 |
+| 2º trimestre de 2024 | 11,6% | 50,1% | R$ 2.504 | 3.671.000 |
+| 1º trimestre de 2024 | 12,4% | 50,3% | R$ 2.307 | 3.615.000 |
+| 4º trimestre de 2023 | 12,0% | 50,8% | R$ 2.346 | 3.625.000 |
+| 3º trimestre de 2023 | 13,3% | 49,3% | R$ 2.375 | 3.547.000 |
+| 2º trimestre de 2023 | 14,2% | 48,2% | R$ 2.377 | 3.533.000 |
+| 1º trimestre de 2023 | 14,1% | 49,1% | R$ 2.363 | 3.570.000 |
+| 4º trimestre de 2022 | 12,3% | 48,5% | R$ 2.383 | 3.639.000 |
 
 Fonte. IBGE, PNAD Contínua trimestral (SIDRA t/4099, t/4093, t/5436, t/5434), como publicado; "Mil pessoas" convertido para pessoas. Pesquisa amostral: as UFs menores têm margem de erro maior (coeficientes de variação nas tabelas da fonte). A taxa mensal do site (/indicador/desemprego) é o trimestre móvel; aqui é o trimestre do calendário. Não é recomendação de nada.
 

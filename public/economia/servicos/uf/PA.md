@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Pará (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços do Pará tiveram receita bruta de serviços de R$ 45,1 bilhões, 1,2% do Brasil e a 15ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 237,3 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (36,5%), serviços profissionais, administrativos e complementares (28,8%) e serviços prestados principalmente às famílias (13,0%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Pará variou +0,9% contra o mês anterior, com ajuste sazonal, -3,3% contra o mesmo mês do ano anterior e +0,3% em 12 meses.
+description: Em 2024, as empresas de serviços do Pará tiveram receita bruta de serviços de R$ 45,1 bilhões, 1,2% do Brasil e a 15ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 237,3 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (36,5%), serviços profissionais, administrativos e complementares (28,8%) e serviços prestados principalmente às famílias (13,0%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Pará variou +1,6% contra o mês anterior, com ajuste sazonal, -6,8% contra o mesmo mês do ano anterior e -1,6% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/PA
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/PA — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Pará
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/PA)[Indústria](https://atlasmercados.com.br/economia/industria/uf/PA)[Construção](https://atlasmercados.com.br/economia/construcao/uf/PA)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/PA)
 
-> Em 2024, as empresas de serviços do Pará tiveram receita bruta de serviços de R$ 45,1 bilhões, 1,2% do Brasil e a 15ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 237,3 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (36,5%), serviços profissionais, administrativos e complementares (28,8%) e serviços prestados principalmente às famílias (13,0%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Pará variou +0,9% contra o mês anterior, com ajuste sazonal, -3,3% contra o mesmo mês do ano anterior e +0,3% em 12 meses.
+> Em 2024, as empresas de serviços do Pará tiveram receita bruta de serviços de R$ 45,1 bilhões, 1,2% do Brasil e a 15ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 237,3 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (36,5%), serviços profissionais, administrativos e complementares (28,8%) e serviços prestados principalmente às famílias (13,0%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Pará variou +1,6% contra o mês anterior, com ajuste sazonal, -6,8% contra o mesmo mês do ano anterior e -1,6% em 12 meses.
 
 - Receita bruta de serviços · R$ 45,1 bi · 1,2% do Brasil (calc.) · 15ª de 27 UFs
 
@@ -35,11 +35,11 @@ Serviços empresariais não financeiros em Pará
 | 7 Outras atividades de serviços | 3,8% | R$ 1,7 bi |
 | 6 Serviços de manutenção e reparação | 0,9% | R$ 392,2 mi |
 
-## Pulso mensal — volume de serviços — Pará · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Pará · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | +0,9% | -3,3% | +0,3% | 110,0 |
+| Total | +1,6% | -6,8% | -1,6% | 105,7 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

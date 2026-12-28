@@ -75,7 +75,7 @@ A fonte não divulga este recorte para Piauí: na PAC regional só São Paulo, M
 
 Classes CNAE que a PAC coloca neste agrupamento (abertas só para o Brasil): [4751+4752](https://atlasmercados.com.br/mercados/4751+4752).
 
-## Pulso mensal · PMC — Piauí · até 08/2026 · atividades da PMC que correspondem a esta categoria
+## Pulso mensal · PMC — Piauí · até 10/2026 · atividades da PMC que correspondem a esta categoria
 
 | Atividade (PMC) | Volume · acum. 12 m | Receita nominal · acum. 12 m | Volume · vs mesmo mês | Índice de volume (2022 = 100) | Concordância |
 |---|---|---|---|---|---|

@@ -36,12 +36,12 @@ Exportações e importações do Brasil do Comex Stat (MDIC/SECEX), em US$ FOB e
 | ano | int64 | Ano de referência. |
 | mes | int64 | Mês (só no recorte mensal). |
 | meses | int64 | Meses incluídos no ano (12 = ano completo; menos = ano corrente parcial). |
-| uf_cod | string | Código IBGE da UF do produto (vazio quando a UF não é declarada). |
-| uf_sigla | string | Sigla da UF (vazio para Brasil e regiões). |
-| uf_nome | string | UF do produto como o MDIC publica. |
-| sh4_cod | string | Posição SH4 do Sistema Harmonizado. |
-| sh4_nome | string | Descrição da posição SH4. |
-| pais | string | País de destino (exportação) ou origem (importação). |
+| uf_cod | large_string | Código IBGE da UF do produto (vazio quando a UF não é declarada). |
+| uf_sigla | large_string | Sigla da UF (vazio para Brasil e regiões). |
+| uf_nome | large_string | UF do produto como o MDIC publica. |
+| sh4_cod | large_string | Posição SH4 do Sistema Harmonizado. |
+| sh4_nome | large_string | Descrição da posição SH4. |
+| pais | large_string | País de origem do grupo (ANP). |
 | fob_usd | double | Valor US$ FOB. |
 | kg | double | Quilograma líquido. |
 | cif_usd | double | Valor US$ CIF (só importação mensal). |

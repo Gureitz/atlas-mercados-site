@@ -1,6 +1,6 @@
 ---
 title: Lavouras e pecuária em Pará (2025) — Atlas Mercados
-description: Em 2025, as lavouras do Pará tiveram valor da produção de R$ 38,4 bilhões, 4,1% do Brasil e a 9ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são soja em grão (21,8%), açaí (21,7%) e cacau em amêndoa (16,1%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Pará em 2026 foi estimada em 7,5 milhões de toneladas, 1,7% acima da estimativa de dezembro para a safra de 2025; a de soja, em 4,4 milhões de toneladas; a de milho (1ª e 2ª safras somadas), em 2,5 milhões de toneladas.
+description: Em 2025, as lavouras do Pará tiveram valor da produção de R$ 38,4 bilhões, 4,1% do Brasil e a 9ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são soja em grão (21,8%), açaí (21,7%) e cacau em amêndoa (16,1%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Pará em 2026 foi estimada em 7,7 milhões de toneladas, 4,0% acima da estimativa de dezembro para a safra de 2025; a de soja, em 4,5 milhões de toneladas; a de milho (1ª e 2ª safras somadas), em 2,5 milhões de toneladas.
 url: https://atlasmercados.com.br/economia/agropecuaria/uf/PA
 ---
 <!-- https://atlasmercados.com.br/economia/agropecuaria/uf/PA — versão Markdown da página -->
@@ -13,7 +13,7 @@ Lavouras e pecuária em Pará
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/PA)[Indústria](https://atlasmercados.com.br/economia/industria/uf/PA)[Construção](https://atlasmercados.com.br/economia/construcao/uf/PA)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/PA)
 
-> Em 2025, as lavouras do Pará tiveram valor da produção de R$ 38,4 bilhões, 4,1% do Brasil e a 9ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são soja em grão (21,8%), açaí (21,7%) e cacau em amêndoa (16,1%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Pará em 2026 foi estimada em 7,5 milhões de toneladas, 1,7% acima da estimativa de dezembro para a safra de 2025; a de soja, em 4,4 milhões de toneladas; a de milho (1ª e 2ª safras somadas), em 2,5 milhões de toneladas.
+> Em 2025, as lavouras do Pará tiveram valor da produção de R$ 38,4 bilhões, 4,1% do Brasil e a 9ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são soja em grão (21,8%), açaí (21,7%) e cacau em amêndoa (16,1%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Pará em 2026 foi estimada em 7,7 milhões de toneladas, 4,0% acima da estimativa de dezembro para a safra de 2025; a de soja, em 4,5 milhões de toneladas; a de milho (1ª e 2ª safras somadas), em 2,5 milhões de toneladas.
 
 - Valor da produção das lavouras · R$ 38,4 bi · 4,1% do Brasil (calc.) · 9ª de 27 UFs
 
@@ -39,27 +39,27 @@ Lavouras e pecuária em Pará
 | Cana-de-açúcar | 0,5% | R$ 177,3 mi |
 | Melancia | 0,4% | R$ 160,1 mi |
 
-## Safra de 2026 — estimativa — Pará · LSPA de setembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
+## Safra de 2026 — estimativa — Pará · LSPA de novembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
 
 | Produto | Produção estimada | Mês anterior | Dezembro de 2025 estimativa da safra 2025 | Área colhida | Rendimento |
 |---|---|---|---|---|---|
-| Cereais, leguminosas e oleaginosas | 7,5 milhões de toneladas | 7,3 milhões de toneladas | 7,4 milhões de toneladas | 2,4 milhões de ha | — |
-| Soja | 4,4 milhões de toneladas | 4,4 milhões de toneladas | 4,5 milhões de toneladas | 1,4 milhão de ha | 3.229 kg/ha |
-| Mandioca | 4,2 milhões de toneladas | 4,2 milhões de toneladas | 4,0 milhões de toneladas | 283,6 mil ha | 14.736 kg/ha |
-| Milho (2ª Safra) | 1,6 milhão de toneladas | 1,6 milhão de toneladas | 1,5 milhão de toneladas | 418,5 mil ha | 3.777 kg/ha |
-| Cana-de-açúcar | 1,4 milhão de toneladas | 1,4 milhão de toneladas | 1,2 milhão de toneladas | 20,4 mil ha | 69.458 kg/ha |
-| Milho (1ª Safra) | 934,5 mil toneladas | 935,6 mil toneladas | 1,2 milhão de toneladas | 261,0 mil ha | 3.580 kg/ha |
-| Banana | 429,3 mil toneladas | 428,8 mil toneladas | 417,9 mil toneladas | 38,6 mil ha | 11.107 kg/ha |
-| Laranja | 328,7 mil toneladas | 295,2 mil toneladas | 310,5 mil toneladas | 19,3 mil ha | 17.061 kg/ha |
-| Sorgo | 302,3 mil toneladas | 163,3 mil toneladas | 69,6 mil toneladas | 115,6 mil ha | 2.615 kg/ha |
-| Cacau | 159,1 mil toneladas | 159,1 mil toneladas | 153,6 mil toneladas | 189,9 mil ha | 838 kg/ha |
-| Arroz | 110,1 mil toneladas | 92,9 mil toneladas | 115,5 mil toneladas | 40,1 mil ha | 2.744 kg/ha |
-| Gergelim | 109,5 mil toneladas | 110,4 mil toneladas | — | 149,7 mil ha | 732 kg/ha |
-| Feijão (2ª Safra) | 8,0 mil toneladas | 8,1 mil toneladas | 8,4 mil toneladas | 11,0 mil ha | 727 kg/ha |
-| Feijão (1ª Safra) | 3,6 mil toneladas | 3,6 mil toneladas | 4,2 mil toneladas | 4,8 mil ha | 743 kg/ha |
+| Cereais, leguminosas e oleaginosas | 7,7 milhões de toneladas | 7,5 milhões de toneladas | 7,4 milhões de toneladas | 2,4 milhões de ha | — |
+| Soja | 4,5 milhões de toneladas | 4,4 milhões de toneladas | 4,5 milhões de toneladas | 1,4 milhão de ha | 3.228 kg/ha |
+| Mandioca | 4,2 milhões de toneladas | 4,2 milhões de toneladas | 4,0 milhões de toneladas | 287,7 mil ha | 14.636 kg/ha |
+| Milho (2ª Safra) | 1,6 milhão de toneladas | 1,6 milhão de toneladas | 1,5 milhão de toneladas | 423,5 mil ha | 3.787 kg/ha |
+| Cana-de-açúcar | 1,4 milhão de toneladas | 1,4 milhão de toneladas | 1,2 milhão de toneladas | 20,3 mil ha | 69.497 kg/ha |
+| Milho (1ª Safra) | 945,0 mil toneladas | 932,5 mil toneladas | 1,2 milhão de toneladas | 259,9 mil ha | 3.636 kg/ha |
+| Banana | 442,6 mil toneladas | 431,4 mil toneladas | 417,9 mil toneladas | 40,1 mil ha | 11.034 kg/ha |
+| Sorgo | 371,5 mil toneladas | 302,3 mil toneladas | 69,6 mil toneladas | 140,0 mil ha | 2.653 kg/ha |
+| Laranja | 328,0 mil toneladas | 328,9 mil toneladas | 310,5 mil toneladas | 19,3 mil ha | 17.014 kg/ha |
+| Cacau | 158,9 mil toneladas | 159,1 mil toneladas | 153,6 mil toneladas | 190,1 mil ha | 836 kg/ha |
+| Gergelim | 115,2 mil toneladas | 109,5 mil toneladas | — | 155,6 mil ha | 740 kg/ha |
+| Arroz | 109,1 mil toneladas | 110,8 mil toneladas | 115,5 mil toneladas | 39,2 mil ha | 2.785 kg/ha |
+| Feijão (2ª Safra) | 8,0 mil toneladas | 8,0 mil toneladas | 8,4 mil toneladas | 11,0 mil ha | 727 kg/ha |
+| Feijão (1ª Safra) | 5,0 mil toneladas | 3,6 mil toneladas | 4,2 mil toneladas | 8,0 mil ha | 620 kg/ha |
 | Tomate | 1,5 mil toneladas | 1,5 mil toneladas | 1,7 mil toneladas | 70 ha | 21.743 kg/ha |
-| Castanha-de-caju | 811 toneladas | 811 toneladas | 636 toneladas | 992 ha | 818 kg/ha |
-| Café canephora | 172 toneladas | 141 toneladas | 134 toneladas | 232 ha | 741 kg/ha |
+| Castanha-de-caju | 795 toneladas | 811 toneladas | 636 toneladas | 992 ha | 801 kg/ha |
+| Café canephora | 148 toneladas | 172 toneladas | 134 toneladas | 196 ha | 755 kg/ha |
 | Amendoim (1ª Safra) | 107 toneladas | 107 toneladas | 91 toneladas | 79 ha | 1.354 kg/ha |
 | Fumo | 23 toneladas | 23 toneladas | 28 toneladas | 28 ha | 821 kg/ha |
 | Amendoim (2ª Safra) | 20 toneladas | 20 toneladas | 17 toneladas | 14 ha | 1.429 kg/ha |

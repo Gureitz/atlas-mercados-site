@@ -1,6 +1,6 @@
 ---
 title: BANCO DO ESTADO DE SERGIPE SA (BGIP3) — análise financeira | Atlas Mercados
-description: BANCO DO ESTADO DE SERGIPE SA (BGIP3) teve receitas da intermediação financeira de R$ 1,9 bilhão e lucro líquido de R$ 151,5 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,0 bilhão em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,6 e P/VPA de 1,10 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+description: BANCO DO ESTADO DE SERGIPE SA (BGIP3) teve receitas da intermediação financeira de R$ 1,9 bilhão e lucro líquido de R$ 151,5 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 943,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,2 e P/VPA de 1,04 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BGIP3
 ---
 <!-- https://atlasmercados.com.br/empresa/BGIP3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ BA
 
 BANCO DO ESTADO DE SERGIPE SA
 
-BGIP3, BGIP4 · CD_CVM 1120 · Bancos · SE · DFP 16a · ITR 16a · último pregão 23/10/2026
+BGIP3, BGIP4 · CD_CVM 1120 · Bancos · SE · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/BGIP3?base=con) [Individual](https://atlasmercados.com.br/empresa/BGIP3?base=ind)
 
-> BANCO DO ESTADO DE SERGIPE SA (BGIP3) teve receitas da intermediação financeira de R$ 1,9 bilhão e lucro líquido de R$ 151,5 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,0 bilhão em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,6 e P/VPA de 1,10 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+> BANCO DO ESTADO DE SERGIPE SA (BGIP3) teve receitas da intermediação financeira de R$ 1,9 bilhão e lucro líquido de R$ 151,5 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 943,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,2 e P/VPA de 1,04 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 1,9 bi · 2025
 
@@ -128,7 +128,7 @@ DRE · DFP · individual · 2025 · 74 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 5,9× mediana 6,4× faixa 3,4× – 9,4× abaixo da mediana
+P/L atual 5,6× mediana 6,2× faixa 3,4× – 9,4× abaixo da mediana
 
 P/VPA atual 1,0× mediana 0,8× faixa 0,5× – 1,4× acima da mediana
 

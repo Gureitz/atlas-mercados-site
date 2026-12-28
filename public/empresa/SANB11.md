@@ -1,6 +1,6 @@
 ---
 title: BANCO SANTANDER (BRASIL) S.A. (SANB11) — análise financeira | Atlas Mercados
-description: BANCO SANTANDER (BRASIL) S.A. (SANB11) teve receitas da intermediação financeira de R$ 162,5 bilhões e lucro líquido de R$ 13,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 103,3 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,0 e P/VPA de 0,82 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 12 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: BANCO SANTANDER (BRASIL) S.A. (SANB11) teve receitas da intermediação financeira de R$ 162,5 bilhões e lucro líquido de R$ 13,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 100,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,9 e P/VPA de 0,80 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 12 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/SANB11
 ---
 <!-- https://atlasmercados.com.br/empresa/SANB11 — versão Markdown da página -->
@@ -9,11 +9,11 @@ BA
 
 BANCO SANTANDER (BRASIL) S.A.
 
-SANB11, SANB3, SANB4 · CD_CVM 20532 · Bancos · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+SANB11, SANB3, SANB4 · CD_CVM 20532 · Bancos · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/SANB11?base=con) [Individual](https://atlasmercados.com.br/empresa/SANB11?base=ind)
 
-> BANCO SANTANDER (BRASIL) S.A. (SANB11) teve receitas da intermediação financeira de R$ 162,5 bilhões e lucro líquido de R$ 13,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 103,3 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,0 e P/VPA de 0,82 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 12 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> BANCO SANTANDER (BRASIL) S.A. (SANB11) teve receitas da intermediação financeira de R$ 162,5 bilhões e lucro líquido de R$ 13,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 100,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,9 e P/VPA de 0,80 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 12 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 162,5 bi · 2025
 
@@ -113,9 +113,9 @@ DRE · DFP · consolidado · 2025 · 40 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 7,1× mediana 8,2× faixa 5,5× – 12,3× abaixo da mediana
+P/L atual 7,0× mediana 8,3× faixa 5,6× – 12,4× abaixo da mediana
 
-P/VPA atual 0,8× mediana 1,0× faixa 0,8× – 1,7× abaixo da mediana
+P/VPA atual 0,8× mediana 1,0× faixa 0,7× – 1,7× abaixo da mediana
 
 Dividend Yield atual 13,4% mediana 10,3% faixa 2,5% – 13,8% acima da mediana
 

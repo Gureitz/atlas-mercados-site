@@ -13,7 +13,7 @@ url: https://atlasmercados.com.br/companhias/setor/bolsas-de-valores-mercadorias
 
 | # | Ticker | Companhia | Receita | Lucro líq. | Margem | Valor de mercado | P/L | P/VPA | DY | Exerc. |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | B3SA3 | B3 S.A. - BRASIL, BOLSA, BALCÃO | R$ 11,1 bi | R$ 4,6 bi | 41,2% | R$ 119,3 bi | 26,0× | 6,8× | 2,5% | 2025 |
+| 1 | B3SA3 | B3 S.A. - BRASIL, BOLSA, BALCÃO | R$ 11,1 bi | R$ 4,6 bi | 41,2% | R$ 77,5 bi | 16,9× | 4,4× | 3,9% | 2025 |
 
 Setor de atividade do cadastro da CVM, com as holdings do setor ("Emp. Adm. Part.") juntadas a ele. Receita é a conta 3.01 da DRE (nos bancos, receitas da intermediação financeira); valor de mercado é o último preço da B3 × ações informadas à CVM; P/L e P/VPA só com lucro e patrimônio positivos. Veja também os [mercados do IBGE](https://atlasmercados.com.br/mercados), que medem o setor inteiro, não só as listadas.
 

@@ -1,6 +1,6 @@
 ---
 title: ENERGISA SA (ENGI11) — análise financeira | Atlas Mercados
-description: ENERGISA SA (ENGI11) teve receita líquida de R$ 35,4 bilhões e lucro líquido de R$ 3,1 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,9 bilhões, margem EBITDA de 25,0% sobre a receita. O valor de mercado era de R$ 33,7 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,7 e P/VPA de 1,59 sobre o último exercício. Em 2025, distribuiu R$ 841,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 129 MW de potência fiscalizada (SIGA, 01/10/2026) e as 9 distribuidoras controladas atendiam 9,1 milhões de consumidores no último mês completo de cada uma (SAMP, 08/2026 a 09/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: ENERGISA SA (ENGI11) teve receita líquida de R$ 35,4 bilhões e lucro líquido de R$ 3,1 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,9 bilhões, margem EBITDA de 25,0% sobre a receita. O valor de mercado era de R$ 26,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 11,8 e P/VPA de 1,36 sobre o último exercício. Em 2025, distribuiu R$ 841,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 129 MW de potência fiscalizada (SIGA, 01/10/2026) e as 9 distribuidoras controladas atendiam 9,1 milhões de consumidores no último mês completo de cada uma (SAMP, 08/2026 a 09/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/ENGI11
 ---
 <!-- https://atlasmercados.com.br/empresa/ENGI11 — versão Markdown da página -->
@@ -9,11 +9,11 @@ EN
 
 ENERGISA SA
 
-ENGI11, ENGI3, ENGI4 · CD_CVM 15253 · Emp. Adm. Part. - Energia Elétrica · MG · DFP 16a · ITR 16a · último pregão 23/10/2026
+ENGI11, ENGI3, ENGI4 · CD_CVM 15253 · Emp. Adm. Part. - Energia Elétrica · MG · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/ENGI11?base=con) [Individual](https://atlasmercados.com.br/empresa/ENGI11?base=ind)
 
-> ENERGISA SA (ENGI11) teve receita líquida de R$ 35,4 bilhões e lucro líquido de R$ 3,1 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,9 bilhões, margem EBITDA de 25,0% sobre a receita. O valor de mercado era de R$ 33,7 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,7 e P/VPA de 1,59 sobre o último exercício. Em 2025, distribuiu R$ 841,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 129 MW de potência fiscalizada (SIGA, 01/10/2026) e as 9 distribuidoras controladas atendiam 9,1 milhões de consumidores no último mês completo de cada uma (SAMP, 08/2026 a 09/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> ENERGISA SA (ENGI11) teve receita líquida de R$ 35,4 bilhões e lucro líquido de R$ 3,1 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,9 bilhões, margem EBITDA de 25,0% sobre a receita. O valor de mercado era de R$ 26,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 11,8 e P/VPA de 1,36 sobre o último exercício. Em 2025, distribuiu R$ 841,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 129 MW de potência fiscalizada (SIGA, 01/10/2026) e as 9 distribuidoras controladas atendiam 9,1 milhões de consumidores no último mês completo de cada uma (SAMP, 08/2026 a 09/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 35,4 bi · 2025
 
@@ -121,11 +121,11 @@ DRE · DFP · consolidado · 2025 · 31 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 15,6× mediana 8,2× faixa 4,8× – 35,2× acima da mediana
+P/L atual 17,2× mediana 10,4× faixa 6,0× – 40,7× acima da mediana
 
-P/VPA atual 1,5× mediana 1,6× faixa 0,9× – 3,2× abaixo da mediana
+P/VPA atual 1,3× mediana 2,0× faixa 1,2× – 3,6× abaixo da mediana
 
-Dividend Yield atual 2,5% mediana 3,3% faixa 0,7% – 6,1% abaixo da mediana
+Dividend Yield atual 3,2% mediana 3,3% faixa 0,7% – 6,1% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

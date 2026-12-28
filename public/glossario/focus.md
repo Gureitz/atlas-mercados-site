@@ -1,6 +1,6 @@
 ---
 title: Pesquisa Focus (expectativas de mercado) — glossário — Atlas Mercados
-description: A pesquisa Focus é o levantamento do Banco Central das projeções de cerca de 150 instituições financeiras e consultorias para IPCA, PIB, Selic, câmbio e outras variáveis; o Relatório Focus sai toda segunda-feira com a mediana das respostas dos últimos 30 dias, e a mediana para o IPCA de 2026 está em 5,22% (dados até 16/10/2026).
+description: A pesquisa Focus é o levantamento do Banco Central das projeções de cerca de 150 instituições financeiras e consultorias para IPCA, PIB, Selic, câmbio e outras variáveis; o Relatório Focus sai toda segunda-feira com a mediana das respostas dos últimos 30 dias, e a mediana para o IPCA de 2026 está em 5,2% (dados até 18/12/2026).
 url: https://atlasmercados.com.br/glossario/focus
 ---
 <!-- https://atlasmercados.com.br/glossario/focus — versão Markdown da página -->
@@ -9,7 +9,7 @@ url: https://atlasmercados.com.br/glossario/focus
 
 [Glossário](https://atlasmercados.com.br/glossario) · O que é a pesquisa Focus do Banco Central?
 
-> A pesquisa Focus é o levantamento do Banco Central das projeções de cerca de 150 instituições financeiras e consultorias para IPCA, PIB, Selic, câmbio e outras variáveis; o Relatório Focus sai toda segunda-feira com a mediana das respostas dos últimos 30 dias, e a mediana para o IPCA de 2026 está em 5,22% (dados até 16/10/2026).
+> A pesquisa Focus é o levantamento do Banco Central das projeções de cerca de 150 instituições financeiras e consultorias para IPCA, PIB, Selic, câmbio e outras variáveis; o Relatório Focus sai toda segunda-feira com a mediana das respostas dos últimos 30 dias, e a mediana para o IPCA de 2026 está em 5,2% (dados até 18/12/2026).
 
 A mediana é o número de referência (menos sensível a projeções extremas que a média). O Banco Central publica também a média, o desvio-padrão, o mínimo, o máximo, o número de respondentes e uma base só com as respostas dos últimos 5 dias úteis — tudo no arquivo de dados do site.
 

@@ -13,7 +13,7 @@ url: https://atlasmercados.com.br/companhias/setor/credito-imobiliario
 
 | # | Ticker | Companhia | Receita | Lucro líq. | Margem | Valor de mercado | P/L | P/VPA | DY | Exerc. |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | HBTS5 | CIA HABITASUL DE PARTICIPACOES holding | R$ 67,2 mi | R$ 74,6 mi | 111,0% | R$ 324,2 mi | 4,3× | 0,5× | 22,1% | 2025 |
+| 1 | HBTS5 | CIA HABITASUL DE PARTICIPACOES holding | R$ 67,2 mi | R$ 74,6 mi | 111,0% | R$ 297,0 mi | 4,0× | 0,5× | 24,1% | 2025 |
 
 Setor de atividade do cadastro da CVM, com as holdings do setor ("Emp. Adm. Part.") juntadas a ele. Receita é a conta 3.01 da DRE (nos bancos, receitas da intermediação financeira); valor de mercado é o último preço da B3 × ações informadas à CVM; P/L e P/VPA só com lucro e patrimônio positivos. Veja também os [mercados do IBGE](https://atlasmercados.com.br/mercados), que medem o setor inteiro, não só as listadas.
 

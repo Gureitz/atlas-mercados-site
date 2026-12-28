@@ -1,6 +1,6 @@
 ---
 title: BANCO ABC BRASIL S/A (ABCB4) — análise financeira | Atlas Mercados
-description: BANCO ABC BRASIL S/A (ABCB4) teve receitas da intermediação financeira de R$ 8,5 bilhões e lucro líquido de R$ 1,0 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 7,7 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,7 e P/VPA de 1,14 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+description: BANCO ABC BRASIL S/A (ABCB4) teve receitas da intermediação financeira de R$ 8,5 bilhões e lucro líquido de R$ 1,0 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 6,2 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,1 e P/VPA de 0,91 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/ABCB4
 ---
 <!-- https://atlasmercados.com.br/empresa/ABCB4 — versão Markdown da página -->
@@ -9,11 +9,11 @@ BA
 
 BANCO ABC BRASIL S/A
 
-ABCB4 · CD_CVM 20958 · Bancos · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+ABCB4 · CD_CVM 20958 · Bancos · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/ABCB4?base=con) [Individual](https://atlasmercados.com.br/empresa/ABCB4?base=ind)
 
-> BANCO ABC BRASIL S/A (ABCB4) teve receitas da intermediação financeira de R$ 8,5 bilhões e lucro líquido de R$ 1,0 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 7,7 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,7 e P/VPA de 1,14 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
+> BANCO ABC BRASIL S/A (ABCB4) teve receitas da intermediação financeira de R$ 8,5 bilhões e lucro líquido de R$ 1,0 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 6,2 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,1 e P/VPA de 0,91 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 8,5 bi · 2025
 
@@ -94,9 +94,9 @@ DRE · DFP · individual · 2025 · 40 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 7,5× mediana 6,2× faixa 4,9× – 11,2× acima da mediana
+P/L atual 6,0× mediana 6,2× faixa 4,7× – 11,2× abaixo da mediana
 
-P/VPA atual 1,0× mediana 0,8× faixa 0,6× – 1,0× acima da mediana
+P/VPA atual 0,8× mediana 0,8× faixa 0,6× – 1,1× acima da mediana
 
 Dividend Yield atual 6,7% mediana 6,9% faixa 5,9% – 8,9% abaixo da mediana
 

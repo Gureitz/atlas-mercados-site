@@ -1,6 +1,6 @@
 ---
 title: Lavouras e pecuária no Brasil — tamanho por segmento e por UF (PAM/PPM 2025) — Atlas Mercados
-description: Em 2025, as lavouras brasileiras tiveram valor de produção de R$ 928,0 bilhões, segundo a Produção Agrícola Municipal do IBGE (tabela 5457); soja em grão (R$ 315,2 bilhões), milho em grão (R$ 122,1 bilhões) e cana-de-açúcar (R$ 108,9 bilhões) lideram, e Mato Grosso concentra 17,8% do valor. O rebanho bovino era de 234,3 milhões de cabeças (Pesquisa da Pecuária Municipal, tabela 3939). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Brasil em 2026 foi estimada em 354,5 milhões de toneladas, 2,4% acima da estimativa de dezembro para a safra de 2025; a de soja, em 175,0 milhões de toneladas; a de milho (1ª e 2ª safras somadas), em 143,3 milhões de toneladas.
+description: Em 2025, as lavouras brasileiras tiveram valor de produção de R$ 928,0 bilhões, segundo a Produção Agrícola Municipal do IBGE (tabela 5457); soja em grão (R$ 315,2 bilhões), milho em grão (R$ 122,1 bilhões) e cana-de-açúcar (R$ 108,9 bilhões) lideram, e Mato Grosso concentra 17,8% do valor. O rebanho bovino era de 234,3 milhões de cabeças (Pesquisa da Pecuária Municipal, tabela 3939). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Brasil em 2026 foi estimada em 355,9 milhões de toneladas, 2,8% acima da estimativa de dezembro para a safra de 2025; a de soja, em 175,2 milhões de toneladas; a de milho (1ª e 2ª safras somadas), em 145,4 milhões de toneladas.
 url: https://atlasmercados.com.br/economia/agropecuaria
 ---
 <!-- https://atlasmercados.com.br/economia/agropecuaria — versão Markdown da página -->
@@ -11,7 +11,7 @@ url: https://atlasmercados.com.br/economia/agropecuaria
 
 [Serviços](https://atlasmercados.com.br/economia/servicos)[Indústria](https://atlasmercados.com.br/economia/industria)[Construção](https://atlasmercados.com.br/economia/construcao)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria)
 
-> Em 2025, as lavouras brasileiras tiveram valor de produção de R$ 928,0 bilhões, segundo a Produção Agrícola Municipal do IBGE (tabela 5457); soja em grão (R$ 315,2 bilhões), milho em grão (R$ 122,1 bilhões) e cana-de-açúcar (R$ 108,9 bilhões) lideram, e Mato Grosso concentra 17,8% do valor. O rebanho bovino era de 234,3 milhões de cabeças (Pesquisa da Pecuária Municipal, tabela 3939). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Brasil em 2026 foi estimada em 354,5 milhões de toneladas, 2,4% acima da estimativa de dezembro para a safra de 2025; a de soja, em 175,0 milhões de toneladas; a de milho (1ª e 2ª safras somadas), em 143,3 milhões de toneladas.
+> Em 2025, as lavouras brasileiras tiveram valor de produção de R$ 928,0 bilhões, segundo a Produção Agrícola Municipal do IBGE (tabela 5457); soja em grão (R$ 315,2 bilhões), milho em grão (R$ 122,1 bilhões) e cana-de-açúcar (R$ 108,9 bilhões) lideram, e Mato Grosso concentra 17,8% do valor. O rebanho bovino era de 234,3 milhões de cabeças (Pesquisa da Pecuária Municipal, tabela 3939). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) do Brasil em 2026 foi estimada em 355,9 milhões de toneladas, 2,8% acima da estimativa de dezembro para a safra de 2025; a de soja, em 175,2 milhões de toneladas; a de milho (1ª e 2ª safras somadas), em 145,4 milhões de toneladas.
 
 ## Lavouras — valor da produção · PAM t/5457 · 2025 · Brasil
 
@@ -174,46 +174,46 @@ url: https://atlasmercados.com.br/economia/agropecuaria
 
 - BrasilR$ 928,0 bi
 
-## Safra de 2026 — estimativa — Brasil · LSPA de setembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
+## Safra de 2026 — estimativa — Brasil · LSPA de novembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
 
 | Produto | Produção estimada | Mês anterior | Dezembro de 2025 estimativa da safra 2025 | Área colhida | Rendimento |
 |---|---|---|---|---|---|
-| Cereais, leguminosas e oleaginosas | 354,5 milhões de toneladas | 352,9 milhões de toneladas | 346,1 milhões de toneladas | 83,2 milhões de ha | — |
-| Cana-de-açúcar | 738,7 milhões de toneladas | 705,2 milhões de toneladas | 703,0 milhões de toneladas | 9,5 milhões de ha | 77.775 kg/ha |
-| Soja | 175,0 milhões de toneladas | 174,8 milhões de toneladas | 166,1 milhões de toneladas | 48,3 milhões de ha | 3.619 kg/ha |
-| Milho (2ª Safra) | 113,6 milhões de toneladas | 112,1 milhões de toneladas | 116,0 milhões de toneladas | 18,1 milhões de ha | 6.290 kg/ha |
-| Milho (1ª Safra) | 29,7 milhões de toneladas | 29,7 milhões de toneladas | 25,7 milhões de toneladas | 4,8 milhões de ha | 6.242 kg/ha |
-| Mandioca | 19,9 milhões de toneladas | 19,6 milhões de toneladas | 19,8 milhões de toneladas | 1,3 milhão de ha | 15.631 kg/ha |
-| Laranja | 14,8 milhões de toneladas | 15,7 milhões de toneladas | 15,7 milhões de toneladas | 560,5 mil ha | 26.448 kg/ha |
-| Arroz | 11,2 milhões de toneladas | 11,2 milhões de toneladas | 12,7 milhões de toneladas | 1,5 milhão de ha | 7.336 kg/ha |
-| Algodão herbáceo | 9,5 milhões de toneladas | 9,2 milhões de toneladas | 9,9 milhões de toneladas | 2,0 milhões de ha | 4.658 kg/ha |
-| Banana | 7,3 milhões de toneladas | 7,2 milhões de toneladas | 7,3 milhões de toneladas | 469,0 mil ha | 15.668 kg/ha |
-| Sorgo | 6,0 milhões de toneladas | 5,8 milhões de toneladas | 5,4 milhões de toneladas | 2,0 milhões de ha | 3.071 kg/ha |
-| Trigo | 5,9 milhões de toneladas | 6,3 milhões de toneladas | 7,8 milhões de toneladas | 1,9 milhão de ha | 3.103 kg/ha |
-| Tomate | 4,4 milhões de toneladas | 4,6 milhões de toneladas | 4,8 milhões de toneladas | 58,7 mil ha | 74.489 kg/ha |
-| Café arábica | 2,8 milhões de toneladas | 2,7 milhões de toneladas | 2,2 milhões de toneladas | 1,6 milhão de ha | 1.768 kg/ha |
-| Uva | 2,3 milhões de toneladas | 2,2 milhões de toneladas | 2,2 milhões de toneladas | 85,6 mil ha | 26.672 kg/ha |
-| Batata - inglesa (1ª Safra) | 1,9 milhão de toneladas | 1,9 milhão de toneladas | 1,9 milhão de toneladas | 59,3 mil ha | 32.765 kg/ha |
-| Aveia | 1,4 milhão de toneladas | 1,4 milhão de toneladas | 1,3 milhão de toneladas | 590,2 mil ha | 2.376 kg/ha |
-| Batata - inglesa (2ª Safra) | 1,4 milhão de toneladas | 1,4 milhão de toneladas | 1,5 milhão de toneladas | 40,5 mil ha | 33.961 kg/ha |
-| Café canephora | 1,3 milhão de toneladas | 1,3 milhão de toneladas | 1,3 milhão de toneladas | 431,8 mil ha | 3.015 kg/ha |
-| Feijão (2ª Safra) | 1,1 milhão de toneladas | 1,1 milhão de toneladas | 1,3 milhão de toneladas | 1,1 milhão de ha | 1.023 kg/ha |
-| Amendoim (1ª Safra) | 1,1 milhão de toneladas | 1,1 milhão de toneladas | 1,2 milhão de toneladas | 285,6 mil ha | 3.741 kg/ha |
-| Feijão (1ª Safra) | 918,5 mil toneladas | 924,5 mil toneladas | 955,4 mil toneladas | 1,1 milhão de ha | 829 kg/ha |
-| Batata - inglesa (3ª Safra) | 898,7 mil toneladas | 893,8 mil toneladas | 1,1 milhão de toneladas | 22,3 mil ha | 40.295 kg/ha |
-| Fumo | 839,6 mil toneladas | 839,5 mil toneladas | 813,2 mil toneladas | 371,0 mil ha | 2.263 kg/ha |
-| Feijão (3ª Safra) | 812,4 mil toneladas | 788,1 mil toneladas | 773,3 mil toneladas | 292,0 mil ha | 2.782 kg/ha |
-| Canola | 695,3 mil toneladas | 699,1 mil toneladas | — | 381,7 mil ha | 1.821 kg/ha |
-| Cevada | 660,3 mil toneladas | 675,1 mil toneladas | 632,9 mil toneladas | 156,0 mil ha | 4.231 kg/ha |
-| Gergelim | 353,9 mil toneladas | 356,3 mil toneladas | — | 571,7 mil ha | 619 kg/ha |
-| Cacau | 321,8 mil toneladas | 321,7 mil toneladas | 294,8 mil toneladas | 643,6 mil ha | 500 kg/ha |
-| Castanha-de-caju | 152,8 mil toneladas | 152,9 mil toneladas | 125,0 mil toneladas | 453,8 mil ha | 337 kg/ha |
-| Girassol | 114,2 mil toneladas | 115,1 mil toneladas | 103,2 mil toneladas | 71,3 mil ha | 1.601 kg/ha |
-| Triticale | 48,0 mil toneladas | 48,4 mil toneladas | 48,8 mil toneladas | 16,7 mil ha | 2.872 kg/ha |
-| Amendoim (2ª Safra) | 37,8 mil toneladas | 37,8 mil toneladas | 34,5 mil toneladas | 16,3 mil ha | 2.323 kg/ha |
-| Mamona | 37,2 mil toneladas | 37,5 mil toneladas | 33,5 mil toneladas | 52,6 mil ha | 706 kg/ha |
-| Centeio | 8,6 mil toneladas | 9,3 mil toneladas | 9,6 mil toneladas | 4,8 mil ha | 1.804 kg/ha |
-| Milho, 1ª + 2ª safras (soma, calc.) | 143,3 milhões de toneladas |  | 141,7 milhões de toneladas |  |  |
+| Cereais, leguminosas e oleaginosas | 355,9 milhões de toneladas | 355,8 milhões de toneladas | 346,1 milhões de toneladas | 83,2 milhões de ha | — |
+| Cana-de-açúcar | 739,0 milhões de toneladas | 738,7 milhões de toneladas | 703,0 milhões de toneladas | 9,6 milhões de ha | 76.803 kg/ha |
+| Soja | 175,2 milhões de toneladas | 175,0 milhões de toneladas | 166,1 milhões de toneladas | 48,4 milhões de ha | 3.621 kg/ha |
+| Milho (2ª Safra) | 115,8 milhões de toneladas | 115,9 milhões de toneladas | 116,0 milhões de toneladas | 18,1 milhões de ha | 6.401 kg/ha |
+| Milho (1ª Safra) | 29,6 milhões de toneladas | 29,7 milhões de toneladas | 25,7 milhões de toneladas | 4,7 milhões de ha | 6.262 kg/ha |
+| Mandioca | 19,9 milhões de toneladas | 19,6 milhões de toneladas | 19,8 milhões de toneladas | 1,3 milhão de ha | 15.526 kg/ha |
+| Laranja | 14,8 milhões de toneladas | 14,8 milhões de toneladas | 15,7 milhões de toneladas | 562,8 mil ha | 26.333 kg/ha |
+| Arroz | 11,3 milhões de toneladas | 11,3 milhões de toneladas | 12,7 milhões de toneladas | 1,5 milhão de ha | 7.402 kg/ha |
+| Algodão herbáceo | 9,6 milhões de toneladas | 9,5 milhões de toneladas | 9,9 milhões de toneladas | 2,0 milhões de ha | 4.700 kg/ha |
+| Banana | 7,4 milhões de toneladas | 7,4 milhões de toneladas | 7,3 milhões de toneladas | 468,5 mil ha | 15.706 kg/ha |
+| Sorgo | 6,2 milhões de toneladas | 6,1 milhões de toneladas | 5,4 milhões de toneladas | 2,0 milhões de ha | 3.096 kg/ha |
+| Trigo | 5,1 milhões de toneladas | 5,3 milhões de toneladas | 7,8 milhões de toneladas | 1,9 milhão de ha | 2.709 kg/ha |
+| Tomate | 4,5 milhões de toneladas | 4,4 milhões de toneladas | 4,8 milhões de toneladas | 60,4 mil ha | 74.577 kg/ha |
+| Café arábica | 2,8 milhões de toneladas | 2,8 milhões de toneladas | 2,2 milhões de toneladas | 1,6 milhão de ha | 1.795 kg/ha |
+| Uva | 2,3 milhões de toneladas | 2,3 milhões de toneladas | 2,2 milhões de toneladas | 85,8 mil ha | 26.782 kg/ha |
+| Batata - inglesa (1ª Safra) | 2,0 milhões de toneladas | 1,9 milhão de toneladas | 1,9 milhão de toneladas | 59,6 mil ha | 32.922 kg/ha |
+| Batata - inglesa (2ª Safra) | 1,4 milhão de toneladas | 1,4 milhão de toneladas | 1,5 milhão de toneladas | 41,3 mil ha | 34.341 kg/ha |
+| Café canephora | 1,3 milhão de toneladas | 1,3 milhão de toneladas | 1,3 milhão de toneladas | 437,1 mil ha | 3.020 kg/ha |
+| Aveia | 1,2 milhão de toneladas | 1,3 milhão de toneladas | 1,3 milhão de toneladas | 584,9 mil ha | 2.079 kg/ha |
+| Feijão (2ª Safra) | 1,2 milhão de toneladas | 1,1 milhão de toneladas | 1,3 milhão de toneladas | 1,1 milhão de ha | 1.139 kg/ha |
+| Amendoim (1ª Safra) | 1,1 milhão de toneladas | 1,1 milhão de toneladas | 1,2 milhão de toneladas | 287,1 mil ha | 3.731 kg/ha |
+| Batata - inglesa (3ª Safra) | 928,1 mil toneladas | 898,7 mil toneladas | 1,1 milhão de toneladas | 22,9 mil ha | 40.612 kg/ha |
+| Feijão (1ª Safra) | 885,8 mil toneladas | 912,6 mil toneladas | 955,4 mil toneladas | 1,1 milhão de ha | 809 kg/ha |
+| Fumo | 829,6 mil toneladas | 837,4 mil toneladas | 813,2 mil toneladas | 366,8 mil ha | 2.261 kg/ha |
+| Feijão (3ª Safra) | 809,1 mil toneladas | 809,1 mil toneladas | 773,3 mil toneladas | 291,2 mil ha | 2.779 kg/ha |
+| Canola | 561,8 mil toneladas | 563,1 mil toneladas | — | 388,7 mil ha | 1.445 kg/ha |
+| Cevada | 514,5 mil toneladas | 577,0 mil toneladas | 632,9 mil toneladas | 154,7 mil ha | 3.326 kg/ha |
+| Gergelim | 353,4 mil toneladas | 347,7 mil toneladas | — | 565,3 mil ha | 625 kg/ha |
+| Cacau | 327,1 mil toneladas | 327,3 mil toneladas | 294,8 mil toneladas | 643,8 mil ha | 508 kg/ha |
+| Castanha-de-caju | 158,5 mil toneladas | 154,9 mil toneladas | 125,0 mil toneladas | 453,8 mil ha | 349 kg/ha |
+| Girassol | 114,3 mil toneladas | 114,3 mil toneladas | 103,2 mil toneladas | 71,4 mil ha | 1.601 kg/ha |
+| Mamona | 43,2 mil toneladas | 37,2 mil toneladas | 33,5 mil toneladas | 48,6 mil ha | 888 kg/ha |
+| Triticale | 39,6 mil toneladas | 43,4 mil toneladas | 48,8 mil toneladas | 16,6 mil ha | 2.384 kg/ha |
+| Amendoim (2ª Safra) | 36,7 mil toneladas | 38,1 mil toneladas | 34,5 mil toneladas | 15,1 mil ha | 2.440 kg/ha |
+| Centeio | 6,6 mil toneladas | 7,9 mil toneladas | 9,6 mil toneladas | 4,8 mil ha | 1.385 kg/ha |
+| Milho, 1ª + 2ª safras (soma, calc.) | 145,4 milhões de toneladas |  | 141,7 milhões de toneladas |  |  |
 
 Fonte. Produção Agrícola Municipal (PAM) e Pesquisa da Pecuária Municipal (PPM) do IBGE, SIDRA t/5457, t/3939 e t/74, como publicado; "Mil Reais" convertido para R$. Lavouras temporárias e permanentes (PAM, t/5457) e rebanhos e produção de origem animal (PPM, t/3939 e t/74). O valor da produção é o das lavouras; a pecuária é medida em cabeças e quantidades. Share e somas são calculados nesta página e marcados "(calc.)". Não é recomendação de nada.
 

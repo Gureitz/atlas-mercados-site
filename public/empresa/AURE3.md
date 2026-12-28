@@ -1,6 +1,6 @@
 ---
 title: AUREN ENERGIA S.A (AURE3) — análise financeira | Atlas Mercados
-description: AUREN ENERGIA S.A (AURE3) teve receita líquida de R$ 13,2 bilhões e prejuízo líquido de R$ 557,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,2 bilhões, margem EBITDA de 32,2% sobre a receita. O valor de mercado era de R$ 16,0 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,16 sobre o último exercício. Em 2024, distribuiu R$ 459,6 milhões em dividendos (DMPL). A série anual disponível vai de 2021 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 8,1 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: AUREN ENERGIA S.A (AURE3) teve receita líquida de R$ 13,2 bilhões e prejuízo líquido de R$ 557,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,2 bilhões, margem EBITDA de 32,2% sobre a receita. O valor de mercado era de R$ 12,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,01 sobre o último exercício. Em 2024, distribuiu R$ 459,6 milhões em dividendos (DMPL). A série anual disponível vai de 2021 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 8,1 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/AURE3
 ---
 <!-- https://atlasmercados.com.br/empresa/AURE3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ AU
 
 AUREN ENERGIA S.A
 
-AURE3 · CD_CVM 26620 · Energia Elétrica · SP · DFP 5a · ITR 6a · último pregão 23/10/2026
+AURE3 · CD_CVM 26620 · Energia Elétrica · SP · DFP 5a · ITR 6a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/AURE3?base=con) [Individual](https://atlasmercados.com.br/empresa/AURE3?base=ind)
 
-> AUREN ENERGIA S.A (AURE3) teve receita líquida de R$ 13,2 bilhões e prejuízo líquido de R$ 557,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,2 bilhões, margem EBITDA de 32,2% sobre a receita. O valor de mercado era de R$ 16,0 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,16 sobre o último exercício. Em 2024, distribuiu R$ 459,6 milhões em dividendos (DMPL). A série anual disponível vai de 2021 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 8,1 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> AUREN ENERGIA S.A (AURE3) teve receita líquida de R$ 13,2 bilhões e prejuízo líquido de R$ 557,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,2 bilhões, margem EBITDA de 32,2% sobre a receita. O valor de mercado era de R$ 12,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,01 sobre o último exercício. Em 2024, distribuiu R$ 459,6 milhões em dividendos (DMPL). A série anual disponível vai de 2021 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 8,1 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 13,2 bi · 2025
 
@@ -124,11 +124,11 @@ DRE · DFP · consolidado · 2025 · 36 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 148,5× mediana 38,0× faixa 4,3× – 157,1× acima da mediana
+P/L atual 401,2× mediana 38,0× faixa 4,3× – 424,3× acima da mediana
 
-P/VPA atual 1,2× mediana 0,9× faixa 0,6× – 1,6× acima da mediana
+P/VPA atual 1,1× mediana 1,0× faixa 0,6× – 3,3× acima da mediana
 
-Dividend Yield atual 2,9% mediana 4,3% faixa 1,9% – 30,4% abaixo da mediana
+Dividend Yield atual 4,0% mediana 4,3% faixa 1,9% – 30,4% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

@@ -94,7 +94,7 @@ DRE · DFP · consolidado · 2022 · 38 linhas · R$
 
 P/L atual 337,6× mediana 641,7× faixa 84,0× – 30.131,3× abaixo da mediana
 
-P/VPA atual 1,0× mediana 5,7× faixa 1,0× – 18,0× abaixo da mediana
+P/VPA atual 1,1× mediana 5,7× faixa 1,1× – 18,0× abaixo da mediana
 
 Dividend Yield atual 0,5% mediana 0,4% faixa 0,2% – 0,6% acima da mediana
 

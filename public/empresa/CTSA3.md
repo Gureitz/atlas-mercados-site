@@ -1,6 +1,6 @@
 ---
 title: CIA TECIDOS SANTANENSE - EM RECUPERAÇÃO JUDICIAL (CTSA3) — análise financeira | Atlas Mercados
-description: CIA TECIDOS SANTANENSE - EM RECUPERAÇÃO JUDICIAL (CTSA3) teve receita líquida de R$ 35,6 milhões e prejuízo líquido de R$ 161,4 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 98,2 milhões, margem EBITDA de -276,3% sobre a receita. A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
+description: CIA TECIDOS SANTANENSE - EM RECUPERAÇÃO JUDICIAL (CTSA3) teve receita líquida de R$ 35,6 milhões e prejuízo líquido de R$ 161,4 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 98,2 milhões, margem EBITDA de -276,3% sobre a receita. O valor de mercado era de R$ 42,6 milhões em 18/05/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,43 sobre o último exercício. A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 18/05/2026, segundo o COTAHIST).
 url: https://atlasmercados.com.br/empresa/CTSA3
 ---
 <!-- https://atlasmercados.com.br/empresa/CTSA3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ CI
 
 CIA TECIDOS SANTANENSE - EM RECUPERAÇÃO JUDICIAL registro suspenso(a) - decisão adm na CVM sem pregão em 90 dias
 
-CTSA3, CTSA4 · CD_CVM 4081 · Têxtil e Vestuário · MG · DFP 15a · ITR 14a
+CTSA3, CTSA4 · CD_CVM 4081 · Têxtil e Vestuário · MG · DFP 15a · ITR 14a · último pregão 18/05/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/CTSA3?base=con) [Individual](https://atlasmercados.com.br/empresa/CTSA3?base=ind)
 
-> CIA TECIDOS SANTANENSE - EM RECUPERAÇÃO JUDICIAL (CTSA3) teve receita líquida de R$ 35,6 milhões e prejuízo líquido de R$ 161,4 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 98,2 milhões, margem EBITDA de -276,3% sobre a receita. A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
+> CIA TECIDOS SANTANENSE - EM RECUPERAÇÃO JUDICIAL (CTSA3) teve receita líquida de R$ 35,6 milhões e prejuízo líquido de R$ 161,4 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 98,2 milhões, margem EBITDA de -276,3% sobre a receita. O valor de mercado era de R$ 42,6 milhões em 18/05/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,43 sobre o último exercício. A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 18/05/2026, segundo o COTAHIST).
 
 - Receita líq. · R$ 35,6 mi · 2024
 
@@ -98,7 +98,7 @@ DRE · DFP · consolidado · 2024 · 42 linhas · R$
 
 P/L atual 15,2× mediana 11,0× faixa 3,2× – 98,6× acima da mediana
 
-P/VPA atual 0,2× mediana 0,5× faixa 0,1× – 2,8× abaixo da mediana
+P/VPA atual 0,4× mediana 0,5× faixa 0,1× – 2,8× abaixo da mediana
 
 Dividend Yield atual 0,3% mediana 0,7% faixa 0,2% – 54,1% abaixo da mediana
 

@@ -1,6 +1,6 @@
 ---
 title: Safra do ano corrente — estimativas mensais do LSPA por produto e UF — dados em Parquet e CSV — Atlas Mercados
-description: Safra do ano corrente — estimativas mensais do LSPA por produto e UF: 131.600 linhas, de 2024-09 a 2026-09, em Parquet e CSV (dado oficial como publicado), coletado em 18/10/2026.
+description: Safra do ano corrente — estimativas mensais do LSPA por produto e UF: 131.600 linhas, de 2024-11 a 2026-11, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/safra_lspa
 ---
 <!-- https://atlasmercados.com.br/dados/safra_lspa — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/safra_lspa
 
 IBGE · dado oficial como publicado · safra_lspa
 
-> Safra do ano corrente — estimativas mensais do LSPA por produto e UF: 131.600 linhas, de 2024-09 a 2026-09, em Parquet e CSV (dado oficial como publicado), coletado em 18/10/2026.
+> Safra do ano corrente — estimativas mensais do LSPA por produto e UF: 131.600 linhas, de 2024-11 a 2026-11, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
 - Linhas · 131.600 · 18 colunas
 
-- Período · 2024-09 – 2026-09 · cobertura temporal
+- Período · 2024-11 – 2026-11 · cobertura temporal
 
-- Coletado em · 2026-10-18 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 0,4 MB · baixar
 
@@ -58,7 +58,7 @@ import pandas as pd df = pd.read_csv("https://atlasmercados.com.br/dados/safra_l
 
 | Fonte | Período | Linhas |
 |---|---|---|
-| t/6588 LSPA — estimativa mensal da safra do ano: área, produção e rendimento por produto, Brasil e UFs | 2024-09–2026-09 | 131.600 |
+| t/6588 LSPA — estimativa mensal da safra do ano: área, produção e rendimento por produto, Brasil e UFs | 2024-11–2026-11 | 131.600 |
 
 ## Como citar
 

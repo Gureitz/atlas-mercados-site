@@ -1,6 +1,6 @@
 ---
 title: ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A (ENMT3) — análise financeira | Atlas Mercados
-description: ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A (ENMT3) teve receita líquida de R$ 9,0 bilhões e lucro líquido de R$ 871,3 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 8,3 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,5 e P/VPA de 2,10 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 1,7 milhões de consumidores em 09/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A (ENMT3) teve receita líquida de R$ 9,0 bilhões e lucro líquido de R$ 871,3 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,5 e P/VPA de 1,45 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 1,7 milhões de consumidores em 09/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/ENMT3
 ---
 <!-- https://atlasmercados.com.br/empresa/ENMT3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ EN
 
 ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A
 
-ENMT3, ENMT4 · CD_CVM 14605 · Energia Elétrica · MT · DFP 16a · ITR 16a · último pregão 23/10/2026
+ENMT3, ENMT4 · CD_CVM 14605 · Energia Elétrica · MT · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/ENMT3?base=con) [Individual](https://atlasmercados.com.br/empresa/ENMT3?base=ind)
 
-> ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A (ENMT3) teve receita líquida de R$ 9,0 bilhões e lucro líquido de R$ 871,3 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 8,3 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,5 e P/VPA de 2,10 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 1,7 milhões de consumidores em 09/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A (ENMT3) teve receita líquida de R$ 9,0 bilhões e lucro líquido de R$ 871,3 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,5 e P/VPA de 1,45 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 1,7 milhões de consumidores em 09/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 9,0 bi · 2025
 
@@ -100,11 +100,11 @@ DRE · DFP · individual · 2025 · 28 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 14,3× mediana 13,6× faixa 9,3× – 20,0× acima da mediana
+P/L atual 9,9× mediana 13,2× faixa 9,3× – 20,0× abaixo da mediana
 
-P/VPA atual 2,1× mediana 4,5× faixa 1,8× – 6,6× abaixo da mediana
+P/VPA atual 1,4× mediana 4,5× faixa 1,4× – 6,6× abaixo da mediana
 
-Dividend Yield atual 14,6% mediana 4,6% faixa 0,7% – 16,7% acima da mediana
+Dividend Yield atual 21,2% mediana 4,7% faixa 0,7% – 21,2% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

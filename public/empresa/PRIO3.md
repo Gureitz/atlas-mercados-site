@@ -1,6 +1,6 @@
 ---
 title: PRIO S.A. (PRIO3) — análise financeira | Atlas Mercados
-description: PRIO S.A. (PRIO3) teve receita líquida de R$ 15,6 bilhões e lucro líquido de R$ 2,3 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 64,4 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 28,6 e P/VPA de 2,50 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pela participação nos contratos dos campos, produziu em média 156,0 mil de barris de óleo equivalente por dia de 09/2025 a 08/2026 (146,5 mil de barris de petróleo e 1,51 milhão de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
+description: PRIO S.A. (PRIO3) teve receita líquida de R$ 15,6 bilhões e lucro líquido de R$ 2,3 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 49,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 1,91 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pela participação nos contratos dos campos, produziu em média 163,0 mil de barris de óleo equivalente por dia de 10/2025 a 09/2026 (153,4 mil de barris de petróleo e 1,53 milhão de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
 url: https://atlasmercados.com.br/empresa/PRIO3
 ---
 <!-- https://atlasmercados.com.br/empresa/PRIO3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ PR
 
 PRIO S.A.
 
-PRIO3 · CD_CVM 22187 · Petróleo e Gás · RJ · DFP 16a · ITR 16a · último pregão 23/10/2026
+PRIO3 · CD_CVM 22187 · Petróleo e Gás · RJ · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/PRIO3?base=con) [Individual](https://atlasmercados.com.br/empresa/PRIO3?base=ind)
 
-> PRIO S.A. (PRIO3) teve receita líquida de R$ 15,6 bilhões e lucro líquido de R$ 2,3 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 64,4 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 28,6 e P/VPA de 2,50 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pela participação nos contratos dos campos, produziu em média 156,0 mil de barris de óleo equivalente por dia de 09/2025 a 08/2026 (146,5 mil de barris de petróleo e 1,51 milhão de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
+> PRIO S.A. (PRIO3) teve receita líquida de R$ 15,6 bilhões e lucro líquido de R$ 2,3 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 49,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 1,91 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pela participação nos contratos dos campos, produziu em média 163,0 mil de barris de óleo equivalente por dia de 10/2025 a 09/2026 (153,4 mil de barris de petróleo e 1,53 milhão de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
 
 - Receita líq. · R$ 15,6 bi · 2025
 
@@ -37,20 +37,20 @@ PRIO3 · CD_CVM 22187 · Petróleo e Gás · RJ · DFP 16a · ITR 16a · último
 
 201420152016201720182019202020212022202320242025
 
-## Produção de petróleo e gás — ANP · produção por poço × participação nos contratos (calc.) · 09/2025 a 08/2026
+## Produção de petróleo e gás — ANP · produção por poço × participação nos contratos (calc.) · 10/2025 a 09/2026
 
-- Produção · 156 mil boe/d · média diária
+- Produção · 163 mil boe/d · média diária
 
-- Petróleo e condensado · 147 mil bbl/d · média diária
+- Petróleo e condensado · 153 mil bbl/d · média diária
 
-- Gás natural · 1.511 mil m³/d · média diária
+- Gás natural · 1.531 mil m³/d · média diária
 
 | Maiores campos | Participação no contrato | Produção da companhia |
 |---|---|---|
-| PEREGRINO | 80,0% | 67 mil boe/d |
+| PEREGRINO | 80,0% | 73 mil boe/d |
 | FRADE | 100,0% | 31 mil boe/d |
 | ALBACORA LESTE | 90,0% | 29 mil boe/d |
-| WAHOO | 64,3% | 11 mil boe/d |
+| WAHOO | 64,3% | 12 mil boe/d |
 | TUBARAO MARTELO | 100,0% | 8 mil boe/d |
 | POLVO | 100,0% | 7 mil boe/d |
 | PITANGOLA | 80,0% | 3 mil boe/d |
@@ -114,9 +114,9 @@ DRE · DFP · consolidado · 2025 · 40 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 15,2× mediana 8,5× faixa 2,7× – 46,8× acima da mediana
+P/L atual 11,6× mediana 8,8× faixa 2,7× – 46,8× acima da mediana
 
-P/VPA atual 2,1× mediana 2,6× faixa 1,1× – 6,1× abaixo da mediana
+P/VPA atual 1,6× mediana 2,5× faixa 1,1× – 6,1× abaixo da mediana
 
 Dividend Yield atual 0,2% mediana 0,2% faixa 0,2% – 0,2% acima da mediana
 

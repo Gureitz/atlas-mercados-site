@@ -13,9 +13,9 @@ url: https://atlasmercados.com.br/companhias/setor/intermediacao-financeira
 
 | # | Ticker | Companhia | Receita | Lucro líq. | Margem | Valor de mercado | P/L | P/VPA | DY | Exerc. |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | ITSA3 | ITAÚSA S.A. holding | R$ 8,2 bi | R$ 16,6 bi | 200,6% | R$ 174,3 bi | 10,5× | 1,9× | 10,7% | 2025 |
-| 2 | ARND3 | ARANDU INVESTIMENTOS S.A. holding | R$ 70,9 mi | -R$ 459,7 mi | -648,0% | R$ 97,3 mi | n/d | 0,7× | n/d | 2025 |
-| 3 | RPAD3 | ALFA HOLDINGS S.A. holding | R$ 0 | R$ 82,2 mi | n/d | R$ 654,5 mi | 8,0× | 0,6× | 0,1% | 2025 |
+| 1 | ITSA3 | ITAÚSA S.A. holding | R$ 8,2 bi | R$ 16,6 bi | 200,6% | R$ 145,0 bi | 8,8× | 1,6× | 12,9% | 2025 |
+| 2 | ARND3 | ARANDU INVESTIMENTOS S.A. holding | R$ 70,9 mi | -R$ 459,7 mi | -648,0% | R$ 102,9 mi | n/d | 0,9× | n/d | 2025 |
+| 3 | RPAD3 | ALFA HOLDINGS S.A. holding | R$ 0 | R$ 82,2 mi | n/d | R$ 739,1 mi | 9,0× | 0,7× | 0,1% | 2025 |
 
 Setor de atividade do cadastro da CVM, com as holdings do setor ("Emp. Adm. Part.") juntadas a ele. Receita é a conta 3.01 da DRE (nos bancos, receitas da intermediação financeira); valor de mercado é o último preço da B3 × ações informadas à CVM; P/L e P/VPA só com lucro e patrimônio positivos. Veja também os [mercados do IBGE](https://atlasmercados.com.br/mercados), que medem o setor inteiro, não só as listadas.
 

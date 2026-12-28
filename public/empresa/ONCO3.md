@@ -1,19 +1,19 @@
 ---
 title: ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A. (ONCO3) — análise financeira | Atlas Mercados
-description: ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A. (ONCO3) teve receita líquida de R$ 5,7 bilhões e prejuízo líquido de R$ 3,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 1,7 bilhão, margem EBITDA de -29,5% sobre a receita. O valor de mercado era de R$ 1,1 bilhão em 14/07/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,03 sobre o último exercício. A série anual disponível vai de 2020 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 14/07/2026, segundo o COTAHIST).
+description: ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A. (ONCO3) teve receita líquida de R$ 5,7 bilhões e prejuízo líquido de R$ 3,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 1,7 bilhão, margem EBITDA de -29,5% sobre a receita. O valor de mercado era de R$ 488,1 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,54 sobre o último exercício. A série anual disponível vai de 2020 a 2025.
 url: https://atlasmercados.com.br/empresa/ONCO3
 ---
 <!-- https://atlasmercados.com.br/empresa/ONCO3 — versão Markdown da página -->
 
 ON
 
-ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A. sem pregão em 90 dias
+ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A.
 
-ONCO3 · CD_CVM 26123 · Serviços Médicos · SP · DFP 6a · ITR 6a · último pregão 14/07/2026
+ONCO3 · CD_CVM 26123 · Serviços Médicos · SP · DFP 6a · ITR 6a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/ONCO3?base=con) [Individual](https://atlasmercados.com.br/empresa/ONCO3?base=ind)
 
-> ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A. (ONCO3) teve receita líquida de R$ 5,7 bilhões e prejuízo líquido de R$ 3,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 1,7 bilhão, margem EBITDA de -29,5% sobre a receita. O valor de mercado era de R$ 1,1 bilhão em 14/07/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,03 sobre o último exercício. A série anual disponível vai de 2020 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 14/07/2026, segundo o COTAHIST).
+> ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A. (ONCO3) teve receita líquida de R$ 5,7 bilhões e prejuízo líquido de R$ 3,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 1,7 bilhão, margem EBITDA de -29,5% sobre a receita. O valor de mercado era de R$ 488,1 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,54 sobre o último exercício. A série anual disponível vai de 2020 a 2025.
 
 - Receita líq. · R$ 5,7 bi · 2025
 
@@ -85,9 +85,9 @@ DRE · DFP · consolidado · 2025 · 31 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 29,8× mediana 22,8× faixa 5,0× – 101,7× acima da mediana
+P/L atual 53,8× mediana 27,5× faixa 7,2× – 117,2× acima da mediana
 
-P/VPA atual 1,9× mediana 1,4× faixa 0,3× – 2,5× acima da mediana
+P/VPA atual 29,3× mediana 1,7× faixa 0,4× – 51,8× acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

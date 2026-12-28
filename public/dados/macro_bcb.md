@@ -1,6 +1,6 @@
 ---
 title: Banco Central do Brasil — séries macroeconômicas do SGS — dados em Parquet e CSV — Atlas Mercados
-description: Banco Central do Brasil — séries macroeconômicas do SGS: 8.081 linhas, de 2015-01-01 a 2026-10-16, em Parquet e CSV (dado oficial como publicado), coletado em 19/10/2026.
+description: Banco Central do Brasil — séries macroeconômicas do SGS: 8.198 linhas, de 2015-01-01 a 2026-12-24, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/macro_bcb
 ---
 <!-- https://atlasmercados.com.br/dados/macro_bcb — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/macro_bcb
 
 Banco Central do Brasil · dado oficial como publicado · macro_bcb
 
-> Banco Central do Brasil — séries macroeconômicas do SGS: 8.081 linhas, de 2015-01-01 a 2026-10-16, em Parquet e CSV (dado oficial como publicado), coletado em 19/10/2026.
+> Banco Central do Brasil — séries macroeconômicas do SGS: 8.198 linhas, de 2015-01-01 a 2026-12-24, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
-- Linhas · 8.081 · 6 colunas
+- Linhas · 8.198 · 6 colunas
 
-- Período · 2015-01-01 – 2026-10-16 · cobertura temporal
+- Período · 2015-01-01 – 2026-12-24 · cobertura temporal
 
-- Coletado em · 2026-10-19 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 0,1 MB · baixar
 

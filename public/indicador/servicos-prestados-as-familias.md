@@ -1,29 +1,29 @@
 ---
-title: Serviços prestados às famílias — variação contra o mesmo mês do ano anterior: 4,2% (agosto de 2026) — Atlas Mercados
-description: O volume dos serviços prestados às famílias variou 4,2% em agosto de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de 1,8%. Um ano antes, em agosto de 2025, a variação contra o mesmo mês era de 1,9%.
+title: Serviços prestados às famílias — variação contra o mesmo mês do ano anterior: 1,4% (outubro de 2026) — Atlas Mercados
+description: O volume dos serviços prestados às famílias variou 1,4% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de 2,2%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 1,4%.
 url: https://atlasmercados.com.br/indicador/servicos-prestados-as-familias
 ---
 <!-- https://atlasmercados.com.br/indicador/servicos-prestados-as-familias — versão Markdown da página -->
 
 # Serviços prestados às famílias — variação contra o mesmo mês do ano anterior
 
-IBGE · mensal · setembro de 2024 a agosto de 2026 · 24 observações · coletado em 18/10/2026
+IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · coletado em 28/12/2026
 
-> O volume dos serviços prestados às famílias variou 4,2% em agosto de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de 1,8%. Um ano antes, em agosto de 2025, a variação contra o mesmo mês era de 1,9%.
+> O volume dos serviços prestados às famílias variou 1,4% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de 2,2%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 1,4%.
 
-- Último · 4,2% · agosto de 2026
+- Último · 1,4% · outubro de 2026
 
-- Anterior · 3,0% · julho de 2026
+- Anterior · 4,8% · setembro de 2026
 
-- Um ano antes · 1,9% · agosto de 2025
+- Um ano antes · 1,4% · outubro de 2025
 
 - Máximo da série · 5,2% · novembro de 2024
 
 - Mínimo da série · -1,6% · julho de 2025
 
-- Próxima leitura · 11/11/2026 · calendário do IBGE
+- Próxima leitura · 13/01/2027 · calendário do IBGE
 
-## Série histórica — Serviços prestados às famílias — variação contra o mesmo mês do ano anterior · mensal · setembro de 2024 a agosto de 2026
+## Série histórica — Serviços prestados às famílias — variação contra o mesmo mês do ano anterior · mensal · novembro de 2024 a outubro de 2026
 
 Variação contra o mesmo mês do ano anterior, do índice de volume de serviços da Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688, base média de 2022 = 100). O índice, a variação acumulada no ano e em 12 meses estão na tabela da página e no arquivo de dados; o IBGE revisa os meses recentes. Índice mede direção e ritmo, não tamanho: o tamanho do setor está em /economia.
 
@@ -31,14 +31,16 @@ Variação contra o mesmo mês do ano anterior, do índice de volume de serviço
 
 | Período | Serviços prestados às famílias — variação contra o mesmo mês do ano anterior | Acumulado em 12 meses | Número-índice (2022 = 100) |
 |---|---|---|---|
-| agosto de 2026 | 4,2% | 1,8% | 113,68 |
-| julho de 2026 | 3,0% | 1,6% | 116,64 |
-| junho de 2026 | 1,3% | 1,2% | 104,81 |
-| maio de 2026 | 3,2% | 1,1% | 111,22 |
-| abril de 2026 | 2,4% | 1,0% | 107,53 |
-| março de 2026 | -1,2% | 1,2% | 110,78 |
-| fevereiro de 2026 | 4,0% | 1,7% | 102,38 |
-| janeiro de 2026 | 2,4% | 1,4% | 118,28 |
+| outubro de 2026 | 1,4% | 2,2% | 115,09 |
+| setembro de 2026 | 4,8% | 2,2% | 114,53 |
+| agosto de 2026 | 4,3% | 1,8% | 113,78 |
+| julho de 2026 | 3,1% | 1,6% | 116,74 |
+| junho de 2026 | 1,3% | 1,2% | 104,76 |
+| maio de 2026 | 3,1% | 1,0% | 111,10 |
+| abril de 2026 | 2,1% | 1,0% | 107,28 |
+| março de 2026 | -1,4% | 1,2% | 110,61 |
+| fevereiro de 2026 | 4,0% | 1,7% | 102,39 |
+| janeiro de 2026 | 2,4% | 1,4% | 118,27 |
 | dezembro de 2025 | 1,0% | 1,2% | 129,80 |
 | novembro de 2025 | 0,3% | 1,4% | 115,32 |
 | outubro de 2025 | 1,4% | 1,8% | 113,48 |
@@ -53,8 +55,6 @@ Variação contra o mesmo mês do ano anterior, do índice de volume de serviço
 | janeiro de 2025 | 1,1% | 4,2% | 115,55 |
 | dezembro de 2024 | 2,5% | 4,5% | 128,55 |
 | novembro de 2024 | 5,2% | 5,0% | 114,93 |
-| outubro de 2024 | 5,1% | 5,1% | 111,93 |
-| setembro de 2024 | 4,4% | 4,7% | 109,06 |
 
 Fonte. IBGE — Pesquisa Mensal de Serviços (PMS), SIDRA tabela 8688, categoria 106869. O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://sidra.ibge.gov.br/tabela/8688](https://sidra.ibge.gov.br/tabela/8688). Licença: [CC BY 4.0 (compilação Atlas Mercados; dado público do IBGE)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Série completa: [JSON](https://atlasmercados.com.br/indicador/servicos-prestados-as-familias.json) · [CSV](https://atlasmercados.com.br/indicador/servicos-prestados-as-familias.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

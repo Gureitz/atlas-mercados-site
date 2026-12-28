@@ -75,11 +75,11 @@ A fonte não divulga este recorte para Distrito Federal: na PAC regional só Sã
 
 Classes CNAE que a PAC coloca neste agrupamento (abertas só para o Brasil): [4711](https://atlasmercados.com.br/mercados/4711), [4712](https://atlasmercados.com.br/mercados/4712), [4713](https://atlasmercados.com.br/mercados/4713).
 
-## Pulso mensal · PMC — Distrito Federal · até 08/2026 · atividades da PMC que correspondem a esta categoria
+## Pulso mensal · PMC — Distrito Federal · até 10/2026 · atividades da PMC que correspondem a esta categoria
 
 | Atividade (PMC) | Volume · acum. 12 m | Receita nominal · acum. 12 m | Volume · vs mesmo mês | Índice de volume (2022 = 100) | Concordância |
 |---|---|---|---|---|---|
-| Hiper, supermercados, alimentos, bebidas e fumo | +6,6% | +9,3% | +10,2% | 124,6 | agregado |
+| Hiper, supermercados, alimentos, bebidas e fumo | +8,7% | +11,6% | +16,2% | 132,3 | agregado |
 
 Fonte. IBGE, Pesquisa Anual de Comércio (SIDRA t/1407, t/1418, t/10645, t/10648, t/10653) e Pesquisa Mensal de Comércio (t/8880, t/8882, t/8883), como publicado; "Mil Reais" convertido para R$. Receita bruta de revenda = vendas de mercadorias antes de deduções; VAB = valor adicionado a preços básicos; os dois não se somam. Share e somas de UFs são calculados nesta página e marcados "(calc.)". A estimativa por UF é camada derivada, em arquivo próprio. Não é recomendação de nada.
 

@@ -1,6 +1,6 @@
 ---
 title: AXIA ENERGIA S.A. (AXIA3) — análise financeira | Atlas Mercados
-description: AXIA ENERGIA S.A. (AXIA3) teve receita líquida de R$ 41,3 bilhões e lucro líquido de R$ 6,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,5 bilhões, margem EBITDA de 20,6% sobre a receita. O valor de mercado era de R$ 169,2 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 25,8 e P/VPA de 1,43 sobre o último exercício. Em 2025, distribuiu R$ 9,8 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 35,5 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: AXIA ENERGIA S.A. (AXIA3) teve receita líquida de R$ 41,3 bilhões e lucro líquido de R$ 6,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,5 bilhões, margem EBITDA de 20,6% sobre a receita. O valor de mercado era de R$ 143,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 1,21 sobre o último exercício. Em 2025, distribuiu R$ 9,8 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 35,5 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/AXIA3
 ---
 <!-- https://atlasmercados.com.br/empresa/AXIA3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ AX
 
 AXIA ENERGIA S.A.
 
-AXIA3, AXIA5, AXIA6, AXIA7, ELET3, ELET5, ELET6 · CD_CVM 2437 · Emp. Adm. Part. - Energia Elétrica · RJ · DFP 16a · ITR 16a · último pregão 23/10/2026
+AXIA3, AXIA5, AXIA6, AXIA7, ELET3, ELET5, ELET6 · CD_CVM 2437 · Emp. Adm. Part. - Energia Elétrica · RJ · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/AXIA3?base=con) [Individual](https://atlasmercados.com.br/empresa/AXIA3?base=ind)
 
-> AXIA ENERGIA S.A. (AXIA3) teve receita líquida de R$ 41,3 bilhões e lucro líquido de R$ 6,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,5 bilhões, margem EBITDA de 20,6% sobre a receita. O valor de mercado era de R$ 169,2 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 25,8 e P/VPA de 1,43 sobre o último exercício. Em 2025, distribuiu R$ 9,8 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 35,5 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> AXIA ENERGIA S.A. (AXIA3) teve receita líquida de R$ 41,3 bilhões e lucro líquido de R$ 6,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,5 bilhões, margem EBITDA de 20,6% sobre a receita. O valor de mercado era de R$ 143,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 1,21 sobre o último exercício. Em 2025, distribuiu R$ 9,8 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 35,5 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 41,3 bi · 2025
 
@@ -132,11 +132,11 @@ DRE · DFP · consolidado · 2025 · 38 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 14,2× mediana 14,8× faixa 2,1× – 75,4× abaixo da mediana
+P/L atual 11,9× mediana 14,7× faixa 2,1× – 70,8× abaixo da mediana
 
-P/VPA atual 1,4× mediana 0,9× faixa 0,5× – 1,7× acima da mediana
+P/VPA atual 1,2× mediana 0,9× faixa 0,6× – 1,7× acima da mediana
 
-Dividend Yield atual 5,8% mediana 2,5% faixa 0,8% – 6,5% acima da mediana
+Dividend Yield atual 6,9% mediana 2,6% faixa 0,8% – 7,2% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

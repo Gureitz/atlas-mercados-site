@@ -9,7 +9,7 @@ CI
 
 CIA. DISTRIB. DE GÁS DO RIO DE JANEIRO
 
-CEGR3 · CD_CVM 16616 · Saneamento, Serv. Água e Gás · RJ · DFP 16a · ITR 16a · último pregão 10/09/2026
+CEGR3 · CD_CVM 16616 · Saneamento, Serv. Água e Gás · RJ · DFP 16a · ITR 16a · último pregão 09/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/CEGR3?base=con) [Individual](https://atlasmercados.com.br/empresa/CEGR3?base=ind)
 

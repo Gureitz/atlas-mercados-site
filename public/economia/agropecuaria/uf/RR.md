@@ -1,6 +1,6 @@
 ---
 title: Lavouras e pecuária em Roraima (2025) — Atlas Mercados
-description: Em 2025, as lavouras de Roraima tiveram valor da produção de R$ 2,0 bilhões, 0,2% do Brasil e a 24ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são soja em grão (45,6%), arroz em casca (13,7%) e mandioca (9,6%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) de Roraima em 2026 foi estimada em 418,1 mil toneladas, 42,3% abaixo da estimativa de dezembro para a safra de 2025; a de soja, em 273,6 mil toneladas.
+description: Em 2025, as lavouras de Roraima tiveram valor da produção de R$ 2,0 bilhões, 0,2% do Brasil e a 24ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são soja em grão (45,6%), arroz em casca (13,7%) e mandioca (9,6%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) de Roraima em 2026 foi estimada em 402,4 mil toneladas, 44,5% abaixo da estimativa de dezembro para a safra de 2025; a de soja, em 273,6 mil toneladas.
 url: https://atlasmercados.com.br/economia/agropecuaria/uf/RR
 ---
 <!-- https://atlasmercados.com.br/economia/agropecuaria/uf/RR — versão Markdown da página -->
@@ -13,7 +13,7 @@ Lavouras e pecuária em Roraima
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/RR)[Indústria](https://atlasmercados.com.br/economia/industria/uf/RR)[Construção](https://atlasmercados.com.br/economia/construcao/uf/RR)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/RR)
 
-> Em 2025, as lavouras de Roraima tiveram valor da produção de R$ 2,0 bilhões, 0,2% do Brasil e a 24ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são soja em grão (45,6%), arroz em casca (13,7%) e mandioca (9,6%). Na estimativa de setembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) de Roraima em 2026 foi estimada em 418,1 mil toneladas, 42,3% abaixo da estimativa de dezembro para a safra de 2025; a de soja, em 273,6 mil toneladas.
+> Em 2025, as lavouras de Roraima tiveram valor da produção de R$ 2,0 bilhões, 0,2% do Brasil e a 24ª maior entre as UFs, segundo a Produção Agrícola Municipal (PAM) do IBGE (tabela 5457). Os maiores produtos são soja em grão (45,6%), arroz em casca (13,7%) e mandioca (9,6%). Na estimativa de novembro de 2026 do Levantamento Sistemático da Produção Agrícola do IBGE, a safra de grãos (cereais, leguminosas e oleaginosas) de Roraima em 2026 foi estimada em 402,4 mil toneladas, 44,5% abaixo da estimativa de dezembro para a safra de 2025; a de soja, em 273,6 mil toneladas.
 
 - Valor da produção das lavouras · R$ 2,0 bi · 0,2% do Brasil (calc.) · 24ª de 27 UFs
 
@@ -39,15 +39,15 @@ Lavouras e pecuária em Roraima
 | Limão | 0,6% | R$ 12,4 mi |
 | Tomate | 0,4% | R$ 7,4 mi |
 
-## Safra de 2026 — estimativa — Roraima · LSPA de setembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
+## Safra de 2026 — estimativa — Roraima · LSPA de novembro de 2026 · SIDRA t/6588 · a PAM confirma o número cerca de um ano depois
 
 | Produto | Produção estimada | Mês anterior | Dezembro de 2025 estimativa da safra 2025 | Área colhida | Rendimento |
 |---|---|---|---|---|---|
-| Cereais, leguminosas e oleaginosas | 418,1 mil toneladas | 522,1 mil toneladas | 725,0 mil toneladas | 176,3 mil ha | — |
-| Soja | 273,6 mil toneladas | 340,8 mil toneladas | 495,5 mil toneladas | 145,0 mil ha | 1.887 kg/ha |
+| Cereais, leguminosas e oleaginosas | 402,4 mil toneladas | 402,4 mil toneladas | 725,0 mil toneladas | 173,6 mil ha | — |
+| Soja | 273,6 mil toneladas | 273,6 mil toneladas | 495,5 mil toneladas | 145,0 mil ha | 1.887 kg/ha |
 | Mandioca | 87,0 mil toneladas | 87,0 mil toneladas | 102,8 mil toneladas | 6,6 mil ha | 13.151 kg/ha |
-| Arroz | 78,3 mil toneladas | 95,1 mil toneladas | 110,7 mil toneladas | 14,1 mil ha | 5.561 kg/ha |
-| Milho (1ª Safra) | 65,5 mil toneladas | 85,4 mil toneladas | 117,3 mil toneladas | 16,7 mil ha | 3.908 kg/ha |
+| Arroz | 71,5 mil toneladas | 71,5 mil toneladas | 110,7 mil toneladas | 11,4 mil ha | 6.293 kg/ha |
+| Milho (1ª Safra) | 56,5 mil toneladas | 56,5 mil toneladas | 117,3 mil toneladas | 16,7 mil ha | 3.375 kg/ha |
 | Banana | 46,2 mil toneladas | 46,2 mil toneladas | 61,8 mil toneladas | 4,7 mil ha | 9.900 kg/ha |
 | Laranja | 7,1 mil toneladas | 7,1 mil toneladas | 7,6 mil toneladas | 710 ha | 10.066 kg/ha |
 | Tomate | 2,2 mil toneladas | 2,2 mil toneladas | 2,0 mil toneladas | 118 ha | 18.669 kg/ha |

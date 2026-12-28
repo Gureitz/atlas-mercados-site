@@ -1,6 +1,6 @@
 ---
-title: Desemprego e renda de Santa Catarina (2º trimestre de 2026) — Atlas Mercados
-description: No 2º trimestre de 2026, a taxa de desocupação de Santa Catarina foi de 2,1%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 2,2% (−0,1 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 4.372 (3º maior entre as UFs), a informalidade, de 25,4% dos ocupados e Santa Catarina tinha 4,55 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 2,74 milhões de pessoas assalariadas em empresas e organizações formais de Santa Catarina em 2024, 27,4% delas em indústrias de transformação e 19,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são indústria geral (23,5%) e comércio, reparação de veículos automotores e motocicletas (17,5%) (tabela 5434).
+title: Desemprego e renda de Santa Catarina (3º trimestre de 2026) — Atlas Mercados
+description: No 3º trimestre de 2026, a taxa de desocupação de Santa Catarina foi de 2,2%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 2,3% (−0,1 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 4.498 (3º maior entre as UFs), a informalidade, de 25,7% dos ocupados e Santa Catarina tinha 4,60 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 2,74 milhões de pessoas assalariadas em empresas e organizações formais de Santa Catarina em 2024, 27,4% delas em indústrias de transformação e 19,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são indústria geral (23,3%) e comércio, reparação de veículos automotores e motocicletas (17,9%) (tabela 5434).
 url: https://atlasmercados.com.br/trabalho/uf/SC
 ---
 <!-- https://atlasmercados.com.br/trabalho/uf/SC — versão Markdown da página -->
@@ -9,35 +9,36 @@ SC
 
 Mercado de trabalho de Santa Catarina
 
-[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 2º trimestre de 2026 · [economia de Santa Catarina](https://atlasmercados.com.br/economia/industria/uf/SC)
+[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 3º trimestre de 2026 · [economia de Santa Catarina](https://atlasmercados.com.br/economia/industria/uf/SC)
 
-> No 2º trimestre de 2026, a taxa de desocupação de Santa Catarina foi de 2,1%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 2,2% (−0,1 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 4.372 (3º maior entre as UFs), a informalidade, de 25,4% dos ocupados e Santa Catarina tinha 4,55 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 2,74 milhões de pessoas assalariadas em empresas e organizações formais de Santa Catarina em 2024, 27,4% delas em indústrias de transformação e 19,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são indústria geral (23,5%) e comércio, reparação de veículos automotores e motocicletas (17,5%) (tabela 5434).
+> No 3º trimestre de 2026, a taxa de desocupação de Santa Catarina foi de 2,2%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 2,3% (−0,1 ponto percentual). No mesmo trimestre, o rendimento médio real habitual era de R$ 4.498 (3º maior entre as UFs), a informalidade, de 25,7% dos ocupados e Santa Catarina tinha 4,60 milhões de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 2,74 milhões de pessoas assalariadas em empresas e organizações formais de Santa Catarina em 2024, 27,4% delas em indústrias de transformação e 19,3% em comércio e reparação de veículos automotores e motocicletas. As atividades que mais ocupam são indústria geral (23,3%) e comércio, reparação de veículos automotores e motocicletas (17,9%) (tabela 5434).
 
-- Taxa de desocupação · 2,1% · Brasil 5,4% · 1ª menor de 27
+- Taxa de desocupação · 2,2% · Brasil 5,2% · 1ª menor de 27
 
-- Subutilização · 4,1% · taxa composta
+- Subutilização · 4,4% · taxa composta
 
-- Informalidade · 25,4% · dos ocupados
+- Informalidade · 25,7% · dos ocupados
 
-- Rendimento médio real · R$ 4.372 · habitual, todos os trabalhos
+- Rendimento médio real · R$ 4.498 · habitual, todos os trabalhos
 
-- Pessoas ocupadas · 4.550.000 · força de trabalho 4.648.000
+- Pessoas ocupadas · 4.602.000 · força de trabalho 4.704.000
 
-## Ocupados por atividade — 2º trimestre de 2026 · trabalho principal · t/5434
+## Ocupados por atividade — 3º trimestre de 2026 · trabalho principal · t/5434
 
 | Atividade | Share (calc.) | Pessoas |
 |---|---|---|
-| Indústria geral | 23,5% | 1.069.000 |
-| Indústria de transformação | 22,5% | 1.022.000 |
-| Comércio, reparação de veículos automotores e motocicletas | 17,5% | 795.000 |
-| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 15,0% | 681.000 |
-| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 13,2% | 599.000 |
-| Construção | 7,1% | 324.000 |
-| Agricultura, pecuária, produção florestal, pesca e aquicultura | 6,1% | 278.000 |
-| Transporte, armazenagem e correio | 5,7% | 261.000 |
-| Outros serviços | 4,5% | 204.000 |
-| Alojamento e alimentação | 4,1% | 186.000 |
-| Serviços domésticos | 3,3% | 152.000 |
+| Indústria geral | 23,3% | 1.073.000 |
+| Indústria de transformação | 22,3% | 1.026.000 |
+| Comércio, reparação de veículos automotores e motocicletas | 17,9% | 822.000 |
+| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 15,4% | 709.000 |
+| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 12,5% | 576.000 |
+| Construção | 7,1% | 329.000 |
+| Agricultura, pecuária, produção florestal, pesca e aquicultura | 6,0% | 277.000 |
+| Transporte, armazenagem e correio | 5,9% | 271.000 |
+| Outros serviços | 4,5% | 205.000 |
+| Alojamento e alimentação | 3,9% | 179.000 |
+| Serviços domésticos | 3,5% | 161.000 |
+| Atividades mal definidas |  | 0 |
 
 "Indústria de transformação" é parte de "Indústria geral".
 
@@ -73,22 +74,22 @@ CEMPRE (anual, cadastro) e PNAD Contínua (trimestral, amostra) medem coisas dif
 
 | Trimestre | Desocupação | Informalidade | Rendimento médio real | Ocupados |
 |---|---|---|---|---|
-| 2º trimestre de 2026 | 2,1% | 25,4% | R$ 4.372 | 4.550.000 |
-| 1º trimestre de 2026 | 2,7% | 25,4% | R$ 4.374 | 4.506.000 |
-| 4º trimestre de 2025 | 2,2% | 25,7% | R$ 4.315 | 4.491.000 |
-| 3º trimestre de 2025 | 2,3% | 24,9% | R$ 4.344 | 4.459.000 |
-| 2º trimestre de 2025 | 2,2% | 24,7% | R$ 4.237 | 4.429.000 |
-| 1º trimestre de 2025 | 3,0% | 25,3% | R$ 4.237 | 4.415.000 |
-| 4º trimestre de 2024 | 2,7% | 25,6% | R$ 4.012 | 4.427.000 |
-| 3º trimestre de 2024 | 2,8% | 26,9% | R$ 3.946 | 4.428.000 |
-| 2º trimestre de 2024 | 3,2% | 27,1% | R$ 3.852 | 4.357.000 |
-| 1º trimestre de 2024 | 3,9% | 27,5% | R$ 3.778 | 4.293.000 |
-| 4º trimestre de 2023 | 3,2% | 27,7% | R$ 3.791 | 4.302.000 |
-| 3º trimestre de 2023 | 3,6% | 26,9% | R$ 3.742 | 4.216.000 |
-| 2º trimestre de 2023 | 3,5% | 26,7% | R$ 3.653 | 4.165.000 |
-| 1º trimestre de 2023 | 3,9% | 26,2% | R$ 3.668 | 4.101.000 |
-| 4º trimestre de 2022 | 3,3% | 26,0% | R$ 3.668 | 4.194.000 |
-| 3º trimestre de 2022 | 3,8% | 26,0% | R$ 3.685 | 4.143.000 |
+| 3º trimestre de 2026 | 2,2% | 25,7% | R$ 4.498 | 4.602.000 |
+| 2º trimestre de 2026 | 2,1% | 25,4% | R$ 4.385 | 4.550.000 |
+| 1º trimestre de 2026 | 2,7% | 25,4% | R$ 4.386 | 4.506.000 |
+| 4º trimestre de 2025 | 2,2% | 25,7% | R$ 4.327 | 4.491.000 |
+| 3º trimestre de 2025 | 2,3% | 24,9% | R$ 4.356 | 4.459.000 |
+| 2º trimestre de 2025 | 2,2% | 24,7% | R$ 4.250 | 4.429.000 |
+| 1º trimestre de 2025 | 3,0% | 25,3% | R$ 4.249 | 4.415.000 |
+| 4º trimestre de 2024 | 2,7% | 25,6% | R$ 4.024 | 4.427.000 |
+| 3º trimestre de 2024 | 2,8% | 26,9% | R$ 3.957 | 4.428.000 |
+| 2º trimestre de 2024 | 3,2% | 27,1% | R$ 3.863 | 4.357.000 |
+| 1º trimestre de 2024 | 3,9% | 27,5% | R$ 3.789 | 4.293.000 |
+| 4º trimestre de 2023 | 3,2% | 27,7% | R$ 3.802 | 4.302.000 |
+| 3º trimestre de 2023 | 3,6% | 26,9% | R$ 3.753 | 4.216.000 |
+| 2º trimestre de 2023 | 3,5% | 26,7% | R$ 3.663 | 4.165.000 |
+| 1º trimestre de 2023 | 3,9% | 26,2% | R$ 3.679 | 4.101.000 |
+| 4º trimestre de 2022 | 3,3% | 26,0% | R$ 3.679 | 4.194.000 |
 
 Fonte. IBGE, PNAD Contínua trimestral (SIDRA t/4099, t/4093, t/5436, t/5434), como publicado; "Mil pessoas" convertido para pessoas. Pesquisa amostral: as UFs menores têm margem de erro maior (coeficientes de variação nas tabelas da fonte). A taxa mensal do site (/indicador/desemprego) é o trimestre móvel; aqui é o trimestre do calendário. Não é recomendação de nada.
 

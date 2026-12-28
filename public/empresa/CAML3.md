@@ -1,6 +1,6 @@
 ---
 title: CAMIL ALIMENTOS S/A (CAML3) — análise financeira | Atlas Mercados
-description: CAMIL ALIMENTOS S/A (CAML3) teve receita líquida de R$ 11,1 bilhões e lucro líquido de R$ 148,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,3 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 15,7 e P/VPA de 0,77 sobre o último exercício. Em 2026, distribuiu R$ 568,0 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2017 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 14 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: CAMIL ALIMENTOS S/A (CAML3) teve receita líquida de R$ 11,1 bilhões e lucro líquido de R$ 148,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,8 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,3 e P/VPA de 0,60 sobre o último exercício. Em 2026, distribuiu R$ 568,0 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2017 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 14 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CAML3
 ---
 <!-- https://atlasmercados.com.br/empresa/CAML3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ CA
 
 CAMIL ALIMENTOS S/A
 
-CAML3 · CD_CVM 24228 · Alimentos · SP · DFP 10a · ITR 10a · último pregão 23/10/2026
+CAML3 · CD_CVM 24228 · Alimentos · SP · DFP 10a · ITR 10a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/CAML3?base=con) [Individual](https://atlasmercados.com.br/empresa/CAML3?base=ind)
 
-> CAMIL ALIMENTOS S/A (CAML3) teve receita líquida de R$ 11,1 bilhões e lucro líquido de R$ 148,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,3 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 15,7 e P/VPA de 0,77 sobre o último exercício. Em 2026, distribuiu R$ 568,0 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2017 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 14 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> CAMIL ALIMENTOS S/A (CAML3) teve receita líquida de R$ 11,1 bilhões e lucro líquido de R$ 148,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,8 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,3 e P/VPA de 0,60 sobre o último exercício. Em 2026, distribuiu R$ 568,0 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2017 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 14 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 11,1 bi · 2026
 
@@ -104,11 +104,11 @@ DRE · DFP · consolidado · 2026 · 30 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 20,5× mediana 8,2× faixa 2,7× – 20,5× acima da mediana
+P/L atual 16,1× mediana 8,2× faixa 2,7× – 19,7× acima da mediana
 
-P/VPA atual 0,8× mediana 1,0× faixa 0,4× – 2,1× abaixo da mediana
+P/VPA atual 0,6× mediana 1,0× faixa 0,4× – 2,1× abaixo da mediana
 
-Dividend Yield atual 4,4% mediana 4,4% faixa 1,3% – 10,7% acima da mediana
+Dividend Yield atual 5,6% mediana 4,4% faixa 1,3% – 10,7% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

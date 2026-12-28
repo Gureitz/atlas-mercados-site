@@ -1,6 +1,6 @@
 ---
 title: ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO (OBTC3) — análise financeira | Atlas Mercados
-description: ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO (OBTC3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 470,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,2 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,30 sobre o último exercício.
+description: ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO (OBTC3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 470,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,2 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,69 sobre o último exercício.
 url: https://atlasmercados.com.br/empresa/OBTC3
 ---
 <!-- https://atlasmercados.com.br/empresa/OBTC3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ OR
 
 ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO
 
-OBTC3 · CD_CVM 27910 · Educação · SP · DFP 1a · ITR 2a · último pregão 23/10/2026
+OBTC3 · CD_CVM 27910 · Educação · SP · DFP 1a · ITR 2a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/OBTC3?base=con) [Individual](https://atlasmercados.com.br/empresa/OBTC3?base=ind)
 
-> ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO (OBTC3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 470,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,2 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,30 sobre o último exercício.
+> ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO (OBTC3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 470,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,2 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,69 sobre o último exercício.
 
 - Receita líq. · R$ 0 · 2025
 
@@ -84,6 +84,12 @@ Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimest
 | 3.99.02 | Lucro Diluído por Ação | 0 |
 
 DRE · DFP · consolidado · 2025 · 33 linhas · R$
+
+## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
+
+P/VPA atual 1,1× mediana 1,5× faixa 1,1× – 1,8× abaixo da mediana
+
+Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 
 ## Como citar
 

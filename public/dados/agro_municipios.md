@@ -1,6 +1,6 @@
 ---
 title: Agropecuária por município — produção, valor e área de cada produto (PAM e PPM) — dados em Parquet e CSV — Atlas Mercados
-description: Agropecuária por município — produção, valor e área de cada produto (PAM e PPM): 503.379 linhas, referência 2025, em Parquet e CSV (dado oficial como publicado), coletado em 18/10/2026.
+description: Agropecuária por município — produção, valor e área de cada produto (PAM e PPM): 503.379 linhas, referência 2025, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/agro_municipios
 ---
 <!-- https://atlasmercados.com.br/dados/agro_municipios — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/agro_municipios
 
 IBGE · dado oficial como publicado · agro_municipios
 
-> Agropecuária por município — produção, valor e área de cada produto (PAM e PPM): 503.379 linhas, referência 2025, em Parquet e CSV (dado oficial como publicado), coletado em 18/10/2026.
+> Agropecuária por município — produção, valor e área de cada produto (PAM e PPM): 503.379 linhas, referência 2025, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
 - Linhas · 503.379 · 13 colunas
 
 - Período · 2025 – 2025 · cobertura temporal
 
-- Coletado em · 2026-10-18 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 2,4 MB · baixar
 

@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em São Paulo (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais de São Paulo tiveram receita líquida de vendas de R$ 2,08 trilhões, 32,6% do Brasil e a maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 2,6 milhões de pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (18,1%), fabricação de veículos automotores, reboques e carrocerias (14,4%) e fabricação de produtos químicos (12,9%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de São Paulo variou -0,2% contra o mês anterior, com ajuste sazonal, -2,5% contra o mesmo mês do ano anterior e -1,7% em 12 meses.
+description: Em 2024, as unidades locais industriais de São Paulo tiveram receita líquida de vendas de R$ 2,08 trilhões, 32,6% do Brasil e a maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 2,6 milhões de pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (18,1%), fabricação de veículos automotores, reboques e carrocerias (14,4%) e fabricação de produtos químicos (12,9%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de São Paulo variou +1,6% contra o mês anterior, com ajuste sazonal, -4,2% contra o mesmo mês do ano anterior e -2,5% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/SP
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/SP — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em São Paulo
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/SP)[Indústria](https://atlasmercados.com.br/economia/industria/uf/SP)[Construção](https://atlasmercados.com.br/economia/construcao/uf/SP)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/SP)
 
-> Em 2024, as unidades locais industriais de São Paulo tiveram receita líquida de vendas de R$ 2,08 trilhões, 32,6% do Brasil e a maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 2,6 milhões de pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (18,1%), fabricação de veículos automotores, reboques e carrocerias (14,4%) e fabricação de produtos químicos (12,9%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de São Paulo variou -0,2% contra o mês anterior, com ajuste sazonal, -2,5% contra o mesmo mês do ano anterior e -1,7% em 12 meses.
+> Em 2024, as unidades locais industriais de São Paulo tiveram receita líquida de vendas de R$ 2,08 trilhões, 32,6% do Brasil e a maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 2,6 milhões de pessoas ocupadas. Os maiores segmentos são fabricação de produtos alimentícios (18,1%), fabricação de veículos automotores, reboques e carrocerias (14,4%) e fabricação de produtos químicos (12,9%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial de São Paulo variou +1,6% contra o mês anterior, com ajuste sazonal, -4,2% contra o mesmo mês do ano anterior e -2,5% em 12 meses.
 
 - Receita líquida de vendas · R$ 2,1 tri · 32,6% do Brasil (calc.) · 1ª de 27 UFs
 
@@ -55,37 +55,37 @@ Indústria extrativa e de transformação em São Paulo
 | 12 Fabricação de produtos do fumo | 0,0% | R$ 282,1 mi |
 | 07 Extração de minerais metálicos | 0,0% | R$ 136,6 mi |
 
-## Pulso mensal — produção industrial — São Paulo · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — São Paulo · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | -0,2% | -2,5% | -1,7% | 109,3 |
-| Indústrias extrativas | +0,0% | -7,2% | -2,5% | 66,4 |
-| Indústrias de transformação | +0,0% | -2,4% | -1,7% | 110,4 |
-| Fabricação de produtos alimentícios | +0,0% | -1,6% | +3,2% | 137,3 |
-| Fabricação de bebidas | +0,0% | -2,3% | -2,2% | 93,3 |
+| Indústria geral | +1,6% | -4,2% | -2,5% | 103,3 |
+| Indústrias extrativas | +0,0% | +2,7% | -1,2% | 69,4 |
+| Indústrias de transformação | +0,0% | -4,3% | -2,5% | 104,1 |
+| Fabricação de produtos alimentícios | +0,0% | -10,4% | -3,0% | 114,3 |
+| Fabricação de bebidas | +0,0% | -4,7% | -2,6% | 101,5 |
 | Fabricação de produtos do fumo | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos têxteis | +0,0% | -2,0% | -1,0% | 126,3 |
-| Confecção de artigos do vestuário e acessórios | +0,0% | -9,4% | -5,4% | 96,6 |
+| Fabricação de produtos têxteis | +0,0% | -10,2% | -3,7% | 120,3 |
+| Confecção de artigos do vestuário e acessórios | +0,0% | -16,0% | -9,6% | 97,0 |
 | Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de madeira | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de celulose, papel e produtos de papel | +0,0% | -0,1% | -1,6% | 104,7 |
+| Fabricação de celulose, papel e produtos de papel | +0,0% | +2,4% | -1,9% | 104,5 |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | +3,0% | -0,6% | 127,4 |
-| Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | -33,9% | -13,2% | 58,9 |
-| Fabricação de produtos de borracha e de material plástico | +0,0% | -5,5% | -0,6% | 110,8 |
-| Fabricação de produtos de minerais não metálicos | +0,0% | -4,2% | -0,7% | 102,7 |
-| Metalurgia | +0,0% | +2,7% | -0,5% | 101,7 |
-| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | -8,8% | -7,6% | 92,3 |
-| Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | +0,0% | -8,3% | -2,5% | 67,8 |
-| Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | +8,4% | -3,9% | 116,0 |
-| Fabricação de máquinas e equipamentos | +0,0% | -5,9% | -4,3% | 91,6 |
-| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | +1,4% | -1,4% | 113,4 |
-| Fabricação de outros equipamentos de transporte, exceto veículos automotores | +0,0% | -3,5% | -4,9% | 116,2 |
+| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | +5,9% | +1,4% | 112,0 |
+| Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | -25,5% | -15,5% | 54,9 |
+| Fabricação de produtos de borracha e de material plástico | +0,0% | -6,5% | -2,4% | 115,9 |
+| Fabricação de produtos de minerais não metálicos | +0,0% | -3,9% | -1,2% | 101,4 |
+| Metalurgia | +0,0% | -3,4% | +1,1% | 94,8 |
+| Fabricação de produtos de metal, exceto máquinas e equipamentos | +0,0% | -4,9% | -7,5% | 93,5 |
+| Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | +0,0% | -25,3% | -6,8% | 62,5 |
+| Fabricação de máquinas, aparelhos e materiais elétricos | +0,0% | +0,2% | -2,4% | 116,7 |
+| Fabricação de máquinas e equipamentos | +0,0% | -7,9% | -5,2% | 92,5 |
+| Fabricação de veículos automotores, reboques e carrocerias | +0,0% | +5,5% | +1,1% | 108,6 |
+| Fabricação de outros equipamentos de transporte, exceto veículos automotores | +0,0% | -2,4% | -6,4% | 121,1 |
 | Fabricação de móveis | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos diversos | +0,0% | +0,0% | +0,0% | — |
 | Manutenção, reparação e instalação de máquinas e equipamentos | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de produtos químicos | +0,0% | -2,4% | -1,2% | 108,1 |
+| Fabricação de produtos químicos | +0,0% | -6,8% | -2,7% | 109,5 |
 
 Índice de produção física: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

@@ -75,7 +75,7 @@ A fonte não divulga este recorte para Paraíba: na PAC regional só São Paulo,
 
 Classes CNAE que a PAC coloca neste agrupamento (abertas só para o Brasil): [4711](https://atlasmercados.com.br/mercados/4711).
 
-## Pulso mensal · PMC — Paraíba · até 08/2026 · atividades da PMC que correspondem a esta categoria
+## Pulso mensal · PMC — Paraíba · até 10/2026 · atividades da PMC que correspondem a esta categoria
 
 | Atividade (PMC) | Volume · acum. 12 m | Receita nominal · acum. 12 m | Volume · vs mesmo mês | Índice de volume (2022 = 100) | Concordância |
 |---|---|---|---|---|---|

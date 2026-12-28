@@ -1,6 +1,6 @@
 ---
 title: WESTWING COMÉRCIO VAREJISTA S.A. (WEST3) — análise financeira | Atlas Mercados
-description: WESTWING COMÉRCIO VAREJISTA S.A. (WEST3) teve receita líquida de R$ 151,0 milhões e prejuízo líquido de R$ 9,9 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 49,5 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,22 sobre o último exercício. A série anual disponível vai de 2019 a 2025.
+description: WESTWING COMÉRCIO VAREJISTA S.A. (WEST3) teve receita líquida de R$ 151,0 milhões e prejuízo líquido de R$ 9,9 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 37,4 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,17 sobre o último exercício. A série anual disponível vai de 2019 a 2025.
 url: https://atlasmercados.com.br/empresa/WEST3
 ---
 <!-- https://atlasmercados.com.br/empresa/WEST3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ WE
 
 WESTWING COMÉRCIO VAREJISTA S.A.
 
-WEST3 · CD_CVM 25518 · Comércio (Atacado e Varejo) · SP · DFP 7a · ITR 7a · último pregão 23/10/2026
+WEST3 · CD_CVM 25518 · Comércio (Atacado e Varejo) · SP · DFP 7a · ITR 7a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/WEST3?base=con) [Individual](https://atlasmercados.com.br/empresa/WEST3?base=ind)
 
-> WESTWING COMÉRCIO VAREJISTA S.A. (WEST3) teve receita líquida de R$ 151,0 milhões e prejuízo líquido de R$ 9,9 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 49,5 milhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,22 sobre o último exercício. A série anual disponível vai de 2019 a 2025.
+> WESTWING COMÉRCIO VAREJISTA S.A. (WEST3) teve receita líquida de R$ 151,0 milhões e prejuízo líquido de R$ 9,9 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 37,4 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,17 sobre o último exercício. A série anual disponível vai de 2019 a 2025.
 
 - Receita líq. · R$ 151,0 mi · 2025
 

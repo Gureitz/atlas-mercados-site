@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Roraima (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços de Roraima tiveram receita bruta de serviços de R$ 3,4 bilhões, 0,1% do Brasil e a 27ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 23,3 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (41,3%), transportes, serviços auxiliares aos transportes e correio (18,2%) e serviços de informação e comunicação (17,1%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Roraima variou +2,4% contra o mês anterior, com ajuste sazonal, +2,2% contra o mesmo mês do ano anterior e +4,7% em 12 meses.
+description: Em 2024, as empresas de serviços de Roraima tiveram receita bruta de serviços de R$ 3,4 bilhões, 0,1% do Brasil e a 27ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 23,3 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (41,3%), transportes, serviços auxiliares aos transportes e correio (18,2%) e serviços de informação e comunicação (17,1%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Roraima variou -1,3% contra o mês anterior, com ajuste sazonal, +5,9% contra o mesmo mês do ano anterior e +3,7% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/RR
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/RR — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Roraima
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/RR)[Indústria](https://atlasmercados.com.br/economia/industria/uf/RR)[Construção](https://atlasmercados.com.br/economia/construcao/uf/RR)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/RR)
 
-> Em 2024, as empresas de serviços de Roraima tiveram receita bruta de serviços de R$ 3,4 bilhões, 0,1% do Brasil e a 27ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 23,3 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (41,3%), transportes, serviços auxiliares aos transportes e correio (18,2%) e serviços de informação e comunicação (17,1%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Roraima variou +2,4% contra o mês anterior, com ajuste sazonal, +2,2% contra o mesmo mês do ano anterior e +4,7% em 12 meses.
+> Em 2024, as empresas de serviços de Roraima tiveram receita bruta de serviços de R$ 3,4 bilhões, 0,1% do Brasil e a 27ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 23,3 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (41,3%), transportes, serviços auxiliares aos transportes e correio (18,2%) e serviços de informação e comunicação (17,1%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Roraima variou -1,3% contra o mês anterior, com ajuste sazonal, +5,9% contra o mesmo mês do ano anterior e +3,7% em 12 meses.
 
 - Receita bruta de serviços · R$ 3,4 bi · 0,1% do Brasil (calc.) · 27ª de 27 UFs
 
@@ -35,11 +35,11 @@ Serviços empresariais não financeiros em Roraima
 | 5 Atividades imobiliárias | 3,0% | R$ 100,8 mi |
 | 6 Serviços de manutenção e reparação | 2,1% | R$ 68,8 mi |
 
-## Pulso mensal — volume de serviços — Roraima · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Roraima · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | +2,4% | +2,2% | +4,7% | 106,2 |
+| Total | -1,3% | +5,9% | +3,7% | 113,5 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

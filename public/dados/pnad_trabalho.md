@@ -1,6 +1,6 @@
 ---
 title: Mercado de trabalho por UF — desocupação, informalidade, rendimento e ocupação (PNAD Contínua) — dados em Parquet e CSV — Atlas Mercados
-description: Mercado de trabalho por UF — desocupação, informalidade, rendimento e ocupação (PNAD Contínua): 32.256 linhas, de 2012-01 a 2026-06, em Parquet e CSV (dado oficial como publicado), coletado em 20/10/2026.
+description: Mercado de trabalho por UF — desocupação, informalidade, rendimento e ocupação (PNAD Contínua): 32.816 linhas, de 2012-01 a 2026-09, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/pnad_trabalho
 ---
 <!-- https://atlasmercados.com.br/dados/pnad_trabalho — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/pnad_trabalho
 
 IBGE · dado oficial como publicado · pnad_trabalho
 
-> Mercado de trabalho por UF — desocupação, informalidade, rendimento e ocupação (PNAD Contínua): 32.256 linhas, de 2012-01 a 2026-06, em Parquet e CSV (dado oficial como publicado), coletado em 20/10/2026.
+> Mercado de trabalho por UF — desocupação, informalidade, rendimento e ocupação (PNAD Contínua): 32.816 linhas, de 2012-01 a 2026-09, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
-- Linhas · 32.256 · 15 colunas
+- Linhas · 32.816 · 15 colunas
 
-- Período · 2012-01 – 2026-06 · cobertura temporal
+- Período · 2012-01 – 2026-09 · cobertura temporal
 
-- Coletado em · 2026-10-20 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 0,1 MB · baixar
 
@@ -55,10 +55,10 @@ import pandas as pd df = pd.read_csv("https://atlasmercados.com.br/dados/pnad_tr
 
 | Fonte | Período | Linhas |
 |---|---|---|
-| t/4093 PNAD Contínua — força de trabalho, ocupados, desocupados e informalidade | 2012-01–2026-06 | 6.496 |
-| t/4099 PNAD Contínua — taxas de desocupação e de subutilização | 2012-01–2026-06 | 3.248 |
-| t/5434 PNAD Contínua — ocupados por grupamento de atividade | 2012-01–2026-06 | 21.112 |
-| t/5436 PNAD Contínua — rendimento médio mensal real habitual de todos os trabalhos | 2012-01–2026-06 | 1.400 |
+| t/4093 PNAD Contínua — força de trabalho, ocupados, desocupados e informalidade | 2012-01–2026-09 | 6.608 |
+| t/4099 PNAD Contínua — taxas de desocupação e de subutilização | 2012-01–2026-09 | 3.304 |
+| t/5434 PNAD Contínua — ocupados por grupamento de atividade | 2012-01–2026-09 | 21.476 |
+| t/5436 PNAD Contínua — rendimento médio mensal real habitual de todos os trabalhos | 2012-01–2026-09 | 1.428 |
 
 ## Como citar
 

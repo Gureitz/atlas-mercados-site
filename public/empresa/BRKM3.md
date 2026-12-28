@@ -1,6 +1,6 @@
 ---
 title: BRASKEM S.A. (BRKM3) — análise financeira | Atlas Mercados
-description: BRASKEM S.A. (BRKM3) teve receita líquida de R$ 70,7 bilhões e prejuízo líquido de R$ 11,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,9 bilhões, margem EBITDA de 4,1% sobre a receita. O valor de mercado era de R$ 3,4 bilhões em 24/08/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 235 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: BRASKEM S.A. (BRKM3) teve receita líquida de R$ 70,7 bilhões e prejuízo líquido de R$ 11,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,9 bilhões, margem EBITDA de 4,1% sobre a receita. O valor de mercado era de R$ 2,1 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 235 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/BRKM3
 ---
 <!-- https://atlasmercados.com.br/empresa/BRKM3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ BR
 
 BRASKEM S.A.
 
-BRKM3, BRKM5, BRKM6 · CD_CVM 4820 · Petroquímicos e Borracha · BA · DFP 16a · ITR 16a · último pregão 24/08/2026
+BRKM3, BRKM5, BRKM6 · CD_CVM 4820 · Petroquímicos e Borracha · BA · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/BRKM3?base=con) [Individual](https://atlasmercados.com.br/empresa/BRKM3?base=ind)
 
-> BRASKEM S.A. (BRKM3) teve receita líquida de R$ 70,7 bilhões e prejuízo líquido de R$ 11,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,9 bilhões, margem EBITDA de 4,1% sobre a receita. O valor de mercado era de R$ 3,4 bilhões em 24/08/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 235 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> BRASKEM S.A. (BRKM3) teve receita líquida de R$ 70,7 bilhões e prejuízo líquido de R$ 11,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,9 bilhões, margem EBITDA de 4,1% sobre a receita. O valor de mercado era de R$ 2,1 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 235 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 70,7 bi · 2025
 
@@ -128,11 +128,11 @@ DRE · DFP · consolidado · 2025 · 40 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 10,4× mediana 3,0× faixa 1,5× – 57,2× acima da mediana
+P/L atual 8,4× mediana 3,0× faixa 1,5× – 29,1× acima da mediana
 
-P/VPA atual 6,7× mediana 3,4× faixa 1,9× – 6,7× acima da mediana
+P/VPA atual 5,1× mediana 2,9× faixa 1,7× – 5,3× acima da mediana
 
-Dividend Yield atual 9,8% mediana 10,7% faixa 6,0% – 37,7% abaixo da mediana
+Dividend Yield atual 8,5% mediana 11,0% faixa 6,0% – 37,7% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

@@ -1,6 +1,6 @@
 ---
 title: Indústria extrativa e de transformação em Rio Grande do Norte (2024) — Atlas Mercados
-description: Em 2024, as unidades locais industriais do Rio Grande do Norte tiveram receita líquida de vendas de R$ 28,3 bilhões, 0,4% do Brasil e a 17ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 66,5 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram manutenção, reparação e instalação de máquinas e equipamentos (22,8%), fabricação de produtos alimentícios (19,4%) e fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (17,4%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Rio Grande do Norte variou +0,0% contra o mês anterior, com ajuste sazonal, +0,1% contra o mesmo mês do ano anterior e -8,1% em 12 meses.
+description: Em 2024, as unidades locais industriais do Rio Grande do Norte tiveram receita líquida de vendas de R$ 28,3 bilhões, 0,4% do Brasil e a 17ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 66,5 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram manutenção, reparação e instalação de máquinas e equipamentos (22,8%), fabricação de produtos alimentícios (19,4%) e fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (17,4%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Rio Grande do Norte variou +0,0% contra o mês anterior, com ajuste sazonal, -1,5% contra o mesmo mês do ano anterior e -9,9% em 12 meses.
 url: https://atlasmercados.com.br/economia/industria/uf/RN
 ---
 <!-- https://atlasmercados.com.br/economia/industria/uf/RN — versão Markdown da página -->
@@ -13,7 +13,7 @@ Indústria extrativa e de transformação em Rio Grande do Norte
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/RN)[Indústria](https://atlasmercados.com.br/economia/industria/uf/RN)[Construção](https://atlasmercados.com.br/economia/construcao/uf/RN)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/RN)
 
-> Em 2024, as unidades locais industriais do Rio Grande do Norte tiveram receita líquida de vendas de R$ 28,3 bilhões, 0,4% do Brasil e a 17ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 66,5 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram manutenção, reparação e instalação de máquinas e equipamentos (22,8%), fabricação de produtos alimentícios (19,4%) e fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (17,4%). Em agosto de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Rio Grande do Norte variou +0,0% contra o mês anterior, com ajuste sazonal, +0,1% contra o mesmo mês do ano anterior e -8,1% em 12 meses.
+> Em 2024, as unidades locais industriais do Rio Grande do Norte tiveram receita líquida de vendas de R$ 28,3 bilhões, 0,4% do Brasil e a 17ª maior entre as UFs, segundo a Pesquisa Industrial Anual - Empresa (PIA) do IBGE (tabela 10455), com 66,5 mil pessoas ocupadas. Em 2023, último ano com a abertura publicada para a UF (tabela 1849), os maiores segmentos eram manutenção, reparação e instalação de máquinas e equipamentos (22,8%), fabricação de produtos alimentícios (19,4%) e fabricação de coque, de produtos derivados do petróleo e de biocombustíveis (17,4%). Em outubro de 2026, segundo a Pesquisa Industrial Mensal – Produção Física do IBGE, a produção industrial do Rio Grande do Norte variou +0,0% contra o mês anterior, com ajuste sazonal, -1,5% contra o mesmo mês do ano anterior e -9,9% em 12 meses.
 
 - Receita líquida de vendas · R$ 28,3 bi · 0,4% do Brasil (calc.) · 17ª de 27 UFs
 
@@ -52,23 +52,23 @@ Indústria extrativa e de transformação em Rio Grande do Norte
 | 15 Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | 0,0% | R$ 5,0 mi |
 | 26 Fabricação de equipamentos de informática, produtos eletrônicos e ópticos | 0,0% | R$ 2,2 mi |
 
-## Pulso mensal — produção industrial — Rio Grande do Norte · agosto de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
+## Pulso mensal — produção industrial — Rio Grande do Norte · outubro de 2026 · PIM-PF · SIDRA t/8888 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Indústria geral | +0,0% | +0,1% | -8,1% | 105,5 |
-| Indústrias extrativas | +0,0% | +2,3% | +0,8% | 39,1 |
-| Indústrias de transformação | +0,0% | -0,1% | -8,8% | 126,5 |
-| Fabricação de produtos alimentícios | +0,0% | -12,1% | -3,6% | 106,3 |
+| Indústria geral | +0,0% | -1,5% | -9,9% | 100,0 |
+| Indústrias extrativas | +0,0% | -1,5% | +0,8% | 37,5 |
+| Indústrias de transformação | +0,0% | -1,5% | -10,8% | 119,7 |
+| Fabricação de produtos alimentícios | +0,0% | -3,0% | -5,3% | 124,1 |
 | Fabricação de bebidas | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos do fumo | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos têxteis | +0,0% | +0,0% | +0,0% | — |
-| Confecção de artigos do vestuário e acessórios | +0,0% | +33,0% | +55,1% | 251,2 |
+| Confecção de artigos do vestuário e acessórios | +0,0% | +32,8% | +39,8% | 274,0 |
 | Preparação de couros e fabricação de artefatos de couro, artigos para viagem e calçados | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de madeira | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de celulose, papel e produtos de papel | +0,0% | +0,0% | +0,0% | — |
 | Impressão e reprodução de gravações | +0,0% | +0,0% | +0,0% | — |
-| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -5,0% | -19,6% | 112,7 |
+| Fabricação de coque, de produtos derivados do petróleo e de biocombustíveis | +0,0% | -11,1% | -20,9% | 95,3 |
 | Fabricação de produtos farmoquímicos e farmacêuticos | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de borracha e de material plástico | +0,0% | +0,0% | +0,0% | — |
 | Fabricação de produtos de minerais não metálicos | +0,0% | +0,0% | +0,0% | — |

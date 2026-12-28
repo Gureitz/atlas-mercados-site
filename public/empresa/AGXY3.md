@@ -1,19 +1,19 @@
 ---
 title: AGROGALAXY PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL (AGXY3) — análise financeira | Atlas Mercados
-description: AGROGALAXY PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL (AGXY3) teve receita líquida de R$ 4,6 bilhões e prejuízo líquido de R$ 3,0 bilhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 1,8 bilhão, margem EBITDA de -39,3% sobre a receita. A série anual disponível vai de 2019 a 2024. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
+description: AGROGALAXY PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL (AGXY3) teve receita líquida de R$ 4,6 bilhões e prejuízo líquido de R$ 3,0 bilhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 1,8 bilhão, margem EBITDA de -39,3% sobre a receita. O valor de mercado era de R$ 2,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2019 a 2024.
 url: https://atlasmercados.com.br/empresa/AGXY3
 ---
 <!-- https://atlasmercados.com.br/empresa/AGXY3 — versão Markdown da página -->
 
 AG
 
-AGROGALAXY PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL sem pregão em 90 dias
+AGROGALAXY PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL
 
-AGXY3 · CD_CVM 25658 · Comércio (Atacado e Varejo) · GO · DFP 6a · ITR 6a
+AGXY3 · CD_CVM 25658 · Comércio (Atacado e Varejo) · GO · DFP 6a · ITR 6a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/AGXY3?base=con) [Individual](https://atlasmercados.com.br/empresa/AGXY3?base=ind)
 
-> AGROGALAXY PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL (AGXY3) teve receita líquida de R$ 4,6 bilhões e prejuízo líquido de R$ 3,0 bilhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 1,8 bilhão, margem EBITDA de -39,3% sobre a receita. A série anual disponível vai de 2019 a 2024. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
+> AGROGALAXY PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL (AGXY3) teve receita líquida de R$ 4,6 bilhões e prejuízo líquido de R$ 3,0 bilhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 1,8 bilhão, margem EBITDA de -39,3% sobre a receita. O valor de mercado era de R$ 2,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2019 a 2024.
 
 - Receita líq. · R$ 4,6 bi · 2024
 
@@ -87,7 +87,7 @@ DRE · DFP · consolidado · 2024 · 33 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 3,8× mediana 22,7× faixa 3,8× – 133,5× abaixo da mediana
+P/L atual 0,0× mediana 13,6× faixa 0,0× – 114,5× abaixo da mediana
 
 P/VPA atual 0,3× mediana 0,9× faixa 0,2× – 1,8× abaixo da mediana
 

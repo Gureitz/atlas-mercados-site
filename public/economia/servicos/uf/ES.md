@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Espírito Santo (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços do Espírito Santo tiveram receita bruta de serviços de R$ 61,4 bilhões, 1,6% do Brasil e a 13ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 260,7 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (39,8%), serviços profissionais, administrativos e complementares (28,4%) e serviços prestados principalmente às famílias (11,8%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Espírito Santo variou -4,5% contra o mês anterior, com ajuste sazonal, -1,0% contra o mesmo mês do ano anterior e +1,6% em 12 meses.
+description: Em 2024, as empresas de serviços do Espírito Santo tiveram receita bruta de serviços de R$ 61,4 bilhões, 1,6% do Brasil e a 13ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 260,7 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (39,8%), serviços profissionais, administrativos e complementares (28,4%) e serviços prestados principalmente às famílias (11,8%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Espírito Santo variou +1,5% contra o mês anterior, com ajuste sazonal, -3,8% contra o mesmo mês do ano anterior e +0,2% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/ES
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/ES — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Espírito Santo
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/ES)[Indústria](https://atlasmercados.com.br/economia/industria/uf/ES)[Construção](https://atlasmercados.com.br/economia/construcao/uf/ES)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/ES)
 
-> Em 2024, as empresas de serviços do Espírito Santo tiveram receita bruta de serviços de R$ 61,4 bilhões, 1,6% do Brasil e a 13ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 260,7 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (39,8%), serviços profissionais, administrativos e complementares (28,4%) e serviços prestados principalmente às famílias (11,8%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Espírito Santo variou -4,5% contra o mês anterior, com ajuste sazonal, -1,0% contra o mesmo mês do ano anterior e +1,6% em 12 meses.
+> Em 2024, as empresas de serviços do Espírito Santo tiveram receita bruta de serviços de R$ 61,4 bilhões, 1,6% do Brasil e a 13ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 260,7 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (39,8%), serviços profissionais, administrativos e complementares (28,4%) e serviços prestados principalmente às famílias (11,8%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Espírito Santo variou +1,5% contra o mês anterior, com ajuste sazonal, -3,8% contra o mesmo mês do ano anterior e +0,2% em 12 meses.
 
 - Receita bruta de serviços · R$ 61,4 bi · 1,6% do Brasil (calc.) · 13ª de 27 UFs
 
@@ -35,24 +35,24 @@ Serviços empresariais não financeiros em Espírito Santo
 | 6 Serviços de manutenção e reparação | 2,0% | R$ 1,3 bi |
 | 5 Atividades imobiliárias | 1,8% | R$ 1,1 bi |
 
-## Pulso mensal — volume de serviços — Espírito Santo · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Espírito Santo · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | -4,5% | -1,0% | +1,6% | 115,5 |
+| Total | +1,5% | -3,8% | +0,2% | 119,4 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 
-## Volume de serviços por atividade — Espírito Santo · agosto de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
+## Volume de serviços por atividade — Espírito Santo · outubro de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Serviços prestados às famílias | +0,0% | +2,3% | +7,1% | 109,6 |
-| Serviços de informação e comunicação | +0,0% | +8,8% | +0,5% | 108,5 |
-| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -4,8% | +2,2% | 123,1 |
-| Total | -4,5% | -1,0% | +1,6% | 115,5 |
-| Serviços profissionais, administrativos e complementares | +0,0% | +6,9% | -0,1% | 110,6 |
-| Outros serviços | +0,0% | -7,5% | -4,7% | 88,1 |
+| Serviços prestados às famílias | +0,0% | -2,1% | +5,0% | 111,1 |
+| Serviços de informação e comunicação | +0,0% | +13,8% | +1,2% | 123,7 |
+| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -8,4% | -0,4% | 126,7 |
+| Total | +1,5% | -3,8% | +0,2% | 119,4 |
+| Serviços profissionais, administrativos e complementares | +0,0% | +0,1% | +0,8% | 107,8 |
+| Outros serviços | +0,0% | -6,9% | -4,0% | 87,5 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

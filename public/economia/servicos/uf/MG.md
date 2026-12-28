@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Minas Gerais (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços de Minas Gerais tiveram receita bruta de serviços de R$ 324,4 bilhões, 8,5% do Brasil e a 3ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 1,6 milhão de pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (35,7%), serviços profissionais, administrativos e complementares (32,4%) e serviços de informação e comunicação (13,8%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Minas Gerais variou +0,8% contra o mês anterior, com ajuste sazonal, +2,5% contra o mesmo mês do ano anterior e +0,0% em 12 meses.
+description: Em 2024, as empresas de serviços de Minas Gerais tiveram receita bruta de serviços de R$ 324,4 bilhões, 8,5% do Brasil e a 3ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 1,6 milhão de pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (35,7%), serviços profissionais, administrativos e complementares (32,4%) e serviços de informação e comunicação (13,8%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Minas Gerais variou -1,2% contra o mês anterior, com ajuste sazonal, -1,7% contra o mesmo mês do ano anterior e -0,4% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/MG
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/MG — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Minas Gerais
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/MG)[Indústria](https://atlasmercados.com.br/economia/industria/uf/MG)[Construção](https://atlasmercados.com.br/economia/construcao/uf/MG)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/MG)
 
-> Em 2024, as empresas de serviços de Minas Gerais tiveram receita bruta de serviços de R$ 324,4 bilhões, 8,5% do Brasil e a 3ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 1,6 milhão de pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (35,7%), serviços profissionais, administrativos e complementares (32,4%) e serviços de informação e comunicação (13,8%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Minas Gerais variou +0,8% contra o mês anterior, com ajuste sazonal, +2,5% contra o mesmo mês do ano anterior e +0,0% em 12 meses.
+> Em 2024, as empresas de serviços de Minas Gerais tiveram receita bruta de serviços de R$ 324,4 bilhões, 8,5% do Brasil e a 3ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 1,6 milhão de pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (35,7%), serviços profissionais, administrativos e complementares (32,4%) e serviços de informação e comunicação (13,8%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Minas Gerais variou -1,2% contra o mês anterior, com ajuste sazonal, -1,7% contra o mesmo mês do ano anterior e -0,4% em 12 meses.
 
 - Receita bruta de serviços · R$ 324,4 bi · 8,5% do Brasil (calc.) · 3ª de 27 UFs
 
@@ -35,24 +35,24 @@ Serviços empresariais não financeiros em Minas Gerais
 | 5 Atividades imobiliárias | 2,3% | R$ 7,5 bi |
 | 6 Serviços de manutenção e reparação | 1,4% | R$ 4,5 bi |
 
-## Pulso mensal — volume de serviços — Minas Gerais · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Minas Gerais · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | +0,8% | +2,5% | +0,0% | 115,0 |
+| Total | -1,2% | -1,7% | -0,4% | 112,2 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 
-## Volume de serviços por atividade — Minas Gerais · agosto de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
+## Volume de serviços por atividade — Minas Gerais · outubro de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Serviços prestados às famílias | +0,0% | +2,2% | -1,3% | 122,3 |
-| Serviços de informação e comunicação | +0,0% | +6,5% | +3,4% | 137,6 |
-| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -0,6% | -2,2% | 113,2 |
-| Total | +0,8% | +2,5% | +0,0% | 115,0 |
-| Serviços profissionais, administrativos e complementares | +0,0% | +3,1% | -1,7% | 102,9 |
-| Outros serviços | +0,0% | +4,6% | +8,5% | 84,1 |
+| Serviços prestados às famílias | +0,0% | +0,2% | -0,6% | 120,7 |
+| Serviços de informação e comunicação | +0,0% | +10,9% | +4,8% | 140,8 |
+| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -6,4% | -3,3% | 108,2 |
+| Total | -1,2% | -1,7% | -0,4% | 112,2 |
+| Serviços profissionais, administrativos e complementares | +0,0% | -5,7% | -2,4% | 97,8 |
+| Outros serviços | +0,0% | -13,3% | +5,0% | 80,4 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

@@ -1,6 +1,6 @@
 ---
 title: BANCO PINE S/A (PINE3) — análise financeira | Atlas Mercados
-description: BANCO PINE S/A (PINE3) teve receitas da intermediação financeira de R$ 4,8 bilhões e lucro líquido de R$ 432,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 4,0 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,2 e P/VPA de 2,78 sobre o último exercício. Em 2024, distribuiu R$ 106,7 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
+description: BANCO PINE S/A (PINE3) teve receitas da intermediação financeira de R$ 4,8 bilhões e lucro líquido de R$ 432,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,5 e P/VPA de 2,00 sobre o último exercício. Em 2024, distribuiu R$ 106,7 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/PINE3
 ---
 <!-- https://atlasmercados.com.br/empresa/PINE3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ BA
 
 BANCO PINE S/A
 
-PINE3, PINE4 · CD_CVM 20567 · Bancos · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+PINE3, PINE4 · CD_CVM 20567 · Bancos · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/PINE3?base=con) [Individual](https://atlasmercados.com.br/empresa/PINE3?base=ind)
 
-> BANCO PINE S/A (PINE3) teve receitas da intermediação financeira de R$ 4,8 bilhões e lucro líquido de R$ 432,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 4,0 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,2 e P/VPA de 2,78 sobre o último exercício. Em 2024, distribuiu R$ 106,7 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
+> BANCO PINE S/A (PINE3) teve receitas da intermediação financeira de R$ 4,8 bilhões e lucro líquido de R$ 432,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,5 e P/VPA de 2,00 sobre o último exercício. Em 2024, distribuiu R$ 106,7 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 4,8 bi · 2025
 
@@ -87,11 +87,11 @@ DRE · DFP · consolidado · 2025 · 33 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 13,5× mediana 10,4× faixa 5,3× – 84,3× acima da mediana
+P/L atual 4,7× mediana 10,3× faixa 4,1× – 84,3× abaixo da mediana
 
-P/VPA atual 1,3× mediana 0,5× faixa 0,2× – 1,4× acima da mediana
+P/VPA atual 1,6× mediana 0,6× faixa 0,2× – 2,7× acima da mediana
 
-Dividend Yield atual 7,8% mediana 2,4% faixa 0,8% – 9,8% acima da mediana
+Dividend Yield atual 4,4% mediana 3,5% faixa 0,8% – 9,8% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

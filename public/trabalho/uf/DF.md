@@ -1,6 +1,6 @@
 ---
-title: Desemprego e renda do Distrito Federal (2º trimestre de 2026) — Atlas Mercados
-description: No 2º trimestre de 2026, a taxa de desocupação do Distrito Federal foi de 6,5%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 8,7% (−2,2 pontos percentuais). No mesmo trimestre, o rendimento médio real habitual era de R$ 6.171 (o maior entre as UFs), a informalidade, de 28,7% dos ocupados e o Distrito Federal tinha 1,57 milhão de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,57 milhão de pessoas assalariadas em empresas e organizações formais do Distrito Federal em 2024, 35,3% delas em administração pública, defesa e seguridade social e 11,3% em atividades administrativas e serviços complementares. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (28,6%) e informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas (24,8%) (tabela 5434).
+title: Desemprego e renda do Distrito Federal (3º trimestre de 2026) — Atlas Mercados
+description: No 3º trimestre de 2026, a taxa de desocupação do Distrito Federal foi de 5,4%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 8,0% (−2,6 pontos percentuais). No mesmo trimestre, o rendimento médio real habitual era de R$ 6.306 (o maior entre as UFs), a informalidade, de 26,7% dos ocupados e o Distrito Federal tinha 1,61 milhão de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,57 milhão de pessoas assalariadas em empresas e organizações formais do Distrito Federal em 2024, 35,3% delas em administração pública, defesa e seguridade social e 11,3% em atividades administrativas e serviços complementares. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (29,0%) e informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas (25,4%) (tabela 5434).
 url: https://atlasmercados.com.br/trabalho/uf/DF
 ---
 <!-- https://atlasmercados.com.br/trabalho/uf/DF — versão Markdown da página -->
@@ -9,35 +9,35 @@ DF
 
 Mercado de trabalho do Distrito Federal
 
-[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 2º trimestre de 2026 · [economia do Distrito Federal](https://atlasmercados.com.br/economia/industria/uf/DF)
+[Brasil](https://atlasmercados.com.br/trabalho) · PNAD Contínua (IBGE) · 3º trimestre de 2026 · [economia do Distrito Federal](https://atlasmercados.com.br/economia/industria/uf/DF)
 
-> No 2º trimestre de 2026, a taxa de desocupação do Distrito Federal foi de 6,5%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,4%; um ano antes, 8,7% (−2,2 pontos percentuais). No mesmo trimestre, o rendimento médio real habitual era de R$ 6.171 (o maior entre as UFs), a informalidade, de 28,7% dos ocupados e o Distrito Federal tinha 1,57 milhão de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,57 milhão de pessoas assalariadas em empresas e organizações formais do Distrito Federal em 2024, 35,3% delas em administração pública, defesa e seguridade social e 11,3% em atividades administrativas e serviços complementares. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (28,6%) e informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas (24,8%) (tabela 5434).
+> No 3º trimestre de 2026, a taxa de desocupação do Distrito Federal foi de 5,4%, segundo a PNAD Contínua do IBGE (tabela 4099) — no Brasil, 5,2%; um ano antes, 8,0% (−2,6 pontos percentuais). No mesmo trimestre, o rendimento médio real habitual era de R$ 6.306 (o maior entre as UFs), a informalidade, de 26,7% dos ocupados e o Distrito Federal tinha 1,61 milhão de pessoas ocupadas. Pelo Cadastro Central de Empresas do IBGE (tabela 9528), havia 1,57 milhão de pessoas assalariadas em empresas e organizações formais do Distrito Federal em 2024, 35,3% delas em administração pública, defesa e seguridade social e 11,3% em atividades administrativas e serviços complementares. As atividades que mais ocupam são administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais (29,0%) e informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas (25,4%) (tabela 5434).
 
-- Taxa de desocupação · 6,5% · Brasil 5,4% · 17ª menor de 27
+- Taxa de desocupação · 5,4% · Brasil 5,2% · 14ª menor de 27
 
-- Subutilização · 13,7% · taxa composta
+- Subutilização · 12,7% · taxa composta
 
-- Informalidade · 28,7% · dos ocupados
+- Informalidade · 26,7% · dos ocupados
 
-- Rendimento médio real · R$ 6.171 · habitual, todos os trabalhos
+- Rendimento médio real · R$ 6.306 · habitual, todos os trabalhos
 
-- Pessoas ocupadas · 1.567.000 · força de trabalho 1.676.000
+- Pessoas ocupadas · 1.607.000 · força de trabalho 1.700.000
 
-## Ocupados por atividade — 2º trimestre de 2026 · trabalho principal · t/5434
+## Ocupados por atividade — 3º trimestre de 2026 · trabalho principal · t/5434
 
 | Atividade | Share (calc.) | Pessoas |
 |---|---|---|
-| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 28,6% | 448.000 |
-| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 24,8% | 388.000 |
-| Comércio, reparação de veículos automotores e motocicletas | 15,9% | 249.000 |
-| Outros serviços | 5,6% | 88.000 |
-| Serviços domésticos | 5,4% | 85.000 |
-| Transporte, armazenagem e correio | 5,0% | 78.000 |
-| Construção | 5,0% | 78.000 |
-| Alojamento e alimentação | 4,9% | 76.000 |
-| Indústria geral | 4,1% | 65.000 |
-| Indústria de transformação | 3,5% | 55.000 |
-| Agricultura, pecuária, produção florestal, pesca e aquicultura | 0,6% | 10.000 |
+| Administração pública, defesa, seguridade social, educação, saúde humana e serviços sociais | 29,0% | 466.000 |
+| Informação, comunicação e atividades financeiras, imobiliárias, profissionais e administrativas | 25,4% | 408.000 |
+| Comércio, reparação de veículos automotores e motocicletas | 16,2% | 261.000 |
+| Outros serviços | 5,7% | 91.000 |
+| Transporte, armazenagem e correio | 5,2% | 83.000 |
+| Serviços domésticos | 5,0% | 80.000 |
+| Alojamento e alimentação | 4,8% | 77.000 |
+| Construção | 4,8% | 77.000 |
+| Indústria geral | 3,3% | 53.000 |
+| Indústria de transformação | 2,6% | 42.000 |
+| Agricultura, pecuária, produção florestal, pesca e aquicultura | 0,6% | 9.000 |
 | Atividades mal definidas | 0,1% | 1.000 |
 
 "Indústria de transformação" é parte de "Indústria geral".
@@ -74,22 +74,22 @@ CEMPRE (anual, cadastro) e PNAD Contínua (trimestral, amostra) medem coisas dif
 
 | Trimestre | Desocupação | Informalidade | Rendimento médio real | Ocupados |
 |---|---|---|---|---|
-| 2º trimestre de 2026 | 6,5% | 28,7% | R$ 6.171 | 1.567.000 |
-| 1º trimestre de 2026 | 7,1% | 28,1% | R$ 6.822 | 1.563.000 |
-| 4º trimestre de 2025 | 6,8% | 27,1% | R$ 6.400 | 1.557.000 |
-| 3º trimestre de 2025 | 8,0% | 26,9% | R$ 6.374 | 1.534.000 |
-| 2º trimestre de 2025 | 8,7% | 28,4% | R$ 6.174 | 1.526.000 |
-| 1º trimestre de 2025 | 9,2% | 28,3% | R$ 5.855 | 1.503.000 |
-| 4º trimestre de 2024 | 9,1% | 29,1% | R$ 5.816 | 1.498.000 |
-| 3º trimestre de 2024 | 8,9% | 30,3% | R$ 5.872 | 1.484.000 |
-| 2º trimestre de 2024 | 9,7% | 29,8% | R$ 5.652 | 1.507.000 |
-| 1º trimestre de 2024 | 9,6% | 30,7% | R$ 5.621 | 1.521.000 |
-| 4º trimestre de 2023 | 9,7% | 30,4% | R$ 5.718 | 1.515.000 |
-| 3º trimestre de 2023 | 8,9% | 30,6% | R$ 5.607 | 1.506.000 |
-| 2º trimestre de 2023 | 8,8% | 31,2% | R$ 5.528 | 1.528.000 |
-| 1º trimestre de 2023 | 12,0% | 30,3% | R$ 5.645 | 1.485.000 |
-| 4º trimestre de 2022 | 10,3% | 29,8% | R$ 5.634 | 1.533.000 |
-| 3º trimestre de 2022 | 11,0% | 29,9% | R$ 5.760 | 1.512.000 |
+| 3º trimestre de 2026 | 5,4% | 26,7% | R$ 6.306 | 1.607.000 |
+| 2º trimestre de 2026 | 6,5% | 28,7% | R$ 6.225 | 1.567.000 |
+| 1º trimestre de 2026 | 7,1% | 28,1% | R$ 6.881 | 1.563.000 |
+| 4º trimestre de 2025 | 6,8% | 27,1% | R$ 6.456 | 1.557.000 |
+| 3º trimestre de 2025 | 8,0% | 26,9% | R$ 6.430 | 1.534.000 |
+| 2º trimestre de 2025 | 8,7% | 28,4% | R$ 6.228 | 1.526.000 |
+| 1º trimestre de 2025 | 9,2% | 28,3% | R$ 5.906 | 1.503.000 |
+| 4º trimestre de 2024 | 9,1% | 29,1% | R$ 5.867 | 1.498.000 |
+| 3º trimestre de 2024 | 8,9% | 30,3% | R$ 5.924 | 1.484.000 |
+| 2º trimestre de 2024 | 9,7% | 29,8% | R$ 5.702 | 1.507.000 |
+| 1º trimestre de 2024 | 9,6% | 30,7% | R$ 5.670 | 1.521.000 |
+| 4º trimestre de 2023 | 9,7% | 30,4% | R$ 5.768 | 1.515.000 |
+| 3º trimestre de 2023 | 8,9% | 30,6% | R$ 5.656 | 1.506.000 |
+| 2º trimestre de 2023 | 8,8% | 31,2% | R$ 5.576 | 1.528.000 |
+| 1º trimestre de 2023 | 12,0% | 30,3% | R$ 5.695 | 1.485.000 |
+| 4º trimestre de 2022 | 10,3% | 29,8% | R$ 5.683 | 1.533.000 |
 
 Fonte. IBGE, PNAD Contínua trimestral (SIDRA t/4099, t/4093, t/5436, t/5434), como publicado; "Mil pessoas" convertido para pessoas. Pesquisa amostral: as UFs menores têm margem de erro maior (coeficientes de variação nas tabelas da fonte). A taxa mensal do site (/indicador/desemprego) é o trimestre móvel; aqui é o trimestre do calendário. Não é recomendação de nada.
 

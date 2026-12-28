@@ -75,11 +75,11 @@ A fonte não divulga este recorte para Pernambuco: na PAC regional só São Paul
 
 Classes CNAE que a PAC coloca neste agrupamento (abertas só para o Brasil): [4781](https://atlasmercados.com.br/mercados/4781), [4782](https://atlasmercados.com.br/mercados/4782).
 
-## Pulso mensal · PMC — Pernambuco · até 08/2026 · atividades da PMC que correspondem a esta categoria
+## Pulso mensal · PMC — Pernambuco · até 10/2026 · atividades da PMC que correspondem a esta categoria
 
 | Atividade (PMC) | Volume · acum. 12 m | Receita nominal · acum. 12 m | Volume · vs mesmo mês | Índice de volume (2022 = 100) | Concordância |
 |---|---|---|---|---|---|
-| Tecidos, vestuário e calçados | -3,3% | +0,9% | -6,2% | 76,7 | parcial tecidos ficam em 4.4 na série nova da PAC |
+| Tecidos, vestuário e calçados | -4,8% | -0,4% | -10,5% | 70,6 | parcial tecidos ficam em 4.4 na série nova da PAC |
 
 Fonte. IBGE, Pesquisa Anual de Comércio (SIDRA t/1407, t/1418, t/10645, t/10648, t/10653) e Pesquisa Mensal de Comércio (t/8880, t/8882, t/8883), como publicado; "Mil Reais" convertido para R$. Receita bruta de revenda = vendas de mercadorias antes de deduções; VAB = valor adicionado a preços básicos; os dois não se somam. Share e somas de UFs são calculados nesta página e marcados "(calc.)". A estimativa por UF é camada derivada, em arquivo próprio. Não é recomendação de nada.
 

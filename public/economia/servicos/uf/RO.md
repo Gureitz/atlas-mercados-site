@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Rondônia (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços de Rondônia tiveram receita bruta de serviços de R$ 12,9 bilhões, 0,3% do Brasil e a 23ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 71,2 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (40,7%), serviços profissionais, administrativos e complementares (25,0%) e serviços de informação e comunicação (13,5%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Rondônia variou +5,6% contra o mês anterior, com ajuste sazonal, -3,0% contra o mesmo mês do ano anterior e +6,5% em 12 meses.
+description: Em 2024, as empresas de serviços de Rondônia tiveram receita bruta de serviços de R$ 12,9 bilhões, 0,3% do Brasil e a 23ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 71,2 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (40,7%), serviços profissionais, administrativos e complementares (25,0%) e serviços de informação e comunicação (13,5%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Rondônia variou +0,6% contra o mês anterior, com ajuste sazonal, -4,1% contra o mesmo mês do ano anterior e +2,7% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/RO
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/RO — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Rondônia
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/RO)[Indústria](https://atlasmercados.com.br/economia/industria/uf/RO)[Construção](https://atlasmercados.com.br/economia/construcao/uf/RO)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/RO)
 
-> Em 2024, as empresas de serviços de Rondônia tiveram receita bruta de serviços de R$ 12,9 bilhões, 0,3% do Brasil e a 23ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 71,2 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (40,7%), serviços profissionais, administrativos e complementares (25,0%) e serviços de informação e comunicação (13,5%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Rondônia variou +5,6% contra o mês anterior, com ajuste sazonal, -3,0% contra o mesmo mês do ano anterior e +6,5% em 12 meses.
+> Em 2024, as empresas de serviços de Rondônia tiveram receita bruta de serviços de R$ 12,9 bilhões, 0,3% do Brasil e a 23ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 71,2 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (40,7%), serviços profissionais, administrativos e complementares (25,0%) e serviços de informação e comunicação (13,5%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços de Rondônia variou +0,6% contra o mês anterior, com ajuste sazonal, -4,1% contra o mesmo mês do ano anterior e +2,7% em 12 meses.
 
 - Receita bruta de serviços · R$ 12,9 bi · 0,3% do Brasil (calc.) · 23ª de 27 UFs
 
@@ -35,11 +35,11 @@ Serviços empresariais não financeiros em Rondônia
 | 7 Outras atividades de serviços | 3,1% | R$ 400,4 mi |
 | 5 Atividades imobiliárias | 2,8% | R$ 360,8 mi |
 
-## Pulso mensal — volume de serviços — Rondônia · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Rondônia · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | +5,6% | -3,0% | +6,5% | 117,6 |
+| Total | +0,6% | -4,1% | +2,7% | 96,2 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

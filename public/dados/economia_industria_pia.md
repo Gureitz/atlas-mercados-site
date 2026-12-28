@@ -1,6 +1,6 @@
 ---
 title: Pesquisa Industrial Anual — receita, valor da transformação industrial e pessoal por divisão CNAE e UF — dados em Parquet e CSV — Atlas Mercados
-description: Pesquisa Industrial Anual — receita, valor da transformação industrial e pessoal por divisão CNAE e UF: 198.612 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 18/10/2026.
+description: Pesquisa Industrial Anual — receita, valor da transformação industrial e pessoal por divisão CNAE e UF: 198.612 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/economia_industria_pia
 ---
 <!-- https://atlasmercados.com.br/dados/economia_industria_pia — versão Markdown da página -->
@@ -9,13 +9,13 @@ url: https://atlasmercados.com.br/dados/economia_industria_pia
 
 IBGE · dado oficial como publicado · economia_industria_pia
 
-> Pesquisa Industrial Anual — receita, valor da transformação industrial e pessoal por divisão CNAE e UF: 198.612 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 18/10/2026.
+> Pesquisa Industrial Anual — receita, valor da transformação industrial e pessoal por divisão CNAE e UF: 198.612 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
 - Linhas · 198.612 · 25 colunas
 
 - Período · 2007 – 2024 · cobertura temporal
 
-- Coletado em · 2026-10-18 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 2,2 MB · baixar
 

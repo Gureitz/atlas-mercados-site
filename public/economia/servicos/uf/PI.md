@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Piauí (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços do Piauí tiveram receita bruta de serviços de R$ 13,6 bilhões, 0,4% do Brasil e a 22ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 127,1 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (31,5%), transportes, serviços auxiliares aos transportes e correio (20,4%) e serviços prestados principalmente às famílias (19,6%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Piauí variou -5,9% contra o mês anterior, com ajuste sazonal, -6,4% contra o mesmo mês do ano anterior e +0,5% em 12 meses.
+description: Em 2024, as empresas de serviços do Piauí tiveram receita bruta de serviços de R$ 13,6 bilhões, 0,4% do Brasil e a 22ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 127,1 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (31,5%), transportes, serviços auxiliares aos transportes e correio (20,4%) e serviços prestados principalmente às famílias (19,6%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Piauí variou -3,7% contra o mês anterior, com ajuste sazonal, -2,4% contra o mesmo mês do ano anterior e +1,9% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/PI
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/PI — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Piauí
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/PI)[Indústria](https://atlasmercados.com.br/economia/industria/uf/PI)[Construção](https://atlasmercados.com.br/economia/construcao/uf/PI)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/PI)
 
-> Em 2024, as empresas de serviços do Piauí tiveram receita bruta de serviços de R$ 13,6 bilhões, 0,4% do Brasil e a 22ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 127,1 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (31,5%), transportes, serviços auxiliares aos transportes e correio (20,4%) e serviços prestados principalmente às famílias (19,6%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Piauí variou -5,9% contra o mês anterior, com ajuste sazonal, -6,4% contra o mesmo mês do ano anterior e +0,5% em 12 meses.
+> Em 2024, as empresas de serviços do Piauí tiveram receita bruta de serviços de R$ 13,6 bilhões, 0,4% do Brasil e a 22ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 127,1 mil pessoas ocupadas. Os maiores segmentos são serviços profissionais, administrativos e complementares (31,5%), transportes, serviços auxiliares aos transportes e correio (20,4%) e serviços prestados principalmente às famílias (19,6%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Piauí variou -3,7% contra o mês anterior, com ajuste sazonal, -2,4% contra o mesmo mês do ano anterior e +1,9% em 12 meses.
 
 - Receita bruta de serviços · R$ 13,6 bi · 0,4% do Brasil (calc.) · 22ª de 27 UFs
 
@@ -35,11 +35,11 @@ Serviços empresariais não financeiros em Piauí
 | 5 Atividades imobiliárias | 3,1% | R$ 418,5 mi |
 | 6 Serviços de manutenção e reparação | 2,7% | R$ 371,5 mi |
 
-## Pulso mensal — volume de serviços — Piauí · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Piauí · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | -5,9% | -6,4% | +0,5% | 110,4 |
+| Total | -3,7% | -2,4% | +1,9% | 112,0 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

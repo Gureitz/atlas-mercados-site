@@ -116,11 +116,11 @@ Por UF a PAC não abre alimentos, bebidas e fumo: este segmento está dentro de 
 
 mercados_derivados.parquet · tipo="derivado" · método rateio_cempre · gerado em 2026-10-15T20:33 · [JSON](https://atlasmercados.com.br/api/mercados/derivados/47.2.json)
 
-## Pulso mensal · PMC — Brasil · até 08/2026 · atividades da PMC que correspondem a esta categoria
+## Pulso mensal · PMC — Brasil · até 10/2026 · atividades da PMC que correspondem a esta categoria
 
 | Atividade (PMC) | Volume · acum. 12 m | Receita nominal · acum. 12 m | Volume · vs mesmo mês | Índice de volume (2022 = 100) | Concordância |
 |---|---|---|---|---|---|
-| Hiper, supermercados, alimentos, bebidas e fumo | +15,6% | +19,2% | +23,1% | 136,6 | agregado |
+| Hiper, supermercados, alimentos, bebidas e fumo | +18,7% | +22,7% | +17,9% | 138,1 | agregado |
 
 Fonte. IBGE, Pesquisa Anual de Comércio (SIDRA t/1407, t/1418, t/10645, t/10648, t/10653) e Pesquisa Mensal de Comércio (t/8880, t/8882, t/8883), como publicado; "Mil Reais" convertido para R$. Receita bruta de revenda = vendas de mercadorias antes de deduções; VAB = valor adicionado a preços básicos; os dois não se somam. Share e somas de UFs são calculados nesta página e marcados "(calc.)". A estimativa por UF é camada derivada, em arquivo próprio. Não é recomendação de nada.
 

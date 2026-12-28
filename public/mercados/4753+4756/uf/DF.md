@@ -116,12 +116,12 @@ Por UF a PAC não abre eletrodomésticos, áudio e vídeo, instrumentos musicais
 
 mercados_derivados.parquet · tipo="derivado" · método rateio_cempre · gerado em 2026-10-15T20:33 · [JSON](https://atlasmercados.com.br/api/mercados/derivados/4753+4756.json)
 
-## Pulso mensal · PMC — Brasil · até 08/2026 · atividades da PMC que correspondem a esta categoria
+## Pulso mensal · PMC — Brasil · até 10/2026 · atividades da PMC que correspondem a esta categoria
 
 | Atividade (PMC) | Volume · acum. 12 m | Receita nominal · acum. 12 m | Volume · vs mesmo mês | Índice de volume (2022 = 100) | Concordância |
 |---|---|---|---|---|---|
-| Móveis e eletrodomésticos | +6,3% | +4,2% | +3,5% | 114,2 | agregado 4.4 não separa móveis e eletro de farmácia e material de construção |
-| Eletrodomésticos | +5,8% | +3,4% | +2,9% | 132,5 | parcial 4.4 não separa eletro de farmácia e material de construção |
+| Móveis e eletrodomésticos | +9,6% | +8,4% | +7,9% | 173,9 | agregado 4.4 não separa móveis e eletro de farmácia e material de construção |
+| Eletrodomésticos | +9,4% | +8,0% | +9,3% | 209,6 | parcial 4.4 não separa eletro de farmácia e material de construção |
 
 Fonte. IBGE, Pesquisa Anual de Comércio (SIDRA t/1407, t/1418, t/10645, t/10648, t/10653) e Pesquisa Mensal de Comércio (t/8880, t/8882, t/8883), como publicado; "Mil Reais" convertido para R$. Receita bruta de revenda = vendas de mercadorias antes de deduções; VAB = valor adicionado a preços básicos; os dois não se somam. Share e somas de UFs são calculados nesta página e marcados "(calc.)". A estimativa por UF é camada derivada, em arquivo próprio. Não é recomendação de nada.
 

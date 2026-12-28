@@ -11,8 +11,8 @@ HB
 
 COMPANHIIA HABITASUL DE PARTICIPAÇÕES Projeção
 
-Realizado até 2T2026 · projeção de 40 trimestres (10 anos), de 3T2026 a 2T2036
+Realizado até 3T2026 · projeção de 40 trimestres (10 anos), de 4T2026 a 3T2036
 
 [← Estrutura](https://atlasmercados.com.br/valuation/HBTS5)
 
-## Projeção trimestral — 14 premissas · 2 linhas derivadas · realizado em cinza, projetado em azul
+## Projeção trimestral — 15 premissas · 1 linhas derivadas · realizado em cinza, projetado em azul

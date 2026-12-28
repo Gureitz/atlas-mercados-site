@@ -1,6 +1,6 @@
 ---
 title: PETRÓLEO BRASILEIRO S.A. - PETROBRAS (PETR3) — análise financeira | Atlas Mercados
-description: PETRÓLEO BRASILEIRO S.A. - PETROBRAS (PETR3) teve receita líquida de R$ 497,5 bilhões e lucro líquido de R$ 110,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 230,0 bilhões, margem EBITDA de 46,2% sobre a receita. O valor de mercado era de R$ 805,1 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,3 e P/VPA de 1,93 sobre o último exercício. Em 2025, distribuiu R$ 42,3 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 5,4 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site. Pela participação nos contratos dos campos, produziu em média 3,40 milhões de barris de óleo equivalente por dia de 09/2025 a 08/2026 (2,62 milhões de barris de petróleo e 124,08 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
+description: PETRÓLEO BRASILEIRO S.A. - PETROBRAS (PETR3) teve receita líquida de R$ 497,5 bilhões e lucro líquido de R$ 110,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 230,0 bilhões, margem EBITDA de 46,2% sobre a receita. O valor de mercado era de R$ 568,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,2 e P/VPA de 1,37 sobre o último exercício. Em 2025, distribuiu R$ 42,3 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 5,4 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site. Pela participação nos contratos dos campos, produziu em média 3,41 milhões de barris de óleo equivalente por dia de 10/2025 a 09/2026 (2,62 milhões de barris de petróleo e 124,69 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
 url: https://atlasmercados.com.br/empresa/PETR3
 ---
 <!-- https://atlasmercados.com.br/empresa/PETR3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ PE
 
 PETRÓLEO BRASILEIRO S.A. - PETROBRAS
 
-PETR3, PETR4 · CD_CVM 9512 · Petróleo e Gás · RJ · DFP 16a · ITR 16a · último pregão 23/10/2026
+PETR3, PETR4 · CD_CVM 9512 · Petróleo e Gás · RJ · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/PETR3?base=con) [Individual](https://atlasmercados.com.br/empresa/PETR3?base=ind)
 
-> PETRÓLEO BRASILEIRO S.A. - PETROBRAS (PETR3) teve receita líquida de R$ 497,5 bilhões e lucro líquido de R$ 110,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 230,0 bilhões, margem EBITDA de 46,2% sobre a receita. O valor de mercado era de R$ 805,1 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,3 e P/VPA de 1,93 sobre o último exercício. Em 2025, distribuiu R$ 42,3 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 5,4 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site. Pela participação nos contratos dos campos, produziu em média 3,40 milhões de barris de óleo equivalente por dia de 09/2025 a 08/2026 (2,62 milhões de barris de petróleo e 124,08 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
+> PETRÓLEO BRASILEIRO S.A. - PETROBRAS (PETR3) teve receita líquida de R$ 497,5 bilhões e lucro líquido de R$ 110,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 230,0 bilhões, margem EBITDA de 46,2% sobre a receita. O valor de mercado era de R$ 568,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,2 e P/VPA de 1,37 sobre o último exercício. Em 2025, distribuiu R$ 42,3 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 5,4 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site. Pela participação nos contratos dos campos, produziu em média 3,41 milhões de barris de óleo equivalente por dia de 10/2025 a 09/2026 (2,62 milhões de barris de petróleo e 124,69 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
 
 - Receita líq. · R$ 497,5 bi · 2025
 
@@ -71,21 +71,21 @@ PETR3, PETR4 · CD_CVM 9512 · Petróleo e Gás · RJ · DFP 16a · ITR 16a · �
 
 Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
-## Produção de petróleo e gás — ANP · produção por poço × participação nos contratos (calc.) · 09/2025 a 08/2026
+## Produção de petróleo e gás — ANP · produção por poço × participação nos contratos (calc.) · 10/2025 a 09/2026
 
-- Produção · 3.396 mil boe/d · média diária
+- Produção · 3.408 mil boe/d · média diária
 
-- Petróleo e condensado · 2.615 mil bbl/d · média diária
+- Petróleo e condensado · 2.624 mil bbl/d · média diária
 
-- Gás natural · 124.084 mil m³/d · média diária
+- Gás natural · 124.689 mil m³/d · média diária
 
 | Maiores campos | Participação no contrato | Produção da companhia |
 |---|---|---|
-| BUZIOS_ECO | 85,0% | 722 mil boe/d |
-| TUPI | 65,0% | 679 mil boe/d |
-| MERO | 40,0% | 378 mil boe/d |
-| BUZIOS | 100,0% | 300 mil boe/d |
-| JUBARTE | 100,0% | 215 mil boe/d |
+| BUZIOS_ECO | 85,0% | 732 mil boe/d |
+| TUPI | 65,0% | 678 mil boe/d |
+| MERO | 40,0% | 381 mil boe/d |
+| BUZIOS | 100,0% | 304 mil boe/d |
+| JUBARTE | 100,0% | 214 mil boe/d |
 | ITAPU | 100,0% | 86 mil boe/d |
 | MARLIM | 100,0% | 83 mil boe/d |
 | ITAPU_ECO | 100,0% | 80 mil boe/d |
@@ -152,11 +152,11 @@ DRE · DFP · consolidado · 2025 · 43 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 6,0× mediana 4,7× faixa 1,8× – 62,5× acima da mediana
+P/L atual 4,3× mediana 4,6× faixa 1,8× – 54,9× abaixo da mediana
 
-P/VPA atual 1,7× mediana 1,2× faixa 0,6× – 1,7× acima da mediana
+P/VPA atual 1,2× mediana 1,2× faixa 0,6× – 1,6× acima da mediana
 
-Dividend Yield atual 5,3% mediana 17,2% faixa 1,0% – 67,6% abaixo da mediana
+Dividend Yield atual 7,4% mediana 16,9% faixa 1,0% – 67,6% abaixo da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

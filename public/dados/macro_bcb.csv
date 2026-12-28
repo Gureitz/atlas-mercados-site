@@ -1,54 +1,4 @@
 serie,codigo,nome,unidade,data,valor
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-10-16,3.7296
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-10-17,3.7335
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-10-18,3.7311
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-10-19,3.7615
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-10-20,3.7528
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-10-23,3.7597
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-10-24,3.8191
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-10-25,3.8256
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-10-26,3.7979
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-10-27,3.7987
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-10-30,3.7816
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-10-31,3.814
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-01,3.8082
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-03,3.822
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-06,3.8064
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-07,3.7902
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-08,3.771
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-09,3.7828
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-10,3.8102
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-13,3.8333
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-14,3.859
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-16,3.8648
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-17,3.8677
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-20,3.8361
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-21,3.8255
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-22,3.835
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-23,3.835
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-24,3.8502
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-27,3.8465
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-28,3.8285
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-29,3.8036
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-11-30,3.8839
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-01,3.8716
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-04,3.85
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-05,3.8256
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-06,3.8152
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-07,3.8809
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-08,3.8573
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-11,3.8744
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-12,3.8934
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-13,3.8824
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-14,3.9345
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-15,3.9085
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-18,3.8832
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-19,3.8835
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-20,3.9033
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-21,3.9221
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-22,3.9363
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-26,3.9435
-cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-27,3.933
 cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-28,3.9531
 cambio_eur,21619,Câmbio EUR/BRL,R$,2017-12-29,3.9693
 cambio_eur,21619,Câmbio EUR/BRL,R$,2018-01-02,3.937
@@ -2257,53 +2207,53 @@ cambio_eur,21619,Câmbio EUR/BRL,R$,2026-10-13,5.6092
 cambio_eur,21619,Câmbio EUR/BRL,R$,2026-10-14,5.6111
 cambio_eur,21619,Câmbio EUR/BRL,R$,2026-10-15,5.6609
 cambio_eur,21619,Câmbio EUR/BRL,R$,2026-10-16,5.7088
-cambio_usd,1,Câmbio USD/BRL,R$,2017-10-19,3.1732
-cambio_usd,1,Câmbio USD/BRL,R$,2017-10-20,3.1833
-cambio_usd,1,Câmbio USD/BRL,R$,2017-10-23,3.2003
-cambio_usd,1,Câmbio USD/BRL,R$,2017-10-24,3.247
-cambio_usd,1,Câmbio USD/BRL,R$,2017-10-25,3.2387
-cambio_usd,1,Câmbio USD/BRL,R$,2017-10-26,3.2444
-cambio_usd,1,Câmbio USD/BRL,R$,2017-10-27,3.2801
-cambio_usd,1,Câmbio USD/BRL,R$,2017-10-30,3.2547
-cambio_usd,1,Câmbio USD/BRL,R$,2017-10-31,3.2769
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-01,3.2736
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-03,3.292
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-06,3.2851
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-07,3.2733
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-08,3.2509
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-09,3.2515
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-10,3.2661
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-13,3.2873
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-14,3.2834
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-16,3.2808
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-17,3.2788
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-20,3.2623
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-21,3.2591
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-22,3.2561
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-23,3.2371
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-24,3.23
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-27,3.2218
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-28,3.2232
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-29,3.2136
-cambio_usd,1,Câmbio USD/BRL,R$,2017-11-30,3.2616
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-01,3.2636
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-04,3.2506
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-05,3.2322
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-06,3.2354
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-07,3.2892
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-08,3.2811
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-11,3.2845
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-12,3.3149
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-13,3.3036
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-14,3.3332
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-15,3.3182
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-18,3.2881
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-19,3.2883
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-20,3.2909
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-21,3.3045
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-22,3.3209
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-26,3.32
-cambio_usd,1,Câmbio USD/BRL,R$,2017-12-27,3.3031
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-10-19,5.6682
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-10-20,5.6317
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-10-21,5.6411
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-10-22,5.6494
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-10-23,5.6422
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-10-26,6.1487
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-10-27,5.9449
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-10-28,5.9515
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-10-29,6.0
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-10-30,6.0522
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-03,6.15
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-04,6.1549
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-05,6.1323
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-06,6.1317
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-09,6.1741
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-10,6.2317
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-11,6.1706
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-12,6.2133
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-13,6.2334
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-16,6.3102
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-17,6.3659
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-18,6.372
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-19,6.4672
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-23,6.5076
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-24,6.426
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-25,6.4413
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-26,6.3041
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-27,6.0646
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-11-30,6.0391
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-01,6.0553
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-02,6.0698
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-03,6.0696
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-04,6.1728
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-07,6.1617
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-08,6.2783
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-09,6.1867
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-10,6.1834
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-11,6.1919
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-14,6.1961
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-15,6.2208
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-16,6.1643
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-17,6.127
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-18,6.0664
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-21,6.0795
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-22,6.0622
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-23,6.0358
+cambio_eur,21619,Câmbio EUR/BRL,R$,2026-12-24,6.0765
 cambio_usd,1,Câmbio USD/BRL,R$,2017-12-28,3.308
 cambio_usd,1,Câmbio USD/BRL,R$,2017-12-29,3.308
 cambio_usd,1,Câmbio USD/BRL,R$,2018-01-02,3.2697
@@ -4514,6 +4464,86 @@ cambio_usd,1,Câmbio USD/BRL,R$,2026-10-13,5.0096
 cambio_usd,1,Câmbio USD/BRL,R$,2026-10-14,5.0441
 cambio_usd,1,Câmbio USD/BRL,R$,2026-10-15,5.0521
 cambio_usd,1,Câmbio USD/BRL,R$,2026-10-16,5.0826
+cambio_usd,1,Câmbio USD/BRL,R$,2026-10-19,5.0564
+cambio_usd,1,Câmbio USD/BRL,R$,2026-10-20,5.014
+cambio_usd,1,Câmbio USD/BRL,R$,2026-10-21,5.0277
+cambio_usd,1,Câmbio USD/BRL,R$,2026-10-22,5.0383
+cambio_usd,1,Câmbio USD/BRL,R$,2026-10-23,5.0377
+cambio_usd,1,Câmbio USD/BRL,R$,2026-10-26,5.5007
+cambio_usd,1,Câmbio USD/BRL,R$,2026-10-27,5.3346
+cambio_usd,1,Câmbio USD/BRL,R$,2026-10-28,5.342
+cambio_usd,1,Câmbio USD/BRL,R$,2026-10-29,5.3744
+cambio_usd,1,Câmbio USD/BRL,R$,2026-10-30,5.4212
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-03,5.4935
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-04,5.4778
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-05,5.4621
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-06,5.5013
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-09,5.5146
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-10,5.584
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-11,5.5606
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-12,5.6143
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-13,5.6518
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-16,5.7324
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-17,5.7851
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-18,5.8102
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-19,5.8889
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-23,5.9708
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-24,5.8573
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-25,5.8825
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-26,5.7446
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-27,5.543
+cambio_usd,1,Câmbio USD/BRL,R$,2026-11-30,5.5501
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-01,5.5686
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-02,5.5912
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-03,5.6065
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-04,5.6934
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-07,5.6706
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-08,5.7726
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-09,5.6853
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-10,5.7344
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-11,5.7407
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-14,5.7686
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-15,5.7868
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-16,5.7691
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-17,5.7256
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-18,5.6807
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-21,5.6759
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-22,5.6635
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-23,5.6568
+cambio_usd,1,Câmbio USD/BRL,R$,2026-12-24,5.6779
+cdi_mes,4391,CDI no mês,%,2015-01-01,0.93
+cdi_mes,4391,CDI no mês,%,2015-02-01,0.82
+cdi_mes,4391,CDI no mês,%,2015-03-01,1.04
+cdi_mes,4391,CDI no mês,%,2015-04-01,0.95
+cdi_mes,4391,CDI no mês,%,2015-05-01,0.98
+cdi_mes,4391,CDI no mês,%,2015-06-01,1.07
+cdi_mes,4391,CDI no mês,%,2015-07-01,1.18
+cdi_mes,4391,CDI no mês,%,2015-08-01,1.11
+cdi_mes,4391,CDI no mês,%,2015-09-01,1.11
+cdi_mes,4391,CDI no mês,%,2015-10-01,1.11
+cdi_mes,4391,CDI no mês,%,2015-11-01,1.06
+cdi_mes,4391,CDI no mês,%,2015-12-01,1.16
+cdi_mes,4391,CDI no mês,%,2016-01-01,1.05
+cdi_mes,4391,CDI no mês,%,2016-02-01,1.0
+cdi_mes,4391,CDI no mês,%,2016-03-01,1.16
+cdi_mes,4391,CDI no mês,%,2016-04-01,1.05
+cdi_mes,4391,CDI no mês,%,2016-05-01,1.11
+cdi_mes,4391,CDI no mês,%,2016-06-01,1.16
+cdi_mes,4391,CDI no mês,%,2016-07-01,1.11
+cdi_mes,4391,CDI no mês,%,2016-08-01,1.21
+cdi_mes,4391,CDI no mês,%,2016-09-01,1.11
+cdi_mes,4391,CDI no mês,%,2016-10-01,1.05
+cdi_mes,4391,CDI no mês,%,2016-11-01,1.04
+cdi_mes,4391,CDI no mês,%,2016-12-01,1.12
+cdi_mes,4391,CDI no mês,%,2017-01-01,1.08
+cdi_mes,4391,CDI no mês,%,2017-02-01,0.86
+cdi_mes,4391,CDI no mês,%,2017-03-01,1.05
+cdi_mes,4391,CDI no mês,%,2017-04-01,0.79
+cdi_mes,4391,CDI no mês,%,2017-05-01,0.93
+cdi_mes,4391,CDI no mês,%,2017-06-01,0.81
+cdi_mes,4391,CDI no mês,%,2017-07-01,0.8
+cdi_mes,4391,CDI no mês,%,2017-08-01,0.8
+cdi_mes,4391,CDI no mês,%,2017-09-01,0.64
 cdi_mes,4391,CDI no mês,%,2017-10-01,0.64
 cdi_mes,4391,CDI no mês,%,2017-11-01,0.57
 cdi_mes,4391,CDI no mês,%,2017-12-01,0.54
@@ -4622,7 +4652,9 @@ cdi_mes,4391,CDI no mês,%,2026-06-01,1.12
 cdi_mes,4391,CDI no mês,%,2026-07-01,1.22
 cdi_mes,4391,CDI no mês,%,2026-08-01,1.09
 cdi_mes,4391,CDI no mês,%,2026-09-01,1.08
-cdi_mes,4391,CDI no mês,%,2026-10-01,0.51
+cdi_mes,4391,CDI no mês,%,2026-10-01,1.07
+cdi_mes,4391,CDI no mês,%,2026-11-01,0.97
+cdi_mes,4391,CDI no mês,%,2026-12-01,0.87
 desemprego,24369,Desemprego (PNADC),%,2015-01-01,6.9
 desemprego,24369,Desemprego (PNADC),%,2015-02-01,7.5
 desemprego,24369,Desemprego (PNADC),%,2015-03-01,8.0
@@ -4763,6 +4795,8 @@ desemprego,24369,Desemprego (PNADC),%,2026-05-01,5.6
 desemprego,24369,Desemprego (PNADC),%,2026-06-01,5.4
 desemprego,24369,Desemprego (PNADC),%,2026-07-01,5.3
 desemprego,24369,Desemprego (PNADC),%,2026-08-01,5.3
+desemprego,24369,Desemprego (PNADC),%,2026-09-01,5.2
+desemprego,24369,Desemprego (PNADC),%,2026-10-01,5.1
 divida_bruta,13762,Dívida bruta,% PIB,2015-01-01,57.16
 divida_bruta,13762,Dívida bruta,% PIB,2015-02-01,58.28
 divida_bruta,13762,Dívida bruta,% PIB,2015-03-01,59.49
@@ -4782,7 +4816,7 @@ divida_bruta,13762,Dívida bruta,% PIB,2016-04-01,66.62
 divida_bruta,13762,Dívida bruta,% PIB,2016-05-01,67.58
 divida_bruta,13762,Dívida bruta,% PIB,2016-06-01,67.51
 divida_bruta,13762,Dívida bruta,% PIB,2016-07-01,68.7
-divida_bruta,13762,Dívida bruta,% PIB,2016-08-01,69.34
+divida_bruta,13762,Dívida bruta,% PIB,2016-08-01,69.33
 divida_bruta,13762,Dívida bruta,% PIB,2016-09-01,69.98
 divida_bruta,13762,Dívida bruta,% PIB,2016-10-01,69.78
 divida_bruta,13762,Dívida bruta,% PIB,2016-11-01,70.84
@@ -4839,7 +4873,7 @@ divida_bruta,13762,Dívida bruta,% PIB,2021-01-01,86.91
 divida_bruta,13762,Dívida bruta,% PIB,2021-02-01,86.87
 divida_bruta,13762,Dívida bruta,% PIB,2021-03-01,85.1
 divida_bruta,13762,Dívida bruta,% PIB,2021-04-01,82.62
-divida_bruta,13762,Dívida bruta,% PIB,2021-05-01,81.44
+divida_bruta,13762,Dívida bruta,% PIB,2021-05-01,81.45
 divida_bruta,13762,Dívida bruta,% PIB,2021-06-01,80.6
 divida_bruta,13762,Dívida bruta,% PIB,2021-07-01,80.25
 divida_bruta,13762,Dívida bruta,% PIB,2021-08-01,79.64
@@ -4878,171 +4912,175 @@ divida_bruta,13762,Dívida bruta,% PIB,2024-04-01,75.15
 divida_bruta,13762,Dívida bruta,% PIB,2024-05-01,75.67
 divida_bruta,13762,Dívida bruta,% PIB,2024-06-01,76.68
 divida_bruta,13762,Dívida bruta,% PIB,2024-07-01,77.21
-divida_bruta,13762,Dívida bruta,% PIB,2024-08-01,77.36
+divida_bruta,13762,Dívida bruta,% PIB,2024-08-01,77.35
 divida_bruta,13762,Dívida bruta,% PIB,2024-09-01,77.09
-divida_bruta,13762,Dívida bruta,% PIB,2024-10-01,77.38
-divida_bruta,13762,Dívida bruta,% PIB,2024-11-01,77.5
+divida_bruta,13762,Dívida bruta,% PIB,2024-10-01,77.39
+divida_bruta,13762,Dívida bruta,% PIB,2024-11-01,77.51
 divida_bruta,13762,Dívida bruta,% PIB,2024-12-01,76.27
-divida_bruta,13762,Dívida bruta,% PIB,2025-01-01,75.48
-divida_bruta,13762,Dívida bruta,% PIB,2025-02-01,75.78
-divida_bruta,13762,Dívida bruta,% PIB,2025-03-01,75.55
-divida_bruta,13762,Dívida bruta,% PIB,2025-04-01,75.62
-divida_bruta,13762,Dívida bruta,% PIB,2025-05-01,75.75
-divida_bruta,13762,Dívida bruta,% PIB,2025-06-01,76.3
-divida_bruta,13762,Dívida bruta,% PIB,2025-07-01,77.18
-divida_bruta,13762,Dívida bruta,% PIB,2025-08-01,77.31
-divida_bruta,13762,Dívida bruta,% PIB,2025-09-01,77.84
-divida_bruta,13762,Dívida bruta,% PIB,2025-10-01,78.29
-divida_bruta,13762,Dívida bruta,% PIB,2025-11-01,78.95
-divida_bruta,13762,Dívida bruta,% PIB,2025-12-01,78.64
-divida_bruta,13762,Dívida bruta,% PIB,2026-01-01,78.7
-divida_bruta,13762,Dívida bruta,% PIB,2026-02-01,79.13
-divida_bruta,13762,Dívida bruta,% PIB,2026-03-01,79.88
-divida_bruta,13762,Dívida bruta,% PIB,2026-04-01,80.09
-divida_bruta,13762,Dívida bruta,% PIB,2026-05-01,81.04
-divida_bruta,13762,Dívida bruta,% PIB,2026-06-01,81.95
-divida_bruta,13762,Dívida bruta,% PIB,2026-07-01,82.55
-divida_bruta,13762,Dívida bruta,% PIB,2026-08-01,82.87
-ibcbr,24364,IBC-Br (atividade),índice,2015-01-01,101.29644
-ibcbr,24364,IBC-Br (atividade),índice,2015-02-01,100.65261
-ibcbr,24364,IBC-Br (atividade),índice,2015-03-01,100.47001
-ibcbr,24364,IBC-Br (atividade),índice,2015-04-01,99.12565
-ibcbr,24364,IBC-Br (atividade),índice,2015-05-01,98.45531
-ibcbr,24364,IBC-Br (atividade),índice,2015-06-01,97.5131
-ibcbr,24364,IBC-Br (atividade),índice,2015-07-01,96.3637
-ibcbr,24364,IBC-Br (atividade),índice,2015-08-01,96.86001
-ibcbr,24364,IBC-Br (atividade),índice,2015-09-01,96.16581
-ibcbr,24364,IBC-Br (atividade),índice,2015-10-01,96.51541
-ibcbr,24364,IBC-Br (atividade),índice,2015-11-01,95.5374
-ibcbr,24364,IBC-Br (atividade),índice,2015-12-01,95.33539
-ibcbr,24364,IBC-Br (atividade),índice,2016-01-01,94.88253
-ibcbr,24364,IBC-Br (atividade),índice,2016-02-01,94.74729
-ibcbr,24364,IBC-Br (atividade),índice,2016-03-01,94.07561
-ibcbr,24364,IBC-Br (atividade),índice,2016-04-01,94.02556
-ibcbr,24364,IBC-Br (atividade),índice,2016-05-01,93.79556
-ibcbr,24364,IBC-Br (atividade),índice,2016-06-01,93.95735
-ibcbr,24364,IBC-Br (atividade),índice,2016-07-01,93.64214
-ibcbr,24364,IBC-Br (atividade),índice,2016-08-01,93.40534
-ibcbr,24364,IBC-Br (atividade),índice,2016-09-01,93.556
-ibcbr,24364,IBC-Br (atividade),índice,2016-10-01,93.05426
-ibcbr,24364,IBC-Br (atividade),índice,2016-11-01,93.12087
-ibcbr,24364,IBC-Br (atividade),índice,2016-12-01,92.86963
-ibcbr,24364,IBC-Br (atividade),índice,2017-01-01,93.41079
-ibcbr,24364,IBC-Br (atividade),índice,2017-02-01,94.52645
-ibcbr,24364,IBC-Br (atividade),índice,2017-03-01,94.61479
-ibcbr,24364,IBC-Br (atividade),índice,2017-04-01,94.47234
-ibcbr,24364,IBC-Br (atividade),índice,2017-05-01,94.25405
-ibcbr,24364,IBC-Br (atividade),índice,2017-06-01,94.86179
-ibcbr,24364,IBC-Br (atividade),índice,2017-07-01,94.89681
-ibcbr,24364,IBC-Br (atividade),índice,2017-08-01,94.6509
-ibcbr,24364,IBC-Br (atividade),índice,2017-09-01,94.64466
-ibcbr,24364,IBC-Br (atividade),índice,2017-10-01,94.84754
-ibcbr,24364,IBC-Br (atividade),índice,2017-11-01,95.03559
-ibcbr,24364,IBC-Br (atividade),índice,2017-12-01,96.30823
-ibcbr,24364,IBC-Br (atividade),índice,2018-01-01,95.8136
-ibcbr,24364,IBC-Br (atividade),índice,2018-02-01,95.44236
-ibcbr,24364,IBC-Br (atividade),índice,2018-03-01,95.46053
-ibcbr,24364,IBC-Br (atividade),índice,2018-04-01,96.01002
-ibcbr,24364,IBC-Br (atividade),índice,2018-05-01,93.06017
-ibcbr,24364,IBC-Br (atividade),índice,2018-06-01,95.75321
-ibcbr,24364,IBC-Br (atividade),índice,2018-07-01,96.06122
-ibcbr,24364,IBC-Br (atividade),índice,2018-08-01,96.82217
-ibcbr,24364,IBC-Br (atividade),índice,2018-09-01,96.27991
-ibcbr,24364,IBC-Br (atividade),índice,2018-10-01,96.60062
-ibcbr,24364,IBC-Br (atividade),índice,2018-11-01,96.8881
-ibcbr,24364,IBC-Br (atividade),índice,2018-12-01,97.16856
-ibcbr,24364,IBC-Br (atividade),índice,2019-01-01,96.95208
-ibcbr,24364,IBC-Br (atividade),índice,2019-02-01,96.39653
-ibcbr,24364,IBC-Br (atividade),índice,2019-03-01,95.80171
-ibcbr,24364,IBC-Br (atividade),índice,2019-04-01,95.77149
-ibcbr,24364,IBC-Br (atividade),índice,2019-05-01,97.11479
-ibcbr,24364,IBC-Br (atividade),índice,2019-06-01,96.58573
-ibcbr,24364,IBC-Br (atividade),índice,2019-07-01,96.38695
-ibcbr,24364,IBC-Br (atividade),índice,2019-08-01,96.63275
-ibcbr,24364,IBC-Br (atividade),índice,2019-09-01,96.94689
-ibcbr,24364,IBC-Br (atividade),índice,2019-10-01,98.08195
-ibcbr,24364,IBC-Br (atividade),índice,2019-11-01,97.92154
-ibcbr,24364,IBC-Br (atividade),índice,2019-12-01,97.59777
-ibcbr,24364,IBC-Br (atividade),índice,2020-01-01,97.60893
-ibcbr,24364,IBC-Br (atividade),índice,2020-02-01,97.74647
-ibcbr,24364,IBC-Br (atividade),índice,2020-03-01,91.2697
-ibcbr,24364,IBC-Br (atividade),índice,2020-04-01,82.96395
-ibcbr,24364,IBC-Br (atividade),índice,2020-05-01,85.49257
-ibcbr,24364,IBC-Br (atividade),índice,2020-06-01,89.36253
-ibcbr,24364,IBC-Br (atividade),índice,2020-07-01,91.73944
-ibcbr,24364,IBC-Br (atividade),índice,2020-08-01,93.50589
-ibcbr,24364,IBC-Br (atividade),índice,2020-09-01,95.36224
-ibcbr,24364,IBC-Br (atividade),índice,2020-10-01,97.30877
-ibcbr,24364,IBC-Br (atividade),índice,2020-11-01,97.51996
-ibcbr,24364,IBC-Br (atividade),índice,2020-12-01,97.68175
-ibcbr,24364,IBC-Br (atividade),índice,2021-01-01,97.80214
-ibcbr,24364,IBC-Br (atividade),índice,2021-02-01,98.71707
-ibcbr,24364,IBC-Br (atividade),índice,2021-03-01,95.30718
-ibcbr,24364,IBC-Br (atividade),índice,2021-04-01,96.32579
-ibcbr,24364,IBC-Br (atividade),índice,2021-05-01,97.02449
-ibcbr,24364,IBC-Br (atividade),índice,2021-06-01,96.74657
-ibcbr,24364,IBC-Br (atividade),índice,2021-07-01,96.4199
-ibcbr,24364,IBC-Br (atividade),índice,2021-08-01,97.02244
-ibcbr,24364,IBC-Br (atividade),índice,2021-09-01,96.96297
-ibcbr,24364,IBC-Br (atividade),índice,2021-10-01,97.48845
-ibcbr,24364,IBC-Br (atividade),índice,2021-11-01,99.05624
-ibcbr,24364,IBC-Br (atividade),índice,2021-12-01,99.38482
-ibcbr,24364,IBC-Br (atividade),índice,2022-01-01,97.4208
-ibcbr,24364,IBC-Br (atividade),índice,2022-02-01,98.49135
-ibcbr,24364,IBC-Br (atividade),índice,2022-03-01,99.56176
-ibcbr,24364,IBC-Br (atividade),índice,2022-04-01,99.45421
-ibcbr,24364,IBC-Br (atividade),índice,2022-05-01,99.64297
-ibcbr,24364,IBC-Br (atividade),índice,2022-06-01,99.49797
-ibcbr,24364,IBC-Br (atividade),índice,2022-07-01,101.41926
-ibcbr,24364,IBC-Br (atividade),índice,2022-08-01,101.10264
-ibcbr,24364,IBC-Br (atividade),índice,2022-09-01,101.1562
-ibcbr,24364,IBC-Br (atividade),índice,2022-10-01,101.43769
-ibcbr,24364,IBC-Br (atividade),índice,2022-11-01,100.71743
-ibcbr,24364,IBC-Br (atividade),índice,2022-12-01,100.59088
-ibcbr,24364,IBC-Br (atividade),índice,2023-01-01,100.10409
-ibcbr,24364,IBC-Br (atividade),índice,2023-02-01,103.08488
-ibcbr,24364,IBC-Br (atividade),índice,2023-03-01,103.09631
-ibcbr,24364,IBC-Br (atividade),índice,2023-04-01,103.92975
-ibcbr,24364,IBC-Br (atividade),índice,2023-05-01,102.42356
-ibcbr,24364,IBC-Br (atividade),índice,2023-06-01,102.38761
-ibcbr,24364,IBC-Br (atividade),índice,2023-07-01,102.90097
-ibcbr,24364,IBC-Br (atividade),índice,2023-08-01,102.49883
-ibcbr,24364,IBC-Br (atividade),índice,2023-09-01,102.5197
-ibcbr,24364,IBC-Br (atividade),índice,2023-10-01,102.8499
-ibcbr,24364,IBC-Br (atividade),índice,2023-11-01,103.60561
-ibcbr,24364,IBC-Br (atividade),índice,2023-12-01,104.8968
-ibcbr,24364,IBC-Br (atividade),índice,2024-01-01,104.46088
-ibcbr,24364,IBC-Br (atividade),índice,2024-02-01,104.65783
-ibcbr,24364,IBC-Br (atividade),índice,2024-03-01,104.68489
-ibcbr,24364,IBC-Br (atividade),índice,2024-04-01,104.62189
-ibcbr,24364,IBC-Br (atividade),índice,2024-05-01,105.5883
-ibcbr,24364,IBC-Br (atividade),índice,2024-06-01,106.56647
-ibcbr,24364,IBC-Br (atividade),índice,2024-07-01,107.07017
-ibcbr,24364,IBC-Br (atividade),índice,2024-08-01,107.19578
-ibcbr,24364,IBC-Br (atividade),índice,2024-09-01,108.05141
-ibcbr,24364,IBC-Br (atividade),índice,2024-10-01,108.26621
-ibcbr,24364,IBC-Br (atividade),índice,2024-11-01,108.02232
-ibcbr,24364,IBC-Br (atividade),índice,2024-12-01,107.37891
-ibcbr,24364,IBC-Br (atividade),índice,2025-01-01,108.05509
-ibcbr,24364,IBC-Br (atividade),índice,2025-02-01,108.57481
-ibcbr,24364,IBC-Br (atividade),índice,2025-03-01,110.03087
-ibcbr,24364,IBC-Br (atividade),índice,2025-04-01,109.51799
-ibcbr,24364,IBC-Br (atividade),índice,2025-05-01,108.88849
-ibcbr,24364,IBC-Br (atividade),índice,2025-06-01,108.82565
-ibcbr,24364,IBC-Br (atividade),índice,2025-07-01,108.60295
-ibcbr,24364,IBC-Br (atividade),índice,2025-08-01,108.84223
-ibcbr,24364,IBC-Br (atividade),índice,2025-09-01,108.7154
-ibcbr,24364,IBC-Br (atividade),índice,2025-10-01,108.73877
-ibcbr,24364,IBC-Br (atividade),índice,2025-11-01,109.25356
-ibcbr,24364,IBC-Br (atividade),índice,2025-12-01,109.47578
-ibcbr,24364,IBC-Br (atividade),índice,2026-01-01,110.15169
-ibcbr,24364,IBC-Br (atividade),índice,2026-02-01,110.82485
-ibcbr,24364,IBC-Br (atividade),índice,2026-03-01,110.65755
-ibcbr,24364,IBC-Br (atividade),índice,2026-04-01,111.04254
-ibcbr,24364,IBC-Br (atividade),índice,2026-05-01,111.25061
-ibcbr,24364,IBC-Br (atividade),índice,2026-06-01,110.37352
-ibcbr,24364,IBC-Br (atividade),índice,2026-07-01,110.03188
-ibcbr,24364,IBC-Br (atividade),índice,2026-08-01,110.40624
+divida_bruta,13762,Dívida bruta,% PIB,2025-01-01,75.43
+divida_bruta,13762,Dívida bruta,% PIB,2025-02-01,75.68
+divida_bruta,13762,Dívida bruta,% PIB,2025-03-01,75.4
+divida_bruta,13762,Dívida bruta,% PIB,2025-04-01,75.46
+divida_bruta,13762,Dívida bruta,% PIB,2025-05-01,75.57
+divida_bruta,13762,Dívida bruta,% PIB,2025-06-01,76.11
+divida_bruta,13762,Dívida bruta,% PIB,2025-07-01,76.94
+divida_bruta,13762,Dívida bruta,% PIB,2025-08-01,77.03
+divida_bruta,13762,Dívida bruta,% PIB,2025-09-01,77.49
+divida_bruta,13762,Dívida bruta,% PIB,2025-10-01,77.89
+divida_bruta,13762,Dívida bruta,% PIB,2025-11-01,78.5
+divida_bruta,13762,Dívida bruta,% PIB,2025-12-01,78.16
+divida_bruta,13762,Dívida bruta,% PIB,2026-01-01,78.2
+divida_bruta,13762,Dívida bruta,% PIB,2026-02-01,78.62
+divida_bruta,13762,Dívida bruta,% PIB,2026-03-01,79.36
+divida_bruta,13762,Dívida bruta,% PIB,2026-04-01,79.56
+divida_bruta,13762,Dívida bruta,% PIB,2026-05-01,80.49
+divida_bruta,13762,Dívida bruta,% PIB,2026-06-01,81.38
+divida_bruta,13762,Dívida bruta,% PIB,2026-07-01,81.97
+divida_bruta,13762,Dívida bruta,% PIB,2026-08-01,82.39
+divida_bruta,13762,Dívida bruta,% PIB,2026-09-01,82.46
+divida_bruta,13762,Dívida bruta,% PIB,2026-10-01,83.28
+ibcbr,24364,IBC-Br (atividade),índice,2015-01-01,101.26988
+ibcbr,24364,IBC-Br (atividade),índice,2015-02-01,100.62967
+ibcbr,24364,IBC-Br (atividade),índice,2015-03-01,100.44828
+ibcbr,24364,IBC-Br (atividade),índice,2015-04-01,99.09165
+ibcbr,24364,IBC-Br (atividade),índice,2015-05-01,98.43455
+ibcbr,24364,IBC-Br (atividade),índice,2015-06-01,97.49172
+ibcbr,24364,IBC-Br (atividade),índice,2015-07-01,96.31962
+ibcbr,24364,IBC-Br (atividade),índice,2015-08-01,96.83403
+ibcbr,24364,IBC-Br (atividade),índice,2015-09-01,96.1571
+ibcbr,24364,IBC-Br (atividade),índice,2015-10-01,96.49684
+ibcbr,24364,IBC-Br (atividade),índice,2015-11-01,95.51805
+ibcbr,24364,IBC-Br (atividade),índice,2015-12-01,95.31595
+ibcbr,24364,IBC-Br (atividade),índice,2016-01-01,94.85807
+ibcbr,24364,IBC-Br (atividade),índice,2016-02-01,94.7201
+ibcbr,24364,IBC-Br (atividade),índice,2016-03-01,94.05009
+ibcbr,24364,IBC-Br (atividade),índice,2016-04-01,93.99637
+ibcbr,24364,IBC-Br (atividade),índice,2016-05-01,93.76846
+ibcbr,24364,IBC-Br (atividade),índice,2016-06-01,93.93592
+ibcbr,24364,IBC-Br (atividade),índice,2016-07-01,93.62337
+ibcbr,24364,IBC-Br (atividade),índice,2016-08-01,93.37941
+ibcbr,24364,IBC-Br (atividade),índice,2016-09-01,93.5214
+ibcbr,24364,IBC-Br (atividade),índice,2016-10-01,93.02625
+ibcbr,24364,IBC-Br (atividade),índice,2016-11-01,93.09777
+ibcbr,24364,IBC-Br (atividade),índice,2016-12-01,92.86095
+ibcbr,24364,IBC-Br (atividade),índice,2017-01-01,93.39191
+ibcbr,24364,IBC-Br (atividade),índice,2017-02-01,94.50738
+ibcbr,24364,IBC-Br (atividade),índice,2017-03-01,94.593
+ibcbr,24364,IBC-Br (atividade),índice,2017-04-01,94.45915
+ibcbr,24364,IBC-Br (atividade),índice,2017-05-01,94.24237
+ibcbr,24364,IBC-Br (atividade),índice,2017-06-01,94.84084
+ibcbr,24364,IBC-Br (atividade),índice,2017-07-01,94.86456
+ibcbr,24364,IBC-Br (atividade),índice,2017-08-01,94.63248
+ibcbr,24364,IBC-Br (atividade),índice,2017-09-01,94.62777
+ibcbr,24364,IBC-Br (atividade),índice,2017-10-01,94.83364
+ibcbr,24364,IBC-Br (atividade),índice,2017-11-01,95.0198
+ibcbr,24364,IBC-Br (atividade),índice,2017-12-01,96.29341
+ibcbr,24364,IBC-Br (atividade),índice,2018-01-01,95.79436
+ibcbr,24364,IBC-Br (atividade),índice,2018-02-01,95.41736
+ibcbr,24364,IBC-Br (atividade),índice,2018-03-01,95.43825
+ibcbr,24364,IBC-Br (atividade),índice,2018-04-01,95.98359
+ibcbr,24364,IBC-Br (atividade),índice,2018-05-01,93.04341
+ibcbr,24364,IBC-Br (atividade),índice,2018-06-01,95.72534
+ibcbr,24364,IBC-Br (atividade),índice,2018-07-01,96.02525
+ibcbr,24364,IBC-Br (atividade),índice,2018-08-01,96.79192
+ibcbr,24364,IBC-Br (atividade),índice,2018-09-01,96.2591
+ibcbr,24364,IBC-Br (atividade),índice,2018-10-01,96.57672
+ibcbr,24364,IBC-Br (atividade),índice,2018-11-01,96.86571
+ibcbr,24364,IBC-Br (atividade),índice,2018-12-01,97.13225
+ibcbr,24364,IBC-Br (atividade),índice,2019-01-01,96.93504
+ibcbr,24364,IBC-Br (atividade),índice,2019-02-01,96.37627
+ibcbr,24364,IBC-Br (atividade),índice,2019-03-01,95.78573
+ibcbr,24364,IBC-Br (atividade),índice,2019-04-01,95.74844
+ibcbr,24364,IBC-Br (atividade),índice,2019-05-01,97.09695
+ibcbr,24364,IBC-Br (atividade),índice,2019-06-01,96.55436
+ibcbr,24364,IBC-Br (atividade),índice,2019-07-01,96.36496
+ibcbr,24364,IBC-Br (atividade),índice,2019-08-01,96.60977
+ibcbr,24364,IBC-Br (atividade),índice,2019-09-01,96.91798
+ibcbr,24364,IBC-Br (atividade),índice,2019-10-01,98.07319
+ibcbr,24364,IBC-Br (atividade),índice,2019-11-01,97.90838
+ibcbr,24364,IBC-Br (atividade),índice,2019-12-01,97.57057
+ibcbr,24364,IBC-Br (atividade),índice,2020-01-01,97.58217
+ibcbr,24364,IBC-Br (atividade),índice,2020-02-01,97.72266
+ibcbr,24364,IBC-Br (atividade),índice,2020-03-01,91.23189
+ibcbr,24364,IBC-Br (atividade),índice,2020-04-01,82.93962
+ibcbr,24364,IBC-Br (atividade),índice,2020-05-01,85.46408
+ibcbr,24364,IBC-Br (atividade),índice,2020-06-01,89.33312
+ibcbr,24364,IBC-Br (atividade),índice,2020-07-01,91.71322
+ibcbr,24364,IBC-Br (atividade),índice,2020-08-01,93.47803
+ibcbr,24364,IBC-Br (atividade),índice,2020-09-01,95.3502
+ibcbr,24364,IBC-Br (atividade),índice,2020-10-01,97.29935
+ibcbr,24364,IBC-Br (atividade),índice,2020-11-01,97.49705
+ibcbr,24364,IBC-Br (atividade),índice,2020-12-01,97.657
+ibcbr,24364,IBC-Br (atividade),índice,2021-01-01,97.76268
+ibcbr,24364,IBC-Br (atividade),índice,2021-02-01,98.67242
+ibcbr,24364,IBC-Br (atividade),índice,2021-03-01,95.25931
+ibcbr,24364,IBC-Br (atividade),índice,2021-04-01,96.27438
+ibcbr,24364,IBC-Br (atividade),índice,2021-05-01,96.96597
+ibcbr,24364,IBC-Br (atividade),índice,2021-06-01,96.69523
+ibcbr,24364,IBC-Br (atividade),índice,2021-07-01,96.36069
+ibcbr,24364,IBC-Br (atividade),índice,2021-08-01,96.97336
+ibcbr,24364,IBC-Br (atividade),índice,2021-09-01,96.90947
+ibcbr,24364,IBC-Br (atividade),índice,2021-10-01,97.45599
+ibcbr,24364,IBC-Br (atividade),índice,2021-11-01,99.01848
+ibcbr,24364,IBC-Br (atividade),índice,2021-12-01,99.33702
+ibcbr,24364,IBC-Br (atividade),índice,2022-01-01,97.42991
+ibcbr,24364,IBC-Br (atividade),índice,2022-02-01,98.48797
+ibcbr,24364,IBC-Br (atividade),índice,2022-03-01,99.55356
+ibcbr,24364,IBC-Br (atividade),índice,2022-04-01,99.44019
+ibcbr,24364,IBC-Br (atividade),índice,2022-05-01,99.63353
+ibcbr,24364,IBC-Br (atividade),índice,2022-06-01,99.47301
+ibcbr,24364,IBC-Br (atividade),índice,2022-07-01,101.40867
+ibcbr,24364,IBC-Br (atividade),índice,2022-08-01,101.10543
+ibcbr,24364,IBC-Br (atividade),índice,2022-09-01,101.17106
+ibcbr,24364,IBC-Br (atividade),índice,2022-10-01,101.45968
+ibcbr,24364,IBC-Br (atividade),índice,2022-11-01,100.74487
+ibcbr,24364,IBC-Br (atividade),índice,2022-12-01,100.61046
+ibcbr,24364,IBC-Br (atividade),índice,2023-01-01,100.12226
+ibcbr,24364,IBC-Br (atividade),índice,2023-02-01,103.08619
+ibcbr,24364,IBC-Br (atividade),índice,2023-03-01,103.08061
+ibcbr,24364,IBC-Br (atividade),índice,2023-04-01,103.9137
+ibcbr,24364,IBC-Br (atividade),índice,2023-05-01,102.367
+ibcbr,24364,IBC-Br (atividade),índice,2023-06-01,102.34793
+ibcbr,24364,IBC-Br (atividade),índice,2023-07-01,102.86709
+ibcbr,24364,IBC-Br (atividade),índice,2023-08-01,102.4977
+ibcbr,24364,IBC-Br (atividade),índice,2023-09-01,102.56887
+ibcbr,24364,IBC-Br (atividade),índice,2023-10-01,102.90612
+ibcbr,24364,IBC-Br (atividade),índice,2023-11-01,103.66432
+ibcbr,24364,IBC-Br (atividade),índice,2023-12-01,104.95908
+ibcbr,24364,IBC-Br (atividade),índice,2024-01-01,104.48547
+ibcbr,24364,IBC-Br (atividade),índice,2024-02-01,104.64147
+ibcbr,24364,IBC-Br (atividade),índice,2024-03-01,104.64237
+ibcbr,24364,IBC-Br (atividade),índice,2024-04-01,104.55145
+ibcbr,24364,IBC-Br (atividade),índice,2024-05-01,105.44152
+ibcbr,24364,IBC-Br (atividade),índice,2024-06-01,106.49502
+ibcbr,24364,IBC-Br (atividade),índice,2024-07-01,106.99748
+ibcbr,24364,IBC-Br (atividade),índice,2024-08-01,107.16962
+ibcbr,24364,IBC-Br (atividade),índice,2024-09-01,108.13086
+ibcbr,24364,IBC-Br (atividade),índice,2024-10-01,108.36382
+ibcbr,24364,IBC-Br (atividade),índice,2024-11-01,108.10252
+ibcbr,24364,IBC-Br (atividade),índice,2024-12-01,107.45389
+ibcbr,24364,IBC-Br (atividade),índice,2025-01-01,108.13993
+ibcbr,24364,IBC-Br (atividade),índice,2025-02-01,108.59892
+ibcbr,24364,IBC-Br (atividade),índice,2025-03-01,110.00371
+ibcbr,24364,IBC-Br (atividade),índice,2025-04-01,109.48155
+ibcbr,24364,IBC-Br (atividade),índice,2025-05-01,108.68634
+ibcbr,24364,IBC-Br (atividade),índice,2025-06-01,108.74225
+ibcbr,24364,IBC-Br (atividade),índice,2025-07-01,108.48781
+ibcbr,24364,IBC-Br (atividade),índice,2025-08-01,108.77448
+ibcbr,24364,IBC-Br (atividade),índice,2025-09-01,108.81996
+ibcbr,24364,IBC-Br (atividade),índice,2025-10-01,108.85515
+ibcbr,24364,IBC-Br (atividade),índice,2025-11-01,109.31507
+ibcbr,24364,IBC-Br (atividade),índice,2025-12-01,109.52957
+ibcbr,24364,IBC-Br (atividade),índice,2026-01-01,110.21046
+ibcbr,24364,IBC-Br (atividade),índice,2026-02-01,110.90222
+ibcbr,24364,IBC-Br (atividade),índice,2026-03-01,110.70262
+ibcbr,24364,IBC-Br (atividade),índice,2026-04-01,111.03679
+ibcbr,24364,IBC-Br (atividade),índice,2026-05-01,111.02828
+ibcbr,24364,IBC-Br (atividade),índice,2026-06-01,110.31674
+ibcbr,24364,IBC-Br (atividade),índice,2026-07-01,109.95302
+ibcbr,24364,IBC-Br (atividade),índice,2026-08-01,110.09121
+ibcbr,24364,IBC-Br (atividade),índice,2026-09-01,109.81718
+ibcbr,24364,IBC-Br (atividade),índice,2026-10-01,109.94936
 igpm_mes,189,IGP-M no mês,%,2015-01-01,0.76
 igpm_mes,189,IGP-M no mês,%,2015-02-01,0.27
 igpm_mes,189,IGP-M no mês,%,2015-03-01,0.98
@@ -5184,6 +5222,41 @@ igpm_mes,189,IGP-M no mês,%,2026-06-01,-0.5
 igpm_mes,189,IGP-M no mês,%,2026-07-01,-1.16
 igpm_mes,189,IGP-M no mês,%,2026-08-01,-0.22
 igpm_mes,189,IGP-M no mês,%,2026-09-01,1.57
+igpm_mes,189,IGP-M no mês,%,2026-10-01,1.47
+igpm_mes,189,IGP-M no mês,%,2026-11-01,1.24
+inpc_mes,188,INPC no mês,%,2015-01-01,1.48
+inpc_mes,188,INPC no mês,%,2015-02-01,1.16
+inpc_mes,188,INPC no mês,%,2015-03-01,1.51
+inpc_mes,188,INPC no mês,%,2015-04-01,0.71
+inpc_mes,188,INPC no mês,%,2015-05-01,0.99
+inpc_mes,188,INPC no mês,%,2015-06-01,0.77
+inpc_mes,188,INPC no mês,%,2015-07-01,0.58
+inpc_mes,188,INPC no mês,%,2015-08-01,0.25
+inpc_mes,188,INPC no mês,%,2015-09-01,0.51
+inpc_mes,188,INPC no mês,%,2015-10-01,0.77
+inpc_mes,188,INPC no mês,%,2015-11-01,1.11
+inpc_mes,188,INPC no mês,%,2015-12-01,0.9
+inpc_mes,188,INPC no mês,%,2016-01-01,1.51
+inpc_mes,188,INPC no mês,%,2016-02-01,0.95
+inpc_mes,188,INPC no mês,%,2016-03-01,0.44
+inpc_mes,188,INPC no mês,%,2016-04-01,0.64
+inpc_mes,188,INPC no mês,%,2016-05-01,0.98
+inpc_mes,188,INPC no mês,%,2016-06-01,0.47
+inpc_mes,188,INPC no mês,%,2016-07-01,0.64
+inpc_mes,188,INPC no mês,%,2016-08-01,0.31
+inpc_mes,188,INPC no mês,%,2016-09-01,0.08
+inpc_mes,188,INPC no mês,%,2016-10-01,0.17
+inpc_mes,188,INPC no mês,%,2016-11-01,0.07
+inpc_mes,188,INPC no mês,%,2016-12-01,0.14
+inpc_mes,188,INPC no mês,%,2017-01-01,0.42
+inpc_mes,188,INPC no mês,%,2017-02-01,0.24
+inpc_mes,188,INPC no mês,%,2017-03-01,0.32
+inpc_mes,188,INPC no mês,%,2017-04-01,0.08
+inpc_mes,188,INPC no mês,%,2017-05-01,0.36
+inpc_mes,188,INPC no mês,%,2017-06-01,-0.3
+inpc_mes,188,INPC no mês,%,2017-07-01,0.17
+inpc_mes,188,INPC no mês,%,2017-08-01,-0.03
+inpc_mes,188,INPC no mês,%,2017-09-01,-0.02
 inpc_mes,188,INPC no mês,%,2017-10-01,0.37
 inpc_mes,188,INPC no mês,%,2017-11-01,0.18
 inpc_mes,188,INPC no mês,%,2017-12-01,0.26
@@ -5292,6 +5365,8 @@ inpc_mes,188,INPC no mês,%,2026-06-01,0.14
 inpc_mes,188,INPC no mês,%,2026-07-01,-0.01
 inpc_mes,188,INPC no mês,%,2026-08-01,-0.32
 inpc_mes,188,INPC no mês,%,2026-09-01,0.82
+inpc_mes,188,INPC no mês,%,2026-10-01,0.22
+inpc_mes,188,INPC no mês,%,2026-11-01,0.41
 ipca15_mes,7478,IPCA-15 no mês,%,2015-01-01,0.89
 ipca15_mes,7478,IPCA-15 no mês,%,2015-02-01,1.33
 ipca15_mes,7478,IPCA-15 no mês,%,2015-03-01,1.24
@@ -5433,6 +5508,9 @@ ipca15_mes,7478,IPCA-15 no mês,%,2026-06-01,0.41
 ipca15_mes,7478,IPCA-15 no mês,%,2026-07-01,0.06
 ipca15_mes,7478,IPCA-15 no mês,%,2026-08-01,-0.4
 ipca15_mes,7478,IPCA-15 no mês,%,2026-09-01,0.7
+ipca15_mes,7478,IPCA-15 no mês,%,2026-10-01,0.32
+ipca15_mes,7478,IPCA-15 no mês,%,2026-11-01,0.22
+ipca15_mes,7478,IPCA-15 no mês,%,2026-12-01,0.67
 ipca_12m,13522,IPCA 12 meses,%,2015-01-01,7.14
 ipca_12m,13522,IPCA 12 meses,%,2015-02-01,7.7
 ipca_12m,13522,IPCA 12 meses,%,2015-03-01,8.13
@@ -5574,6 +5652,41 @@ ipca_12m,13522,IPCA 12 meses,%,2026-06-01,4.64
 ipca_12m,13522,IPCA 12 meses,%,2026-07-01,4.44
 ipca_12m,13522,IPCA 12 meses,%,2026-08-01,4.22
 ipca_12m,13522,IPCA 12 meses,%,2026-09-01,4.58
+ipca_12m,13522,IPCA 12 meses,%,2026-10-01,4.63
+ipca_12m,13522,IPCA 12 meses,%,2026-11-01,4.82
+ipca_mes,433,IPCA no mês,%,2015-01-01,1.24
+ipca_mes,433,IPCA no mês,%,2015-02-01,1.22
+ipca_mes,433,IPCA no mês,%,2015-03-01,1.32
+ipca_mes,433,IPCA no mês,%,2015-04-01,0.71
+ipca_mes,433,IPCA no mês,%,2015-05-01,0.74
+ipca_mes,433,IPCA no mês,%,2015-06-01,0.79
+ipca_mes,433,IPCA no mês,%,2015-07-01,0.62
+ipca_mes,433,IPCA no mês,%,2015-08-01,0.22
+ipca_mes,433,IPCA no mês,%,2015-09-01,0.54
+ipca_mes,433,IPCA no mês,%,2015-10-01,0.82
+ipca_mes,433,IPCA no mês,%,2015-11-01,1.01
+ipca_mes,433,IPCA no mês,%,2015-12-01,0.96
+ipca_mes,433,IPCA no mês,%,2016-01-01,1.27
+ipca_mes,433,IPCA no mês,%,2016-02-01,0.9
+ipca_mes,433,IPCA no mês,%,2016-03-01,0.43
+ipca_mes,433,IPCA no mês,%,2016-04-01,0.61
+ipca_mes,433,IPCA no mês,%,2016-05-01,0.78
+ipca_mes,433,IPCA no mês,%,2016-06-01,0.35
+ipca_mes,433,IPCA no mês,%,2016-07-01,0.52
+ipca_mes,433,IPCA no mês,%,2016-08-01,0.44
+ipca_mes,433,IPCA no mês,%,2016-09-01,0.08
+ipca_mes,433,IPCA no mês,%,2016-10-01,0.26
+ipca_mes,433,IPCA no mês,%,2016-11-01,0.18
+ipca_mes,433,IPCA no mês,%,2016-12-01,0.3
+ipca_mes,433,IPCA no mês,%,2017-01-01,0.38
+ipca_mes,433,IPCA no mês,%,2017-02-01,0.33
+ipca_mes,433,IPCA no mês,%,2017-03-01,0.25
+ipca_mes,433,IPCA no mês,%,2017-04-01,0.14
+ipca_mes,433,IPCA no mês,%,2017-05-01,0.31
+ipca_mes,433,IPCA no mês,%,2017-06-01,-0.23
+ipca_mes,433,IPCA no mês,%,2017-07-01,0.24
+ipca_mes,433,IPCA no mês,%,2017-08-01,0.19
+ipca_mes,433,IPCA no mês,%,2017-09-01,0.16
 ipca_mes,433,IPCA no mês,%,2017-10-01,0.42
 ipca_mes,433,IPCA no mês,%,2017-11-01,0.28
 ipca_mes,433,IPCA no mês,%,2017-12-01,0.44
@@ -5682,6 +5795,8 @@ ipca_mes,433,IPCA no mês,%,2026-06-01,0.16
 ipca_mes,433,IPCA no mês,%,2026-07-01,0.07
 ipca_mes,433,IPCA no mês,%,2026-08-01,-0.32
 ipca_mes,433,IPCA no mês,%,2026-09-01,0.82
+ipca_mes,433,IPCA no mês,%,2026-10-01,0.14
+ipca_mes,433,IPCA no mês,%,2026-11-01,0.36
 reservas,3546,Reservas internacionais,US$ mi,2015-01-01,361767.0
 reservas,3546,Reservas internacionais,US$ mi,2015-02-01,362547.0
 reservas,3546,Reservas internacionais,US$ mi,2015-03-01,362744.0
@@ -5823,53 +5938,8 @@ reservas,3546,Reservas internacionais,US$ mi,2026-06-01,367558.0
 reservas,3546,Reservas internacionais,US$ mi,2026-07-01,369742.0
 reservas,3546,Reservas internacionais,US$ mi,2026-08-01,372616.0
 reservas,3546,Reservas internacionais,US$ mi,2026-09-01,362821.0
-selic,1178,Selic (efetiva),% a.a.,2017-10-19,8.15
-selic,1178,Selic (efetiva),% a.a.,2017-10-20,8.15
-selic,1178,Selic (efetiva),% a.a.,2017-10-23,8.15
-selic,1178,Selic (efetiva),% a.a.,2017-10-24,8.15
-selic,1178,Selic (efetiva),% a.a.,2017-10-25,8.15
-selic,1178,Selic (efetiva),% a.a.,2017-10-26,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-10-27,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-10-30,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-10-31,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-01,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-03,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-06,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-07,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-08,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-09,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-10,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-13,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-14,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-16,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-17,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-20,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-21,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-22,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-23,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-24,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-27,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-28,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-29,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-11-30,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-12-01,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-12-04,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-12-05,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-12-06,7.4
-selic,1178,Selic (efetiva),% a.a.,2017-12-07,6.9
-selic,1178,Selic (efetiva),% a.a.,2017-12-08,6.9
-selic,1178,Selic (efetiva),% a.a.,2017-12-11,6.9
-selic,1178,Selic (efetiva),% a.a.,2017-12-12,6.9
-selic,1178,Selic (efetiva),% a.a.,2017-12-13,6.9
-selic,1178,Selic (efetiva),% a.a.,2017-12-14,6.9
-selic,1178,Selic (efetiva),% a.a.,2017-12-15,6.9
-selic,1178,Selic (efetiva),% a.a.,2017-12-18,6.9
-selic,1178,Selic (efetiva),% a.a.,2017-12-19,6.9
-selic,1178,Selic (efetiva),% a.a.,2017-12-20,6.9
-selic,1178,Selic (efetiva),% a.a.,2017-12-21,6.9
-selic,1178,Selic (efetiva),% a.a.,2017-12-22,6.9
-selic,1178,Selic (efetiva),% a.a.,2017-12-26,6.9
-selic,1178,Selic (efetiva),% a.a.,2017-12-27,6.9
+reservas,3546,Reservas internacionais,US$ mi,2026-10-01,365019.0
+reservas,3546,Reservas internacionais,US$ mi,2026-11-01,359797.0
 selic,1178,Selic (efetiva),% a.a.,2017-12-28,6.9
 selic,1178,Selic (efetiva),% a.a.,2017-12-29,6.9
 selic,1178,Selic (efetiva),% a.a.,2018-01-02,6.9
@@ -8080,3 +8150,50 @@ selic,1178,Selic (efetiva),% a.a.,2026-10-13,13.65
 selic,1178,Selic (efetiva),% a.a.,2026-10-14,13.65
 selic,1178,Selic (efetiva),% a.a.,2026-10-15,13.65
 selic,1178,Selic (efetiva),% a.a.,2026-10-16,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-10-19,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-10-20,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-10-21,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-10-22,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-10-23,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-10-26,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-10-27,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-10-28,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-10-29,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-10-30,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-03,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-04,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-05,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-06,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-09,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-10,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-11,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-12,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-13,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-16,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-17,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-18,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-19,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-23,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-24,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-25,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-26,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-27,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-11-30,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-01,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-02,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-03,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-04,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-07,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-08,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-09,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-10,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-11,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-14,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-15,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-16,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-17,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-18,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-21,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-22,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-23,13.65
+selic,1178,Selic (efetiva),% a.a.,2026-12-24,13.65

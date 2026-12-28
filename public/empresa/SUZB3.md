@@ -1,6 +1,6 @@
 ---
 title: SUZANO S.A. (SUZB3) — análise financeira | Atlas Mercados
-description: SUZANO S.A. (SUZB3) teve receita líquida de R$ 50,1 bilhões e lucro líquido de R$ 13,4 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 54,4 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 4,1 e P/VPA de 1,24 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,9 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: SUZANO S.A. (SUZB3) teve receita líquida de R$ 50,1 bilhões e lucro líquido de R$ 13,4 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 61,1 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 4,6 e P/VPA de 1,40 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,9 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/SUZB3
 ---
 <!-- https://atlasmercados.com.br/empresa/SUZB3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ SU
 
 SUZANO S.A.
 
-SUZB3 · CD_CVM 13986 · Papel e Celulose · BA · DFP 16a · ITR 16a · último pregão 23/10/2026
+SUZB3 · CD_CVM 13986 · Papel e Celulose · BA · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/SUZB3?base=con) [Individual](https://atlasmercados.com.br/empresa/SUZB3?base=ind)
 
-> SUZANO S.A. (SUZB3) teve receita líquida de R$ 50,1 bilhões e lucro líquido de R$ 13,4 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 54,4 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 4,1 e P/VPA de 1,24 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,9 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> SUZANO S.A. (SUZB3) teve receita líquida de R$ 50,1 bilhões e lucro líquido de R$ 13,4 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 61,1 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 4,6 e P/VPA de 1,40 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,9 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
 - Receita líq. · R$ 50,1 bi · 2025
 
@@ -116,11 +116,11 @@ DRE · DFP · consolidado · 2025 · 34 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 6,5× mediana 5,3× faixa 2,2× – 321,6× acima da mediana
+P/L atual 7,3× mediana 5,5× faixa 2,2× – 344,9× acima da mediana
 
-P/VPA atual 1,1× mediana 1,9× faixa 0,9× – 57,5× abaixo da mediana
+P/VPA atual 1,2× mediana 1,9× faixa 0,9× – 31,7× abaixo da mediana
 
-Dividend Yield atual 2,6% mediana 2,1% faixa 0,1% – 6,2% acima da mediana
+Dividend Yield atual 2,3% mediana 2,1% faixa 0,1% – 6,2% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

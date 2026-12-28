@@ -1,21 +1,21 @@
 ---
-title: Dólar comercial (venda): R$ 5,0826 (16/10/2026) — Atlas Mercados
-description: O dólar comercial fechou a R$ 5,0826 por dólar (venda) em 16/10/2026, segundo o Banco Central do Brasil (SGS, série 1). Um ano antes, em 16/10/2025, estava a R$ 5,4354.
+title: Dólar comercial (venda): R$ 5,6779 (24/12/2026) — Atlas Mercados
+description: O dólar comercial fechou a R$ 5,6779 por dólar (venda) em 24/12/2026, segundo o Banco Central do Brasil (SGS, série 1). Um ano antes, em 24/12/2025, estava a R$ 5,535.
 url: https://atlasmercados.com.br/indicador/dolar
 ---
 <!-- https://atlasmercados.com.br/indicador/dolar — versão Markdown da página -->
 
 # Dólar comercial (venda)
 
-Banco Central do Brasil · diária · 19/10/2017 a 16/10/2026 · 2.257 observações · coletado em 19/10/2026
+Banco Central do Brasil · diária · 28/12/2017 a 24/12/2026 · 2.257 observações · coletado em 28/12/2026
 
-> O dólar comercial fechou a R$ 5,0826 por dólar (venda) em 16/10/2026, segundo o Banco Central do Brasil (SGS, série 1). Um ano antes, em 16/10/2025, estava a R$ 5,4354.
+> O dólar comercial fechou a R$ 5,6779 por dólar (venda) em 24/12/2026, segundo o Banco Central do Brasil (SGS, série 1). Um ano antes, em 24/12/2025, estava a R$ 5,535.
 
-- Último · R$ 5,0826 · 16/10/2026
+- Último · R$ 5,6779 · 24/12/2026
 
-- Anterior · R$ 5,0521 · 15/10/2026
+- Anterior · R$ 5,6568 · 23/12/2026
 
-- Um ano antes · R$ 5,4354 · 16/10/2025
+- Um ano antes · R$ 5,535 · 24/12/2025
 
 - Máximo da série · R$ 6,2086 · 02/01/2025
 
@@ -23,7 +23,7 @@ Banco Central do Brasil · diária · 19/10/2017 a 16/10/2026 · 2.257 observaç
 
 - Próxima leitura · diária, em dias úteis · calendário da fonte
 
-## Série histórica — Dólar comercial (venda) · fim de cada mês · 19/10/2017 a 16/10/2026
+## Série histórica — Dólar comercial (venda) · fim de cada mês · 28/12/2017 a 24/12/2026
 
 Taxa de câmbio livre do dólar americano, cotação de venda, em reais por dólar.
 
@@ -31,7 +31,9 @@ Taxa de câmbio livre do dólar americano, cotação de venda, em reais por dól
 
 | Período | Dólar comercial (venda) |
 |---|---|
-| 16/10/2026 | R$ 5,0826 |
+| 24/12/2026 | R$ 5,6779 |
+| 30/11/2026 | R$ 5,5501 |
+| 30/10/2026 | R$ 5,4212 |
 | 30/09/2026 | R$ 5,1809 |
 | 31/08/2026 | R$ 5,1816 |
 | 31/07/2026 | R$ 5,0773 |
@@ -53,8 +55,6 @@ Taxa de câmbio livre do dólar americano, cotação de venda, em reais por dól
 | 31/03/2025 | R$ 5,7422 |
 | 28/02/2025 | R$ 5,8488 |
 | 31/01/2025 | R$ 5,8301 |
-| 31/12/2024 | R$ 6,1923 |
-| 29/11/2024 | R$ 6,0535 |
 
 Fonte. Banco Central do Brasil — SGS, série 1 (Dólar comercial (venda)). O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json](https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json). Licença: [ODbL 1.0 (Portal de Dados Abertos do BCB)](https://opendatacommons.org/licenses/odbl/1-0/). Série completa: [JSON](https://atlasmercados.com.br/indicador/dolar.json) · [CSV](https://atlasmercados.com.br/indicador/dolar.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

@@ -13,9 +13,9 @@ url: https://atlasmercados.com.br/companhias/setor/papel-e-celulose
 
 | # | Ticker | Companhia | Receita | Lucro líq. | Margem | Valor de mercado | P/L | P/VPA | DY | Exerc. |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | SUZB3 | SUZANO S.A. | R$ 50,1 bi | R$ 13,4 bi | 26,8% | R$ 54,4 bi | 4,1× | 1,2× | 2,5% | 2025 |
-| 2 | KLBN11 | KLABIN S.A. | R$ 20,7 bi | R$ 1,7 bi | 8,1% | R$ 22,8 bi | 13,6× | 1,6× | 9,1% | 2025 |
-| 3 | MSPA3 | CIA MELHORAMENTOS DE SAO PAULO | R$ 177,1 mi | -R$ 32,7 mi | -18,5% | R$ 236,9 mi | n/d | 0,3× | 0,3% | 2025 |
+| 1 | SUZB3 | SUZANO S.A. | R$ 50,1 bi | R$ 13,4 bi | 26,8% | R$ 61,1 bi | 4,6× | 1,4× | 2,3% | 2025 |
+| 2 | KLBN11 | KLABIN S.A. | R$ 20,7 bi | R$ 1,7 bi | 8,1% | R$ 17,5 bi | 10,5× | 2,2× | 11,8% | 2025 |
+| 3 | MSPA3 | CIA MELHORAMENTOS DE SAO PAULO | R$ 177,1 mi | -R$ 32,7 mi | -18,5% | R$ 235,3 mi | n/d | 0,3× | 0,3% | 2025 |
 
 Setor de atividade do cadastro da CVM, com as holdings do setor ("Emp. Adm. Part.") juntadas a ele. Receita é a conta 3.01 da DRE (nos bancos, receitas da intermediação financeira); valor de mercado é o último preço da B3 × ações informadas à CVM; P/L e P/VPA só com lucro e patrimônio positivos. Veja também os [mercados do IBGE](https://atlasmercados.com.br/mercados), que medem o setor inteiro, não só as listadas.
 

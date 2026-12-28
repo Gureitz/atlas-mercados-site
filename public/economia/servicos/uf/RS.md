@@ -1,6 +1,6 @@
 ---
 title: Serviços empresariais não financeiros em Rio Grande do Sul (2024) — Atlas Mercados
-description: Em 2024, as empresas de serviços do Rio Grande do Sul tiveram receita bruta de serviços de R$ 186,0 bilhões, 4,9% do Brasil e a 6ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 838,8 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (29,9%), serviços profissionais, administrativos e complementares (26,2%) e serviços de informação e comunicação (18,1%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Rio Grande do Sul variou +0,3% contra o mês anterior, com ajuste sazonal, -1,6% contra o mesmo mês do ano anterior e -0,5% em 12 meses.
+description: Em 2024, as empresas de serviços do Rio Grande do Sul tiveram receita bruta de serviços de R$ 186,0 bilhões, 4,9% do Brasil e a 6ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 838,8 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (29,9%), serviços profissionais, administrativos e complementares (26,2%) e serviços de informação e comunicação (18,1%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Rio Grande do Sul variou +0,6% contra o mês anterior, com ajuste sazonal, -0,1% contra o mesmo mês do ano anterior e -0,9% em 12 meses.
 url: https://atlasmercados.com.br/economia/servicos/uf/RS
 ---
 <!-- https://atlasmercados.com.br/economia/servicos/uf/RS — versão Markdown da página -->
@@ -13,7 +13,7 @@ Serviços empresariais não financeiros em Rio Grande do Sul
 
 [Serviços](https://atlasmercados.com.br/economia/servicos/uf/RS)[Indústria](https://atlasmercados.com.br/economia/industria/uf/RS)[Construção](https://atlasmercados.com.br/economia/construcao/uf/RS)[Agropecuária](https://atlasmercados.com.br/economia/agropecuaria/uf/RS)
 
-> Em 2024, as empresas de serviços do Rio Grande do Sul tiveram receita bruta de serviços de R$ 186,0 bilhões, 4,9% do Brasil e a 6ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 838,8 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (29,9%), serviços profissionais, administrativos e complementares (26,2%) e serviços de informação e comunicação (18,1%). Em agosto de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Rio Grande do Sul variou +0,3% contra o mês anterior, com ajuste sazonal, -1,6% contra o mesmo mês do ano anterior e -0,5% em 12 meses.
+> Em 2024, as empresas de serviços do Rio Grande do Sul tiveram receita bruta de serviços de R$ 186,0 bilhões, 4,9% do Brasil e a 6ª maior entre as UFs, segundo a Pesquisa Anual de Serviços (PAS) do IBGE (tabela 10762), com 838,8 mil pessoas ocupadas. Os maiores segmentos são transportes, serviços auxiliares aos transportes e correio (29,9%), serviços profissionais, administrativos e complementares (26,2%) e serviços de informação e comunicação (18,1%). Em outubro de 2026, segundo a Pesquisa Mensal de Serviços do IBGE, o volume de serviços do Rio Grande do Sul variou +0,6% contra o mês anterior, com ajuste sazonal, -0,1% contra o mesmo mês do ano anterior e -0,9% em 12 meses.
 
 - Receita bruta de serviços · R$ 186,0 bi · 4,9% do Brasil (calc.) · 6ª de 27 UFs
 
@@ -35,24 +35,24 @@ Serviços empresariais não financeiros em Rio Grande do Sul
 | 5 Atividades imobiliárias | 2,5% | R$ 4,6 bi |
 | 6 Serviços de manutenção e reparação | 1,8% | R$ 3,3 bi |
 
-## Pulso mensal — volume de serviços — Rio Grande do Sul · agosto de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
+## Pulso mensal — volume de serviços — Rio Grande do Sul · outubro de 2026 · PMS · SIDRA t/5906 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Total | +0,3% | -1,6% | -0,5% | 92,7 |
+| Total | +0,6% | -0,1% | -0,9% | 96,7 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 
-## Volume de serviços por atividade — Rio Grande do Sul · agosto de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
+## Volume de serviços por atividade — Rio Grande do Sul · outubro de 2026 · PMS · SIDRA t/8693 · índice 2022 = 100
 
 | Atividade | Contra o mês anterior com ajuste sazonal | Contra o mesmo mês do ano anterior | Acumulado 12 meses | Índice |
 |---|---|---|---|---|
-| Serviços prestados às famílias | +0,0% | +0,3% | -0,5% | 101,6 |
-| Serviços de informação e comunicação | +0,0% | -1,6% | +3,3% | 119,1 |
-| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -4,9% | -2,5% | 74,2 |
-| Total | +0,3% | -1,6% | -0,5% | 92,7 |
-| Serviços profissionais, administrativos e complementares | +0,0% | +3,7% | -0,4% | 98,2 |
-| Outros serviços | +0,0% | -0,7% | -4,9% | 97,4 |
+| Serviços prestados às famílias | +0,0% | +4,2% | -0,4% | 107,4 |
+| Serviços de informação e comunicação | +0,0% | +2,5% | +2,7% | 127,6 |
+| Transportes, serviços auxiliares aos transportes e correio | +0,0% | -7,1% | -5,5% | 75,7 |
+| Total | +0,6% | -0,1% | -0,9% | 96,7 |
+| Serviços profissionais, administrativos e complementares | +0,0% | +5,1% | +2,8% | 102,4 |
+| Outros serviços | +0,0% | +6,3% | -2,6% | 100,7 |
 
 Índice de volume: mede direção e ritmo, não tamanho (o tamanho está na tabela anual acima). O IBGE revisa os meses recentes; "—" = não publicado para este recorte.
 

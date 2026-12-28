@@ -1,6 +1,6 @@
 ---
 title: BRADESPAR S/A (BRAP3) — análise financeira | Atlas Mercados
-description: BRADESPAR S/A (BRAP3) teve receita líquida de R$ 0 e lucro líquido de R$ 547,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 7,3 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,3 e P/VPA de 0,95 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
+description: BRADESPAR S/A (BRAP3) teve receita líquida de R$ 0 e lucro líquido de R$ 547,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,5 e P/VPA de 0,75 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BRAP3
 ---
 <!-- https://atlasmercados.com.br/empresa/BRAP3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ BR
 
 BRADESPAR S/A
 
-BRAP3, BRAP4 · CD_CVM 18724 · Emp. Adm. Part. - Extração Mineral · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+BRAP3, BRAP4 · CD_CVM 18724 · Emp. Adm. Part. - Extração Mineral · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/BRAP3?base=con) [Individual](https://atlasmercados.com.br/empresa/BRAP3?base=ind)
 
-> BRADESPAR S/A (BRAP3) teve receita líquida de R$ 0 e lucro líquido de R$ 547,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 7,3 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,3 e P/VPA de 0,95 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
+> BRADESPAR S/A (BRAP3) teve receita líquida de R$ 0 e lucro líquido de R$ 547,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,5 e P/VPA de 0,75 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
 - Receita líq. · R$ 0 · 2025
 
@@ -91,11 +91,11 @@ DRE · DFP · individual · 2025 · 37 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 12,5× mediana 4,1× faixa 1,2× – 2.663,1× acima da mediana
+P/L atual 9,8× mediana 4,9× faixa 1,2× – 2.663,1× acima da mediana
 
-P/VPA atual 0,9× mediana 1,1× faixa 0,7× – 2,2× abaixo da mediana
+P/VPA atual 0,7× mediana 1,1× faixa 0,7× – 2,2× abaixo da mediana
 
-Dividend Yield atual 17,1% mediana 11,1% faixa 1,2% – 47,9% acima da mediana
+Dividend Yield atual 21,7% mediana 11,7% faixa 1,2% – 47,9% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

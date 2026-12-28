@@ -1,6 +1,6 @@
 ---
 title: BRASILAGRO CIA BRAS DE PROP AGRICOLAS (AGRO3) — análise financeira | Atlas Mercados
-description: BRASILAGRO CIA BRAS DE PROP AGRICOLAS (AGRO3) teve receita líquida de R$ 924,7 milhões e prejuízo líquido de R$ 90,0 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,0 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,97 sobre o último exercício. Em 2026, distribuiu R$ 42,2 milhões em dividendos (DMPL). A série anual disponível vai de 2011 a 2026.
+description: BRASILAGRO CIA BRAS DE PROP AGRICOLAS (AGRO3) teve receita líquida de R$ 924,7 milhões e prejuízo líquido de R$ 90,0 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,6 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,80 sobre o último exercício. Em 2026, distribuiu R$ 42,2 milhões em dividendos (DMPL). A série anual disponível vai de 2011 a 2026.
 url: https://atlasmercados.com.br/empresa/AGRO3
 ---
 <!-- https://atlasmercados.com.br/empresa/AGRO3 — versão Markdown da página -->
@@ -9,11 +9,11 @@ BR
 
 BRASILAGRO CIA BRAS DE PROP AGRICOLAS
 
-AGRO3 · CD_CVM 20036 · Agricultura (Açúcar, Álcool e Cana) · SP · DFP 16a · ITR 16a · último pregão 23/10/2026
+AGRO3 · CD_CVM 20036 · Agricultura (Açúcar, Álcool e Cana) · SP · DFP 16a · ITR 16a · último pregão 23/12/2026
 
 [Consolidado](https://atlasmercados.com.br/empresa/AGRO3?base=con) [Individual](https://atlasmercados.com.br/empresa/AGRO3?base=ind)
 
-> BRASILAGRO CIA BRAS DE PROP AGRICOLAS (AGRO3) teve receita líquida de R$ 924,7 milhões e prejuízo líquido de R$ 90,0 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,0 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,97 sobre o último exercício. Em 2026, distribuiu R$ 42,2 milhões em dividendos (DMPL). A série anual disponível vai de 2011 a 2026.
+> BRASILAGRO CIA BRAS DE PROP AGRICOLAS (AGRO3) teve receita líquida de R$ 924,7 milhões e prejuízo líquido de R$ 90,0 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,6 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,80 sobre o último exercício. Em 2026, distribuiu R$ 42,2 milhões em dividendos (DMPL). A série anual disponível vai de 2011 a 2026.
 
 - Receita líq. · R$ 924,7 mi · 2026
 
@@ -88,11 +88,11 @@ DRE · DFP · consolidado · 2026 · 34 linhas · R$
 
 ## Múltiplos ao longo do tempo — preço da B3 × ações e resultado da CVM · o múltiplo contra a própria história
 
-P/L atual 14,4× mediana 9,7× faixa 3,6× – 50,2× acima da mediana
+P/L atual 14,4× mediana 11,0× faixa 3,8× – 50,2× acima da mediana
 
-P/VPA atual 0,9× mediana 1,1× faixa 0,9× – 2,6× abaixo da mediana
+P/VPA atual 0,8× mediana 1,1× faixa 0,8× – 2,6× abaixo da mediana
 
-Dividend Yield atual 7,0% mediana 7,0% faixa 1,1% – 22,6% acima da mediana
+Dividend Yield atual 8,6% mediana 7,2% faixa 1,1% – 22,6% acima da mediana
 
 Série mensal desde 2020 (a CVM só publica a composição de capital nos ZIPs a partir daquele ano). Cada ponto usa o resultado que já era público no mês — os fundamentos entram com defasagem de 100 dias, então o múltiplo é o que se poderia calcular na época, sem olhar o futuro.
 

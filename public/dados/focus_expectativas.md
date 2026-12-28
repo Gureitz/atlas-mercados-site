@@ -1,6 +1,6 @@
 ---
 title: Expectativas de mercado (pesquisa Focus) — IPCA, Selic, PIB, câmbio e fiscal, por ano de referência — dados em Parquet e CSV — Atlas Mercados
-description: Expectativas de mercado (pesquisa Focus) — IPCA, Selic, PIB, câmbio e fiscal, por ano de referência: 208.704 linhas, de 2015-01-02 a 2026-10-16, em Parquet e CSV (dado oficial como publicado), coletado em 19/10/2026.
+description: Expectativas de mercado (pesquisa Focus) — IPCA, Selic, PIB, câmbio e fiscal, por ano de referência: 213.004 linhas, de 2015-01-02 a 2026-12-18, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/focus_expectativas
 ---
 <!-- https://atlasmercados.com.br/dados/focus_expectativas — versão Markdown da página -->
@@ -9,15 +9,15 @@ url: https://atlasmercados.com.br/dados/focus_expectativas
 
 Banco Central do Brasil · dado oficial como publicado · focus_expectativas
 
-> Expectativas de mercado (pesquisa Focus) — IPCA, Selic, PIB, câmbio e fiscal, por ano de referência: 208.704 linhas, de 2015-01-02 a 2026-10-16, em Parquet e CSV (dado oficial como publicado), coletado em 19/10/2026.
+> Expectativas de mercado (pesquisa Focus) — IPCA, Selic, PIB, câmbio e fiscal, por ano de referência: 213.004 linhas, de 2015-01-02 a 2026-12-18, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
-- Linhas · 208.704 · 12 colunas
+- Linhas · 213.004 · 12 colunas
 
-- Período · 2015-01-02 – 2026-10-16 · cobertura temporal
+- Período · 2015-01-02 – 2026-12-18 · cobertura temporal
 
-- Coletado em · 2026-10-19 · última ingestão
+- Coletado em · 2026-12-28 · última ingestão
 
-- Parquet · 2,1 MB · baixar
+- Parquet · 2,2 MB · baixar
 
 - CSV · texto · baixar
 
@@ -52,7 +52,7 @@ import pandas as pd df = pd.read_csv("https://atlasmercados.com.br/dados/focus_e
 
 | Fonte | Período | Linhas |
 |---|---|---|
-| t/ExpectativasMercadoAnuais Expectativas de mercado anuais (pesquisa Focus) — Banco Central do Brasil | 2015-01-02–2026-10-16 | 208.704 |
+| t/ExpectativasMercadoAnuais Expectativas de mercado anuais (pesquisa Focus) — Banco Central do Brasil | 2015-01-02–2026-12-18 | 213.004 |
 
 ## Como citar
 

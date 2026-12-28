@@ -13,15 +13,15 @@ url: https://atlasmercados.com.br/companhias/setor/agricultura-acucar-alcool-e-c
 
 | # | Ticker | Companhia | Receita | Lucro líq. | Margem | Valor de mercado | P/L | P/VPA | DY | Exerc. |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | CSAN3 | COSAN S.A. | R$ 40,4 bi | -R$ 10,2 bi | -25,2% | R$ 20,6 bi | n/d | 0,7× | n/d | 2025 |
-| 2 | TTEN3 | TRÊS TENTOS AGROINDUSTRIAL S/A | R$ 16,4 bi | R$ 808,7 mi | 4,9% | R$ 7,1 bi | 8,8× | 1,5× | 2,3% | 2025 |
-| 3 | SLCE3 | SLC AGRICOLA S.A. | R$ 9,8 bi | R$ 565,2 mi | 5,8% | R$ 8,7 bi | 15,4× | 1,5× | 6,0% | 2025 |
-| 4 | SMTO3 | SAO MARTINHO S.A. | R$ 7,4 bi | R$ 836,2 mi | 11,3% | R$ 7,0 bi | 8,4× | 1,0× | 3,1% | 2026 |
-| 5 | JALL3 | JALLES MACHADO S.A. | R$ 2,1 bi | R$ 9,5 mi | 0,4% | R$ 9,2 bi | 968,5× | 4,6× | 0,0% | 2026 |
-| 6 | AGRO3 | BRASILAGRO - CIA BRAS DE PROP AGRICOLAS | R$ 924,7 mi | -R$ 90,0 mi | -9,7% | R$ 2,0 bi | n/d | 1,0× | 2,1% | 2026 |
-| 7 | VITT3 | VITTIA S.A. | R$ 820,0 mi | R$ 66,2 mi | 8,1% | R$ 557,9 mi | 8,4× | 0,9× | n/d | 2025 |
-| 8 | NUTR3 | NUTRIPLANT INDUSTRIA E COMERCIO S.A. | R$ 216,1 mi | R$ 5,4 mi | 2,5% | R$ 46,9 mi | 8,7× | 0,9× | n/d | 2025 |
-| 9 | LAND3 | TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A. | R$ 96,6 mi | R$ 4,7 mi | 4,9% | R$ 1,0 bi | 215,0× | 1,5× | 0,5% | 2025 |
+| 1 | CSAN3 | COSAN S.A. | R$ 40,4 bi | -R$ 10,2 bi | -25,2% | R$ 12,3 bi | n/d | 2,3× | n/d | 2025 |
+| 2 | TTEN3 | TRÊS TENTOS AGROINDUSTRIAL S/A | R$ 16,4 bi | R$ 808,7 mi | 4,9% | R$ 5,7 bi | 7,0× | 1,2× | 2,8% | 2025 |
+| 3 | SLCE3 | SLC AGRICOLA S.A. | R$ 9,8 bi | R$ 565,2 mi | 5,8% | R$ 8,5 bi | 15,4× | 1,7× | 6,1% | 2025 |
+| 4 | SMTO3 | SAO MARTINHO S.A. | R$ 7,4 bi | R$ 836,2 mi | 11,3% | R$ 5,6 bi | 6,6× | 0,8× | 4,0% | 2026 |
+| 5 | JALL3 | JALLES MACHADO S.A. | R$ 2,1 bi | R$ 9,5 mi | 0,4% | R$ 646,5 mi | 68,1× | 0,3× | 0,4% | 2026 |
+| 6 | AGRO3 | BRASILAGRO - CIA BRAS DE PROP AGRICOLAS | R$ 924,7 mi | -R$ 90,0 mi | -9,7% | R$ 1,6 bi | n/d | 0,8× | 2,6% | 2026 |
+| 7 | VITT3 | VITTIA S.A. | R$ 820,0 mi | R$ 66,2 mi | 8,1% | R$ 408,2 mi | 6,1× | 0,6× | n/d | 2025 |
+| 8 | NUTR3 | NUTRIPLANT INDUSTRIA E COMERCIO S.A. | R$ 216,1 mi | R$ 5,4 mi | 2,5% | R$ 36,4 mi | 6,8× | 0,7× | n/d | 2025 |
+| 9 | LAND3 | TERRA SANTA PROPRIEDADES AGRÍCOLAS S.A. | R$ 96,6 mi | R$ 4,7 mi | 4,9% | R$ 822,7 mi | 173,4× | 1,2× | 0,6% | 2025 |
 
 Setor de atividade do cadastro da CVM, com as holdings do setor ("Emp. Adm. Part.") juntadas a ele. Receita é a conta 3.01 da DRE (nos bancos, receitas da intermediação financeira); valor de mercado é o último preço da B3 × ações informadas à CVM; P/L e P/VPA só com lucro e patrimônio positivos. Veja também os [mercados do IBGE](https://atlasmercados.com.br/mercados), que medem o setor inteiro, não só as listadas.
 
