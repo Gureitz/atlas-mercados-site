@@ -1,5 +1,5 @@
 ---
-title: CONSTRUTORA TENDA S/A (TEND3) — análise financeira | Atlas Mercados
+title: CONSTRUTORA TENDA S/A (TEND3) — análise financeira · financials and market cap | Atlas Mercados
 description: CONSTRUTORA TENDA S/A (TEND3) teve receita líquida de R$ 4,2 bilhões e lucro líquido de R$ 484,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 583,2 milhões, margem EBITDA de 14,0% sobre a receita. O valor de mercado era de R$ 2,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,9 e P/VPA de 1,64 sobre o último exercício. Em 2025, distribuiu R$ 150,0 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/TEND3
 ---
@@ -29,7 +29,7 @@ EN CONSTRUTORA TENDA S/A (TEND3), a Brazilian listed company, reported net reven
 
 - Patrim. líq. · R$ 1,2 bi · 2025
 
-- ROE · 40,2% · LL / PL
+- ROE · 42,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

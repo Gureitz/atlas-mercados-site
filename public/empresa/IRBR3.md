@@ -1,5 +1,5 @@
 ---
-title: IRB - BRASIL RESSEGUROS S.A. (IRBR3) — análise financeira | Atlas Mercados
+title: IRB - BRASIL RESSEGUROS S.A. (IRBR3) — análise financeira · financials and market cap | Atlas Mercados
 description: IRB - BRASIL RESSEGUROS S.A. (IRBR3) teve receitas operacionais de R$ 5,2 bilhões e lucro líquido de R$ 390,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 4,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,2 e P/VPA de 0,90 sobre o último exercício. Em 2025, distribuiu R$ 48,6 milhões em dividendos (DMPL). A série anual disponível vai de 2016 a 2025.
 url: https://atlasmercados.com.br/empresa/IRBR3
 ---
@@ -29,7 +29,7 @@ EN IRB - BRASIL RESSEGUROS S.A. (IRBR3), a Brazilian listed company, reported op
 
 - Patrim. líq. · R$ 5,3 bi · 2025
 
-- ROE · 7,4% · LL / PL
+- ROE · 7,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

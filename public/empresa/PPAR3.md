@@ -1,5 +1,5 @@
 ---
-title: POLPAR S.A. (PPAR3) — análise financeira | Atlas Mercados
+title: POLPAR S.A. (PPAR3) — análise financeira · financials and market cap | Atlas Mercados
 description: POLPAR S.A. (PPAR3) teve receita líquida de R$ 0 e lucro líquido de R$ 3,9 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 2,8 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/PPAR3
 ---
@@ -29,7 +29,7 @@ EN POLPAR S.A. (PPAR3), a Brazilian listed company, reported net revenue of BRL 
 
 - Patrim. líq. · R$ 47,8 mi · 2025
 
-- ROE · 8,2% · LL / PL
+- ROE · 8,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

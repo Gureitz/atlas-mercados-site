@@ -1,5 +1,5 @@
 ---
-title: Expectativa do mercado para o PIB (mediana Focus): 1,69% (18/12/2026) — Atlas Mercados
+title: Expectativa do mercado para o PIB (mediana Focus): 1,69% (18/12/2026) · Market expectation for Brazil's GDP growth (Focus median) — Atlas Mercados
 description: A mediana das expectativas do mercado para o crescimento do PIB em 2026 era de 1,69% com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (125 respondentes); quatro semanas antes, em 19/11/2026, era de 1,7%. Para o crescimento do PIB em 2027, a mediana era de 0,6%.
 url: https://atlasmercados.com.br/indicador/expectativa-pib
 ---

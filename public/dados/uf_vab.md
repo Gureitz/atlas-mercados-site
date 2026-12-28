@@ -1,5 +1,5 @@
 ---
-title: Contas Regionais — PIB e VAB por atividade, Brasil e UFs — dados em Parquet e CSV — Atlas Mercados
+title: Contas Regionais — PIB e VAB por atividade, Brasil e UFs — dados em Parquet e CSV · Regional Accounts — GDP and gross value added by activity, Brazil and states — Atlas Mercados
 description: Contas Regionais — PIB e VAB por atividade, Brasil e UFs: 4.312 linhas, de 2002 a 2023, em Parquet e CSV (dado oficial como publicado), coletado em 15/10/2026.
 url: https://atlasmercados.com.br/dados/uf_vab
 ---

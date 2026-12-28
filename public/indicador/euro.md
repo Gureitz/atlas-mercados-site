@@ -1,5 +1,5 @@
 ---
-title: Euro (venda): R$ 6,0765 (24/12/2026) — Atlas Mercados
+title: Euro (venda): R$ 6,0765 (24/12/2026) · Euro exchange rate in Brazil (BRL per EUR, sell) — Atlas Mercados
 description: O euro fechou a R$ 6,0765 por euro (venda) em 24/12/2026, segundo o Banco Central do Brasil (SGS, série 21619). Um ano antes, em 24/12/2025, estava a R$ 6,5236.
 url: https://atlasmercados.com.br/indicador/euro
 ---

@@ -1,5 +1,5 @@
 ---
-title: HAGA S.A. INDÚSTRIA E COMÉRCIO (HAGA3) — análise financeira | Atlas Mercados
+title: HAGA S.A. INDÚSTRIA E COMÉRCIO (HAGA3) — análise financeira · financials and market cap | Atlas Mercados
 description: HAGA S.A. INDÚSTRIA E COMÉRCIO (HAGA3) teve receita líquida de R$ 28,5 milhões e lucro líquido de R$ 2,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 22,6 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,5 sobre o último exercício. A série anual disponível vai de 2011 a 2025.
 url: https://atlasmercados.com.br/empresa/HAGA3
 ---

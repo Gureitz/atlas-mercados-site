@@ -1,5 +1,5 @@
 ---
-title: D1000 VAREJO FARMA PARTICIPAÇÕES S.A. (DMVF3) — análise financeira | Atlas Mercados
+title: D1000 VAREJO FARMA PARTICIPAÇÕES S.A. (DMVF3) — análise financeira · financials and market cap | Atlas Mercados
 description: D1000 VAREJO FARMA PARTICIPAÇÕES S.A. (DMVF3) teve receita líquida de R$ 2,7 bilhões e lucro líquido de R$ 22,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 218,6 milhões, margem EBITDA de 8,2% sobre a receita. O valor de mercado era de R$ 230,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,2 e P/VPA de 0,25 sobre o último exercício. A série anual disponível vai de 2019 a 2025.
 url: https://atlasmercados.com.br/empresa/DMVF3
 ---
@@ -29,7 +29,7 @@ EN D1000 VAREJO FARMA PARTICIPAÇÕES S.A. (DMVF3), a Brazilian listed company, 
 
 - Patrim. líq. · R$ 919,3 mi · 2025
 
-- ROE · 2,5% · LL / PL
+- ROE · 2,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

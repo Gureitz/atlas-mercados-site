@@ -1,5 +1,5 @@
 ---
-title: Pesquisa Mensal de Comércio — índices de volume e receita por atividade e UF — dados em Parquet e CSV — Atlas Mercados
+title: Pesquisa Mensal de Comércio — índices de volume e receita por atividade e UF — dados em Parquet e CSV · Monthly Trade Survey (PMC) — retail volume and revenue indices by activity and state — Atlas Mercados
 description: Pesquisa Mensal de Comércio — índices de volume e receita por atividade e UF: 277.964 linhas, de 2000-01 a 2026-10, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/mercados_pmc
 ---

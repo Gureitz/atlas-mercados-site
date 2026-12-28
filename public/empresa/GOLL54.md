@@ -1,5 +1,5 @@
 ---
-title: GOL LINHAS AEREAS INTELIGENTES SA (GOLL54) — análise financeira | Atlas Mercados
+title: GOL LINHAS AEREAS INTELIGENTES SA (GOLL54) — análise financeira · financials and market cap | Atlas Mercados
 description: GOL LINHAS AEREAS INTELIGENTES SA (GOLL54) teve receita líquida de R$ 22,1 bilhões e prejuízo líquido de R$ 1,3 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,9 bilhões, margem EBITDA de 22,1% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 27/03/2026, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/GOLL54
 ---

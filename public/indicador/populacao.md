@@ -1,5 +1,5 @@
 ---
-title: População do Brasil: 214,21 milhões de pessoas (2026) — Atlas Mercados
+title: População do Brasil: 214,21 milhões de pessoas (2026) · Brazil's population (IBGE estimate) — Atlas Mercados
 description: A população estimada do Brasil era de 214,21 milhões de pessoas em 2026 (referência 1º de julho), segundo as Estimativas de População do IBGE (SIDRA, tabela 6579); o Censo Demográfico 2022 contou 203.080.756 pessoas.
 url: https://atlasmercados.com.br/indicador/populacao
 ---

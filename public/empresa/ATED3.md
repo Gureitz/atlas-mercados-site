@@ -1,5 +1,5 @@
 ---
-title: ATOM EDUCAÇÃO E EDITORA S.A. (ATED3) — análise financeira | Atlas Mercados
+title: ATOM EDUCAÇÃO E EDITORA S.A. (ATED3) — análise financeira · financials and market cap | Atlas Mercados
 description: ATOM EDUCAÇÃO E EDITORA S.A. (ATED3) teve receita líquida de R$ 26,5 milhões e prejuízo líquido de R$ 3,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2024, distribuiu R$ 871.000 em dividendos (DMPL). A série anual disponível vai de 2024 a 2025.
 url: https://atlasmercados.com.br/empresa/ATED3
 ---
@@ -29,7 +29,7 @@ EN ATOM EDUCAÇÃO E EDITORA S.A. (ATED3), a Brazilian listed company, reported 
 
 - Patrim. líq. · R$ 20,2 mi · 2025
 
-- ROE · -19,5% · LL / PL
+- ROE · -23,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

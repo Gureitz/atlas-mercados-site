@@ -1,5 +1,5 @@
 ---
-title: INFRACOMMERCE CXAAS S.A. (IFCM3) — análise financeira | Atlas Mercados
+title: INFRACOMMERCE CXAAS S.A. (IFCM3) — análise financeira · financials and market cap | Atlas Mercados
 description: INFRACOMMERCE CXAAS S.A. (IFCM3) teve receita líquida de R$ 710,0 milhões e prejuízo líquido de R$ 341,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 36,5 milhões, margem EBITDA de -5,1% sobre a receita. O valor de mercado era de R$ 20,1 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,10 sobre o último exercício. A série anual disponível vai de 2020 a 2025.
 url: https://atlasmercados.com.br/empresa/IFCM3
 ---
@@ -29,7 +29,7 @@ EN INFRACOMMERCE CXAAS S.A. (IFCM3), a Brazilian listed company, reported net re
 
 - Patrim. líq. · R$ 195,1 mi · 2025
 
-- ROE · -175,3% · LL / PL
+- ROE · -175,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

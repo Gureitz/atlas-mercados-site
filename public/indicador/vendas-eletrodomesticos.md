@@ -1,5 +1,5 @@
 ---
-title: Vendas de eletrodomésticos (volume, 12 meses): 1,3% (outubro de 2026) — Atlas Mercados
+title: Vendas de eletrodomésticos (volume, 12 meses): 1,3% (outubro de 2026) · Brazil household appliance sales volume, 12-month change — Atlas Mercados
 description: O volume de vendas de eletrodomésticos variou 1,3% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de -15,8%. Um ano antes, até outubro de 2025, o acumulado era 6,4%.
 url: https://atlasmercados.com.br/indicador/vendas-eletrodomesticos
 ---

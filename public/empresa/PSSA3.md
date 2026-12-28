@@ -1,5 +1,5 @@
 ---
-title: PORTO SEGURO SA (PSSA3) — análise financeira | Atlas Mercados
+title: PORTO SEGURO SA (PSSA3) — análise financeira · financials and market cap | Atlas Mercados
 description: PORTO SEGURO SA (PSSA3) teve receitas operacionais de R$ 40,9 bilhões e lucro líquido de R$ 3,4 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 25,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,6 e P/VPA de 1,64 sobre o último exercício. Em 2025, distribuiu R$ 1,5 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/PSSA3
 ---
@@ -29,7 +29,7 @@ EN PORTO SEGURO SA (PSSA3), a Brazilian listed company, reported operating reven
 
 - Patrim. líq. · R$ 15,9 bi · 2025
 
-- ROE · 21,6% · LL / PL
+- ROE · 21,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: Consumo das famílias (trimestral) — variação contra o trimestre anterior: -0,1% (3º trimestre de 2026) — Atlas Mercados
+title: Consumo das famílias (trimestral) — variação contra o trimestre anterior: -0,1% (3º trimestre de 2026) · Brazil's household consumption, change vs. previous quarter — Atlas Mercados
 description: O consumo das famílias variou -0,1% no 3º trimestre de 2026 em relação ao trimestre anterior, com ajuste sazonal, segundo as Contas Nacionais Trimestrais do IBGE (SIDRA, tabela 5932); contra o mesmo trimestre do ano anterior, a variação foi de 0,6%, e no acumulado de quatro trimestres, de 1,2%. No 2º trimestre de 2026, a variação contra o trimestre anterior havia sido de -0,2%.
 url: https://atlasmercados.com.br/indicador/consumo-das-familias
 ---

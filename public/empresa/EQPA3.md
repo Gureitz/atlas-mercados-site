@@ -1,5 +1,5 @@
 ---
-title: EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3) — análise financeira | Atlas Mercados
+title: EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3) — análise financeira · financials and market cap | Atlas Mercados
 description: EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3) teve receita líquida de R$ 12,2 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 10,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,4 e P/VPA de 1,93 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 14 MW de potência fiscalizada (SIGA, 01/12/2026) e a distribuidora controlada atendia 3,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/EQPA3
 ---
@@ -29,7 +29,7 @@ EN EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3), a Brazilian listed co
 
 - Patrim. líq. · R$ 5,2 bi · 2025
 
-- ROE · 30,0% · LL / PL
+- ROE · 30,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

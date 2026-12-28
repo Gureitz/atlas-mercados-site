@@ -1,5 +1,5 @@
 ---
-title: B100 S.A. (ADMF3) — análise financeira | Atlas Mercados
+title: B100 S.A. (ADMF3) — análise financeira · financials and market cap | Atlas Mercados
 description: B100 S.A. (ADMF3) teve receitas da intermediação financeira de R$ 0 e prejuízo líquido de R$ 465,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 589,2 milhões em 01/04/2026 (cotação da B3 × ações informadas à CVM). Não teve negociação na B3 nos últimos 90 dias (último pregão em 01/04/2026, segundo o COTAHIST).
 url: https://atlasmercados.com.br/empresa/ADMF3
 ---

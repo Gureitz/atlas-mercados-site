@@ -1,5 +1,5 @@
 ---
-title: TRACK & FIELD CO S.A (TFCO4) — análise financeira | Atlas Mercados
+title: TRACK & FIELD CO S.A (TFCO4) — análise financeira · financials and market cap | Atlas Mercados
 description: TRACK & FIELD CO S.A (TFCO4) teve receita líquida de R$ 1,0 bilhão e lucro líquido de R$ 142,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 252,1 milhões, margem EBITDA de 24,1% sobre a receita. O valor de mercado era de R$ 8,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 57,6 e P/VPA de 14,73 sobre o último exercício. Em 2025, distribuiu R$ 40,6 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025.
 url: https://atlasmercados.com.br/empresa/TFCO4
 ---
@@ -29,7 +29,7 @@ EN TRACK & FIELD CO S.A (TFCO4), a Brazilian listed company, reported net revenu
 
 - Patrim. líq. · R$ 565,4 mi · 2025
 
-- ROE · 25,2% · LL / PL
+- ROE · 25,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: Financiamento de veículos (saldo): R$ 421,6 bilhões (outubro de 2026) — Atlas Mercados
+title: Financiamento de veículos (saldo): R$ 421,6 bilhões (outubro de 2026) · Vehicle financing (outstanding) — Atlas Mercados
 description: O saldo da carteira de crédito em financiamento de veículos a pessoas físicas era de R$ 421,6 bilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20581); um ano antes, em outubro de 2025, era de R$ 385,3 bilhões.
 url: https://atlasmercados.com.br/indicador/credito-veiculos
 ---

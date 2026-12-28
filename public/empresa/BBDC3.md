@@ -1,5 +1,5 @@
 ---
-title: BANCO BRADESCO S.A. (BBDC3) — análise financeira | Atlas Mercados
+title: BANCO BRADESCO S.A. (BBDC3) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO BRADESCO S.A. (BBDC3) teve receitas da intermediação financeira de R$ 270,2 bilhões e lucro líquido de R$ 23,9 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 144,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,1 e P/VPA de 0,81 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BBDC3
 ---
@@ -29,7 +29,7 @@ EN BANCO BRADESCO S.A. (BBDC3), a Brazilian listed company, reported financial i
 
 - Patrim. líq. · R$ 178,9 bi · 2025
 
-- ROE · 13,4% · LL / PL
+- ROE · 13,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

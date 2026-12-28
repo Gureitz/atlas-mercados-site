@@ -1,5 +1,5 @@
 ---
-title: DM FINANCEIRA S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTO (DMFN3) — análise financeira | Atlas Mercados
+title: DM FINANCEIRA S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTO (DMFN3) — análise financeira · financials and market cap | Atlas Mercados
 description: DM FINANCEIRA S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTO (DMFN3) teve receitas da intermediação financeira de R$ 412,1 milhões e prejuízo líquido de R$ 238,8 milhões no exercício de 2024 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/DMFN3
 ---
@@ -29,7 +29,7 @@ EN DM FINANCEIRA S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTO (DMFN3), a Brazil
 
 - Patrim. líq. · R$ 539,8 mi · 2024
 
-- ROE · -44,2% · LL / PL
+- ROE · -44,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

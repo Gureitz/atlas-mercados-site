@@ -1,5 +1,5 @@
 ---
-title: LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL (LIGT3) — análise financeira | Atlas Mercados
+title: LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL (LIGT3) — análise financeira · financials and market cap | Atlas Mercados
 description: LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL (LIGT3) teve receita líquida de R$ 15,0 bilhões e lucro líquido de R$ 213,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,2 bilhões, margem EBITDA de 14,6% sobre a receita. O valor de mercado era de R$ 3,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 18,4 e P/VPA de 0,72 sobre o último exercício. Em 2024, distribuiu R$ 1,2 milhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 872 MW de potência fiscalizada (SIGA, 01/12/2026) e a distribuidora controlada atendia 4,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/LIGT3
 ---
@@ -29,7 +29,7 @@ EN LIGHT S.A. - EM RECUPERAÇÃO JUDICIAL (LIGT3), a Brazilian listed company, r
 
 - Patrim. líq. · R$ 5,4 bi · 2025
 
-- ROE · 3,9% · LL / PL
+- ROE · 3,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

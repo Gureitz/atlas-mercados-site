@@ -1,5 +1,5 @@
 ---
-title: ALPHAVILLE S.A. (AVLL3) — análise financeira | Atlas Mercados
+title: ALPHAVILLE S.A. (AVLL3) — análise financeira · financials and market cap | Atlas Mercados
 description: ALPHAVILLE S.A. (AVLL3) teve receita líquida de R$ 584,9 milhões e prejuízo líquido de R$ 105,5 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 137,7 milhões, margem EBITDA de 23,5% sobre a receita. O valor de mercado era de R$ 34,4 milhões em 17/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2019 a 2025.
 url: https://atlasmercados.com.br/empresa/AVLL3
 ---

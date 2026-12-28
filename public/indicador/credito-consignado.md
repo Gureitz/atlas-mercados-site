@@ -1,5 +1,5 @@
 ---
-title: Crédito consignado (saldo): R$ 804,0 bilhões (outubro de 2026) — Atlas Mercados
+title: Crédito consignado (saldo): R$ 804,0 bilhões (outubro de 2026) · Payroll-deductible loans (outstanding) — Atlas Mercados
 description: O saldo da carteira de crédito em crédito pessoal consignado era de R$ 804,0 bilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20579); um ano antes, em outubro de 2025, era de R$ 726,5 bilhões.
 url: https://atlasmercados.com.br/indicador/credito-consignado
 ---

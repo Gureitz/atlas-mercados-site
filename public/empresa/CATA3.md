@@ -1,5 +1,5 @@
 ---
-title: COMPANHIA INDUSTRIAL CATAGUASES (CATA3) — análise financeira | Atlas Mercados
+title: COMPANHIA INDUSTRIAL CATAGUASES (CATA3) — análise financeira · financials and market cap | Atlas Mercados
 description: COMPANHIA INDUSTRIAL CATAGUASES (CATA3) teve receita líquida de R$ 298,9 milhões e lucro líquido de R$ 15,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 30,0 milhões, margem EBITDA de 10,0% sobre a receita. Em 2025, distribuiu R$ 5,7 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/CATA3
 ---
@@ -29,7 +29,7 @@ EN COMPANHIA INDUSTRIAL CATAGUASES (CATA3), a Brazilian listed company, reported
 
 - Patrim. líq. · R$ 206,1 mi · 2025
 
-- ROE · 7,7% · LL / PL
+- ROE · 7,7% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

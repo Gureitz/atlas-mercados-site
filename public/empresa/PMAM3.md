@@ -1,5 +1,5 @@
 ---
-title: PARANAPANEMA S.A. - EM RECUPERAÇÃO JUDICIAL (PMAM3) — análise financeira | Atlas Mercados
+title: PARANAPANEMA S.A. - EM RECUPERAÇÃO JUDICIAL (PMAM3) — análise financeira · financials and market cap | Atlas Mercados
 description: PARANAPANEMA S.A. - EM RECUPERAÇÃO JUDICIAL (PMAM3) teve receita líquida de R$ 562,4 milhões e prejuízo líquido de R$ 1,3 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 514,0 milhões, margem EBITDA de -91,4% sobre a receita. O valor de mercado era de R$ 44,7 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). Em 2024, distribuiu R$ 25,8 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/PMAM3
 ---

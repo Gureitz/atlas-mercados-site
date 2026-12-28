@@ -1,5 +1,5 @@
 ---
-title: IPCA acumulado em 12 meses: 4,82% (novembro de 2026) — Atlas Mercados
+title: IPCA acumulado em 12 meses: 4,82% (novembro de 2026) · Brazil's IPCA consumer inflation, 12-month — Atlas Mercados
 description: O IPCA acumulado em 12 meses até novembro de 2026 foi de 4,82%, segundo o IBGE (série 13522 do SGS do Banco Central). Um ano antes, até novembro de 2025, era 4,46%.
 url: https://atlasmercados.com.br/indicador/ipca-12-meses
 ---

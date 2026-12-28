@@ -1,5 +1,5 @@
 ---
-title: Juros do crédito a pessoas físicas: 38,40% ao ano (outubro de 2026) — Atlas Mercados
+title: Juros do crédito a pessoas físicas: 38,40% ao ano (outubro de 2026) · Average lending rate to households — Atlas Mercados
 description: A taxa média de juros das novas operações de crédito a pessoas físicas foi de 38,40% ao ano em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20716); um ano antes, em outubro de 2025, era de 36,79% ao ano.
 url: https://atlasmercados.com.br/indicador/juros-credito-pessoas-fisicas
 ---

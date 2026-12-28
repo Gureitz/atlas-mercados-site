@@ -1,5 +1,5 @@
 ---
-title: REVEE S.A. (RVEE3) — análise financeira | Atlas Mercados
+title: REVEE S.A. (RVEE3) — análise financeira · financials and market cap | Atlas Mercados
 description: REVEE S.A. (RVEE3) teve receita líquida de R$ 1,1 milhão e lucro líquido de R$ 12,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 67,3 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,6 e P/VPA de 0,51 sobre o último exercício.
 url: https://atlasmercados.com.br/empresa/RVEE3
 ---
@@ -29,7 +29,7 @@ EN REVEE S.A. (RVEE3), a Brazilian listed company, reported net revenue of BRL 1
 
 - Patrim. líq. · R$ 132,0 mi · 2025
 
-- ROE · 9,1% · LL / PL
+- ROE · 9,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: MAESTRO LOCADORA DE VEÍCULOS S.A. (MSRO3) — análise financeira | Atlas Mercados
+title: MAESTRO LOCADORA DE VEÍCULOS S.A. (MSRO3) — análise financeira · financials and market cap | Atlas Mercados
 description: MAESTRO LOCADORA DE VEÍCULOS S.A. (MSRO3) teve receita líquida de R$ 110,5 milhões e prejuízo líquido de R$ 10,9 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2024, distribuiu R$ 427.000 em dividendos (DMPL). A série anual disponível vai de 2014 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/MSRO3
 ---
@@ -29,7 +29,7 @@ EN MAESTRO LOCADORA DE VEÍCULOS S.A. (MSRO3), a Brazilian listed company, repor
 
 - Patrim. líq. · R$ 54,1 mi · 2025
 
-- ROE · -20,2% · LL / PL
+- ROE · -20,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

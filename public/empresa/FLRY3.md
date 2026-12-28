@@ -1,5 +1,5 @@
 ---
-title: FLEURY SA (FLRY3) — análise financeira | Atlas Mercados
+title: FLEURY SA (FLRY3) — análise financeira · financials and market cap | Atlas Mercados
 description: FLEURY SA (FLRY3) teve receita líquida de R$ 8,3 bilhões e lucro líquido de R$ 596,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,1 bilhões, margem EBITDA de 25,6% sobre a receita. O valor de mercado era de R$ 12,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 19,5 e P/VPA de 2,39 sobre o último exercício. Em 2025, distribuiu R$ 913,1 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/FLRY3
 ---
@@ -29,7 +29,7 @@ EN FLEURY SA (FLRY3), a Brazilian listed company, reported net revenue of BRL 8.
 
 - Patrim. líq. · R$ 5,1 bi · 2025
 
-- ROE · 11,7% · LL / PL
+- ROE · 12,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

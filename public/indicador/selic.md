@@ -1,5 +1,5 @@
 ---
-title: Taxa Selic efetiva: 13,65% ao ano (24/12/2026) — Atlas Mercados
+title: Taxa Selic efetiva: 13,65% ao ano (24/12/2026) · Brazil's effective Selic policy rate — Atlas Mercados
 description: A taxa Selic efetiva estava em 13,65% ao ano em 24/12/2026, segundo o Banco Central do Brasil (SGS, série 1178). Um ano antes, em 24/12/2025, era 14,90% ao ano.
 url: https://atlasmercados.com.br/indicador/selic
 ---

@@ -1,5 +1,5 @@
 ---
-title: Cartão de crédito (saldo): R$ 740,2 bilhões (outubro de 2026) — Atlas Mercados
+title: Cartão de crédito (saldo): R$ 740,2 bilhões (outubro de 2026) · Credit card balances (outstanding) — Atlas Mercados
 description: O saldo da carteira de crédito em cartão de crédito de pessoas físicas era de R$ 740,2 bilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20590); um ano antes, em outubro de 2025, era de R$ 678,3 bilhões.
 url: https://atlasmercados.com.br/indicador/credito-cartao
 ---

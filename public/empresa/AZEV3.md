@@ -1,5 +1,5 @@
 ---
-title: AZEVEDO & TRAVASSOS SA (AZEV3) — análise financeira | Atlas Mercados
+title: AZEVEDO & TRAVASSOS SA (AZEV3) — análise financeira · financials and market cap | Atlas Mercados
 description: AZEVEDO & TRAVASSOS SA (AZEV3) teve receita líquida de R$ 349,4 milhões e prejuízo líquido de R$ 618,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 170,2 milhões, margem EBITDA de -48,7% sobre a receita. O valor de mercado era de R$ 708,4 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 6,34 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/AZEV3
 ---
@@ -29,7 +29,7 @@ EN AZEVEDO & TRAVASSOS SA (AZEV3), a Brazilian listed company, reported net reve
 
 - Patrim. líq. · R$ 111,7 mi · 2025
 
-- ROE · -553,5% · LL / PL
+- ROE · -553,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

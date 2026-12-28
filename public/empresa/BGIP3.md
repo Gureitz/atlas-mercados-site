@@ -1,5 +1,5 @@
 ---
-title: BANCO DO ESTADO DE SERGIPE SA (BGIP3) — análise financeira | Atlas Mercados
+title: BANCO DO ESTADO DE SERGIPE SA (BGIP3) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO DO ESTADO DE SERGIPE SA (BGIP3) teve receitas da intermediação financeira de R$ 1,9 bilhão e lucro líquido de R$ 151,5 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 943,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,2 e P/VPA de 1,04 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BGIP3
 ---
@@ -29,7 +29,7 @@ EN BANCO DO ESTADO DE SERGIPE SA (BGIP3), a Brazilian listed company, reported f
 
 - Patrim. líq. · R$ 910,5 mi · 2025
 
-- ROE · 16,6% · LL / PL
+- ROE · 16,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

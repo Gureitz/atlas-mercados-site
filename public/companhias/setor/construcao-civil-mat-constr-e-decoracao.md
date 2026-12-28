@@ -43,7 +43,7 @@ url: https://atlasmercados.com.br/companhias/setor/construcao-civil-mat-constr-e
 | 28 | LOGG3 | LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES | R$ 248,8 mi | R$ 363,5 mi | 146,1% | R$ 1,7 bi | 4,8× | 0,5× | 20,4% | 2025 |
 | 29 | UCAS3 | UNICASA INDÚSTRIA DE MÓVEIS S.A. | R$ 239,0 mi | -R$ 11,5 mi | -4,8% | R$ 60,1 mi | n/d | 0,3× | n/d | 2025 |
 | 30 | SOND3 | SONDOTECNICA ENGENHARIA SOLOS S.A. | R$ 226,4 mi | R$ 35,7 mi | 15,8% | R$ 159,7 mi | 4,5× | 2,4× | 20,8% | 2025 |
-| 31 | TCSA3 | TECNISA S.A. | R$ 214,5 mi | -R$ 100,1 mi | -46,7% | R$ 438,8 mi | n/d | 1,5× | n/d | 2025 |
+| 31 | TCSA3 | TECNISA S.A. | R$ 214,5 mi | -R$ 100,1 mi | -46,7% | R$ 43,9 mi | n/d | 0,2× | n/d | 2025 |
 | 32 | LPSB3 | LPS BRASIL - CONSULTORIA DE IMOVEIS S.A. holding | R$ 203,1 mi | R$ 52,1 mi | 25,6% | R$ 140,2 mi | 3,2× | 0,6× | 25,7% | 2025 |
 | 33 | JFEN3 | JOAO FORTES ENGENHARIA S.A. - EM RECUPERAÇÃO JUDICIAL | R$ 175,0 mi | -R$ 223,6 mi | -127,8% | R$ 7,9 mi | n/d | n/d | n/d | 2025 |
 | 34 | PDGR3 | PDG REALTY S.A. EMPREEND E PARTICIPACOES holding | R$ 125,3 mi | -R$ 333,7 mi | -266,4% | n/d | n/d | n/d | n/d | 2025 |

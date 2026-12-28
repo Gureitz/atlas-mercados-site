@@ -1,5 +1,5 @@
 ---
-title: UNIÃO PET PARTICIPAÇÕES S.A. (AUAU3) — análise financeira | Atlas Mercados
+title: UNIÃO PET PARTICIPAÇÕES S.A. (AUAU3) — análise financeira · financials and market cap | Atlas Mercados
 description: UNIÃO PET PARTICIPAÇÕES S.A. (AUAU3) teve receita líquida de R$ 3,0 bilhões e lucro líquido de R$ 109,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 474,6 milhões, margem EBITDA de 15,7% sobre a receita. O valor de mercado era de R$ 4,2 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 38,5 e P/VPA de 3,92 sobre o último exercício. Em 2025, distribuiu R$ 26,0 milhões em dividendos (DMPL). A série anual disponível vai de 2023 a 2025.
 url: https://atlasmercados.com.br/empresa/AUAU3
 ---
@@ -29,7 +29,7 @@ EN UNIÃO PET PARTICIPAÇÕES S.A. (AUAU3), a Brazilian listed company, reported
 
 - Patrim. líq. · R$ 1,1 bi · 2025
 
-- ROE · 10,2% · LL / PL
+- ROE · 10,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

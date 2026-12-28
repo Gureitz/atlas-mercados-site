@@ -1,5 +1,5 @@
 ---
-title: BANCO ABC BRASIL S/A (ABCB4) — análise financeira | Atlas Mercados
+title: BANCO ABC BRASIL S/A (ABCB4) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO ABC BRASIL S/A (ABCB4) teve receitas da intermediação financeira de R$ 8,5 bilhões e lucro líquido de R$ 1,0 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 6,2 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,1 e P/VPA de 0,91 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/ABCB4
 ---
@@ -29,7 +29,7 @@ EN BANCO ABC BRASIL S/A (ABCB4), a Brazilian listed company, reported financial 
 
 - Patrim. líq. · R$ 6,8 bi · 2025
 
-- ROE · 14,8% · LL / PL
+- ROE · 14,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

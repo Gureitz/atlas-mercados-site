@@ -1,5 +1,5 @@
 ---
-title: AXIA ENERGIA S.A. (AXIA3) — análise financeira | Atlas Mercados
+title: AXIA ENERGIA S.A. (AXIA3) — análise financeira · financials and market cap | Atlas Mercados
 description: AXIA ENERGIA S.A. (AXIA3) teve receita líquida de R$ 41,3 bilhões e lucro líquido de R$ 6,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,5 bilhões, margem EBITDA de 20,6% sobre a receita. O valor de mercado era de R$ 143,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 1,21 sobre o último exercício. Em 2025, distribuiu R$ 9,8 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 36,2 GW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/AXIA3
 ---
@@ -29,7 +29,7 @@ EN AXIA ENERGIA S.A. (AXIA3), a Brazilian listed company, reported net revenue o
 
 - Patrim. líq. · R$ 118,5 bi · 2025
 
-- ROE · 5,5% · LL / PL
+- ROE · 5,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

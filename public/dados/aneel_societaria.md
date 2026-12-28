@@ -1,5 +1,5 @@
 ---
-title: Composição societária dos agentes do setor elétrico — participações diretas (ANEEL) — dados em Parquet e CSV — Atlas Mercados
+title: Composição societária dos agentes do setor elétrico — participações diretas (ANEEL) — dados em Parquet e CSV · Ownership of power sector agents — direct stakes (ANEEL) — Atlas Mercados
 description: Composição societária dos agentes do setor elétrico — participações diretas (ANEEL): 7.520 linhas, de 2020-09-30 a 2026-09-30, em Parquet e CSV (dado oficial como publicado), coletado em 26/10/2026.
 url: https://atlasmercados.com.br/dados/aneel_societaria
 ---

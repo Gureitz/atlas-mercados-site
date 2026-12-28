@@ -1,5 +1,5 @@
 ---
-title: ENERGISA SA (ENGI11) — análise financeira | Atlas Mercados
+title: ENERGISA SA (ENGI11) — análise financeira · financials and market cap | Atlas Mercados
 description: ENERGISA SA (ENGI11) teve receita líquida de R$ 35,4 bilhões e lucro líquido de R$ 3,1 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,9 bilhões, margem EBITDA de 25,0% sobre a receita. O valor de mercado era de R$ 26,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 11,8 e P/VPA de 1,36 sobre o último exercício. Em 2025, distribuiu R$ 841,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 129 MW de potência fiscalizada (SIGA, 01/12/2026) e as 9 distribuidoras controladas atendiam 9,1 milhões de consumidores no último mês completo de cada uma (SAMP, 08/2026 a 09/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/ENGI11
 ---
@@ -29,7 +29,7 @@ EN ENERGISA SA (ENGI11), a Brazilian listed company, reported net revenue of BRL
 
 - Patrim. líq. · R$ 21,2 bi · 2025
 
-- ROE · 14,8% · LL / PL
+- ROE · 11,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

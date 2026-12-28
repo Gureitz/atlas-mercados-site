@@ -1,5 +1,5 @@
 ---
-title: CAIXA SEGURIDADE PARTICIPAÇÕES S.A. (CXSE3) — análise financeira | Atlas Mercados
+title: CAIXA SEGURIDADE PARTICIPAÇÕES S.A. (CXSE3) — análise financeira · financials and market cap | Atlas Mercados
 description: CAIXA SEGURIDADE PARTICIPAÇÕES S.A. (CXSE3) teve receitas operacionais de R$ 0 e lucro líquido de R$ 4,3 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 56,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,2 e P/VPA de 4,17 sobre o último exercício. Em 2025, distribuiu R$ 3,9 bilhões em dividendos (DMPL). A série anual disponível vai de 2015 a 2025.
 url: https://atlasmercados.com.br/empresa/CXSE3
 ---
@@ -29,7 +29,7 @@ EN CAIXA SEGURIDADE PARTICIPAÇÕES S.A. (CXSE3), a Brazilian listed company, re
 
 - Patrim. líq. · R$ 13,6 bi · 2025
 
-- ROE · 31,7% · LL / PL
+- ROE · 31,7% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

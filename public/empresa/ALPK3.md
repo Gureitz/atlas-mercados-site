@@ -1,5 +1,5 @@
 ---
-title: ALLPARK EMPREENDIMENTOS, PARTICIPAÇÕES E SERVIÇOS S.A. (ALPK3) — análise financeira | Atlas Mercados
+title: ALLPARK EMPREENDIMENTOS, PARTICIPAÇÕES E SERVIÇOS S.A. (ALPK3) — análise financeira · financials and market cap | Atlas Mercados
 description: ALLPARK EMPREENDIMENTOS, PARTICIPAÇÕES E SERVIÇOS S.A. (ALPK3) teve receita líquida de R$ 1,9 bilhão e lucro líquido de R$ 14,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 844,3 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 119,7 e P/VPA de 2,37 sobre o último exercício. Em 2025, distribuiu R$ 1,7 milhão em dividendos (DMPL). A série anual disponível vai de 2019 a 2025.
 url: https://atlasmercados.com.br/empresa/ALPK3
 ---
@@ -29,7 +29,7 @@ EN ALLPARK EMPREENDIMENTOS, PARTICIPAÇÕES E SERVIÇOS S.A. (ALPK3), a Brazilia
 
 - Patrim. líq. · R$ 368,8 mi · 2025
 
-- ROE · 3,8% · LL / PL
+- ROE · 2,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: MAGNESITA REFRATARIOS S.A. (MAGG3) — análise financeira | Atlas Mercados
+title: MAGNESITA REFRATARIOS S.A. (MAGG3) — análise financeira · financials and market cap | Atlas Mercados
 description: MAGNESITA REFRATARIOS S.A. (MAGG3) teve receita líquida de R$ 3,7 bilhões e prejuízo líquido de R$ 183,1 milhões no exercício de 2017 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 217,8 milhões, margem EBITDA de 5,9% sobre a receita. Em 2017, distribuiu R$ 49,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2017. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/MAGG3
 ---
@@ -29,7 +29,7 @@ EN MAGNESITA REFRATARIOS S.A. (MAGG3), a Brazilian listed company, reported net 
 
 - Patrim. líq. · R$ 1,9 bi · 2017
 
-- ROE · -9,5% · LL / PL
+- ROE · -9,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

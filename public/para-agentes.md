@@ -1,6 +1,6 @@
 ---
 title: Para agentes de IA — como ler e citar o Atlas Mercados · For AI agents
-description: O Atlas Mercados pode ser lido por agentes de IA sem chave nem cadastro: páginas HTML com frase-resposta e versão Markdown (.md), 22 endpoints JSON/CSV estáticos descritos em /openapi.json e arquivos Parquet e CSV que o DuckDB consulta direto pela URL, sob CC BY 4.0.
+description: O Atlas Mercados pode ser lido por agentes de IA sem chave nem cadastro: páginas HTML com frase-resposta e versão Markdown (.md), 27 endpoints JSON/CSV estáticos descritos em /openapi.json e arquivos Parquet e CSV que o DuckDB consulta direto pela URL, sob CC BY 4.0.
 url: https://atlasmercados.com.br/para-agentes
 ---
 <!-- https://atlasmercados.com.br/para-agentes — versão Markdown da página -->
@@ -9,9 +9,9 @@ url: https://atlasmercados.com.br/para-agentes
 
 Arquivos estáticos, sem chave e sem limite além do CDN · [openapi.json](https://atlasmercados.com.br/openapi.json) · [llms.txt](https://atlasmercados.com.br/llms.txt) · [sitemap.xml](https://atlasmercados.com.br/sitemap.xml)
 
-> O Atlas Mercados pode ser lido por agentes de IA sem chave nem cadastro: páginas HTML com frase-resposta e versão Markdown (.md), 22 endpoints JSON/CSV estáticos descritos em /openapi.json e arquivos Parquet e CSV que o DuckDB consulta direto pela URL, sob CC BY 4.0.
+> O Atlas Mercados pode ser lido por agentes de IA sem chave nem cadastro: páginas HTML com frase-resposta e versão Markdown (.md), 27 endpoints JSON/CSV estáticos descritos em /openapi.json e arquivos Parquet e CSV que o DuckDB consulta direto pela URL, sob CC BY 4.0.
 
-EN Atlas Mercados can be read by AI agents with no key or sign-up: HTML pages with an answer sentence and a Markdown version (.md), 22 static JSON/CSV endpoints described in /openapi.json, and Parquet and CSV files that DuckDB queries straight from the URL, under CC BY 4.0.
+EN Atlas Mercados can be read by AI agents with no key or sign-up: HTML pages with an answer sentence and a Markdown version (.md), 27 static JSON/CSV endpoints described in /openapi.json, and Parquet and CSV files that DuckDB queries straight from the URL, under CC BY 4.0.
 
 ## Como ler — PT
 
@@ -19,7 +19,7 @@ EN Atlas Mercados can be read by AI agents with no key or sign-up: HTML pages wi
 
 - Markdown: acrescente .md a qualquer caminho ([/indicador/selic.md](https://atlasmercados.com.br/indicador/selic.md); a inicial é /index.md).
 
-- JSON: os 22 endpoints abaixo, descritos em [/openapi.json](https://atlasmercados.com.br/openapi.json) com os valores válidos de cada parâmetro.
+- JSON: os 27 endpoints abaixo, descritos em [/openapi.json](https://atlasmercados.com.br/openapi.json) com os valores válidos de cada parâmetro.
 
 - Arquivos inteiros: Parquet e CSV em [/dados](https://atlasmercados.com.br/dados); o DuckDB lê direto pela URL.
 
@@ -29,7 +29,7 @@ EN Atlas Mercados can be read by AI agents with no key or sign-up: HTML pages wi
 
 - Markdown: append .md to any path ([/indicador/selic.md](https://atlasmercados.com.br/indicador/selic.md); home is /index.md).
 
-- JSON: the 22 endpoints below, described in [/openapi.json](https://atlasmercados.com.br/openapi.json) with the valid values of every parameter.
+- JSON: the 27 endpoints below, described in [/openapi.json](https://atlasmercados.com.br/openapi.json) with the valid values of every parameter.
 
 - Bulk files: Parquet and CSV under [/dados](https://atlasmercados.com.br/dados); DuckDB reads them from the URL.
 
@@ -41,6 +41,11 @@ EN Atlas Mercados can be read by AI agents with no key or sign-up: HTML pages wi
 | /indicador/{slug}.csv slug: 99 valores | Série histórica completa do indicador. | Full historical series of the indicator. | /indicador/ipca-12-meses.csv |
 | /api/busca.json | Lista de todas as companhias (ticker, nome, setor) para achar a página /empresa/{ticker}. | All companies (ticker, name, sector), to find the /empresa/{ticker} page. | /api/busca.json |
 | /companhias/setor/{slug}.json slug: 29 valores | Companhias de um setor da CVM, por receita, com valor de mercado. | Listed companies in a CVM sector, ranked by revenue, with market capitalization. | /companhias/setor/bancos.json |
+| /rankings/{metrica}.json metrica: 10 valores | Ranking das companhias negociadas na B3 por uma métrica (top 100), com valor de mercado, receita, lucro, ROE, P/L e DY. | Ranking of B3-traded companies by one metric (top 100), with market cap, revenue, net income, ROE, P/E and dividend yield. | /rankings/valor-de-mercado.json |
+| /api/mercados/nowcast.json | Vendas do varejo por UF estimadas até o último mês da PMC (nível da PAC 2024 × índice nominal da PMC). | Retail sales by state estimated to the latest PMC month (PAC 2024 level × PMC nominal index). | /api/mercados/nowcast.json |
+| /atualizacoes.json | O que mudou desde a publicação anterior: indicadores com dado novo, conjuntos com período novo, páginas novas. | What changed since the previous release: indicators with new data, datasets with a new period, new pages. | /atualizacoes.json |
+| /pib.json | PIB do Brasil de 2024 em árvore (231 nós, do grande setor ao grupo da CNAE) com as maiores empresas. | Brazil's 2024 GDP as a tree (231 nodes, from broad sector to CNAE group) with the largest companies. | /pib.json |
+| /pib/{no}.json no: 230 valores | Um nó do PIB: valor adicionado, % do PIB, filhos, empresas (medido ou estimado, com a fonte), a mesma atividade em 7 países da OCDE e o cadastro CNPJ. | One GDP node: value added, % of GDP, children, companies (measured or estimated, with source), the same activity in 7 OECD countries, and the CNPJ registry. | /pib/06.json |
 | /economia.json | PIB trimestral e panorama dos setores (IBGE). | Quarterly GDP and overview of the sectors (IBGE). | /economia.json |
 | /economia/{setor}.json setor: 4 valores | Um setor (serviços, indústria, construção, agropecuária): segmentos, UFs e frase-resposta. | One sector (services, industry, construction, agriculture): segments, states and answer sentence. | /economia/industria.json |
 | /api/economia/{setor}/uf.json setor: 4 valores | Valores do setor por UF. | Sector values by state. | /api/economia/servicos/uf.json |

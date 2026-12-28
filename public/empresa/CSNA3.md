@@ -1,5 +1,5 @@
 ---
-title: CIA SIDERURGICA NACIONAL (CSNA3) — análise financeira | Atlas Mercados
+title: CIA SIDERURGICA NACIONAL (CSNA3) — análise financeira · financials and market cap | Atlas Mercados
 description: CIA SIDERURGICA NACIONAL (CSNA3) teve receita líquida de R$ 44,8 bilhões e prejuízo líquido de R$ 1,5 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,31 sobre o último exercício. Em 2024, distribuiu R$ 1,7 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,3 GW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CSNA3
 ---
@@ -29,7 +29,7 @@ EN CIA SIDERURGICA NACIONAL (CSNA3), a Brazilian listed company, reported net re
 
 - Patrim. líq. · R$ 15,7 bi · 2025
 
-- ROE · -9,6% · LL / PL
+- ROE · -15,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

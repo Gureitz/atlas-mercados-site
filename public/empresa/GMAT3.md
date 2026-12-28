@@ -1,5 +1,5 @@
 ---
-title: GRUPO MATEUS S.A. (GMAT3) — análise financeira | Atlas Mercados
+title: GRUPO MATEUS S.A. (GMAT3) — análise financeira · financials and market cap | Atlas Mercados
 description: GRUPO MATEUS S.A. (GMAT3) teve receita líquida de R$ 38,4 bilhões e lucro líquido de R$ 1,9 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,8 bilhões, margem EBITDA de 7,3% sobre a receita. O valor de mercado era de R$ 9,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,4 e P/VPA de 0,95 sobre o último exercício. Em 2025, distribuiu R$ 559,9 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025.
 url: https://atlasmercados.com.br/empresa/GMAT3
 ---
@@ -29,7 +29,7 @@ EN GRUPO MATEUS S.A. (GMAT3), a Brazilian listed company, reported net revenue o
 
 - Patrim. líq. · R$ 11,5 bi · 2025
 
-- ROE · 16,2% · LL / PL
+- ROE · 17,7% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

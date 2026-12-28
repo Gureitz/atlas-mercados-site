@@ -1,6 +1,6 @@
 ---
-title: AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL (AMBP3) — análise financeira | Atlas Mercados
-description: AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL (AMBP3) teve receita líquida de R$ 6,4 bilhões e prejuízo líquido de R$ 172,2 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,8 bilhão, margem EBITDA de 28,0% sobre a receita. O valor de mercado era de R$ 18,4 milhões em 19/11/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,01 sobre o último exercício. A série anual disponível vai de 2019 a 2024.
+title: AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL (AMBP3) — análise financeira · financials and market cap | Atlas Mercados
+description: AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL (AMBP3) teve receita líquida de R$ 6,4 bilhões e prejuízo líquido de R$ 172,2 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,8 bilhão, margem EBITDA de 28,0% sobre a receita. O valor de mercado era de R$ 183,7 milhões em 19/11/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,11 sobre o último exercício. A série anual disponível vai de 2019 a 2024.
 url: https://atlasmercados.com.br/empresa/AMBP3
 ---
 <!-- https://atlasmercados.com.br/empresa/AMBP3 — versão Markdown da página -->
@@ -13,9 +13,9 @@ AMBP3 · CD_CVM 24961 · Saneamento, Serv. Água e Gás · SP · DFP 6a · ITR 6
 
 [Consolidado](https://atlasmercados.com.br/empresa/AMBP3?base=con) [Individual](https://atlasmercados.com.br/empresa/AMBP3?base=ind)
 
-> AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL (AMBP3) teve receita líquida de R$ 6,4 bilhões e prejuízo líquido de R$ 172,2 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,8 bilhão, margem EBITDA de 28,0% sobre a receita. O valor de mercado era de R$ 18,4 milhões em 19/11/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,01 sobre o último exercício. A série anual disponível vai de 2019 a 2024.
+> AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL (AMBP3) teve receita líquida de R$ 6,4 bilhões e prejuízo líquido de R$ 172,2 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,8 bilhão, margem EBITDA de 28,0% sobre a receita. O valor de mercado era de R$ 183,7 milhões em 19/11/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,11 sobre o último exercício. A série anual disponível vai de 2019 a 2024.
 
-EN AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL (AMBP3), a Brazilian listed company, reported net revenue of BRL 6.4 billion and a net loss of BRL 172.2 million in fiscal year 2024 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 18.4 million on Nov 19, 2026 (B3 price × shares reported to CVM), with P/B of 0.01 on the latest fiscal year.
+EN AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL (AMBP3), a Brazilian listed company, reported net revenue of BRL 6.4 billion and a net loss of BRL 172.2 million in fiscal year 2024 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 183.7 million on Nov 19, 2026 (B3 price × shares reported to CVM), with P/B of 0.11 on the latest fiscal year.
 
 - Receita líq. · R$ 6,4 bi · 2024
 
@@ -29,7 +29,7 @@ EN AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. - EM RECUPERAÇÃO JUDICIAL (A
 
 - Patrim. líq. · R$ 2,7 bi · 2024
 
-- ROE · -6,3% · LL / PL
+- ROE · -17,7% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

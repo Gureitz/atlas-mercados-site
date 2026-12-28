@@ -1,5 +1,5 @@
 ---
-title: Inadimplência de pessoas jurídicas: 3,32% (outubro de 2026) — Atlas Mercados
+title: Inadimplência de pessoas jurídicas: 3,32% (outubro de 2026) · Corporate credit delinquency rate (90+ days) — Atlas Mercados
 description: A inadimplência da carteira de crédito de pessoas jurídicas — parcela com pelo menos uma prestação em atraso há mais de 90 dias — era de 3,32% em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 21083); um ano antes, em outubro de 2025, era de 2,82%.
 url: https://atlasmercados.com.br/indicador/inadimplencia-pessoas-juridicas
 ---

@@ -1,5 +1,5 @@
 ---
-title: BANCO MERCANTIL BRASIL SA (BMEB3) — análise financeira | Atlas Mercados
+title: BANCO MERCANTIL BRASIL SA (BMEB3) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO MERCANTIL BRASIL SA (BMEB3) teve receitas da intermediação financeira de R$ 8,3 bilhões e lucro líquido de R$ 640,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,1 e P/VPA de 2,46 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BMEB3
 ---
@@ -29,7 +29,7 @@ EN BANCO MERCANTIL BRASIL SA (BMEB3), a Brazilian listed company, reported finan
 
 - Patrim. líq. · R$ 2,3 bi · 2025
 
-- ROE · 27,5% · LL / PL
+- ROE · 27,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

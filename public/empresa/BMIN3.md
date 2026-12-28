@@ -1,5 +1,5 @@
 ---
-title: BANCO MERCANTIL DE INVESTIMENTOS S.A. (BMIN3) — análise financeira | Atlas Mercados
+title: BANCO MERCANTIL DE INVESTIMENTOS S.A. (BMIN3) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO MERCANTIL DE INVESTIMENTOS S.A. (BMIN3) teve receitas da intermediação financeira de R$ 71,7 milhões e lucro líquido de R$ 10,4 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BMIN3
 ---
@@ -29,7 +29,7 @@ EN BANCO MERCANTIL DE INVESTIMENTOS S.A. (BMIN3), a Brazilian listed company, re
 
 - Patrim. líq. · R$ 142,2 mi · 2025
 
-- ROE · 7,3% · LL / PL
+- ROE · 7,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

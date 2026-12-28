@@ -1,5 +1,5 @@
 ---
-title: COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO (PCAR3) — análise financeira | Atlas Mercados
+title: COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO (PCAR3) — análise financeira · financials and market cap | Atlas Mercados
 description: COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO (PCAR3) teve receita líquida de R$ 19,1 bilhões e prejuízo líquido de R$ 815,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 984,0 milhões, margem EBITDA de 5,1% sobre a receita. O valor de mercado era de R$ 1,9 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,90 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 17 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/PCAR3
 ---
@@ -29,7 +29,7 @@ EN COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO (PCAR3), a Brazilian listed company, r
 
 - Patrim. líq. · R$ 2,1 bi · 2025
 
-- ROE · -38,4% · LL / PL
+- ROE · -39,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

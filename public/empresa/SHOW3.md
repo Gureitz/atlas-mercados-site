@@ -1,5 +1,5 @@
 ---
-title: T4F ENTRETENIMENTO SA (SHOW3) — análise financeira | Atlas Mercados
+title: T4F ENTRETENIMENTO SA (SHOW3) — análise financeira · financials and market cap | Atlas Mercados
 description: T4F ENTRETENIMENTO SA (SHOW3) teve receita líquida de R$ 180,8 milhões e prejuízo líquido de R$ 54,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 15,4 milhões, margem EBITDA de -8,5% sobre a receita. O valor de mercado era de R$ 42,1 milhões em 01/09/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,41 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 01/09/2026, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/SHOW3
 ---
@@ -29,7 +29,7 @@ EN T4F ENTRETENIMENTO SA (SHOW3), a Brazilian listed company, reported net reven
 
 - Patrim. líq. · R$ 104,2 mi · 2025
 
-- ROE · -52,2% · LL / PL
+- ROE · -50,7% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

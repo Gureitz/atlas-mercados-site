@@ -1,5 +1,5 @@
 ---
-title: PACIFIC RDSL PARTICIPAÇÕES S.A. (PACF3) — análise financeira | Atlas Mercados
+title: PACIFIC RDSL PARTICIPAÇÕES S.A. (PACF3) — análise financeira · financials and market cap | Atlas Mercados
 description: PACIFIC RDSL PARTICIPAÇÕES S.A. (PACF3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 111,9 milhões no exercício de 2018 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2017, distribuiu R$ 82,5 milhões em dividendos (DMPL). A série anual disponível vai de 2016 a 2018. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/PACF3
 ---
@@ -29,7 +29,7 @@ EN PACIFIC RDSL PARTICIPAÇÕES S.A. (PACF3), a Brazilian listed company, report
 
 - Patrim. líq. · R$ 5,4 bi · 2018
 
-- ROE · -2,1% · LL / PL
+- ROE · -2,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

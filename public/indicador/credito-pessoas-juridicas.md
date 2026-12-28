@@ -1,5 +1,5 @@
 ---
-title: Crédito a pessoas jurídicas (saldo): R$ 2,75 trilhões (outubro de 2026) — Atlas Mercados
+title: Crédito a pessoas jurídicas (saldo): R$ 2,75 trilhões (outubro de 2026) · Credit to companies (outstanding) — Atlas Mercados
 description: O saldo da carteira de crédito a pessoas jurídicas era de R$ 2,75 trilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20540); um ano antes, em outubro de 2025, era de R$ 2,60 trilhões.
 url: https://atlasmercados.com.br/indicador/credito-pessoas-juridicas
 ---

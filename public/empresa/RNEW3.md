@@ -1,5 +1,5 @@
 ---
-title: RENOVA ENERGIA S.A. (RNEW3) — análise financeira | Atlas Mercados
+title: RENOVA ENERGIA S.A. (RNEW3) — análise financeira · financials and market cap | Atlas Mercados
 description: RENOVA ENERGIA S.A. (RNEW3) teve receita líquida de R$ 515,0 milhões e prejuízo líquido de R$ 162,2 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 109,8 milhões, margem EBITDA de 21,3% sobre a receita. O valor de mercado era de R$ 233,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,20 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 66 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/RNEW3
 ---
@@ -29,7 +29,7 @@ EN RENOVA ENERGIA S.A. (RNEW3), a Brazilian listed company, reported net revenue
 
 - Patrim. líq. · R$ 1,2 bi · 2025
 
-- ROE · -13,6% · LL / PL
+- ROE · -13,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

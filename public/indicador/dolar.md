@@ -1,5 +1,5 @@
 ---
-title: Dólar comercial (venda): R$ 5,6779 (24/12/2026) — Atlas Mercados
+title: Dólar comercial (venda): R$ 5,6779 (24/12/2026) · US dollar exchange rate in Brazil (BRL per USD, sell) — Atlas Mercados
 description: O dólar comercial fechou a R$ 5,6779 por dólar (venda) em 24/12/2026, segundo o Banco Central do Brasil (SGS, série 1). Um ano antes, em 24/12/2025, estava a R$ 5,535.
 url: https://atlasmercados.com.br/indicador/dolar
 ---

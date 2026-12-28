@@ -10,10 +10,14 @@
 - [Energia](https://atlasmercados.com.br/energia): capacidade de geração por fonte e UF, consumidores e energia de cada distribuidora, usinas/distribuidoras de cada grupo listado (ANEEL) e produção de petróleo e gás por campo e por empresa listada (ANP); JSON em /energia.json
 - [Comércio exterior](https://atlasmercados.com.br/comercio-exterior): exportações e importações por UF, produto (SH4) e país (Comex Stat/MDIC)
 - [Economia por setor](https://atlasmercados.com.br/economia): PIB trimestral, serviços, indústria, construção e agropecuária por segmento e UF, PIB per capita por UF
+- [PIB até a empresa](https://atlasmercados.com.br/pib): o PIB de 2024 do grande setor ao grupo da CNAE (231 nós, /pib/{nó}), com as empresas de cada nó (valor adicionado medido pela DVA da CVM ou balancete do regulador, ou estimado) e a mesma linha em 7 países da OCDE; JSON em /pib.json e /pib/{nó}.json
+- [Nowcast do varejo por UF](https://atlasmercados.com.br/mercados/nowcast): vendas estimadas de cada UF nos últimos 12 meses (PAC 2024 × PMC), JSON em /api/mercados/nowcast.json
 - [Mercados do varejo](https://atlasmercados.com.br/mercados): tamanho por segmento (classes CNAE) e por UF, PMC mensal, VAB
 - [Triagem de companhias](https://atlasmercados.com.br/screener): receita, lucro, margem, P/L, P/VPA das listadas
+- [Rankings](https://atlasmercados.com.br/rankings): uma página por métrica (valor de mercado, receita, lucro, ROE, margem, dividend yield, P/L, P/VPA), JSON em /rankings/{métrica}.json
 - [Mapa macroeconômico](https://atlasmercados.com.br/mapa): PIB por UF (IBGE) e indicadores mundiais (World Bank)
 - [Perfil por companhia](https://atlasmercados.com.br/empresa/PETR3): /empresa/{ticker} — DFP/ITR da CVM desde 2010
+- [O que mudou](https://atlasmercados.com.br/atualizacoes): cada indicador com dado novo e cada conjunto com período novo desde a publicação anterior; JSON em /atualizacoes.json
 - [Calendário de divulgações](https://atlasmercados.com.br/calendario): próximas datas do IPCA, PIB, PMC, PNAD (IBGE) e regras do BCB
 - [Indicadores](https://atlasmercados.com.br/indicadores): Selic, IPCA, dólar, desemprego, PIB… com série histórica
 - [Companhias por setor](https://atlasmercados.com.br/companhias): ranking das listadas por receita em cada setor da CVM (JSON por setor)

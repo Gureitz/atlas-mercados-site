@@ -1,5 +1,5 @@
 ---
-title: CAMIL ALIMENTOS S/A (CAML3) — análise financeira | Atlas Mercados
+title: CAMIL ALIMENTOS S/A (CAML3) — análise financeira · financials and market cap | Atlas Mercados
 description: CAMIL ALIMENTOS S/A (CAML3) teve receita líquida de R$ 11,1 bilhões e lucro líquido de R$ 148,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,8 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,3 e P/VPA de 0,60 sobre o último exercício. Em 2026, distribuiu R$ 568,0 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2017 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 14 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CAML3
 ---
@@ -29,7 +29,7 @@ EN CAMIL ALIMENTOS S/A (CAML3), a Brazilian listed company, reported net revenue
 
 - Patrim. líq. · R$ 3,0 bi · 2026
 
-- ROE · 4,9% · LL / PL
+- ROE · 4,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

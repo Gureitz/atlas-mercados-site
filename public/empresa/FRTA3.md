@@ -1,5 +1,5 @@
 ---
-title: MASSA FALIDA DE POMIFRUTAS S/A (FRTA3) — análise financeira | Atlas Mercados
+title: MASSA FALIDA DE POMIFRUTAS S/A (FRTA3) — análise financeira · financials and market cap | Atlas Mercados
 description: MASSA FALIDA DE POMIFRUTAS S/A (FRTA3) teve receita líquida de R$ 7,5 milhões e prejuízo líquido de R$ 5,4 milhões no exercício de 2023 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 1,0 milhão, margem EBITDA de -13,6% sobre a receita. A série anual disponível vai de 2010 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/FRTA3
 ---

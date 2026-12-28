@@ -1,5 +1,5 @@
 ---
-title: FICA EMPREENDIMENTOS IMOBILIARIOS S.A. (FIEI3) — análise financeira | Atlas Mercados
+title: FICA EMPREENDIMENTOS IMOBILIARIOS S.A. (FIEI3) — análise financeira · financials and market cap | Atlas Mercados
 description: FICA EMPREENDIMENTOS IMOBILIARIOS S.A. (FIEI3) teve receita líquida de -R$ 29.000 e prejuízo líquido de R$ 8,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 5,3 milhões, margem EBITDA de 18110,3% sobre a receita. O valor de mercado era de R$ 123,3 milhões em 17/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,73 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/FIEI3
 ---
@@ -29,7 +29,7 @@ EN FICA EMPREENDIMENTOS IMOBILIARIOS S.A. (FIEI3), a Brazilian listed company, r
 
 - Patrim. líq. · R$ 71,1 mi · 2025
 
-- ROE · -11,6% · LL / PL
+- ROE · -11,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

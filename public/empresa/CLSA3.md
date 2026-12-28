@@ -1,5 +1,5 @@
 ---
-title: CLEAR SALE S.A (CLSA3) — análise financeira | Atlas Mercados
+title: CLEAR SALE S.A (CLSA3) — análise financeira · financials and market cap | Atlas Mercados
 description: CLEAR SALE S.A (CLSA3) teve receita líquida de R$ 474,6 milhões e prejuízo líquido de R$ 28,6 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 27,8 milhões, margem EBITDA de -5,9% sobre a receita. A série anual disponível vai de 2020 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 01/04/2025, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/CLSA3
 ---
@@ -29,7 +29,7 @@ EN CLEAR SALE S.A (CLSA3), a Brazilian listed company, reported net revenue of B
 
 - Patrim. líq. · R$ 704,7 mi · 2024
 
-- ROE · -4,1% · LL / PL
+- ROE · -4,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: Empresas e emprego por município × seção e divisão CNAE (CEMPRE) — dados em Parquet e CSV — Atlas Mercados
+title: Empresas e emprego por município × seção e divisão CNAE (CEMPRE) — dados em Parquet e CSV · Firms and employment by municipality × CNAE section and division (CEMPRE) — Atlas Mercados
 description: Empresas e emprego por município × seção e divisão CNAE (CEMPRE): 1.030.022 linhas, referência 2024, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/cempre_municipios
 ---

@@ -1,5 +1,5 @@
 ---
-title: BANCO DA AMAZÔNIA S.A. (BAZA3) — análise financeira | Atlas Mercados
+title: BANCO DA AMAZÔNIA S.A. (BAZA3) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO DA AMAZÔNIA S.A. (BAZA3) teve receitas da intermediação financeira de R$ 6,4 bilhões e lucro líquido de R$ 1,1 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,0 e P/VPA de 0,47 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BAZA3
 ---
@@ -29,7 +29,7 @@ EN BANCO DA AMAZÔNIA S.A. (BAZA3), a Brazilian listed company, reported financi
 
 - Patrim. líq. · R$ 7,2 bi · 2025
 
-- ROE · 15,4% · LL / PL
+- ROE · 15,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

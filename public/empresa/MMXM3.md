@@ -1,5 +1,5 @@
 ---
-title: MASSA FALIDA DA MMX MINERACAO E METALICOS S.A. (MMXM3) — análise financeira | Atlas Mercados
+title: MASSA FALIDA DA MMX MINERACAO E METALICOS S.A. (MMXM3) — análise financeira · financials and market cap | Atlas Mercados
 description: MASSA FALIDA DA MMX MINERACAO E METALICOS S.A. (MMXM3) teve receita líquida de R$ 256.000 e prejuízo líquido de R$ 81,0 milhões no exercício de 2020 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2020. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/MMXM3
 ---

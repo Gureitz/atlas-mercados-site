@@ -1,5 +1,5 @@
 ---
-title: Expectativa do mercado para o IPCA (mediana Focus): 5,2% (18/12/2026) — Atlas Mercados
+title: Expectativa do mercado para o IPCA (mediana Focus): 5,2% (18/12/2026) · Market expectation for Brazil's IPCA inflation (Focus median) — Atlas Mercados
 description: A mediana das expectativas do mercado para o IPCA de 2026 era de 5,2% com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (149 respondentes); quatro semanas antes, em 19/11/2026, era de 5,15%. Para o IPCA de 2027, a mediana era de 5,38%.
 url: https://atlasmercados.com.br/indicador/expectativa-ipca
 ---

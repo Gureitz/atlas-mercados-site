@@ -1,5 +1,5 @@
 ---
-title: TPI - TRIUNFO PARTICIPACOES E INVESTIMENTOS S.A. (TPIS3) — análise financeira | Atlas Mercados
+title: TPI - TRIUNFO PARTICIPACOES E INVESTIMENTOS S.A. (TPIS3) — análise financeira · financials and market cap | Atlas Mercados
 description: TPI - TRIUNFO PARTICIPACOES E INVESTIMENTOS S.A. (TPIS3) teve receita líquida de R$ 1,1 bilhão e prejuízo líquido de R$ 402,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 224,8 milhões, margem EBITDA de -21,3% sobre a receita. O valor de mercado era de R$ 717,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,40 sobre o último exercício. Em 2025, distribuiu R$ 23,8 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/TPIS3
 ---
@@ -29,7 +29,7 @@ EN TPI - TRIUNFO PARTICIPACOES E INVESTIMENTOS S.A. (TPIS3), a Brazilian listed 
 
 - Patrim. líq. · R$ 482,4 mi · 2025
 
-- ROE · -83,5% · LL / PL
+- ROE · -75,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

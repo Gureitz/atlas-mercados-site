@@ -1,5 +1,5 @@
 ---
-title: GRUPO SALTA EDUCAÇÃO S.A. (SALT3) — análise financeira | Atlas Mercados
+title: GRUPO SALTA EDUCAÇÃO S.A. (SALT3) — análise financeira · financials and market cap | Atlas Mercados
 description: GRUPO SALTA EDUCAÇÃO S.A. (SALT3) teve receita líquida de R$ 2,8 bilhões e lucro líquido de R$ 121,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 738,2 milhões, margem EBITDA de 26,4% sobre a receita. Em 2025, distribuiu R$ 38,8 milhões em dividendos (DMPL). A série anual disponível vai de 2024 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/SALT3
 ---
@@ -29,7 +29,7 @@ EN GRUPO SALTA EDUCAÇÃO S.A. (SALT3), a Brazilian listed company, reported net
 
 - Patrim. líq. · R$ 1,3 bi · 2025
 
-- ROE · 9,6% · LL / PL
+- ROE · 9,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

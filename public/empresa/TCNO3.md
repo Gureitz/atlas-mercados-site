@@ -1,5 +1,5 @@
 ---
-title: MASSA FALIDA DE TECNOSOLO ENGENHARIA SA (TCNO3) — análise financeira | Atlas Mercados
+title: MASSA FALIDA DE TECNOSOLO ENGENHARIA SA (TCNO3) — análise financeira · financials and market cap | Atlas Mercados
 description: MASSA FALIDA DE TECNOSOLO ENGENHARIA SA (TCNO3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 634.000 no exercício de 2021 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2013 a 2021. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/TCNO3
 ---

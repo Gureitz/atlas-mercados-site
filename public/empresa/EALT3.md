@@ -1,5 +1,5 @@
 ---
-title: ELECTRO AÇO ALTONA S/A (EALT3) — análise financeira | Atlas Mercados
+title: ELECTRO AÇO ALTONA S/A (EALT3) — análise financeira · financials and market cap | Atlas Mercados
 description: ELECTRO AÇO ALTONA S/A (EALT3) teve receita líquida de R$ 556,1 milhões e lucro líquido de R$ 91,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 79,8 milhões, margem EBITDA de 14,3% sobre a receita. O valor de mercado era de R$ 248,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 2,7 e P/VPA de 0,70 sobre o último exercício. Em 2025, distribuiu R$ 25,3 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2018 a 2025.
 url: https://atlasmercados.com.br/empresa/EALT3
 ---
@@ -29,7 +29,7 @@ EN ELECTRO AÇO ALTONA S/A (EALT3), a Brazilian listed company, reported net rev
 
 - Patrim. líq. · R$ 355,8 mi · 2025
 
-- ROE · 25,6% · LL / PL
+- ROE · 25,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

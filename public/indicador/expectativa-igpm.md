@@ -1,5 +1,5 @@
 ---
-title: Expectativa do mercado para o IGP-M (mediana Focus): 6,77% (18/12/2026) — Atlas Mercados
+title: Expectativa do mercado para o IGP-M (mediana Focus): 6,77% (18/12/2026) · Market expectation for the IGP-M index (Focus median) — Atlas Mercados
 description: A mediana das expectativas do mercado para o IGP-M de 2026 era de 6,77% com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (70 respondentes); quatro semanas antes, em 19/11/2026, era de 6,33%. Para o IGP-M de 2027, a mediana era de 4,73%.
 url: https://atlasmercados.com.br/indicador/expectativa-igpm
 ---

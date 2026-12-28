@@ -1,5 +1,5 @@
 ---
-title: PDG REALTY S.A. EMPREEND E PARTICIPACOES (PDGR3) — análise financeira | Atlas Mercados
+title: PDG REALTY S.A. EMPREEND E PARTICIPACOES (PDGR3) — análise financeira · financials and market cap | Atlas Mercados
 description: PDG REALTY S.A. EMPREEND E PARTICIPACOES (PDGR3) teve receita líquida de R$ 125,3 milhões e prejuízo líquido de R$ 333,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 125,0 milhões, margem EBITDA de -99,8% sobre a receita. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/PDGR3
 ---

@@ -1,5 +1,5 @@
 ---
-title: BANCO BTG PACTUAL S/A (BPAC11) — análise financeira | Atlas Mercados
+title: BANCO BTG PACTUAL S/A (BPAC11) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO BTG PACTUAL S/A (BPAC11) teve receitas da intermediação financeira de R$ 28,1 bilhões e lucro líquido de R$ 16,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 218,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,7 e P/VPA de 2,98 sobre o último exercício. Em 2025, distribuiu R$ 4,7 bilhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 139 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/BPAC11
 ---
@@ -29,7 +29,7 @@ EN BANCO BTG PACTUAL S/A (BPAC11), a Brazilian listed company, reported financia
 
 - Patrim. líq. · R$ 80,3 bi · 2025
 
-- ROE · 20,8% · LL / PL
+- ROE · 21,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

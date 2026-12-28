@@ -1,5 +1,5 @@
 ---
-title: BOA SAFRA SEMENTES S.A (SOJA3) — análise financeira | Atlas Mercados
+title: BOA SAFRA SEMENTES S.A (SOJA3) — análise financeira · financials and market cap | Atlas Mercados
 description: BOA SAFRA SEMENTES S.A (SOJA3) teve receita líquida de R$ 2,6 bilhões e lucro líquido de R$ 101,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 131,7 milhões, margem EBITDA de 5,0% sobre a receita. O valor de mercado era de R$ 591,7 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 29,6 e P/VPA de 0,44 sobre o último exercício. Em 2025, distribuiu R$ 40,0 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2022 a 2025.
 url: https://atlasmercados.com.br/empresa/SOJA3
 ---
@@ -29,7 +29,7 @@ EN BOA SAFRA SEMENTES S.A (SOJA3), a Brazilian listed company, reported net reve
 
 - Patrim. líq. · R$ 2,0 bi · 2025
 
-- ROE · 5,1% · LL / PL
+- ROE · 1,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: PIB da agropecuária (trimestral) — variação contra o trimestre anterior: 0,6% (3º trimestre de 2026) — Atlas Mercados
+title: PIB da agropecuária (trimestral) — variação contra o trimestre anterior: 0,6% (3º trimestre de 2026) · Brazil's agriculture GDP, change vs. previous quarter — Atlas Mercados
 description: O valor adicionado da agropecuária variou 0,6% no 3º trimestre de 2026 em relação ao trimestre anterior, com ajuste sazonal, segundo as Contas Nacionais Trimestrais do IBGE (SIDRA, tabela 5932); contra o mesmo trimestre do ano anterior, a variação foi de 6,5%, e no acumulado de quatro trimestres, de 6,2%. No 2º trimestre de 2026, a variação contra o trimestre anterior havia sido de 2,5%.
 url: https://atlasmercados.com.br/indicador/pib-agropecuaria
 ---

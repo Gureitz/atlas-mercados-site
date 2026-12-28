@@ -1,5 +1,5 @@
 ---
-title: Taxa de desocupação (PNAD Contínua): 5,1% (outubro de 2026) — Atlas Mercados
+title: Taxa de desocupação (PNAD Contínua): 5,1% (outubro de 2026) · Brazil's unemployment rate (PNAD Contínua) — Atlas Mercados
 description: A taxa de desocupação foi de 5,1% no trimestre móvel encerrado em outubro de 2026, segundo a PNAD Contínua do IBGE (série 24369 do SGS do Banco Central). Um ano antes, no trimestre encerrado em outubro de 2025, era 5,4%.
 url: https://atlasmercados.com.br/indicador/desemprego
 ---

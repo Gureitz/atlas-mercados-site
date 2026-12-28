@@ -1,5 +1,5 @@
 ---
-title: CEMPRE — unidades locais, pessoal e salários do varejo por classe CNAE e UF — dados em Parquet e CSV — Atlas Mercados
+title: CEMPRE — unidades locais, pessoal e salários do varejo por classe CNAE e UF — dados em Parquet e CSV · CEMPRE — retail local units, employment and wages by CNAE class and state — Atlas Mercados
 description: CEMPRE — unidades locais, pessoal e salários do varejo por classe CNAE e UF: 15.456 linhas, de 2022 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 15/10/2026.
 url: https://atlasmercados.com.br/dados/cempre_varejo
 ---

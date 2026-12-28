@@ -1,5 +1,5 @@
 ---
-title: COMPASS GÁS E ENERGIA S.A. (PASS3) — análise financeira | Atlas Mercados
+title: COMPASS GÁS E ENERGIA S.A. (PASS3) — análise financeira · financials and market cap | Atlas Mercados
 description: COMPASS GÁS E ENERGIA S.A. (PASS3) teve receita líquida de R$ 16,6 bilhões e lucro líquido de R$ 1,5 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 5,0 bilhões, margem EBITDA de 30,0% sobre a receita. O valor de mercado era de R$ 15,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,0 e P/VPA de 2,90 sobre o último exercício. Em 2025, distribuiu R$ 642,5 milhões em dividendos (DMPL). A série anual disponível vai de 2019 a 2025.
 url: https://atlasmercados.com.br/empresa/PASS3
 ---
@@ -29,7 +29,7 @@ EN COMPASS GÁS E ENERGIA S.A. (PASS3), a Brazilian listed company, reported net
 
 - Patrim. líq. · R$ 7,4 bi · 2025
 
-- ROE · 19,6% · LL / PL
+- ROE · 24,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

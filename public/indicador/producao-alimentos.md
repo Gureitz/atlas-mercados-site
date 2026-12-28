@@ -1,5 +1,5 @@
 ---
-title: Produção de alimentos — variação contra o mesmo mês do ano anterior: -4,0% (outubro de 2026) — Atlas Mercados
+title: Produção de alimentos — variação contra o mesmo mês do ano anterior: -4,0% (outubro de 2026) · Brazil's food production, change vs. same month a year earlier — Atlas Mercados
 description: A produção da indústria de alimentos variou -4,0% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de -0,2%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 5,1%.
 url: https://atlasmercados.com.br/indicador/producao-alimentos
 ---

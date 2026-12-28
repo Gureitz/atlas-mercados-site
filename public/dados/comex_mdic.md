@@ -1,5 +1,5 @@
 ---
-title: Comércio exterior do Brasil — exportações e importações por UF, produto (SH4), país e mês — dados em Parquet e CSV — Atlas Mercados
+title: Comércio exterior do Brasil — exportações e importações por UF, produto (SH4), país e mês — dados em Parquet e CSV · Brazil's foreign trade — exports and imports by state, product (HS4), country and month — Atlas Mercados
 description: Comércio exterior do Brasil — exportações e importações por UF, produto (SH4), país e mês: 351.671 linhas, de 2015 a 2026-11, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/comex_mdic
 ---

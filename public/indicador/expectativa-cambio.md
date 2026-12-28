@@ -1,5 +1,5 @@
 ---
-title: Expectativa do mercado para o câmbio (mediana Focus): R$ 5,68 (18/12/2026) — Atlas Mercados
+title: Expectativa do mercado para o câmbio (mediana Focus): R$ 5,68 (18/12/2026) · Market expectation for the BRL/USD exchange rate (Focus median) — Atlas Mercados
 description: A mediana das expectativas do mercado para o dólar no fim de 2026 era de R$ 5,68 com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (121 respondentes); quatro semanas antes, em 19/11/2026, era de R$ 5,55. Para o dólar no fim de 2027, a mediana era de R$ 5,55.
 url: https://atlasmercados.com.br/indicador/expectativa-cambio
 ---

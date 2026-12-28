@@ -1,5 +1,5 @@
 ---
-title: SOMOS EDUCAÇÃO S.A. (SEDU3) — análise financeira | Atlas Mercados
+title: SOMOS EDUCAÇÃO S.A. (SEDU3) — análise financeira · financials and market cap | Atlas Mercados
 description: SOMOS EDUCAÇÃO S.A. (SEDU3) teve receita líquida de R$ 1,9 bilhão e prejuízo líquido de R$ 398,4 milhões no exercício de 2018 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 56,1 milhões, margem EBITDA de -3,0% sobre a receita. A série anual disponível vai de 2010 a 2018. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/SEDU3
 ---
@@ -29,7 +29,7 @@ EN SOMOS EDUCAÇÃO S.A. (SEDU3), a Brazilian listed company, reported net reven
 
 - Patrim. líq. · R$ 393,7 mi · 2018
 
-- ROE · -101,2% · LL / PL
+- ROE · -102,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

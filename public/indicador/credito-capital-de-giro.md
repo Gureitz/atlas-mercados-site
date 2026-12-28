@@ -1,5 +1,5 @@
 ---
-title: Capital de giro (saldo): R$ 481,0 bilhões (outubro de 2026) — Atlas Mercados
+title: Capital de giro (saldo): R$ 481,0 bilhões (outubro de 2026) · Working capital loans (outstanding) — Atlas Mercados
 description: O saldo da carteira de crédito em capital de giro a empresas era de R$ 481,0 bilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20550); um ano antes, em outubro de 2025, era de R$ 496,5 bilhões.
 url: https://atlasmercados.com.br/indicador/credito-capital-de-giro
 ---

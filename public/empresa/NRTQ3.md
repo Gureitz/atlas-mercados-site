@@ -1,5 +1,5 @@
 ---
-title: NORTEC QUIMICA S.A. (NRTQ3) — análise financeira | Atlas Mercados
+title: NORTEC QUIMICA S.A. (NRTQ3) — análise financeira · financials and market cap | Atlas Mercados
 description: NORTEC QUIMICA S.A. (NRTQ3) teve receita líquida de R$ 245,8 milhões e lucro líquido de R$ 9,0 milhões no exercício de 2024 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2024, distribuiu R$ 2,1 milhões em dividendos (DMPL). A série anual disponível vai de 2011 a 2024. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/NRTQ3
 ---
@@ -29,7 +29,7 @@ EN NORTEC QUIMICA S.A. (NRTQ3), a Brazilian listed company, reported net revenue
 
 - Patrim. líq. · R$ 239,7 mi · 2024
 
-- ROE · 3,8% · LL / PL
+- ROE · 3,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

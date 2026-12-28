@@ -1,5 +1,5 @@
 ---
-title: FERTILIZANTES HERINGER S.A. (FHER3) — análise financeira | Atlas Mercados
+title: FERTILIZANTES HERINGER S.A. (FHER3) — análise financeira · financials and market cap | Atlas Mercados
 description: FERTILIZANTES HERINGER S.A. (FHER3) teve receita líquida de R$ 4,1 bilhões e prejuízo líquido de R$ 172,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 141,6 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/FHER3
 ---

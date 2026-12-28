@@ -1,5 +1,5 @@
 ---
-title: COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS (CGAS3) — análise financeira | Atlas Mercados
+title: COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS (CGAS3) — análise financeira · financials and market cap | Atlas Mercados
 description: COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS (CGAS3) teve receita líquida de R$ 11,6 bilhões e lucro líquido de R$ 1,5 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 14,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,4 e P/VPA de 10,12 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/CGAS3
 ---
@@ -29,7 +29,7 @@ EN COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS (CGAS3), a Brazilian listed company
 
 - Patrim. líq. · R$ 1,4 bi · 2025
 
-- ROE · 107,3% · LL / PL
+- ROE · 107,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

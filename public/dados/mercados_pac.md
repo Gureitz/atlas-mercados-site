@@ -1,5 +1,5 @@
 ---
-title: Pesquisa Anual de Comércio — receita, VAB, pessoal e unidades locais por segmento e UF — dados em Parquet e CSV — Atlas Mercados
+title: Pesquisa Anual de Comércio — receita, VAB, pessoal e unidades locais por segmento e UF — dados em Parquet e CSV · Annual Trade Survey (PAC) — revenue, value added, employment and local units by segment and state — Atlas Mercados
 description: Pesquisa Anual de Comércio — receita, VAB, pessoal e unidades locais por segmento e UF: 70.469 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 15/10/2026.
 url: https://atlasmercados.com.br/dados/mercados_pac
 ---

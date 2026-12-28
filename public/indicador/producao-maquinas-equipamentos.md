@@ -1,5 +1,5 @@
 ---
-title: Produção de máquinas e equipamentos — variação contra o mesmo mês do ano anterior: -12,0% (outubro de 2026) — Atlas Mercados
+title: Produção de máquinas e equipamentos — variação contra o mesmo mês do ano anterior: -12,0% (outubro de 2026) · Brazil's machinery and equipment output, change vs. same month a year earlier — Atlas Mercados
 description: A produção de máquinas e equipamentos variou -12,0% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de -7,1%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 2,9%.
 url: https://atlasmercados.com.br/indicador/producao-maquinas-equipamentos
 ---

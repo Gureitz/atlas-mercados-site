@@ -1,5 +1,5 @@
 ---
-title: SPRINGER SA (SPRI3) — análise financeira | Atlas Mercados
+title: SPRINGER SA (SPRI3) — análise financeira · financials and market cap | Atlas Mercados
 description: SPRINGER SA (SPRI3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 5,6 milhões no exercício de 2019 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2019. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/SPRI3
 ---
@@ -29,7 +29,7 @@ EN SPRINGER SA (SPRI3), a Brazilian listed company, reported net revenue of BRL 
 
 - Patrim. líq. · R$ 34,9 mi · 2019
 
-- ROE · -15,9% · LL / PL
+- ROE · -15,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

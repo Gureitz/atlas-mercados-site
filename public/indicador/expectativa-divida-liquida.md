@@ -1,5 +1,5 @@
 ---
-title: Expectativa do mercado para a dívida líquida (mediana Focus): 70,2% do PIB (18/12/2026) — Atlas Mercados
+title: Expectativa do mercado para a dívida líquida (mediana Focus): 70,2% do PIB (18/12/2026) · Market expectation for Brazil's net public debt (Focus median) — Atlas Mercados
 description: A mediana das expectativas do mercado para a dívida líquida do setor público em 2026 era de 70,2% do PIB com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (59 respondentes); quatro semanas antes, em 19/11/2026, era de 70,2% do PIB. Para a dívida líquida do setor público em 2027, a mediana era de 74,4% do PIB.
 url: https://atlasmercados.com.br/indicador/expectativa-divida-liquida
 ---

@@ -1,5 +1,5 @@
 ---
-title: AMBEV S.A. (ABEV3) — análise financeira | Atlas Mercados
+title: AMBEV S.A. (ABEV3) — análise financeira · financials and market cap | Atlas Mercados
 description: AMBEV S.A. (ABEV3) teve receita líquida de R$ 88,2 bilhões e lucro líquido de R$ 16,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 30,3 bilhões, margem EBITDA de 34,3% sobre a receita. O valor de mercado era de R$ 232,1 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 15,0 e P/VPA de 2,64 sobre o último exercício. Em 2025, distribuiu R$ 17,5 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2013 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 29 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/ABEV3
 ---
@@ -29,7 +29,7 @@ EN AMBEV S.A. (ABEV3), a Brazilian listed company, reported net revenue of BRL 8
 
 - Patrim. líq. · R$ 88,8 bi · 2025
 
-- ROE · 18,0% · LL / PL
+- ROE · 17,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

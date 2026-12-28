@@ -1,5 +1,5 @@
 ---
-title: RECRUSUL SA (RCSL3) — análise financeira | Atlas Mercados
+title: RECRUSUL SA (RCSL3) — análise financeira · financials and market cap | Atlas Mercados
 description: RECRUSUL SA (RCSL3) teve receita líquida de R$ 1,6 milhão e prejuízo líquido de R$ 17,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 10,3 milhões, margem EBITDA de -654,9% sobre a receita. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/RCSL3
 ---

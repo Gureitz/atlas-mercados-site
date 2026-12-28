@@ -1,5 +1,5 @@
 ---
-title: BRADESPAR S/A (BRAP3) — análise financeira | Atlas Mercados
+title: BRADESPAR S/A (BRAP3) — análise financeira · financials and market cap | Atlas Mercados
 description: BRADESPAR S/A (BRAP3) teve receita líquida de R$ 0 e lucro líquido de R$ 547,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,5 e P/VPA de 0,75 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BRAP3
 ---
@@ -29,7 +29,7 @@ EN BRADESPAR S/A (BRAP3), a Brazilian listed company, reported net revenue of BR
 
 - Patrim. líq. · R$ 7,6 bi · 2025
 
-- ROE · 7,2% · LL / PL
+- ROE · 7,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

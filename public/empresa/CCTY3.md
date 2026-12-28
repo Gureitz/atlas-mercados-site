@@ -1,5 +1,5 @@
 ---
-title: BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A. (CCTY3) — análise financeira | Atlas Mercados
+title: BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A. (CCTY3) — análise financeira · financials and market cap | Atlas Mercados
 description: BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A. (CCTY3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 3,4 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2023 a 2025.
 url: https://atlasmercados.com.br/empresa/CCTY3
 ---
@@ -29,7 +29,7 @@ EN BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A. (CCTY3), a Brazilian liste
 
 - Patrim. líq. · R$ 1,6 mi · 2025
 
-- ROE · -215,0% · LL / PL
+- ROE · -215,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

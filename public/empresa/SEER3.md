@@ -1,5 +1,5 @@
 ---
-title: SER EDUCACIONAL S.A. (SEER3) — análise financeira | Atlas Mercados
+title: SER EDUCACIONAL S.A. (SEER3) — análise financeira · financials and market cap | Atlas Mercados
 description: SER EDUCACIONAL S.A. (SEER3) teve receita líquida de R$ 2,2 bilhões e lucro líquido de R$ 214,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 669,3 milhões, margem EBITDA de 30,2% sobre a receita. O valor de mercado era de R$ 1,5 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,1 e P/VPA de 1,14 sobre o último exercício. Em 2025, distribuiu R$ 80,7 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/SEER3
 ---
@@ -29,7 +29,7 @@ EN SER EDUCACIONAL S.A. (SEER3), a Brazilian listed company, reported net revenu
 
 - Patrim. líq. · R$ 1,3 bi · 2025
 
-- ROE · 16,0% · LL / PL
+- ROE · 16,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

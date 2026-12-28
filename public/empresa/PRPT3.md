@@ -1,5 +1,5 @@
 ---
-title: PROMPT PARTICIPAÇÕES S.A. (PRPT3) — análise financeira | Atlas Mercados
+title: PROMPT PARTICIPAÇÕES S.A. (PRPT3) — análise financeira · financials and market cap | Atlas Mercados
 description: PROMPT PARTICIPAÇÕES S.A. (PRPT3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 133.000 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/PRPT3
 ---
@@ -29,7 +29,7 @@ EN PROMPT PARTICIPAÇÕES S.A. (PRPT3), a Brazilian listed company, reported net
 
 - Patrim. líq. · R$ 85 mil · 2025
 
-- ROE · -156,5% · LL / PL
+- ROE · -156,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: CIA ENERG CEARA - COELCE (COCE3) — análise financeira | Atlas Mercados
+title: CIA ENERG CEARA - COELCE (COCE3) — análise financeira · financials and market cap | Atlas Mercados
 description: CIA ENERG CEARA - COELCE (COCE3) teve receita líquida de R$ 9,2 bilhões e lucro líquido de R$ 394,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,7 e P/VPA de 0,48 sobre o último exercício. Em 2025, distribuiu R$ 63,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 4,1 milhões de consumidores em 09/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/COCE3
 ---
@@ -29,7 +29,7 @@ EN CIA ENERG CEARA - COELCE (COCE3), a Brazilian listed company, reported net re
 
 - Patrim. líq. · R$ 5,5 bi · 2025
 
-- ROE · 7,2% · LL / PL
+- ROE · 7,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

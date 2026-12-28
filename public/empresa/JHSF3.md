@@ -1,5 +1,5 @@
 ---
-title: JHSF PARTICIPAÇÕES SA (JHSF3) — análise financeira | Atlas Mercados
+title: JHSF PARTICIPAÇÕES SA (JHSF3) — análise financeira · financials and market cap | Atlas Mercados
 description: JHSF PARTICIPAÇÕES SA (JHSF3) teve receita líquida de R$ 3,5 bilhões e lucro líquido de R$ 1,9 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 6,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,5 e P/VPA de 0,99 sobre o último exercício. Em 2025, distribuiu R$ 534,6 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/JHSF3
 ---
@@ -29,7 +29,7 @@ EN JHSF PARTICIPAÇÕES SA (JHSF3), a Brazilian listed company, reported net rev
 
 - Patrim. líq. · R$ 7,1 bi · 2025
 
-- ROE · 26,2% · LL / PL
+- ROE · 28,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

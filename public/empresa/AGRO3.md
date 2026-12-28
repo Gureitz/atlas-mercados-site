@@ -1,5 +1,5 @@
 ---
-title: BRASILAGRO CIA BRAS DE PROP AGRICOLAS (AGRO3) — análise financeira | Atlas Mercados
+title: BRASILAGRO CIA BRAS DE PROP AGRICOLAS (AGRO3) — análise financeira · financials and market cap | Atlas Mercados
 description: BRASILAGRO CIA BRAS DE PROP AGRICOLAS (AGRO3) teve receita líquida de R$ 924,7 milhões e prejuízo líquido de R$ 90,0 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,6 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,80 sobre o último exercício. Em 2026, distribuiu R$ 42,2 milhões em dividendos (DMPL). A série anual disponível vai de 2011 a 2026.
 url: https://atlasmercados.com.br/empresa/AGRO3
 ---
@@ -29,7 +29,7 @@ EN BRASILAGRO CIA BRAS DE PROP AGRICOLAS (AGRO3), a Brazilian listed company, re
 
 - Patrim. líq. · R$ 2,0 bi · 2026
 
-- ROE · -4,4% · LL / PL
+- ROE · -4,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

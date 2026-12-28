@@ -1,5 +1,5 @@
 ---
-title: Taxa média de juros do crédito: 32,93% ao ano (outubro de 2026) — Atlas Mercados
+title: Taxa média de juros do crédito: 32,93% ao ano (outubro de 2026) · Average lending rate in Brazil — Atlas Mercados
 description: A taxa média de juros das novas operações de crédito foi de 32,93% ao ano em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20714); um ano antes, em outubro de 2025, era de 32,04% ao ano.
 url: https://atlasmercados.com.br/indicador/juros-credito
 ---

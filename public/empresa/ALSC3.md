@@ -1,5 +1,5 @@
 ---
-title: ALIANSCE SHOPPING CENTERS S/A (ALSC3) — análise financeira | Atlas Mercados
+title: ALIANSCE SHOPPING CENTERS S/A (ALSC3) — análise financeira · financials and market cap | Atlas Mercados
 description: ALIANSCE SHOPPING CENTERS S/A (ALSC3) teve receita líquida de R$ 508,4 milhões e lucro líquido de R$ 119,4 milhões no exercício de 2018 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 394,4 milhões, margem EBITDA de 77,6% sobre a receita. Em 2018, distribuiu R$ 28,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2018. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/ALSC3
 ---
@@ -29,7 +29,7 @@ EN ALIANSCE SHOPPING CENTERS S/A (ALSC3), a Brazilian listed company, reported n
 
 - Patrim. líq. · R$ 2,6 bi · 2018
 
-- ROE · 4,6% · LL / PL
+- ROE · 4,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

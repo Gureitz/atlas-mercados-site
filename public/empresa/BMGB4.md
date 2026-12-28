@@ -1,5 +1,5 @@
 ---
-title: BANCO BMG S/A (BMGB4) — análise financeira | Atlas Mercados
+title: BANCO BMG S/A (BMGB4) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO BMG S/A (BMGB4) teve receitas da intermediação financeira de R$ 8,7 bilhões e lucro líquido de R$ 587,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,2 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,5 e P/VPA de 0,69 sobre o último exercício. Em 2025, distribuiu R$ 323,6 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2017 a 2025.
 url: https://atlasmercados.com.br/empresa/BMGB4
 ---
@@ -29,7 +29,7 @@ EN BANCO BMG S/A (BMGB4), a Brazilian listed company, reported financial interme
 
 - Patrim. líq. · R$ 4,6 bi · 2025
 
-- ROE · 12,7% · LL / PL
+- ROE · 12,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

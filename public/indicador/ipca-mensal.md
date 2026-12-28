@@ -1,5 +1,5 @@
 ---
-title: IPCA no mês: 0,36% (novembro de 2026) — Atlas Mercados
+title: IPCA no mês: 0,36% (novembro de 2026) · Brazil's IPCA consumer inflation, monthly — Atlas Mercados
 description: O IPCA de novembro de 2026 foi de 0,36%, segundo o IBGE (série 433 do SGS do Banco Central). Em outubro de 2026 havia sido 0,14%; em novembro de 2025, 0,18%.
 url: https://atlasmercados.com.br/indicador/ipca-mensal
 ---

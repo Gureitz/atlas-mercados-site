@@ -1,5 +1,5 @@
 ---
-title: 524 PARTICIPAÇOES SA (QVQP3) — análise financeira | Atlas Mercados
+title: 524 PARTICIPAÇOES SA (QVQP3) — análise financeira · financials and market cap | Atlas Mercados
 description: 524 PARTICIPAÇOES SA (QVQP3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 134.000 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/QVQP3
 ---
@@ -29,7 +29,7 @@ EN 524 PARTICIPAÇOES SA (QVQP3), a Brazilian listed company, reported net reven
 
 - Patrim. líq. · R$ 74 mil · 2025
 
-- ROE · -181,1% · LL / PL
+- ROE · -181,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES (LOGG3) — análise financeira | Atlas Mercados
+title: LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES (LOGG3) — análise financeira · financials and market cap | Atlas Mercados
 description: LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES (LOGG3) teve receita líquida de R$ 248,8 milhões e lucro líquido de R$ 363,5 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 603,4 milhões, margem EBITDA de 242,6% sobre a receita. O valor de mercado era de R$ 1,7 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 4,8 e P/VPA de 0,47 sobre o último exercício. Em 2025, distribuiu R$ 346,1 milhões em dividendos (DMPL). A série anual disponível vai de 2012 a 2025.
 url: https://atlasmercados.com.br/empresa/LOGG3
 ---
@@ -29,7 +29,7 @@ EN LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES (LOGG3), a Brazilian listed compa
 
 - Patrim. líq. · R$ 3,6 bi · 2025
 
-- ROE · 10,0% · LL / PL
+- ROE · 9,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

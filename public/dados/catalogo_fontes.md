@@ -1,5 +1,5 @@
 ---
-title: Catálogo de proveniência dos dados de mercado — dados em Parquet e CSV — Atlas Mercados
+title: Catálogo de proveniência dos dados de mercado — dados em Parquet e CSV · Provenance catalog of the market data — Atlas Mercados
 description: Catálogo de proveniência dos dados de mercado: 55 linhas, em Parquet e CSV (dado oficial como publicado).
 url: https://atlasmercados.com.br/dados/catalogo_fontes
 ---

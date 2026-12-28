@@ -1,5 +1,5 @@
 ---
-title: Banco Central do Brasil — séries macroeconômicas do SGS — dados em Parquet e CSV — Atlas Mercados
+title: Banco Central do Brasil — séries macroeconômicas do SGS — dados em Parquet e CSV · Central Bank of Brazil — macroeconomic time series (SGS) — Atlas Mercados
 description: Banco Central do Brasil — séries macroeconômicas do SGS: 8.198 linhas, de 2015-01-01 a 2026-12-24, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/macro_bcb
 ---

@@ -1,5 +1,5 @@
 ---
-title: INVESTIMENTOS BEMGE S.A. (FIGE3) — análise financeira | Atlas Mercados
+title: INVESTIMENTOS BEMGE S.A. (FIGE3) — análise financeira · financials and market cap | Atlas Mercados
 description: INVESTIMENTOS BEMGE S.A. (FIGE3) teve receitas da intermediação financeira de R$ 24,5 milhões e lucro líquido de R$ 15,3 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/FIGE3
 ---
@@ -29,7 +29,7 @@ EN INVESTIMENTOS BEMGE S.A. (FIGE3), a Brazilian listed company, reported financ
 
 - Patrim. líq. · R$ 186,7 mi · 2025
 
-- ROE · 8,2% · LL / PL
+- ROE · 8,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

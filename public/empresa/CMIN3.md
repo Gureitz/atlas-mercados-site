@@ -1,5 +1,5 @@
 ---
-title: CSN MINERAÇÃO S.A. (CMIN3) — análise financeira | Atlas Mercados
+title: CSN MINERAÇÃO S.A. (CMIN3) — análise financeira · financials and market cap | Atlas Mercados
 description: CSN MINERAÇÃO S.A. (CMIN3) teve receita líquida de R$ 18,0 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 26,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 15,9 e P/VPA de 3,94 sobre o último exercício. Em 2025, distribuiu R$ 3,4 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 157 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CMIN3
 ---
@@ -29,7 +29,7 @@ EN CSN MINERAÇÃO S.A. (CMIN3), a Brazilian listed company, reported net revenu
 
 - Patrim. líq. · R$ 6,7 bi · 2025
 
-- ROE · 24,7% · LL / PL
+- ROE · 24,7% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: KOSMOS COMÉRCIO DE VESTUÁRIO S/A - EM RECUPERAÇÃO JUDICIAL (LOAR11) — análise financeira | Atlas Mercados
+title: KOSMOS COMÉRCIO DE VESTUÁRIO S/A - EM RECUPERAÇÃO JUDICIAL (LOAR11) — análise financeira · financials and market cap | Atlas Mercados
 description: KOSMOS COMÉRCIO DE VESTUÁRIO S/A - EM RECUPERAÇÃO JUDICIAL (LOAR11) teve receita líquida de R$ 46,6 milhões e prejuízo líquido de R$ 85,0 milhões no exercício de 2019 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 77,2 milhões, margem EBITDA de -165,7% sobre a receita. A série anual disponível vai de 2010 a 2019. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/LOAR11
 ---

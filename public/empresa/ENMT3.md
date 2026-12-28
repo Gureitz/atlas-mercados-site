@@ -1,5 +1,5 @@
 ---
-title: ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A (ENMT3) — análise financeira | Atlas Mercados
+title: ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A (ENMT3) — análise financeira · financials and market cap | Atlas Mercados
 description: ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A (ENMT3) teve receita líquida de R$ 9,0 bilhões e lucro líquido de R$ 871,3 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,5 e P/VPA de 1,45 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 1,7 milhões de consumidores em 09/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/ENMT3
 ---
@@ -29,7 +29,7 @@ EN ENERGISA MATO GROSSO-DISTRIBUIDORA DE ENERGIA S/A (ENMT3), a Brazilian listed
 
 - Patrim. líq. · R$ 3,9 bi · 2025
 
-- ROE · 22,2% · LL / PL
+- ROE · 22,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

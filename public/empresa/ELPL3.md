@@ -1,5 +1,5 @@
 ---
-title: ELETROPAULO METROP. ELET. SAO PAULO S.A. (ELPL3) — análise financeira | Atlas Mercados
+title: ELETROPAULO METROP. ELET. SAO PAULO S.A. (ELPL3) — análise financeira · financials and market cap | Atlas Mercados
 description: ELETROPAULO METROP. ELET. SAO PAULO S.A. (ELPL3) teve receita líquida de R$ 22,4 bilhões e lucro líquido de R$ 944,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 239,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/ELPL3
 ---
@@ -29,7 +29,7 @@ EN ELETROPAULO METROP. ELET. SAO PAULO S.A. (ELPL3), a Brazilian listed company,
 
 - Patrim. líq. · R$ 7,3 bi · 2025
 
-- ROE · 12,9% · LL / PL
+- ROE · 12,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

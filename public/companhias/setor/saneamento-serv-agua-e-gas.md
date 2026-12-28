@@ -18,7 +18,7 @@ url: https://atlasmercados.com.br/companhias/setor/saneamento-serv-agua-e-gas
 | 3 | CGAS3 | CIA GAS DE SAO PAULO - COMGAS holding | R$ 11,6 bi | R$ 1,5 bi | 13,3% | R$ 14,6 bi | 9,4× | 10,1× | 8,2% | 2025 |
 | 4 | CSMG3 | CIA SANEAMENTO DE MINAS GERAIS-COPASA MG | R$ 8,3 bi | R$ 1,4 bi | 17,0% | R$ 21,9 bi | 15,5× | 2,6× | 3,6% | 2025 |
 | 5 | SAPR11 | CIA SANEAMENTO DO PARANA - SANEPAR | R$ 7,2 bi | R$ 2,1 bi | 28,9% | R$ 10,5 bi | 5,0× | 0,8× | 5,6% | 2025 |
-| 6 | AMBP3 | AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. | R$ 6,4 bi | -R$ 172,2 mi | -2,7% | R$ 18,4 mi | n/d | 0,0× | n/d | 2024 |
+| 6 | AMBP3 | AMBIPAR PARTICIPAÇÕES E EMPREENDIMENTOS S.A. | R$ 6,4 bi | -R$ 172,2 mi | -2,7% | R$ 183,7 mi | n/d | 0,1× | n/d | 2024 |
 | 7 | CEGR3 | CIA DISTRIB DE GAS DO RIO DE JANEIRO-CEG | R$ 4,8 bi | R$ 615,3 mi | 12,8% | n/d | n/d | n/d | n/d | 2025 |
 | 8 | CASN3 | CIA CATARINENSE DE AGUAS E SANEAMENTO-CASAN | R$ 2,2 bi | R$ 387,1 mi | 17,9% | R$ 5,8 bi | 14,9× | 2,2× | 2,5% | 2025 |
 | 9 | ORVR3 | ORIZON VALORIZAÇÃO DE RESÍDUOS S.A. | R$ 1,1 bi | R$ 74,0 mi | 7,0% | R$ 9,8 bi | 163,7× | 6,8× | n/d | 2025 |

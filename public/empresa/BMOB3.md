@@ -1,5 +1,5 @@
 ---
-title: BEMOBI MOBILE TECH S.A. (BMOB3) — análise financeira | Atlas Mercados
+title: BEMOBI MOBILE TECH S.A. (BMOB3) — análise financeira · financials and market cap | Atlas Mercados
 description: BEMOBI MOBILE TECH S.A. (BMOB3) teve receita líquida de R$ 1,7 bilhão e lucro líquido de R$ 161,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 213,1 milhões, margem EBITDA de 12,6% sobre a receita. O valor de mercado era de R$ 2,1 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,6 e P/VPA de 2,24 sobre o último exercício. Em 2025, distribuiu R$ 222,7 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2020 a 2025.
 url: https://atlasmercados.com.br/empresa/BMOB3
 ---
@@ -29,7 +29,7 @@ EN BEMOBI MOBILE TECH S.A. (BMOB3), a Brazilian listed company, reported net rev
 
 - Patrim. líq. · R$ 973,4 mi · 2025
 
-- ROE · 16,6% · LL / PL
+- ROE · 16,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

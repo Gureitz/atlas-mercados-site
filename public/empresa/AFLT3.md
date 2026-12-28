@@ -1,5 +1,5 @@
 ---
-title: AFLUENTE TRANSMISSÃO DE ENERGIA ELETRICA S/A (AFLT3) — análise financeira | Atlas Mercados
+title: AFLUENTE TRANSMISSÃO DE ENERGIA ELETRICA S/A (AFLT3) — análise financeira · financials and market cap | Atlas Mercados
 description: AFLUENTE TRANSMISSÃO DE ENERGIA ELETRICA S/A (AFLT3) teve receita líquida de R$ 49,2 milhões e lucro líquido de R$ 23,8 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 29,5 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/AFLT3
 ---
@@ -29,7 +29,7 @@ EN AFLUENTE TRANSMISSÃO DE ENERGIA ELETRICA S/A (AFLT3), a Brazilian listed com
 
 - Patrim. líq. · R$ 247,3 mi · 2025
 
-- ROE · 9,6% · LL / PL
+- ROE · 9,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

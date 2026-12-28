@@ -1,5 +1,5 @@
 ---
-title: PANATLANTICA SA (PATI3) — análise financeira | Atlas Mercados
+title: PANATLANTICA SA (PATI3) — análise financeira · financials and market cap | Atlas Mercados
 description: PANATLANTICA SA (PATI3) teve receita líquida de R$ 1,9 bilhão e lucro líquido de R$ 49,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 102,5 milhões, margem EBITDA de 5,3% sobre a receita. O valor de mercado era de R$ 673,7 milhões em 22/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,5 e P/VPA de 0,91 sobre o último exercício. Em 2025, distribuiu R$ 56,8 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/PATI3
 ---
@@ -29,7 +29,7 @@ EN PANATLANTICA SA (PATI3), a Brazilian listed company, reported net revenue of 
 
 - Patrim. líq. · R$ 742,1 mi · 2025
 
-- ROE · 6,7% · LL / PL
+- ROE · 6,7% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

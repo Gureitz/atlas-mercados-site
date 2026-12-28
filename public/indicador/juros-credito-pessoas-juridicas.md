@@ -1,5 +1,5 @@
 ---
-title: Juros do crédito a pessoas jurídicas: 21,29% ao ano (outubro de 2026) — Atlas Mercados
+title: Juros do crédito a pessoas jurídicas: 21,29% ao ano (outubro de 2026) · Average lending rate to companies — Atlas Mercados
 description: A taxa média de juros das novas operações de crédito a pessoas jurídicas foi de 21,29% ao ano em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20715); um ano antes, em outubro de 2025, era de 21,66% ao ano.
 url: https://atlasmercados.com.br/indicador/juros-credito-pessoas-juridicas
 ---

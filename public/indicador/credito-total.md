@@ -1,5 +1,5 @@
 ---
-title: Saldo da carteira de crédito: R$ 7,47 trilhões (outubro de 2026) — Atlas Mercados
+title: Saldo da carteira de crédito: R$ 7,47 trilhões (outubro de 2026) · Brazil's total outstanding credit — Atlas Mercados
 description: O saldo da carteira de crédito do sistema financeiro era de R$ 7,47 trilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20539); um ano antes, em outubro de 2025, era de R$ 6,92 trilhões.
 url: https://atlasmercados.com.br/indicador/credito-total
 ---

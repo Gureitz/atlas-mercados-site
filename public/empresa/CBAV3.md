@@ -1,5 +1,5 @@
 ---
-title: COMPANHIA BRASILEIRA DE ALUMINIO (CBAV3) — análise financeira | Atlas Mercados
+title: COMPANHIA BRASILEIRA DE ALUMINIO (CBAV3) — análise financeira · financials and market cap | Atlas Mercados
 description: COMPANHIA BRASILEIRA DE ALUMINIO (CBAV3) teve receita líquida de R$ 8,8 bilhões e lucro líquido de R$ 229,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,3 bilhão, margem EBITDA de 15,2% sobre a receita. O valor de mercado era de R$ 7,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 61,8 e P/VPA de 1,74 sobre o último exercício. Em 2025, distribuiu R$ 28,7 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,2 GW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CBAV3
 ---
@@ -29,7 +29,7 @@ EN COMPANHIA BRASILEIRA DE ALUMINIO (CBAV3), a Brazilian listed company, reporte
 
 - Patrim. líq. · R$ 4,5 bi · 2025
 
-- ROE · 5,1% · LL / PL
+- ROE · 2,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

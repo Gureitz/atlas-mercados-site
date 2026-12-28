@@ -1,5 +1,5 @@
 ---
-title: CIA SEGUROS ALIANCA DA BAHIA (CSAB3) — análise financeira | Atlas Mercados
+title: CIA SEGUROS ALIANCA DA BAHIA (CSAB3) — análise financeira · financials and market cap | Atlas Mercados
 description: CIA SEGUROS ALIANCA DA BAHIA (CSAB3) teve receitas operacionais de R$ 4,5 milhões e lucro líquido de R$ 18,2 milhões no exercício de 2022 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2022, distribuiu R$ 4,9 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2022. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/CSAB3
 ---
@@ -29,7 +29,7 @@ EN CIA SEGUROS ALIANCA DA BAHIA (CSAB3), a Brazilian listed company, reported op
 
 - Patrim. líq. · R$ 189,9 mi · 2022
 
-- ROE · 9,6% · LL / PL
+- ROE · 9,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

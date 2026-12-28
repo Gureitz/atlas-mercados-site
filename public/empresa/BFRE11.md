@@ -1,5 +1,5 @@
 ---
-title: BRAZILIAN FINANCE & REAL ESTATE S.A. (BFRE11) — análise financeira | Atlas Mercados
+title: BRAZILIAN FINANCE & REAL ESTATE S.A. (BFRE11) — análise financeira · financials and market cap | Atlas Mercados
 description: BRAZILIAN FINANCE & REAL ESTATE S.A. (BFRE11) teve receita líquida de R$ 14,3 milhões e lucro líquido de R$ 15,9 milhões no exercício de 2023 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/BFRE11
 ---
@@ -29,7 +29,7 @@ EN BRAZILIAN FINANCE & REAL ESTATE S.A. (BFRE11), a Brazilian listed company, re
 
 - Patrim. líq. · R$ 220,2 mi · 2023
 
-- ROE · 7,2% · LL / PL
+- ROE · 6,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

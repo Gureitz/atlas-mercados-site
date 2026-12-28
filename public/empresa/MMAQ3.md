@@ -1,5 +1,5 @@
 ---
-title: MINASMAQUINAS SA (MMAQ3) — análise financeira | Atlas Mercados
+title: MINASMAQUINAS SA (MMAQ3) — análise financeira · financials and market cap | Atlas Mercados
 description: MINASMAQUINAS SA (MMAQ3) teve receita líquida de R$ 1,3 bilhão e lucro líquido de R$ 41,1 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 53,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 10/01/2025, segundo o COTAHIST).
 url: https://atlasmercados.com.br/empresa/MMAQ3
 ---
@@ -29,7 +29,7 @@ EN MINASMAQUINAS SA (MMAQ3), a Brazilian listed company, reported net revenue of
 
 - Patrim. líq. · R$ 261,6 mi · 2025
 
-- ROE · 15,7% · LL / PL
+- ROE · 15,7% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

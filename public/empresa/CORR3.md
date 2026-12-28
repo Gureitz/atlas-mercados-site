@@ -1,5 +1,5 @@
 ---
-title: CORRÊA RIBEIRO S/A COMÉRCIO E INDÚSTRIA (CORR3) — análise financeira | Atlas Mercados
+title: CORRÊA RIBEIRO S/A COMÉRCIO E INDÚSTRIA (CORR3) — análise financeira · financials and market cap | Atlas Mercados
 description: CORRÊA RIBEIRO S/A COMÉRCIO E INDÚSTRIA (CORR3) teve receita líquida de R$ 2,3 milhões e lucro líquido de R$ 9,2 milhões no exercício de 2022 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2022, distribuiu R$ 1,7 milhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2022. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/CORR3
 ---
@@ -29,7 +29,7 @@ EN CORRÊA RIBEIRO S/A COMÉRCIO E INDÚSTRIA (CORR3), a Brazilian listed compan
 
 - Patrim. líq. · R$ 6,9 mi · 2022
 
-- ROE · 133,7% · LL / PL
+- ROE · 133,7% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

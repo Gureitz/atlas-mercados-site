@@ -1,5 +1,5 @@
 ---
-title: MULTIPLUS SA (MPLU3) — análise financeira | Atlas Mercados
+title: MULTIPLUS SA (MPLU3) — análise financeira · financials and market cap | Atlas Mercados
 description: MULTIPLUS SA (MPLU3) teve receita líquida de R$ 632,3 milhões e lucro líquido de R$ 356,4 milhões no exercício de 2018 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2018, distribuiu R$ 340,8 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2018. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/MPLU3
 ---
@@ -29,7 +29,7 @@ EN MULTIPLUS SA (MPLU3), a Brazilian listed company, reported net revenue of BRL
 
 - Patrim. líq. · R$ 250,3 mi · 2018
 
-- ROE · 142,4% · LL / PL
+- ROE · 142,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

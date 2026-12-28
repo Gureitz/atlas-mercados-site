@@ -1,5 +1,5 @@
 ---
-title: YBYRA CAPITAL S.A (YBRA3) — análise financeira | Atlas Mercados
+title: YBYRA CAPITAL S.A (YBRA3) — análise financeira · financials and market cap | Atlas Mercados
 description: YBYRA CAPITAL S.A (YBRA3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 289.467 no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2022 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/YBRA3
 ---
@@ -29,7 +29,7 @@ EN YBYRA CAPITAL S.A (YBRA3), a Brazilian listed company, reported net revenue o
 
 - Patrim. líq. · R$ 151 mil · 2025
 
-- ROE · -192,1% · LL / PL
+- ROE · -192,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

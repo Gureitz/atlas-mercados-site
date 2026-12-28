@@ -1,5 +1,5 @@
 ---
-title: Transportes e correio — variação contra o mesmo mês do ano anterior: -3,5% (outubro de 2026) — Atlas Mercados
+title: Transportes e correio — variação contra o mesmo mês do ano anterior: -3,5% (outubro de 2026) · Brazil's transport and postal services, change vs. same month a year earlier — Atlas Mercados
 description: O volume de transportes, serviços auxiliares e correio variou -3,5% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de -1,4%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 1,2%.
 url: https://atlasmercados.com.br/indicador/servicos-transportes
 ---

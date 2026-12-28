@@ -1,5 +1,5 @@
 ---
-title: TRÊS TENTOS AGROINDUSTRIAL S.A. (TTEN3) — análise financeira | Atlas Mercados
+title: TRÊS TENTOS AGROINDUSTRIAL S.A. (TTEN3) — análise financeira · financials and market cap | Atlas Mercados
 description: TRÊS TENTOS AGROINDUSTRIAL S.A. (TTEN3) teve receita líquida de R$ 16,4 bilhões e lucro líquido de R$ 808,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,0 e P/VPA de 1,22 sobre o último exercício. Em 2025, distribuiu R$ 159,9 milhões em dividendos (DMPL). A série anual disponível vai de 2022 a 2025.
 url: https://atlasmercados.com.br/empresa/TTEN3
 ---
@@ -29,7 +29,7 @@ EN TRÊS TENTOS AGROINDUSTRIAL S.A. (TTEN3), a Brazilian listed company, reporte
 
 - Patrim. líq. · R$ 4,7 bi · 2025
 
-- ROE · 17,2% · LL / PL
+- ROE · 17,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: JALLES MACHADO S.A. (JALL3) — análise financeira | Atlas Mercados
+title: JALLES MACHADO S.A. (JALL3) — análise financeira · financials and market cap | Atlas Mercados
 description: JALLES MACHADO S.A. (JALL3) teve receita líquida de R$ 2,1 bilhões e lucro líquido de R$ 9,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 646,5 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 68,1 e P/VPA de 0,32 sobre o último exercício. Em 2026, distribuiu R$ 2,4 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 41 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/JALL3
 ---
@@ -29,7 +29,7 @@ EN JALLES MACHADO S.A. (JALL3), a Brazilian listed company, reported net revenue
 
 - Patrim. líq. · R$ 2,0 bi · 2026
 
-- ROE · 0,5% · LL / PL
+- ROE · 0,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

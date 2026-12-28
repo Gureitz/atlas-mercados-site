@@ -1,5 +1,5 @@
 ---
-title: Saldo da balança comercial no mês: US$ 7,7 bilhões (novembro de 2026) — Atlas Mercados
+title: Saldo da balança comercial no mês: US$ 7,7 bilhões (novembro de 2026) · Brazil's trade balance in the month — Atlas Mercados
 description: O saldo da balança comercial brasileira — exportações menos importações, em US$ FOB — foi de US$ 7,7 bilhões em novembro de 2026, segundo o Comex Stat do MDIC; nos 12 meses até lá, US$ 87,8 bilhões. Em novembro de 2025, o saldo do mês havia sido de US$ 5,8 bilhões.
 url: https://atlasmercados.com.br/indicador/balanca-comercial
 ---

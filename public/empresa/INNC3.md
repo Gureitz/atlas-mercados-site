@@ -1,5 +1,5 @@
 ---
-title: INC EMPREENDIMENTOS IMOBILIÁRIOS S.A. (INNC3) — análise financeira | Atlas Mercados
+title: INC EMPREENDIMENTOS IMOBILIÁRIOS S.A. (INNC3) — análise financeira · financials and market cap | Atlas Mercados
 description: INC EMPREENDIMENTOS IMOBILIÁRIOS S.A. (INNC3) teve receita líquida de R$ 560,6 milhões e lucro líquido de R$ 75,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 79,8 milhões, margem EBITDA de 14,2% sobre a receita. Em 2025, distribuiu R$ 48,0 milhões em dividendos (DMPL). A série anual disponível vai de 2018 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/INNC3
 ---
@@ -29,7 +29,7 @@ EN INC EMPREENDIMENTOS IMOBILIÁRIOS S.A. (INNC3), a Brazilian listed company, r
 
 - Patrim. líq. · R$ 245,1 mi · 2025
 
-- ROE · 31,0% · LL / PL
+- ROE · 31,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

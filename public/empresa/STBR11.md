@@ -1,5 +1,5 @@
 ---
-title: NUMERAL 80 PARTICIPAÇÕES S.A. (STBR11) — análise financeira | Atlas Mercados
+title: NUMERAL 80 PARTICIPAÇÕES S.A. (STBR11) — análise financeira · financials and market cap | Atlas Mercados
 description: NUMERAL 80 PARTICIPAÇÕES S.A. (STBR11) teve receita líquida de R$ 0 e prejuízo líquido de R$ 135.000 no exercício de 2019 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2019. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/STBR11
 ---
@@ -29,7 +29,7 @@ EN NUMERAL 80 PARTICIPAÇÕES S.A. (STBR11), a Brazilian listed company, reporte
 
 - Patrim. líq. · R$ 207 mil · 2019
 
-- ROE · -65,2% · LL / PL
+- ROE · -65,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

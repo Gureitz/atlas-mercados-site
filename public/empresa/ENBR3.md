@@ -1,5 +1,5 @@
 ---
-title: EDP ENERGIAS DO BRASIL S/A (ENBR3) — análise financeira | Atlas Mercados
+title: EDP ENERGIAS DO BRASIL S/A (ENBR3) — análise financeira · financials and market cap | Atlas Mercados
 description: EDP ENERGIAS DO BRASIL S/A (ENBR3) teve receita líquida de R$ 20,2 bilhões e lucro líquido de R$ 2,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,9 bilhões, margem EBITDA de 24,4% sobre a receita. Em 2025, distribuiu R$ 1,7 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/ENBR3
 ---
@@ -29,7 +29,7 @@ EN EDP ENERGIAS DO BRASIL S/A (ENBR3), a Brazilian listed company, reported net 
 
 - Patrim. líq. · R$ 12,1 bi · 2025
 
-- ROE · 16,5% · LL / PL
+- ROE · 16,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

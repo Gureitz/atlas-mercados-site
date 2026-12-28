@@ -1,5 +1,5 @@
 ---
-title: AMPLA ENERGIA E SERVIÇOS S.A. (CBEE3) — análise financeira | Atlas Mercados
+title: AMPLA ENERGIA E SERVIÇOS S.A. (CBEE3) — análise financeira · financials and market cap | Atlas Mercados
 description: AMPLA ENERGIA E SERVIÇOS S.A. (CBEE3) teve receita líquida de R$ 9,8 bilhões e prejuízo líquido de R$ 9,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2024, distribuiu R$ 159,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 2,8 milhões de consumidores em 09/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CBEE3
 ---
@@ -29,7 +29,7 @@ EN AMPLA ENERGIA E SERVIÇOS S.A. (CBEE3), a Brazilian listed company, reported 
 
 - Patrim. líq. · R$ 9,9 bi · 2025
 
-- ROE · -0,1% · LL / PL
+- ROE · -0,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

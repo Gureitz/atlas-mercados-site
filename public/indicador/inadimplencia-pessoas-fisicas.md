@@ -1,5 +1,5 @@
 ---
-title: Inadimplência de pessoas físicas: 6,13% (outubro de 2026) — Atlas Mercados
+title: Inadimplência de pessoas físicas: 6,13% (outubro de 2026) · Household credit delinquency rate (90+ days) — Atlas Mercados
 description: A inadimplência da carteira de crédito de pessoas físicas — parcela com pelo menos uma prestação em atraso há mais de 90 dias — era de 6,13% em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 21084); um ano antes, em outubro de 2025, era de 4,99%.
 url: https://atlasmercados.com.br/indicador/inadimplencia-pessoas-fisicas
 ---

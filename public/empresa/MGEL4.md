@@ -1,5 +1,5 @@
 ---
-title: MANGELS INDUSTRIAL S.A. (MGEL4) — análise financeira | Atlas Mercados
+title: MANGELS INDUSTRIAL S.A. (MGEL4) — análise financeira · financials and market cap | Atlas Mercados
 description: MANGELS INDUSTRIAL S.A. (MGEL4) teve receita líquida de R$ 1,1 bilhão e lucro líquido de R$ 48,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 95,8 milhões, margem EBITDA de 9,0% sobre a receita. O valor de mercado era de R$ 29,3 milhões em 16/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 0,6 e P/VPA de 0,62 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/MGEL4
 ---
@@ -29,7 +29,7 @@ EN MANGELS INDUSTRIAL S.A. (MGEL4), a Brazilian listed company, reported net rev
 
 - Patrim. líq. · R$ 47,0 mi · 2025
 
-- ROE · 102,2% · LL / PL
+- ROE · 102,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

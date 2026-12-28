@@ -1,5 +1,5 @@
 ---
-title: SUL 116 PARTICIPAÇÕES S.A. - EM LIQUIDAÇÃO (OPTS3) — análise financeira | Atlas Mercados
+title: SUL 116 PARTICIPAÇÕES S.A. - EM LIQUIDAÇÃO (OPTS3) — análise financeira · financials and market cap | Atlas Mercados
 description: SUL 116 PARTICIPAÇÕES S.A. - EM LIQUIDAÇÃO (OPTS3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 157.000 no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/OPTS3
 ---
@@ -29,7 +29,7 @@ EN SUL 116 PARTICIPAÇÕES S.A. - EM LIQUIDAÇÃO (OPTS3), a Brazilian listed co
 
 - Patrim. líq. · R$ 10,0 mi · 2025
 
-- ROE · -1,6% · LL / PL
+- ROE · -2,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

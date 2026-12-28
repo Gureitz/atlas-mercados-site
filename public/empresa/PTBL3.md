@@ -1,5 +1,5 @@
 ---
-title: PBG S/A (PTBL3) — análise financeira | Atlas Mercados
+title: PBG S/A (PTBL3) — análise financeira · financials and market cap | Atlas Mercados
 description: PBG S/A (PTBL3) teve receita líquida de R$ 2,6 bilhões e prejuízo líquido de R$ 291,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 321,2 milhões, margem EBITDA de 12,3% sobre a receita. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/PTBL3
 ---
@@ -29,7 +29,7 @@ EN PBG S/A (PTBL3), a Brazilian listed company, reported net revenue of BRL 2.6 
 
 - Patrim. líq. · R$ 26,5 mi · 2025
 
-- ROE · -1.100,8% · LL / PL
+- ROE · -1.101,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

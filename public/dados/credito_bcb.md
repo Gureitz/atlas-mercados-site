@@ -1,5 +1,5 @@
 ---
-title: Banco Central do Brasil — crédito: saldos, juros, inadimplência e concessões — dados em Parquet e CSV — Atlas Mercados
+title: Banco Central do Brasil — crédito: saldos, juros, inadimplência e concessões — dados em Parquet e CSV · Central Bank of Brazil — credit balances, interest rates, delinquency and new loans — Atlas Mercados
 description: Banco Central do Brasil — crédito: saldos, juros, inadimplência e concessões: 3.784 linhas, de 2011-01-01 a 2026-10-01, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/credito_bcb
 ---

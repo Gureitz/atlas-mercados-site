@@ -1,5 +1,5 @@
 ---
-title: Crédito a pessoas físicas (saldo): R$ 4,72 trilhões (outubro de 2026) — Atlas Mercados
+title: Crédito a pessoas físicas (saldo): R$ 4,72 trilhões (outubro de 2026) · Credit to households (outstanding) — Atlas Mercados
 description: O saldo da carteira de crédito a pessoas físicas era de R$ 4,72 trilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20541); um ano antes, em outubro de 2025, era de R$ 4,33 trilhões.
 url: https://atlasmercados.com.br/indicador/credito-pessoas-fisicas
 ---

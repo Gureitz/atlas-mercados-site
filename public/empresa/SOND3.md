@@ -1,5 +1,5 @@
 ---
-title: SONDOTECNICA ENGENHARIA SOLOS S.A. (SOND3) — análise financeira | Atlas Mercados
+title: SONDOTECNICA ENGENHARIA SOLOS S.A. (SOND3) — análise financeira · financials and market cap | Atlas Mercados
 description: SONDOTECNICA ENGENHARIA SOLOS S.A. (SOND3) teve receita líquida de R$ 226,4 milhões e lucro líquido de R$ 35,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 56,1 milhões, margem EBITDA de 24,8% sobre a receita. O valor de mercado era de R$ 159,7 milhões em 21/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 4,5 e P/VPA de 2,36 sobre o último exercício. Em 2025, distribuiu R$ 33,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/SOND3
 ---
@@ -29,7 +29,7 @@ EN SONDOTECNICA ENGENHARIA SOLOS S.A. (SOND3), a Brazilian listed company, repor
 
 - Patrim. líq. · R$ 67,7 mi · 2025
 
-- ROE · 52,8% · LL / PL
+- ROE · 52,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

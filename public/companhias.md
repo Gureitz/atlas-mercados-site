@@ -20,15 +20,15 @@ url: https://atlasmercados.com.br/companhias
 | Alimentos | 10 | R$ 247,3 bi | R$ 62,3 bi | MARFRIG GLOBAL FOODS S.A. MBRF3 |
 | Extração Mineral | 4 | R$ 240,4 bi | R$ 274,0 bi | VALE S.A. VALE3 |
 | Metalurgia e Siderurgia | 18 | R$ 231,3 bi | R$ 83,0 bi | GERDAU S.A. GGBR3 |
-| Serviços Transporte e Logística | 18 | R$ 208,8 bi | R$ 162,5 bi | SIMPAR S.A. SIMH3 |
+| Serviços Transporte e Logística | 18 | R$ 208,8 bi | R$ 131,4 bi | SIMPAR S.A. SIMH3 |
 | Máquinas, Equipamentos, Veículos e Peças | 18 | R$ 151,9 bi | R$ 305,5 bi | EMBRAER S.A. EMBJ3 |
 | Serviços Médicos | 9 | R$ 119,3 bi | R$ 145,6 bi | REDE D'OR SÃO LUIZ S.A. RDOR3 |
-| Saneamento, Serv. Água e Gás | 9 | R$ 96,3 bi | R$ 175,2 bi | CIA SANEAMENTO BASICO EST SAO PAULO SBSP3 |
-| Telecomunicações | 8 | R$ 90,8 bi | R$ 175,7 bi | TELEFÔNICA BRASIL S.A VIVT3 |
+| Saneamento, Serv. Água e Gás | 9 | R$ 96,3 bi | R$ 175,4 bi | CIA SANEAMENTO BASICO EST SAO PAULO SBSP3 |
+| Telecomunicações | 8 | R$ 91,1 bi | R$ 175,9 bi | TELEFÔNICA BRASIL S.A VIVT3 |
 | Bebidas e Fumo | 1 | R$ 88,2 bi | R$ 232,1 bi | AMBEV S.A. ABEV3 |
 | Petroquímicos e Borracha | 5 | R$ 81,7 bi | R$ 7,3 bi | BRASKEM S.A. BRKM3 |
 | Agricultura (Açúcar, Álcool e Cana) | 9 | R$ 78,2 bi | R$ 35,7 bi | COSAN S.A. CSAN3 |
-| Construção Civil, Mat. Constr. e Decoração | 39 | R$ 76,9 bi | R$ 68,0 bi | MRV ENGENHARIA E PARTICIPACOES S.A. MRVE3 |
+| Construção Civil, Mat. Constr. e Decoração | 39 | R$ 76,9 bi | R$ 67,6 bi | MRV ENGENHARIA E PARTICIPACOES S.A. MRVE3 |
 | Papel e Celulose | 3 | R$ 71,0 bi | R$ 78,9 bi | SUZANO S.A. SUZB3 |
 | Seguradoras e Corretoras | 6 | R$ 48,9 bi | R$ 158,8 bi | PORTO SEGURO S.A. PSSA3 |
 | Têxtil e Vestuário | 13 | R$ 45,8 bi | R$ 29,3 bi | AZZAS 2154 S.A. AZZA3 |

@@ -1,5 +1,5 @@
 ---
-title: CIA ESTADUAL DE DISTRIBUIÇÃO DE ENERGIA ELETRICA (CEED3) — análise financeira | Atlas Mercados
+title: CIA ESTADUAL DE DISTRIBUIÇÃO DE ENERGIA ELETRICA (CEED3) — análise financeira · financials and market cap | Atlas Mercados
 description: CIA ESTADUAL DE DISTRIBUIÇÃO DE ENERGIA ELETRICA (CEED3) teve receita líquida de R$ 6,2 bilhões e prejuízo líquido de R$ 704,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 580,2 milhões em 15/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 2,0 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CEED3
 ---

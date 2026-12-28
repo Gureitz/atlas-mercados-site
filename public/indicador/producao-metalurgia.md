@@ -1,5 +1,5 @@
 ---
-title: Produção da metalurgia — variação contra o mesmo mês do ano anterior: -3,9% (outubro de 2026) — Atlas Mercados
+title: Produção da metalurgia — variação contra o mesmo mês do ano anterior: -3,9% (outubro de 2026) · Brazil's basic metals output, change vs. same month a year earlier — Atlas Mercados
 description: A produção da metalurgia variou -3,9% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de 0,1%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de -1,2%.
 url: https://atlasmercados.com.br/indicador/producao-metalurgia
 ---

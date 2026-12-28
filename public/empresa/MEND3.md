@@ -1,5 +1,5 @@
 ---
-title: MENDES JUNIOR ENGENHARIA SA (MEND3) — análise financeira | Atlas Mercados
+title: MENDES JUNIOR ENGENHARIA SA (MEND3) — análise financeira · financials and market cap | Atlas Mercados
 description: MENDES JUNIOR ENGENHARIA SA (MEND3) teve receita líquida de R$ 2,6 milhões e prejuízo líquido de R$ 557,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/MEND3
 ---

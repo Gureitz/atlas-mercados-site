@@ -1,5 +1,5 @@
 ---
-title: TEGMA GESTÃO LOGÍSTICA SA (TGMA3) — análise financeira | Atlas Mercados
+title: TEGMA GESTÃO LOGÍSTICA SA (TGMA3) — análise financeira · financials and market cap | Atlas Mercados
 description: TEGMA GESTÃO LOGÍSTICA SA (TGMA3) teve receita líquida de R$ 2,2 bilhões e lucro líquido de R$ 243,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 388,6 milhões, margem EBITDA de 17,5% sobre a receita. O valor de mercado era de R$ 2,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,4 e P/VPA de 2,34 sobre o último exercício. Em 2025, distribuiu R$ 292,1 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/TGMA3
 ---
@@ -29,7 +29,7 @@ EN TEGMA GESTÃO LOGÍSTICA SA (TGMA3), a Brazilian listed company, reported net
 
 - Patrim. líq. · R$ 872,2 mi · 2025
 
-- ROE · 27,9% · LL / PL
+- ROE · 27,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

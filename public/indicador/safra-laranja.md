@@ -1,5 +1,5 @@
 ---
-title: Safra de laranja (estimativa): 14,8 milhões de toneladas (novembro de 2026) — Atlas Mercados
+title: Safra de laranja (estimativa): 14,8 milhões de toneladas (novembro de 2026) · Brazil's orange harvest estimate — Atlas Mercados
 description: A estimativa do IBGE para a safra de laranja de 2026 era de 14,8 milhões de toneladas em novembro de 2026, segundo o Levantamento Sistemático da Produção Agrícola (SIDRA, tabela 6588); no mês anterior, a estimativa era de 14,8 milhões de toneladas, e a primeira estimativa do ano, em janeiro de 2026, de 15,6 milhões de toneladas. A estimativa de dezembro para a safra de 2025 foi de 15,7 milhões de toneladas.
 url: https://atlasmercados.com.br/indicador/safra-laranja
 ---

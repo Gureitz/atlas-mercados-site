@@ -1,5 +1,5 @@
 ---
-title: BANCO PAN SA (BPAN4) — análise financeira | Atlas Mercados
+title: BANCO PAN SA (BPAN4) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO PAN SA (BPAN4) teve receitas da intermediação financeira de R$ 13,1 bilhões e lucro líquido de R$ 528,2 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 16,2 bilhões em 23/01/2026 (cotação da B3 × ações informadas à CVM), com P/L de 30,6 e P/VPA de 2,16 sobre o último exercício. Em 2024, distribuiu R$ 302,0 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 23/01/2026, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/BPAN4
 ---
@@ -29,7 +29,7 @@ EN BANCO PAN SA (BPAN4), a Brazilian listed company, reported financial intermed
 
 - Patrim. líq. · R$ 7,5 bi · 2024
 
-- ROE · 7,0% · LL / PL
+- ROE · 7,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

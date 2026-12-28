@@ -1,5 +1,5 @@
 ---
-title: TEKA TECELAGEM KUEHNRICH SA - EM RECUPERAÇÃO JUDICIAL (TEKA3) — análise financeira | Atlas Mercados
+title: TEKA TECELAGEM KUEHNRICH SA - EM RECUPERAÇÃO JUDICIAL (TEKA3) — análise financeira · financials and market cap | Atlas Mercados
 description: TEKA TECELAGEM KUEHNRICH SA - EM RECUPERAÇÃO JUDICIAL (TEKA3) teve receita líquida de R$ 361,4 milhões e lucro líquido de R$ 21,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 161,5 milhões, margem EBITDA de 44,7% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/TEKA3
 ---

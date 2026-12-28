@@ -1,5 +1,5 @@
 ---
-title: Vendas em hiper e supermercados (volume, 12 meses): 1,6% (outubro de 2026) — Atlas Mercados
+title: Vendas em hiper e supermercados (volume, 12 meses): 1,6% (outubro de 2026) · Brazil supermarket sales volume, 12-month change — Atlas Mercados
 description: O volume de vendas de hiper e supermercados variou 1,6% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de 4,2%. Um ano antes, até outubro de 2025, o acumulado era 1,4%.
 url: https://atlasmercados.com.br/indicador/vendas-supermercados
 ---

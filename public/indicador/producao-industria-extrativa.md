@@ -1,5 +1,5 @@
 ---
-title: Produção da indústria extrativa — variação contra o mês anterior: -0,3% (outubro de 2026) — Atlas Mercados
+title: Produção da indústria extrativa — variação contra o mês anterior: -0,3% (outubro de 2026) · Brazil's mining and extraction output, change vs. previous month — Atlas Mercados
 description: A produção da indústria extrativa variou -0,3% em outubro de 2026 em relação ao mês anterior, com ajuste sazonal, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); contra o mesmo mês do ano anterior, a variação foi de 1,6%, e no acumulado de 12 meses, de 5,5%.
 url: https://atlasmercados.com.br/indicador/producao-industria-extrativa
 ---

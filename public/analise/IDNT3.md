@@ -48,8 +48,8 @@ IDNT3 · B3 · CD_CVM 18414
 | 2021 | R$ 343,7 mi | R$ 50,9 mi | R$ 128,3 mi | R$ 430,0 mi |
 | 2022 | R$ 365,7 mi | R$ 9,8 mi | R$ 135,7 mi | R$ 496,6 mi |
 | 2023 | R$ 368,7 mi | R$ 15,4 mi | R$ 152,5 mi | R$ 516,5 mi |
-| 2024 | R$ 299 mil | -R$ 28 mil | R$ 122 mil | R$ 720 mil |
-| 2025 | R$ 292 mil | R$ 7 mil | R$ 135 mil | R$ 653 mil |
+| 2024 | R$ 298,8 mi | -R$ 27,8 mi | R$ 121,9 mi | R$ 719,7 mi |
+| 2025 | R$ 291,9 mi | R$ 7,0 mi | R$ 135,0 mi | R$ 653,1 mi |
 
 O RI publica o número gerencial (EBITDA ajustado, receita por segmento, volumes); a CVM publica o auditado no plano de contas oficial. Divergência entre os dois é esperada e é justamente o que vale investigar — não é erro de ingestão. Perfil completo: [/empresa/IDNT3](https://atlasmercados.com.br/empresa/IDNT3).
 

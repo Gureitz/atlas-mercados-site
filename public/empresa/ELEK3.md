@@ -1,5 +1,5 @@
 ---
-title: ELEKEIROZ S/A (ELEK3) — análise financeira | Atlas Mercados
+title: ELEKEIROZ S/A (ELEK3) — análise financeira · financials and market cap | Atlas Mercados
 description: ELEKEIROZ S/A (ELEK3) teve receita líquida de R$ 1,0 bilhão e lucro líquido de R$ 58,8 milhões no exercício de 2019 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2019, distribuiu R$ 13,5 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2019. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/ELEK3
 ---
@@ -29,7 +29,7 @@ EN ELEKEIROZ S/A (ELEK3), a Brazilian listed company, reported net revenue of BR
 
 - Patrim. líq. · R$ 233,1 mi · 2019
 
-- ROE · 25,2% · LL / PL
+- ROE · 25,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

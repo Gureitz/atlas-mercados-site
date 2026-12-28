@@ -1,5 +1,5 @@
 ---
-title: BRQ SOLUÇÕES EM INFORMÁTICA S.A. (BRQB3) — análise financeira | Atlas Mercados
+title: BRQ SOLUÇÕES EM INFORMÁTICA S.A. (BRQB3) — análise financeira · financials and market cap | Atlas Mercados
 description: BRQ SOLUÇÕES EM INFORMÁTICA S.A. (BRQB3) teve receita líquida de R$ 593,7 milhões e lucro líquido de R$ 68,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 268,3 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2014 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/BRQB3
 ---
@@ -29,7 +29,7 @@ EN BRQ SOLUÇÕES EM INFORMÁTICA S.A. (BRQB3), a Brazilian listed company, repo
 
 - Patrim. líq. · R$ 94,3 mi · 2025
 
-- ROE · 72,5% · LL / PL
+- ROE · 71,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

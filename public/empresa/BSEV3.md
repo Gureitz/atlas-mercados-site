@@ -1,5 +1,5 @@
 ---
-title: BIOSEV S.A. (BSEV3) — análise financeira | Atlas Mercados
+title: BIOSEV S.A. (BSEV3) — análise financeira · financials and market cap | Atlas Mercados
 description: BIOSEV S.A. (BSEV3) teve receita líquida de R$ 10,3 bilhões e lucro líquido de R$ 163,0 milhões no exercício de 2021 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2012 a 2021. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/BSEV3
 ---

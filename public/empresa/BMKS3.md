@@ -1,5 +1,5 @@
 ---
-title: BICICLETAS MONARK SA (BMKS3) — análise financeira | Atlas Mercados
+title: BICICLETAS MONARK SA (BMKS3) — análise financeira · financials and market cap | Atlas Mercados
 description: BICICLETAS MONARK SA (BMKS3) teve receita líquida de R$ 14,5 milhões e lucro líquido de R$ 59,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 70,4 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BMKS3
 ---
@@ -29,7 +29,7 @@ EN BICICLETAS MONARK SA (BMKS3), a Brazilian listed company, reported net revenu
 
 - Patrim. líq. · R$ 190,3 mi · 2025
 
-- ROE · 31,0% · LL / PL
+- ROE · 31,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

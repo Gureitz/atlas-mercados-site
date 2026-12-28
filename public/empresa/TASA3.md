@@ -1,5 +1,5 @@
 ---
-title: TAURUS ARMAS S.A. (TASA3) — análise financeira | Atlas Mercados
+title: TAURUS ARMAS S.A. (TASA3) — análise financeira · financials and market cap | Atlas Mercados
 description: TAURUS ARMAS S.A. (TASA3) teve receita líquida de R$ 1,5 bilhão e lucro líquido de R$ 17,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 105,9 milhões, margem EBITDA de 7,2% sobre a receita. O valor de mercado era de R$ 631,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 35,7 e P/VPA de 0,51 sobre o último exercício. Em 2025, distribuiu R$ 433.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/TASA3
 ---
@@ -29,7 +29,7 @@ EN TAURUS ARMAS S.A. (TASA3), a Brazilian listed company, reported net revenue o
 
 - Patrim. líq. · R$ 1,2 bi · 2025
 
-- ROE · 1,4% · LL / PL
+- ROE · 1,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

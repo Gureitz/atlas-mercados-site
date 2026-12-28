@@ -1,5 +1,5 @@
 ---
-title: CIA ENERGÉTICA DO RIO GRANDE DO NORTE (CSRN3) — análise financeira | Atlas Mercados
+title: CIA ENERGÉTICA DO RIO GRANDE DO NORTE (CSRN3) — análise financeira · financials and market cap | Atlas Mercados
 description: CIA ENERGÉTICA DO RIO GRANDE DO NORTE (CSRN3) teve receita líquida de R$ 4,2 bilhões e lucro líquido de R$ 683,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 950,0 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/CSRN3
 ---
@@ -29,7 +29,7 @@ EN CIA ENERGÉTICA DO RIO GRANDE DO NORTE (CSRN3), a Brazilian listed company, r
 
 - Patrim. líq. · R$ 1,7 bi · 2025
 
-- ROE · 41,1% · LL / PL
+- ROE · 41,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

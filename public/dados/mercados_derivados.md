@@ -1,5 +1,5 @@
 ---
-title: Estimativa — receita das classes do varejo por UF (rateio pelo CEMPRE) — dados em Parquet e CSV — Atlas Mercados
+title: Estimativa — receita das classes do varejo por UF (rateio pelo CEMPRE) — dados em Parquet e CSV · Estimate — retail class revenue by state (allocated by CEMPRE) — Atlas Mercados
 description: Estimativa — receita das classes do varejo por UF (rateio pelo CEMPRE): 1.080 linhas, referência 2024, em Parquet e CSV (estimativa do site, com método declarado), coletado em 15/10/2026.
 url: https://atlasmercados.com.br/dados/mercados_derivados
 ---

@@ -1,5 +1,5 @@
 ---
-title: COMPANHIA DE SANEAMENTO DE MINAS GERAIS (CSMG3) — análise financeira | Atlas Mercados
+title: COMPANHIA DE SANEAMENTO DE MINAS GERAIS (CSMG3) — análise financeira · financials and market cap | Atlas Mercados
 description: COMPANHIA DE SANEAMENTO DE MINAS GERAIS (CSMG3) teve receita líquida de R$ 8,3 bilhões e lucro líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,0 bilhões, margem EBITDA de 35,5% sobre a receita. O valor de mercado era de R$ 21,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 15,5 e P/VPA de 2,56 sobre o último exercício. Em 2025, distribuiu R$ 793,6 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/CSMG3
 ---
@@ -29,7 +29,7 @@ EN COMPANHIA DE SANEAMENTO DE MINAS GERAIS (CSMG3), a Brazilian listed company, 
 
 - Patrim. líq. · R$ 8,6 bi · 2025
 
-- ROE · 16,5% · LL / PL
+- ROE · 16,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

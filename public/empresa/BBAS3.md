@@ -1,5 +1,5 @@
 ---
-title: BANCO DO BRASIL S.A. (BBAS3) — análise financeira | Atlas Mercados
+title: BANCO DO BRASIL S.A. (BBAS3) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO DO BRASIL S.A. (BBAS3) teve receitas da intermediação financeira de R$ 319,5 bilhões e lucro líquido de R$ 16,8 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 82,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,0 e P/VPA de 0,44 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BBAS3
 ---
@@ -29,7 +29,7 @@ EN BANCO DO BRASIL S.A. (BBAS3), a Brazilian listed company, reported financial 
 
 - Patrim. líq. · R$ 193,6 bi · 2025
 
-- ROE · 8,7% · LL / PL
+- ROE · 7,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: LOJAS QUERO QUERO S.A. (LJQQ3) — análise financeira | Atlas Mercados
+title: LOJAS QUERO QUERO S.A. (LJQQ3) — análise financeira · financials and market cap | Atlas Mercados
 description: LOJAS QUERO QUERO S.A. (LJQQ3) teve receita líquida de R$ 2,8 bilhões e prejuízo líquido de R$ 161,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 156,7 milhões, margem EBITDA de 5,6% sobre a receita. O valor de mercado era de R$ 221,4 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,55 sobre o último exercício. Em 2024, distribuiu R$ 23,8 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025.
 url: https://atlasmercados.com.br/empresa/LJQQ3
 ---
@@ -29,7 +29,7 @@ EN LOJAS QUERO QUERO S.A. (LJQQ3), a Brazilian listed company, reported net reve
 
 - Patrim. líq. · R$ 404,9 mi · 2025
 
-- ROE · -40,0% · LL / PL
+- ROE · -40,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

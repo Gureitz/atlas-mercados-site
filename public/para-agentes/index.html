@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Para agentes de IA — como ler e citar o Atlas Mercados · For AI agents</title>
-<meta name="description" content="O Atlas Mercados pode ser lido por agentes de IA sem chave nem cadastro: páginas HTML com frase-resposta e versão Markdown (.md), 22 endpoints JSON/CSV estáticos descritos em /openapi.json e arquivos Parquet e CSV que o DuckDB consulta direto pela URL, sob CC BY 4.0.">
+<meta name="description" content="O Atlas Mercados pode ser lido por agentes de IA sem chave nem cadastro: páginas HTML com frase-resposta e versão Markdown (.md), 27 endpoints JSON/CSV estáticos descritos em /openapi.json e arquivos Parquet e CSV que o DuckDB consulta direto pela URL, sob CC BY 4.0.">
 <link rel="canonical" href="https://atlasmercados.com.br/para-agentes">
 <link rel="alternate" type="text/markdown" href="/para-agentes.md">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Atlas Mercados">
 <meta property="og:title" content="Para agentes de IA — como ler e citar o Atlas Mercados · For AI agents">
-<meta property="og:description" content="O Atlas Mercados pode ser lido por agentes de IA sem chave nem cadastro: páginas HTML com frase-resposta e versão Markdown (.md), 22 endpoints JSON/CSV estáticos descritos em /openapi.json e arquivos Parquet e CSV que o DuckDB consulta direto pela URL, sob CC BY 4.0.">
+<meta property="og:description" content="O Atlas Mercados pode ser lido por agentes de IA sem chave nem cadastro: páginas HTML com frase-resposta e versão Markdown (.md), 27 endpoints JSON/CSV estáticos descritos em /openapi.json e arquivos Parquet e CSV que o DuckDB consulta direto pela URL, sob CC BY 4.0.">
 <meta name="robots" content="index,follow,max-snippet:-1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -145,8 +145,8 @@
 <h1 class="page">Para agentes de IA <span style="color:var(--dim2);font-weight:400">· For AI agents</span></h1>
 <p class="sub">Arquivos estáticos, sem chave e sem limite além do CDN · <a href="/openapi.json" class="acc">openapi.json</a> ·
   <a href="/llms.txt" class="acc">llms.txt</a> · <a href="/sitemap.xml" class="acc">sitemap.xml</a></p>
-<p class="resposta" data-resposta>O Atlas Mercados pode ser lido por agentes de IA sem chave nem cadastro: páginas HTML com frase-resposta e versão Markdown (.md), 22 endpoints JSON/CSV estáticos descritos em /openapi.json e arquivos Parquet e CSV que o DuckDB consulta direto pela URL, sob CC BY 4.0.</p>
-<p class="resposta-en" lang="en" data-resposta-en><span class="mono">EN</span> Atlas Mercados can be read by AI agents with no key or sign-up: HTML pages with an answer sentence and a Markdown version (.md), 22 static JSON/CSV endpoints described in /openapi.json, and Parquet and CSV files that DuckDB queries straight from the URL, under CC BY 4.0.</p>
+<p class="resposta" data-resposta>O Atlas Mercados pode ser lido por agentes de IA sem chave nem cadastro: páginas HTML com frase-resposta e versão Markdown (.md), 27 endpoints JSON/CSV estáticos descritos em /openapi.json e arquivos Parquet e CSV que o DuckDB consulta direto pela URL, sob CC BY 4.0.</p>
+<p class="resposta-en" lang="en" data-resposta-en><span class="mono">EN</span> Atlas Mercados can be read by AI agents with no key or sign-up: HTML pages with an answer sentence and a Markdown version (.md), 27 static JSON/CSV endpoints described in /openapi.json, and Parquet and CSV files that DuckDB queries straight from the URL, under CC BY 4.0.</p>
 
 <div class="row1">
   <article class="panel">
@@ -156,7 +156,7 @@
         indicadores, companhias e conjuntos, também em inglês) e dados estruturados schema.org.</li>
       <li><b>Markdown</b>: acrescente <span class="mono">.md</span> a qualquer caminho
         (<a class="acc" href="/indicador/selic.md">/indicador/selic.md</a>; a inicial é <span class="mono">/index.md</span>).</li>
-      <li><b>JSON</b>: os 22 endpoints abaixo, descritos em <a class="acc" href="/openapi.json">/openapi.json</a>
+      <li><b>JSON</b>: os 27 endpoints abaixo, descritos em <a class="acc" href="/openapi.json">/openapi.json</a>
         com os valores válidos de cada parâmetro.</li>
       <li><b>Arquivos inteiros</b>: Parquet e CSV em <a class="acc" href="/dados">/dados</a>; o DuckDB lê direto pela URL.</li>
     </ol>
@@ -168,7 +168,7 @@
         indicator, company and dataset pages) and schema.org structured data.</li>
       <li><b>Markdown</b>: append <span class="mono">.md</span> to any path
         (<a class="acc" href="/indicador/selic.md">/indicador/selic.md</a>; home is <span class="mono">/index.md</span>).</li>
-      <li><b>JSON</b>: the 22 endpoints below, described in <a class="acc" href="/openapi.json">/openapi.json</a>
+      <li><b>JSON</b>: the 27 endpoints below, described in <a class="acc" href="/openapi.json">/openapi.json</a>
         with the valid values of every parameter.</li>
       <li><b>Bulk files</b>: Parquet and CSV under <a class="acc" href="/dados">/dados</a>; DuckDB reads them from the URL.</li>
     </ol>
@@ -195,6 +195,26 @@
     <tr><td class="l mono" style="font-size:11px">/companhias/setor/{slug}.json<br><span style="color:var(--dim2)">slug: 29 valores</span></td>
       <td class="l">Companhias de um setor da CVM, por receita, com valor de mercado.</td><td class="l" lang="en" style="color:var(--dim)">Listed companies in a CVM sector, ranked by revenue, with market capitalization.</td>
       <td class="l mono" style="font-size:11px"><a class="acc" href="/companhias/setor/bancos.json">/companhias/setor/bancos.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/rankings/{metrica}.json<br><span style="color:var(--dim2)">metrica: 10 valores</span></td>
+      <td class="l">Ranking das companhias negociadas na B3 por uma métrica (top 100), com valor de mercado, receita, lucro, ROE, P/L e DY.</td><td class="l" lang="en" style="color:var(--dim)">Ranking of B3-traded companies by one metric (top 100), with market cap, revenue, net income, ROE, P/E and dividend yield.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/rankings/valor-de-mercado.json">/rankings/valor-de-mercado.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/api/mercados/nowcast.json</td>
+      <td class="l">Vendas do varejo por UF estimadas até o último mês da PMC (nível da PAC 2024 × índice nominal da PMC).</td><td class="l" lang="en" style="color:var(--dim)">Retail sales by state estimated to the latest PMC month (PAC 2024 level × PMC nominal index).</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/api/mercados/nowcast.json">/api/mercados/nowcast.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/atualizacoes.json</td>
+      <td class="l">O que mudou desde a publicação anterior: indicadores com dado novo, conjuntos com período novo, páginas novas.</td><td class="l" lang="en" style="color:var(--dim)">What changed since the previous release: indicators with new data, datasets with a new period, new pages.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/atualizacoes.json">/atualizacoes.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/pib.json</td>
+      <td class="l">PIB do Brasil de 2024 em árvore (231 nós, do grande setor ao grupo da CNAE) com as maiores empresas.</td><td class="l" lang="en" style="color:var(--dim)">Brazil&#39;s 2024 GDP as a tree (231 nodes, from broad sector to CNAE group) with the largest companies.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/pib.json">/pib.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/pib/{no}.json<br><span style="color:var(--dim2)">no: 230 valores</span></td>
+      <td class="l">Um nó do PIB: valor adicionado, % do PIB, filhos, empresas (medido ou estimado, com a fonte), a mesma atividade em 7 países da OCDE e o cadastro CNPJ.</td><td class="l" lang="en" style="color:var(--dim)">One GDP node: value added, % of GDP, children, companies (measured or estimated, with source), the same activity in 7 OECD countries, and the CNPJ registry.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/pib/06.json">/pib/06.json</a></td></tr>
   
     <tr><td class="l mono" style="font-size:11px">/economia.json</td>
       <td class="l">PIB trimestral e panorama dos setores (IBGE).</td><td class="l" lang="en" style="color:var(--dim)">Quarterly GDP and overview of the sectors (IBGE).</td>

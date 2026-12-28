@@ -1,5 +1,5 @@
 ---
-title: Vendas de material de construção (volume, 12 meses): -2,1% (outubro de 2026) — Atlas Mercados
+title: Vendas de material de construção (volume, 12 meses): -2,1% (outubro de 2026) · Brazil building materials sales volume, 12-month change — Atlas Mercados
 description: O volume de vendas de material de construção variou -2,1% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8883); contra o mesmo mês do ano anterior, a variação foi de -10,4%. Um ano antes, até outubro de 2025, o acumulado era 0,6%.
 url: https://atlasmercados.com.br/indicador/vendas-material-construcao
 ---

@@ -1,5 +1,5 @@
 ---
-title: PETRÓLEO BRASILEIRO S.A. - PETROBRAS (PETR3) — análise financeira | Atlas Mercados
+title: PETRÓLEO BRASILEIRO S.A. - PETROBRAS (PETR3) — análise financeira · financials and market cap | Atlas Mercados
 description: PETRÓLEO BRASILEIRO S.A. - PETROBRAS (PETR3) teve receita líquida de R$ 497,5 bilhões e lucro líquido de R$ 110,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 230,0 bilhões, margem EBITDA de 46,2% sobre a receita. O valor de mercado era de R$ 568,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,2 e P/VPA de 1,37 sobre o último exercício. Em 2025, distribuiu R$ 42,3 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 5,4 GW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site. Pela participação nos contratos dos campos, produziu em média 3,41 milhões de barris de óleo equivalente por dia de 10/2025 a 09/2026 (2,62 milhões de barris de petróleo e 124,69 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
 url: https://atlasmercados.com.br/empresa/PETR3
 ---
@@ -29,7 +29,7 @@ EN PETRÓLEO BRASILEIRO S.A. - PETROBRAS (PETR3), a Brazilian listed company, re
 
 - Patrim. líq. · R$ 417,6 bi · 2025
 
-- ROE · 26,5% · LL / PL
+- ROE · 26,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

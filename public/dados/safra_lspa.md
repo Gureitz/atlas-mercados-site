@@ -1,5 +1,5 @@
 ---
-title: Safra do ano corrente — estimativas mensais do LSPA por produto e UF — dados em Parquet e CSV — Atlas Mercados
+title: Safra do ano corrente — estimativas mensais do LSPA por produto e UF — dados em Parquet e CSV · Current-year harvest — monthly LSPA estimates by product and state — Atlas Mercados
 description: Safra do ano corrente — estimativas mensais do LSPA por produto e UF: 131.600 linhas, de 2024-11 a 2026-11, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/safra_lspa
 ---

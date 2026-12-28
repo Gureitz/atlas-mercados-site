@@ -1,5 +1,5 @@
 ---
-title: PIB do Brasil (preços correntes): R$ 10,94 trilhões (2023) — Atlas Mercados
+title: PIB do Brasil (preços correntes): R$ 10,94 trilhões (2023) · Brazil's GDP at current prices — Atlas Mercados
 description: O PIB do Brasil a preços correntes foi de R$ 10,94 trilhões em 2023, segundo as Contas Regionais do IBGE (SIDRA, tabela 5938). Em 2022 havia sido R$ 10,08 trilhões.
 url: https://atlasmercados.com.br/indicador/pib
 ---

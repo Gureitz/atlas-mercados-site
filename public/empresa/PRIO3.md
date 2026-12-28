@@ -1,5 +1,5 @@
 ---
-title: PRIO S.A. (PRIO3) — análise financeira | Atlas Mercados
+title: PRIO S.A. (PRIO3) — análise financeira · financials and market cap | Atlas Mercados
 description: PRIO S.A. (PRIO3) teve receita líquida de R$ 15,6 bilhões e lucro líquido de R$ 2,3 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 49,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 1,91 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pela participação nos contratos dos campos, produziu em média 163,0 mil de barris de óleo equivalente por dia de 10/2025 a 09/2026 (153,4 mil de barris de petróleo e 1,53 milhão de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
 url: https://atlasmercados.com.br/empresa/PRIO3
 ---
@@ -29,7 +29,7 @@ EN PRIO S.A. (PRIO3), a Brazilian listed company, reported net revenue of BRL 15
 
 - Patrim. líq. · R$ 25,8 bi · 2025
 
-- ROE · 8,7% · LL / PL
+- ROE · 8,7% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

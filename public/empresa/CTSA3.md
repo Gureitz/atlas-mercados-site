@@ -1,5 +1,5 @@
 ---
-title: CIA TECIDOS SANTANENSE - EM RECUPERAÇÃO JUDICIAL (CTSA3) — análise financeira | Atlas Mercados
+title: CIA TECIDOS SANTANENSE - EM RECUPERAÇÃO JUDICIAL (CTSA3) — análise financeira · financials and market cap | Atlas Mercados
 description: CIA TECIDOS SANTANENSE - EM RECUPERAÇÃO JUDICIAL (CTSA3) teve receita líquida de R$ 35,6 milhões e prejuízo líquido de R$ 161,4 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 98,2 milhões, margem EBITDA de -276,3% sobre a receita. O valor de mercado era de R$ 42,6 milhões em 18/05/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,43 sobre o último exercício. A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 18/05/2026, segundo o COTAHIST).
 url: https://atlasmercados.com.br/empresa/CTSA3
 ---
@@ -29,7 +29,7 @@ EN CIA TECIDOS SANTANENSE - EM RECUPERAÇÃO JUDICIAL (CTSA3), a Brazilian liste
 
 - Patrim. líq. · R$ 99,1 mi · 2024
 
-- ROE · -162,8% · LL / PL
+- ROE · -162,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: QUALICORP CONSULTORIA E CORRETORA DE SEGUROS S.A. (QUAL3) — análise financeira | Atlas Mercados
+title: QUALICORP CONSULTORIA E CORRETORA DE SEGUROS S.A. (QUAL3) — análise financeira · financials and market cap | Atlas Mercados
 description: QUALICORP CONSULTORIA E CORRETORA DE SEGUROS S.A. (QUAL3) teve receitas operacionais de R$ 1,4 bilhão e lucro líquido de R$ 17,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 477,1 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 44,7 e P/VPA de 0,37 sobre o último exercício. Em 2025, distribuiu R$ 2,6 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/QUAL3
 ---
@@ -29,7 +29,7 @@ EN QUALICORP CONSULTORIA E CORRETORA DE SEGUROS S.A. (QUAL3), a Brazilian listed
 
 - Patrim. líq. · R$ 1,3 bi · 2025
 
-- ROE · 1,3% · LL / PL
+- ROE · 0,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: KLABIN S.A. (KLBN11) — análise financeira | Atlas Mercados
+title: KLABIN S.A. (KLBN11) — análise financeira · financials and market cap | Atlas Mercados
 description: KLABIN S.A. (KLBN11) teve receita líquida de R$ 20,7 bilhões e lucro líquido de R$ 1,7 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 9,5 bilhões, margem EBITDA de 45,8% sobre a receita. O valor de mercado era de R$ 17,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,5 e P/VPA de 2,22 sobre o último exercício. Em 2025, distribuiu R$ 2,1 bilhões em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 668 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/KLBN11
 ---
@@ -29,7 +29,7 @@ EN KLABIN S.A. (KLBN11), a Brazilian listed company, reported net revenue of BRL
 
 - Patrim. líq. · R$ 14,4 bi · 2025
 
-- ROE · 11,7% · LL / PL
+- ROE · 21,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

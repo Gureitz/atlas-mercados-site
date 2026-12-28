@@ -1,5 +1,5 @@
 ---
-title: Vendas de hiper, supermercados e alimentos (volume, 12 meses): 1,5% (outubro de 2026) — Atlas Mercados
+title: Vendas de hiper, supermercados e alimentos (volume, 12 meses): 1,5% (outubro de 2026) · Brazil food and supermarket sales volume, 12-month change — Atlas Mercados
 description: O volume de vendas de hiper, supermercados, produtos alimentícios, bebidas e fumo variou 1,5% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de 3,9%. Um ano antes, até outubro de 2025, o acumulado era 1,0%.
 url: https://atlasmercados.com.br/indicador/vendas-alimentos
 ---

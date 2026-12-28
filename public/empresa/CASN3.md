@@ -1,5 +1,5 @@
 ---
-title: CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN (CASN3) — análise financeira | Atlas Mercados
+title: CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN (CASN3) — análise financeira · financials and market cap | Atlas Mercados
 description: CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN (CASN3) teve receita líquida de R$ 2,2 bilhões e lucro líquido de R$ 387,1 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,8 bilhões em 23/11/2026 (cotação da B3 × ações informadas à CVM), com P/L de 14,9 e P/VPA de 2,22 sobre o último exercício. Em 2025, distribuiu R$ 143,9 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/CASN3
 ---
@@ -29,7 +29,7 @@ EN CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN (CASN3), a Brazilian listed company, 
 
 - Patrim. líq. · R$ 2,6 bi · 2025
 
-- ROE · 14,9% · LL / PL
+- ROE · 14,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

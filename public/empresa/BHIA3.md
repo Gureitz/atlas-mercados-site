@@ -1,5 +1,5 @@
 ---
-title: GRUPO CASAS BAHIA S.A. - EM RECUPERAÇÃO JUDICIAL (BHIA3) — análise financeira | Atlas Mercados
+title: GRUPO CASAS BAHIA S.A. - EM RECUPERAÇÃO JUDICIAL (BHIA3) — análise financeira · financials and market cap | Atlas Mercados
 description: GRUPO CASAS BAHIA S.A. - EM RECUPERAÇÃO JUDICIAL (BHIA3) teve receita líquida de R$ 29,2 bilhões e prejuízo líquido de R$ 3,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,4 bilhões, margem EBITDA de 8,2% sobre a receita. O valor de mercado era de R$ 608,3 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,22 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BHIA3
 ---
@@ -29,7 +29,7 @@ EN GRUPO CASAS BAHIA S.A. - EM RECUPERAÇÃO JUDICIAL (BHIA3), a Brazilian liste
 
 - Patrim. líq. · R$ 2,8 bi · 2025
 
-- ROE · -107,7% · LL / PL
+- ROE · -107,7% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

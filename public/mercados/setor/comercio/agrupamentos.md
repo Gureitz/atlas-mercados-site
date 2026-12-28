@@ -21,6 +21,8 @@ Brasil · IBGE · PAC 2024 · PMC até 10/2026 · Contas Regionais 2021 · dados
 
 - PMC · volume 12 m · +1,7% · varejo · acum. até 10/2026 · t/8880
 
+Quanto o varejo de cada UF vende hoje, antes da próxima PAC: [nowcast do varejo por UF](https://atlasmercados.com.br/mercados/nowcast) (PAC 2024 × PMC, estimativa do site).
+
 ## Tamanho por segmento — Comércio (total) · agrupamentos da PAC · Brasil · PAC 2024 · Brasil = soma das UFs (calc.)
 
 | Segmento | Share do Comércio (total) | Receita bruta de revenda R$ | Unidades locais un. | Empresas un. | Margem de comercialização R$ |
@@ -201,11 +203,11 @@ Metodologia & fonte. Tudo vem do IBGE pela API do SIDRA, como publicado, uma lin
 | agro_municipios | t/3939 | PPM — rebanhos por município, 2025 | 2025–2025 | 47.453 | Cabeças · Mil Reais × 1.000 → R$; células '-' (zero) não guardadas | 2026-12-28T11:27 | parquetcsv |
 | agro_municipios | t/5457 | PAM — lavouras por município, 2025 | 2025–2025 | 421.824 | Hectares; R$; Toneladas · Mil Reais × 1.000 → R$; células '-' (zero) não guardadas | 2026-12-28T11:27 | parquetcsv |
 | agro_municipios | t/74 | PPM — produção de origem animal por município, 2025 | 2025–2025 | 34.102 | Mil dúzias; Mil litros; Quilogramas; R$ · Mil Reais × 1.000 → R$; células '-' (zero) não guardadas | 2026-12-28T11:27 | parquetcsv |
-| aneel_samp | t/samp | ANEEL — SAMP, mercado das distribuidoras | 2024-01-01–2026-09-01 | 1.079.868 | a do rótulo do detalhe (kWh, kW, R$, %, consumidores) · nenhuma; somado sobre modalidade tarifária, subgrupo, posto, subclasse e acessante | 2026-12-28T11:17 | parquetcsv |
-| aneel_siga | t/siga | ANEEL — SIGA, empreendimentos de geração e proprietários | 2026-12-01–2026-12-01 | 25.347 | kW · nenhuma; proprietários do texto da fonte, uma linha por usina × dono; raiz do CNPJ do dono pelo nome quando a fonte não traz o CNPJ (dono_vinculo) | 2026-12-28T15:32 | parquetcsv |
+| aneel_samp | t/samp | ANEEL — SAMP, mercado das distribuidoras | 2024-01-01–2026-09-01 | 1.079.868 | a do rótulo do detalhe (kWh, kW, R$, %, consumidores) · nenhuma; somado sobre modalidade tarifária, subgrupo, posto, subclasse e acessante | 2026-12-28T17:44 | parquetcsv |
+| aneel_siga | t/siga | ANEEL — SIGA, empreendimentos de geração e proprietários | 2026-12-01–2026-12-01 | 25.347 | kW · nenhuma; proprietários do texto da fonte, uma linha por usina × dono; raiz do CNPJ do dono pelo nome quando a fonte não traz o CNPJ (dono_vinculo) | 2026-12-28T17:43 | parquetcsv |
 | aneel_societaria | t/polimero | ANEEL — composição societária dos agentes (Polímero), participações diretas | 2020-09-30–2026-09-30 | 7.520 | % efetivo no agente declarante · fatia direta = efetiva do sócio ÷ efetiva do elo acima; formulário mais novo de cada empresa-pai | 2026-10-27T00:16 | parquetcsv |
 | anp_campos | t/campo_concessionarios | ANP — campos de produção e concessionários (participação e operador) | 2026-10-27–2026-10-27 | 536 | % · ÷100; grupo econômico pela razão social na relação país de origem | 2026-10-27T11:48 | parquetcsv |
-| anp_producao | t/producao_poco | ANP — produção de petróleo e gás por campo e mês | 2025-01-01–2026-09-01 | 5.690 | m³ (óleo, condensado, água) e mil m³ (gás) · somado por campo e mês; boe = (óleo + condensado + gás em mil m³) × 6,2898 | 2026-12-28T11:17 | parquetcsv |
+| anp_producao | t/producao_poco | ANP — produção de petróleo e gás por campo e mês | 2025-01-01–2026-09-01 | 5.690 | m³ (óleo, condensado, água) e mil m³ (gás) · somado por campo e mês; boe = (óleo + condensado + gás em mil m³) × 6,2898 | 2026-12-28T17:44 | parquetcsv |
 | calendario | t/v3/calendario | Calendário de divulgações do IBGE | 2026-11-27–2027-03-23 | 51 | data e hora de divulgação · nenhuma | 2026-12-28T11:27 |  |
 | cempre | t/9528 | CEMPRE — unidades locais, pessoal e salários do varejo (divisão 47) por UF | 2022–2024 | 15.456 | Mil Reais; Pessoas; Unidades · Mil Reais × 1000 → R$ | 2026-10-15T20:33 | parquetcsv |
 | cempre_municipios | t/9528 | CEMPRE — unidades locais, pessoal ocupado e salários por município × seção e divisão CNAE, 2024 | 2024–2024 | 1.030.022 | Unidades; Pessoas; Mil Reais · Mil Reais × 1.000 → R$; células '-' (zero) não guardadas | 2026-12-28T11:23 | parquetcsv |

@@ -1,5 +1,5 @@
 ---
-title: Juros do consignado: 28,28% ao ano (outubro de 2026) — Atlas Mercados
+title: Juros do consignado: 28,28% ao ano (outubro de 2026) · Payroll-deductible loan rate — Atlas Mercados
 description: A taxa média de juros das novas operações de crédito pessoal consignado foi de 28,28% ao ano em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20747); um ano antes, em outubro de 2025, era de 27,19% ao ano.
 url: https://atlasmercados.com.br/indicador/juros-consignado
 ---

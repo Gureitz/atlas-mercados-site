@@ -1,5 +1,5 @@
 ---
-title: Pesquisa Anual de Serviços — receita, valor adicionado, pessoal e empresas por segmento e UF — dados em Parquet e CSV — Atlas Mercados
+title: Pesquisa Anual de Serviços — receita, valor adicionado, pessoal e empresas por segmento e UF — dados em Parquet e CSV · Annual Services Survey (PAS) — revenue, value added, employment and firms by segment and state — Atlas Mercados
 description: Pesquisa Anual de Serviços — receita, valor adicionado, pessoal e empresas por segmento e UF: 3.236 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/economia_servicos_pas
 ---

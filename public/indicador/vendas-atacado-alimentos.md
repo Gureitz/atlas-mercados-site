@@ -1,5 +1,5 @@
 ---
-title: Vendas do atacado alimentício (volume, 12 meses): 1,6% (outubro de 2026) — Atlas Mercados
+title: Vendas do atacado alimentício (volume, 12 meses): 1,6% (outubro de 2026) · Brazil food wholesale sales volume, 12-month change — Atlas Mercados
 description: O volume de vendas de atacado especializado em produtos alimentícios, bebidas e fumo variou 1,6% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8883); contra o mesmo mês do ano anterior, a variação foi de -1,9%. Um ano antes, até outubro de 2025, o acumulado era -4,9%.
 url: https://atlasmercados.com.br/indicador/vendas-atacado-alimentos
 ---

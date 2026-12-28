@@ -1,5 +1,5 @@
 ---
-title: Transporte rodoviário de cargas — variação contra o mesmo mês do ano anterior: -5,3% (outubro de 2026) — Atlas Mercados
+title: Transporte rodoviário de cargas — variação contra o mesmo mês do ano anterior: -5,3% (outubro de 2026) · Brazil's road freight transport, change vs. same month a year earlier — Atlas Mercados
 description: O volume do transporte rodoviário de cargas variou -5,3% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de 0,6%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 3,8%.
 url: https://atlasmercados.com.br/indicador/servicos-transporte-rodoviario-cargas
 ---

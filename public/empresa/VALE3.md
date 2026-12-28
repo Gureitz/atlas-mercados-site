@@ -1,5 +1,5 @@
 ---
-title: VALE S.A. (VALE3) — análise financeira | Atlas Mercados
+title: VALE S.A. (VALE3) — análise financeira · financials and market cap | Atlas Mercados
 description: VALE S.A. (VALE3) teve receita líquida de R$ 213,6 bilhões e lucro líquido de R$ 11,8 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 49,3 bilhões, margem EBITDA de 23,1% sobre a receita. O valor de mercado era de R$ 234,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 17,0 e P/VPA de 1,27 sobre o último exercício. Em 2025, distribuiu R$ 32,5 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 2,9 GW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/VALE3
 ---
@@ -29,7 +29,7 @@ EN VALE S.A. (VALE3), a Brazilian listed company, reported net revenue of BRL 21
 
 - Patrim. líq. · R$ 188,9 bi · 2025
 
-- ROE · 6,3% · LL / PL
+- ROE · 7,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

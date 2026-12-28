@@ -1,5 +1,5 @@
 ---
-title: Dívida bruta do governo geral: 83,28% do PIB (outubro de 2026) — Atlas Mercados
+title: Dívida bruta do governo geral: 83,28% do PIB (outubro de 2026) · Brazil's general government gross debt — Atlas Mercados
 description: A dívida bruta do governo geral estava em 83,28% do PIB em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 13762). Um ano antes, em outubro de 2025, era 77,89% do PIB.
 url: https://atlasmercados.com.br/indicador/divida-bruta
 ---

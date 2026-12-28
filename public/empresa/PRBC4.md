@@ -1,5 +1,5 @@
 ---
-title: PARANA BANCO S.A. (PRBC4) — análise financeira | Atlas Mercados
+title: PARANA BANCO S.A. (PRBC4) — análise financeira · financials and market cap | Atlas Mercados
 description: PARANA BANCO S.A. (PRBC4) teve receitas da intermediação financeira de R$ 2,1 bilhões e lucro líquido de R$ 125,3 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/PRBC4
 ---
@@ -29,7 +29,7 @@ EN PARANA BANCO S.A. (PRBC4), a Brazilian listed company, reported financial int
 
 - Patrim. líq. · R$ 1,3 bi · 2025
 
-- ROE · 10,0% · LL / PL
+- ROE · 10,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

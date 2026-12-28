@@ -1,5 +1,5 @@
 ---
-title: SÃO MARTINHO SA (SMTO3) — análise financeira | Atlas Mercados
+title: SÃO MARTINHO SA (SMTO3) — análise financeira · financials and market cap | Atlas Mercados
 description: SÃO MARTINHO SA (SMTO3) teve receita líquida de R$ 7,4 bilhões e lucro líquido de R$ 836,2 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,6 e P/VPA de 0,75 sobre o último exercício. Em 2026, distribuiu R$ 219,9 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 335 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/SMTO3
 ---
@@ -29,7 +29,7 @@ EN SÃO MARTINHO SA (SMTO3), a Brazilian listed company, reported net revenue of
 
 - Patrim. líq. · R$ 7,4 bi · 2026
 
-- ROE · 11,4% · LL / PL
+- ROE · 11,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

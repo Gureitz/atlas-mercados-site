@@ -1,5 +1,5 @@
 ---
-title: Concessões de crédito no mês: R$ 703,9 bilhões (outubro de 2026) — Atlas Mercados
+title: Concessões de crédito no mês: R$ 703,9 bilhões (outubro de 2026) · New credit operations in the month — Atlas Mercados
 description: As concessões de crédito (novas operações contratadas no sistema financeiro) somaram R$ 703,9 bilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20631); em outubro de 2025, haviam somado R$ 691,7 bilhões.
 url: https://atlasmercados.com.br/indicador/concessoes-credito
 ---

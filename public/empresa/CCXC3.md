@@ -1,5 +1,5 @@
 ---
-title: CCX CARVÃO DA COLOMBIA S.A. - EM LIQUIDAÇÃO (CCXC3) — análise financeira | Atlas Mercados
+title: CCX CARVÃO DA COLOMBIA S.A. - EM LIQUIDAÇÃO (CCXC3) — análise financeira · financials and market cap | Atlas Mercados
 description: CCX CARVÃO DA COLOMBIA S.A. - EM LIQUIDAÇÃO (CCXC3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 8,0 milhões no exercício de 2022 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2012 a 2022. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/CCXC3
 ---

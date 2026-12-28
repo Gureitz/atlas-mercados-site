@@ -1,5 +1,5 @@
 ---
-title: WETZEL S.A. (MWET3) — análise financeira | Atlas Mercados
+title: WETZEL S.A. (MWET3) — análise financeira · financials and market cap | Atlas Mercados
 description: WETZEL S.A. (MWET3) teve receita líquida de R$ 197,6 milhões e prejuízo líquido de R$ 28,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,1 milhões, margem EBITDA de 1,6% sobre a receita. O valor de mercado era de R$ 41,5 milhões em 09/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 6,28 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/MWET3
 ---
@@ -29,7 +29,7 @@ EN WETZEL S.A. (MWET3), a Brazilian listed company, reported net revenue of BRL 
 
 - Patrim. líq. · R$ 6,6 mi · 2025
 
-- ROE · -432,6% · LL / PL
+- ROE · -432,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

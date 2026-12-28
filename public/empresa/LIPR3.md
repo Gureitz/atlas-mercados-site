@@ -1,5 +1,5 @@
 ---
-title: ELETROBRÁS PARTICIPAÇÕES S.A. - ELETROPAR (LIPR3) — análise financeira | Atlas Mercados
+title: ELETROBRÁS PARTICIPAÇÕES S.A. - ELETROPAR (LIPR3) — análise financeira · financials and market cap | Atlas Mercados
 description: ELETROBRÁS PARTICIPAÇÕES S.A. - ELETROPAR (LIPR3) teve receita líquida de R$ 0 e lucro líquido de R$ 26,0 milhões no exercício de 2024 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2024, distribuiu R$ 16,7 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 27/05/2025, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/LIPR3
 ---
@@ -29,7 +29,7 @@ EN ELETROBRÁS PARTICIPAÇÕES S.A. - ELETROPAR (LIPR3), a Brazilian listed comp
 
 - Patrim. líq. · R$ 226,9 mi · 2024
 
-- ROE · 11,5% · LL / PL
+- ROE · 11,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

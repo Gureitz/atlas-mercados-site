@@ -1,5 +1,5 @@
 ---
-title: ALLOS S.A. (ALOS3) — análise financeira | Atlas Mercados
+title: ALLOS S.A. (ALOS3) — análise financeira · financials and market cap | Atlas Mercados
 description: ALLOS S.A. (ALOS3) teve receita líquida de R$ 2,9 bilhões e lucro líquido de R$ 945,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,2 bilhões, margem EBITDA de 76,0% sobre a receita. O valor de mercado era de R$ 13,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 16,5 e P/VPA de 1,05 sobre o último exercício. Em 2025, distribuiu R$ 932,5 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/ALOS3
 ---
@@ -29,7 +29,7 @@ EN ALLOS S.A. (ALOS3), a Brazilian listed company, reported net revenue of BRL 2
 
 - Patrim. líq. · R$ 13,9 bi · 2025
 
-- ROE · 6,8% · LL / PL
+- ROE · 6,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: BANCO VOITER S.A. (IDVL3) — análise financeira | Atlas Mercados
+title: BANCO VOITER S.A. (IDVL3) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO VOITER S.A. (IDVL3) teve receitas da intermediação financeira de R$ 109,4 milhões e prejuízo líquido de R$ 17,7 milhões no exercício de 2019 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2019. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/IDVL3
 ---
@@ -29,7 +29,7 @@ EN BANCO VOITER S.A. (IDVL3), a Brazilian listed company, reported financial int
 
 - Patrim. líq. · R$ 512,3 mi · 2019
 
-- ROE · -3,4% · LL / PL
+- ROE · -4,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

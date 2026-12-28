@@ -1,5 +1,5 @@
 ---
-title: FIBRIA CELULOSE S.A. (FIBR3) — análise financeira | Atlas Mercados
+title: FIBRIA CELULOSE S.A. (FIBR3) — análise financeira · financials and market cap | Atlas Mercados
 description: FIBRIA CELULOSE S.A. (FIBR3) teve receita líquida de R$ 18,3 bilhões e lucro líquido de R$ 3,1 bilhões no exercício de 2018 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 9,4 bilhões, margem EBITDA de 51,2% sobre a receita. Em 2018, distribuiu R$ 3,5 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2018. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/FIBR3
 ---
@@ -29,7 +29,7 @@ EN FIBRIA CELULOSE S.A. (FIBR3), a Brazilian listed company, reported net revenu
 
 - Patrim. líq. · R$ 14,2 bi · 2018
 
-- ROE · 21,5% · LL / PL
+- ROE · 21,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

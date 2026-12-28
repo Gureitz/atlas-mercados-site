@@ -30,7 +30,7 @@ url: https://atlasmercados.com.br/companhias/setor/servicos-transporte-e-logisti
 | 15 | ALPK3 | ALLPARK EMPREENDIMENTOS, PARTICIPAÇÕES E SERVIÇOS S.A. | R$ 1,9 bi | R$ 14,1 mi | 0,8% | R$ 844,3 mi | 119,7× | 2,4× | 0,2% | 2025 |
 | 16 | MILS3 | MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A. | R$ 1,8 bi | R$ 301,3 mi | 16,4% | R$ 3,9 bi | 13,0× | 2,5× | 6,5% | 2025 |
 | 17 | TPIS3 | TPI - TRIUNFO PARTICIP. E INVEST. S.A. holding | R$ 1,1 bi | -R$ 402,7 mi | -38,2% | R$ 717,2 mi | n/d | 1,4× | 3,3% | 2025 |
-| 18 | SEQL3 | SEQUOIA LOGÍSTICA E TRANSPORTES S.A. | R$ 592,9 mi | -R$ 195,4 mi | -33,0% | R$ 31,3 bi | n/d | n/d | n/d | 2025 |
+| 18 | SEQL3 | SEQUOIA LOGÍSTICA E TRANSPORTES S.A. | R$ 592,9 mi | -R$ 195,4 mi | -33,0% | R$ 208,5 mi | n/d | n/d | n/d | 2025 |
 
 Setor de atividade do cadastro da CVM, com as holdings do setor ("Emp. Adm. Part.") juntadas a ele. Receita é a conta 3.01 da DRE (nos bancos, receitas da intermediação financeira); valor de mercado é o último preço da B3 × ações informadas à CVM; P/L e P/VPA só com lucro e patrimônio positivos. Veja também os [mercados do IBGE](https://atlasmercados.com.br/mercados), que medem o setor inteiro, não só as listadas.
 

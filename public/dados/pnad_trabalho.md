@@ -1,5 +1,5 @@
 ---
-title: Mercado de trabalho por UF — desocupação, informalidade, rendimento e ocupação (PNAD Contínua) — dados em Parquet e CSV — Atlas Mercados
+title: Mercado de trabalho por UF — desocupação, informalidade, rendimento e ocupação (PNAD Contínua) — dados em Parquet e CSV · Labor market by state — unemployment, informality, income and employment (PNAD Contínua) — Atlas Mercados
 description: Mercado de trabalho por UF — desocupação, informalidade, rendimento e ocupação (PNAD Contínua): 32.816 linhas, de 2012-01 a 2026-09, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/pnad_trabalho
 ---

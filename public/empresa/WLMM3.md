@@ -1,5 +1,5 @@
 ---
-title: WLM PART. E COMÉRCIO DE MÁQUINAS E VEÍCULOS S.A. (WLMM3) — análise financeira | Atlas Mercados
+title: WLM PART. E COMÉRCIO DE MÁQUINAS E VEÍCULOS S.A. (WLMM3) — análise financeira · financials and market cap | Atlas Mercados
 description: WLM PART. E COMÉRCIO DE MÁQUINAS E VEÍCULOS S.A. (WLMM3) teve receita líquida de R$ 3,0 bilhões e lucro líquido de R$ 86,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 194,2 milhões, margem EBITDA de 6,4% sobre a receita. O valor de mercado era de R$ 589,3 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,8 e P/VPA de 0,76 sobre o último exercício. Em 2025, distribuiu R$ 82,9 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/WLMM3
 ---
@@ -29,7 +29,7 @@ EN WLM PART. E COMÉRCIO DE MÁQUINAS E VEÍCULOS S.A. (WLMM3), a Brazilian list
 
 - Patrim. líq. · R$ 775,3 mi · 2025
 
-- ROE · 11,2% · LL / PL
+- ROE · 11,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

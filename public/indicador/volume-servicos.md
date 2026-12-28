@@ -1,5 +1,5 @@
 ---
-title: Volume de serviços — variação contra o mês anterior: -0,3% (outubro de 2026) — Atlas Mercados
+title: Volume de serviços — variação contra o mês anterior: -0,3% (outubro de 2026) · Brazil's services volume, change vs. previous month — Atlas Mercados
 description: O volume de serviços no Brasil variou -0,3% em outubro de 2026 em relação ao mês anterior, com ajuste sazonal, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 5906); contra o mesmo mês do ano anterior, a variação foi de -1,3%, e no acumulado de 12 meses, de 1,5%.
 url: https://atlasmercados.com.br/indicador/volume-servicos
 ---

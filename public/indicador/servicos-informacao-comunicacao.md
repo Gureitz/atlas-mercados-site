@@ -1,5 +1,5 @@
 ---
-title: Serviços de informação e comunicação — variação contra o mesmo mês do ano anterior: -0,2% (outubro de 2026) — Atlas Mercados
+title: Serviços de informação e comunicação — variação contra o mesmo mês do ano anterior: -0,2% (outubro de 2026) · Brazil's information and communication services, change vs. same month a year earlier — Atlas Mercados
 description: O volume dos serviços de informação e comunicação variou -0,2% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de 5,1%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 5,9%.
 url: https://atlasmercados.com.br/indicador/servicos-informacao-comunicacao
 ---

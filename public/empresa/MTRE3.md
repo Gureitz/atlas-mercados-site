@@ -1,5 +1,5 @@
 ---
-title: MITRE REALTY EMPREENDIMENTOS E PARTICIPAÇÕES S.A. (MTRE3) — análise financeira | Atlas Mercados
+title: MITRE REALTY EMPREENDIMENTOS E PARTICIPAÇÕES S.A. (MTRE3) — análise financeira · financials and market cap | Atlas Mercados
 description: MITRE REALTY EMPREENDIMENTOS E PARTICIPAÇÕES S.A. (MTRE3) teve receita líquida de R$ 1,1 bilhão e lucro líquido de R$ 78,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 99,5 milhões, margem EBITDA de 9,4% sobre a receita. O valor de mercado era de R$ 330,0 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,1 e P/VPA de 0,33 sobre o último exercício. Em 2025, distribuiu R$ 48,0 milhões em dividendos (DMPL). A série anual disponível vai de 2018 a 2025.
 url: https://atlasmercados.com.br/empresa/MTRE3
 ---
@@ -29,7 +29,7 @@ EN MITRE REALTY EMPREENDIMENTOS E PARTICIPAÇÕES S.A. (MTRE3), a Brazilian list
 
 - Patrim. líq. · R$ 1,1 bi · 2025
 
-- ROE · 7,4% · LL / PL
+- ROE · 5,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

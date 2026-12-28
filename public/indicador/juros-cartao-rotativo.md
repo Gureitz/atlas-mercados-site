@@ -1,5 +1,5 @@
 ---
-title: Juros do cartão de crédito rotativo: 445,99% ao ano (outubro de 2026) — Atlas Mercados
+title: Juros do cartão de crédito rotativo: 445,99% ao ano (outubro de 2026) · Revolving credit card rate — Atlas Mercados
 description: A taxa média de juros das novas operações de crédito do cartão de crédito rotativo de pessoas físicas foi de 445,99% ao ano em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 22022); um ano antes, em outubro de 2025, era de 447,09% ao ano.
 url: https://atlasmercados.com.br/indicador/juros-cartao-rotativo
 ---

@@ -1,5 +1,5 @@
 ---
-title: HUMBERG AGRIBRASIL COMÉRCIO E EXPORTAÇÃO DE GRÃOS S.A (GRAO3) — análise financeira | Atlas Mercados
+title: HUMBERG AGRIBRASIL COMÉRCIO E EXPORTAÇÃO DE GRÃOS S.A (GRAO3) — análise financeira · financials and market cap | Atlas Mercados
 description: HUMBERG AGRIBRASIL COMÉRCIO E EXPORTAÇÃO DE GRÃOS S.A (GRAO3) teve receita líquida de R$ 2,2 bilhões e lucro líquido de R$ 27,3 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 160,6 milhões, margem EBITDA de 7,3% sobre a receita. Em 2023, distribuiu R$ 684.000 em dividendos (DMPL). A série anual disponível vai de 2020 a 2024. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/GRAO3
 ---
@@ -29,7 +29,7 @@ EN HUMBERG AGRIBRASIL COMÉRCIO E EXPORTAÇÃO DE GRÃOS S.A (GRAO3), a Brazilia
 
 - Patrim. líq. · R$ 227,8 mi · 2024
 
-- ROE · 12,0% · LL / PL
+- ROE · 16,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

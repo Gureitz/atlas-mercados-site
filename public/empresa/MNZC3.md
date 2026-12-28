@@ -1,5 +1,5 @@
 ---
-title: TERMINAL GARAGEM MENEZES CORTES SA (MNZC3) — análise financeira | Atlas Mercados
+title: TERMINAL GARAGEM MENEZES CORTES SA (MNZC3) — análise financeira · financials and market cap | Atlas Mercados
 description: TERMINAL GARAGEM MENEZES CORTES SA (MNZC3) teve receita líquida de R$ 22,6 milhões e lucro líquido de R$ 13,1 milhões no exercício de 2024 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2023, distribuiu R$ 630.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/MNZC3
 ---
@@ -29,7 +29,7 @@ EN TERMINAL GARAGEM MENEZES CORTES SA (MNZC3), a Brazilian listed company, repor
 
 - Patrim. líq. · R$ 84,3 mi · 2024
 
-- ROE · 15,5% · LL / PL
+- ROE · 15,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

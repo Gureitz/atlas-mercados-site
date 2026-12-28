@@ -1,5 +1,5 @@
 ---
-title: ELEKTRO REDES S.A. (EKTR3) — análise financeira | Atlas Mercados
+title: ELEKTRO REDES S.A. (EKTR3) — análise financeira · financials and market cap | Atlas Mercados
 description: ELEKTRO REDES S.A. (EKTR3) teve receita líquida de R$ 10,0 bilhões e lucro líquido de R$ 958,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 8,1 bilhões em 21/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,5 e P/VPA de 3,99 sobre o último exercício. Em 2025, distribuiu R$ 938,0 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 3,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/EKTR3
 ---
@@ -29,7 +29,7 @@ EN ELEKTRO REDES S.A. (EKTR3), a Brazilian listed company, reported net revenue 
 
 - Patrim. líq. · R$ 2,0 bi · 2025
 
-- ROE · 46,9% · LL / PL
+- ROE · 46,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

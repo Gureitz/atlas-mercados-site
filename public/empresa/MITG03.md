@@ -1,5 +1,5 @@
 ---
-title: METALGRAFICA IGUACU SA (MITG03) — análise financeira | Atlas Mercados
+title: METALGRAFICA IGUACU SA (MITG03) — análise financeira · financials and market cap | Atlas Mercados
 description: METALGRAFICA IGUACU SA (MITG03) teve receita líquida de R$ 50,3 milhões e prejuízo líquido de R$ 56,8 milhões no exercício de 2022 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2022. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/MITG03
 ---

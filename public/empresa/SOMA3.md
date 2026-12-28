@@ -1,5 +1,5 @@
 ---
-title: GRUPO DE MODA SOMA S.A. (SOMA3) — análise financeira | Atlas Mercados
+title: GRUPO DE MODA SOMA S.A. (SOMA3) — análise financeira · financials and market cap | Atlas Mercados
 description: GRUPO DE MODA SOMA S.A. (SOMA3) teve receita líquida de R$ 5,4 bilhões e prejuízo líquido de R$ 1,6 bilhão no exercício de 2023 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 2,2 bilhões, margem EBITDA de -40,7% sobre a receita. Em 2022, distribuiu R$ 79,6 milhões em dividendos (DMPL). A série anual disponível vai de 2019 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/SOMA3
 ---
@@ -29,7 +29,7 @@ EN GRUPO DE MODA SOMA S.A. (SOMA3), a Brazilian listed company, reported net rev
 
 - Patrim. líq. · R$ 5,8 bi · 2023
 
-- ROE · -27,9% · LL / PL
+- ROE · -27,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

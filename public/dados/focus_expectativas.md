@@ -1,5 +1,5 @@
 ---
-title: Expectativas de mercado (pesquisa Focus) — IPCA, Selic, PIB, câmbio e fiscal, por ano de referência — dados em Parquet e CSV — Atlas Mercados
+title: Expectativas de mercado (pesquisa Focus) — IPCA, Selic, PIB, câmbio e fiscal, por ano de referência — dados em Parquet e CSV · Market expectations (Focus survey) — IPCA, Selic, GDP, exchange rate and fiscal, by reference year — Atlas Mercados
 description: Expectativas de mercado (pesquisa Focus) — IPCA, Selic, PIB, câmbio e fiscal, por ano de referência: 213.004 linhas, de 2015-01-02 a 2026-12-18, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/focus_expectativas
 ---

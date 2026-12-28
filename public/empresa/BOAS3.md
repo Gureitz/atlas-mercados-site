@@ -1,5 +1,5 @@
 ---
-title: BOA VISTA SERVIÇOS S.A. (BOAS3) — análise financeira | Atlas Mercados
+title: BOA VISTA SERVIÇOS S.A. (BOAS3) — análise financeira · financials and market cap | Atlas Mercados
 description: BOA VISTA SERVIÇOS S.A. (BOAS3) teve receita líquida de R$ 872,3 milhões e lucro líquido de R$ 297,8 milhões no exercício de 2022 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 411,2 milhões, margem EBITDA de 47,1% sobre a receita. Em 2022, distribuiu R$ 134,8 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2020 a 2022. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/BOAS3
 ---
@@ -29,7 +29,7 @@ EN BOA VISTA SERVIÇOS S.A. (BOAS3), a Brazilian listed company, reported net re
 
 - Patrim. líq. · R$ 2,2 bi · 2022
 
-- ROE · 13,5% · LL / PL
+- ROE · 13,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

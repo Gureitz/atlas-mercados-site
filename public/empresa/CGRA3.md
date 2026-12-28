@@ -1,5 +1,5 @@
 ---
-title: GRAZZIOTIN SA (CGRA3) — análise financeira | Atlas Mercados
+title: GRAZZIOTIN SA (CGRA3) — análise financeira · financials and market cap | Atlas Mercados
 description: GRAZZIOTIN SA (CGRA3) teve receita líquida de R$ 744,8 milhões e lucro líquido de R$ 83,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 115,0 milhões, margem EBITDA de 15,4% sobre a receita. O valor de mercado era de R$ 548,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,5 e P/VPA de 0,62 sobre o último exercício. Em 2025, distribuiu R$ 139,9 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/CGRA3
 ---
@@ -29,7 +29,7 @@ EN GRAZZIOTIN SA (CGRA3), a Brazilian listed company, reported net revenue of BR
 
 - Patrim. líq. · R$ 878,1 mi · 2025
 
-- ROE · 9,5% · LL / PL
+- ROE · 9,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

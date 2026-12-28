@@ -1,5 +1,5 @@
 ---
-title: Importações do Brasil no mês: US$ 27,4 bilhões (novembro de 2026) — Atlas Mercados
+title: Importações do Brasil no mês: US$ 27,4 bilhões (novembro de 2026) · Brazil's imports in the month — Atlas Mercados
 description: As importações brasileiras somaram US$ 27,4 bilhões em novembro de 2026, segundo o Comex Stat do MDIC (US$ FOB); nos 12 meses até lá, US$ 299,7 bilhões. Em novembro de 2025, as importações do mês haviam somado US$ 22,4 bilhões.
 url: https://atlasmercados.com.br/indicador/importacoes
 ---

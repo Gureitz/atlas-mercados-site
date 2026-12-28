@@ -1,5 +1,5 @@
 ---
-title: BRBI BR PARTNERS S.A (BRBI11) — análise financeira | Atlas Mercados
+title: BRBI BR PARTNERS S.A (BRBI11) — análise financeira · financials and market cap | Atlas Mercados
 description: BRBI BR PARTNERS S.A (BRBI11) teve receitas da intermediação financeira de R$ 319,8 milhões e lucro líquido de R$ 175,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 16,4 e P/VPA de 3,66 sobre o último exercício. Em 2025, distribuiu R$ 195,3 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2025.
 url: https://atlasmercados.com.br/empresa/BRBI11
 ---
@@ -29,7 +29,7 @@ EN BRBI BR PARTNERS S.A (BRBI11), a Brazilian listed company, reported financial
 
 - Patrim. líq. · R$ 783,3 mi · 2025
 
-- ROE · 22,4% · LL / PL
+- ROE · 22,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

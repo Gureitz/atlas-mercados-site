@@ -1,5 +1,5 @@
 ---
-title: Financiamento imobiliário (saldo): R$ 1,46 trilhão (outubro de 2026) — Atlas Mercados
+title: Financiamento imobiliário (saldo): R$ 1,46 trilhão (outubro de 2026) · Housing finance (outstanding) — Atlas Mercados
 description: O saldo da carteira de crédito em financiamento imobiliário a pessoas físicas era de R$ 1,46 trilhão em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20612); um ano antes, em outubro de 2025, era de R$ 1,28 trilhão.
 url: https://atlasmercados.com.br/indicador/credito-imobiliario
 ---

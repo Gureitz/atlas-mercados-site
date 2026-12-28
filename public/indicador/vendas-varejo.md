@@ -1,5 +1,5 @@
 ---
-title: Vendas no varejo (volume, 12 meses): 1,7% (outubro de 2026) — Atlas Mercados
+title: Vendas no varejo (volume, 12 meses): 1,7% (outubro de 2026) · Brazil retail sales volume, 12-month change — Atlas Mercados
 description: O volume de vendas do comércio varejista variou 1,7% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8880). Um ano antes, até outubro de 2025, a variação era 1,7%.
 url: https://atlasmercados.com.br/indicador/vendas-varejo
 ---

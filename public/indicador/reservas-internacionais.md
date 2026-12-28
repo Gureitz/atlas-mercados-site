@@ -1,5 +1,5 @@
 ---
-title: Reservas internacionais: US$ 359,8 bilhões (novembro de 2026) — Atlas Mercados
+title: Reservas internacionais: US$ 359,8 bilhões (novembro de 2026) · Brazil's international reserves — Atlas Mercados
 description: As reservas internacionais do Brasil somavam US$ 359,8 bilhões em novembro de 2026, segundo o Banco Central do Brasil (SGS, série 3546). Um ano antes, em novembro de 2025, eram US$ 360,6 bilhões.
 url: https://atlasmercados.com.br/indicador/reservas-internacionais
 ---

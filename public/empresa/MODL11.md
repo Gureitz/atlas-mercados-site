@@ -1,5 +1,5 @@
 ---
-title: BANCO MODAL S.A. (MODL11) — análise financeira | Atlas Mercados
+title: BANCO MODAL S.A. (MODL11) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO MODAL S.A. (MODL11) teve receitas da intermediação financeira de R$ 1,4 bilhão e lucro líquido de R$ 48,9 milhões no exercício de 2022 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2022, distribuiu R$ 67,0 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2020 a 2022. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/MODL11
 ---
@@ -29,7 +29,7 @@ EN BANCO MODAL S.A. (MODL11), a Brazilian listed company, reported financial int
 
 - Patrim. líq. · R$ 1,3 bi · 2022
 
-- ROE · 3,8% · LL / PL
+- ROE · 3,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: Exportações do Brasil no mês: US$ 35,0 bilhões (novembro de 2026) — Atlas Mercados
+title: Exportações do Brasil no mês: US$ 35,0 bilhões (novembro de 2026) · Brazil's exports in the month — Atlas Mercados
 description: As exportações brasileiras somaram US$ 35,0 bilhões em novembro de 2026, segundo o Comex Stat do MDIC (US$ FOB); nos 12 meses até lá, US$ 387,5 bilhões. Em novembro de 2025, as exportações do mês haviam somado US$ 28,2 bilhões.
 url: https://atlasmercados.com.br/indicador/exportacoes
 ---

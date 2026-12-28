@@ -1,5 +1,5 @@
 ---
-title: HBR REALTY EMPREENDIMENTOS IMOBILIÁRIOS S.A. (HBRE3) — análise financeira | Atlas Mercados
+title: HBR REALTY EMPREENDIMENTOS IMOBILIÁRIOS S.A. (HBRE3) — análise financeira · financials and market cap | Atlas Mercados
 description: HBR REALTY EMPREENDIMENTOS IMOBILIÁRIOS S.A. (HBRE3) teve receita líquida de R$ 532,6 milhões e lucro líquido de R$ 96,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 344,7 milhões, margem EBITDA de 64,7% sobre a receita. O valor de mercado era de R$ 146,5 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,3 e P/VPA de 0,08 sobre o último exercício. Em 2025, distribuiu R$ 120,0 milhões em dividendos (DMPL). A série anual disponível vai de 2019 a 2025.
 url: https://atlasmercados.com.br/empresa/HBRE3
 ---
@@ -29,7 +29,7 @@ EN HBR REALTY EMPREENDIMENTOS IMOBILIÁRIOS S.A. (HBRE3), a Brazilian listed com
 
 - Patrim. líq. · R$ 2,7 bi · 2025
 
-- ROE · 3,6% · LL / PL
+- ROE · 1,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

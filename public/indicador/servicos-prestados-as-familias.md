@@ -1,5 +1,5 @@
 ---
-title: Serviços prestados às famílias — variação contra o mesmo mês do ano anterior: 1,4% (outubro de 2026) — Atlas Mercados
+title: Serviços prestados às famílias — variação contra o mesmo mês do ano anterior: 1,4% (outubro de 2026) · Brazil's services to households, change vs. same month a year earlier — Atlas Mercados
 description: O volume dos serviços prestados às famílias variou 1,4% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de 2,2%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 1,4%.
 url: https://atlasmercados.com.br/indicador/servicos-prestados-as-familias
 ---

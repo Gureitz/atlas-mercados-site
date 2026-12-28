@@ -1,5 +1,5 @@
 ---
-title: COSAN LOGÍSTICA S.A. (RLOG3) — análise financeira | Atlas Mercados
+title: COSAN LOGÍSTICA S.A. (RLOG3) — análise financeira · financials and market cap | Atlas Mercados
 description: COSAN LOGÍSTICA S.A. (RLOG3) teve receita líquida de R$ 7,1 bilhões e lucro líquido de R$ 778,2 milhões no exercício de 2019 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,8 bilhões, margem EBITDA de 53,9% sobre a receita. Em 2019, distribuiu R$ 27.000 em dividendos (DMPL). A série anual disponível vai de 2013 a 2019. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/RLOG3
 ---
@@ -29,7 +29,7 @@ EN COSAN LOGÍSTICA S.A. (RLOG3), a Brazilian listed company, reported net reven
 
 - Patrim. líq. · R$ 8,6 bi · 2019
 
-- ROE · 9,0% · LL / PL
+- ROE · 9,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

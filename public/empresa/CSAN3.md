@@ -1,5 +1,5 @@
 ---
-title: COSAN S.A. (CSAN3) — análise financeira | Atlas Mercados
+title: COSAN S.A. (CSAN3) — análise financeira · financials and market cap | Atlas Mercados
 description: COSAN S.A. (CSAN3) teve receita líquida de R$ 40,4 bilhões e prejuízo líquido de R$ 10,2 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,7 bilhões, margem EBITDA de 9,1% sobre a receita. O valor de mercado era de R$ 12,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 2,33 sobre o último exercício. Em 2024, distribuiu R$ 567,1 milhões em dividendos (DMPL). A série anual disponível vai de 2011 a 2025.
 url: https://atlasmercados.com.br/empresa/CSAN3
 ---
@@ -29,7 +29,7 @@ EN COSAN S.A. (CSAN3), a Brazilian listed company, reported net revenue of BRL 4
 
 - Patrim. líq. · R$ 31,0 bi · 2025
 
-- ROE · -32,9% · LL / PL
+- ROE · -183,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

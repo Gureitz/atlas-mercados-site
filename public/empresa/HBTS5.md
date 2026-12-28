@@ -1,5 +1,5 @@
 ---
-title: COMPANHIIA HABITASUL DE PARTICIPAÇÕES (HBTS5) — análise financeira | Atlas Mercados
+title: COMPANHIIA HABITASUL DE PARTICIPAÇÕES (HBTS5) — análise financeira · financials and market cap | Atlas Mercados
 description: COMPANHIIA HABITASUL DE PARTICIPAÇÕES (HBTS5) teve receita líquida de R$ 67,2 milhões e lucro líquido de R$ 74,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 78,7 milhões, margem EBITDA de 117,2% sobre a receita. O valor de mercado era de R$ 297,0 milhões em 15/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 4,0 e P/VPA de 0,46 sobre o último exercício. Em 2025, distribuiu R$ 71,6 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/HBTS5
 ---
@@ -29,7 +29,7 @@ EN COMPANHIIA HABITASUL DE PARTICIPAÇÕES (HBTS5), a Brazilian listed company, 
 
 - Patrim. líq. · R$ 640,2 mi · 2025
 
-- ROE · 11,6% · LL / PL
+- ROE · 11,7% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

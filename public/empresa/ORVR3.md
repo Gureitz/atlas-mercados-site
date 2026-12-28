@@ -1,5 +1,5 @@
 ---
-title: ORIZON VALORIZAÇÃO DE RESÍDUOS S.A. (ORVR3) — análise financeira | Atlas Mercados
+title: ORIZON VALORIZAÇÃO DE RESÍDUOS S.A. (ORVR3) — análise financeira · financials and market cap | Atlas Mercados
 description: ORIZON VALORIZAÇÃO DE RESÍDUOS S.A. (ORVR3) teve receita líquida de R$ 1,1 bilhão e lucro líquido de R$ 74,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 491,1 milhões, margem EBITDA de 46,8% sobre a receita. O valor de mercado era de R$ 9,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 163,7 e P/VPA de 6,83 sobre o último exercício. A série anual disponível vai de 2019 a 2025.
 url: https://atlasmercados.com.br/empresa/ORVR3
 ---
@@ -29,7 +29,7 @@ EN ORIZON VALORIZAÇÃO DE RESÍDUOS S.A. (ORVR3), a Brazilian listed company, r
 
 - Patrim. líq. · R$ 1,6 bi · 2025
 
-- ROE · 4,8% · LL / PL
+- ROE · 4,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

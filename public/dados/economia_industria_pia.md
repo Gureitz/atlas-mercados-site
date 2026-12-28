@@ -1,5 +1,5 @@
 ---
-title: Pesquisa Industrial Anual — receita, valor da transformação industrial e pessoal por divisão CNAE e UF — dados em Parquet e CSV — Atlas Mercados
+title: Pesquisa Industrial Anual — receita, valor da transformação industrial e pessoal por divisão CNAE e UF — dados em Parquet e CSV · Annual Industrial Survey (PIA) — revenue, industrial transformation value and employment by CNAE division and state — Atlas Mercados
 description: Pesquisa Industrial Anual — receita, valor da transformação industrial e pessoal por divisão CNAE e UF: 198.612 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/economia_industria_pia
 ---

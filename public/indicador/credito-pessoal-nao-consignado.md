@@ -1,5 +1,5 @@
 ---
-title: Crédito pessoal não consignado (saldo): R$ 399,1 bilhões (outubro de 2026) — Atlas Mercados
+title: Crédito pessoal não consignado (saldo): R$ 399,1 bilhões (outubro de 2026) · Non-payroll personal loans (outstanding) — Atlas Mercados
 description: O saldo da carteira de crédito em crédito pessoal não consignado era de R$ 399,1 bilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20574); um ano antes, em outubro de 2025, era de R$ 382,6 bilhões.
 url: https://atlasmercados.com.br/indicador/credito-pessoal-nao-consignado
 ---

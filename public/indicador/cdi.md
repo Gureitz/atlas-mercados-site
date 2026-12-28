@@ -1,5 +1,5 @@
 ---
-title: CDI acumulado no mês: 0,87% (dezembro de 2026) — Atlas Mercados
+title: CDI acumulado no mês: 0,87% (dezembro de 2026) · CDI interbank rate, accumulated in the month — Atlas Mercados
 description: O CDI acumulou 0,97% em novembro de 2026, segundo o Banco Central do Brasil (SGS, série 4391). Em novembro de 2025 havia acumulado 1,05%. No mês em curso, o acumulado parcial até a coleta de 28/12/2026 é 0,87%.
 url: https://atlasmercados.com.br/indicador/cdi
 ---

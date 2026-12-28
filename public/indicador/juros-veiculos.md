@@ -1,5 +1,5 @@
 ---
-title: Juros do financiamento de veículos: 26,32% ao ano (outubro de 2026) — Atlas Mercados
+title: Juros do financiamento de veículos: 26,32% ao ano (outubro de 2026) · Vehicle financing rate — Atlas Mercados
 description: A taxa média de juros das novas operações de crédito para aquisição de veículos por pessoas físicas foi de 26,32% ao ano em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20749); um ano antes, em outubro de 2025, era de 27,43% ao ano.
 url: https://atlasmercados.com.br/indicador/juros-veiculos
 ---

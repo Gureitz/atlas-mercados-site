@@ -1,5 +1,5 @@
 ---
-title: BANCO INTER S.A. (BIDI11) — análise financeira | Atlas Mercados
+title: BANCO INTER S.A. (BIDI11) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO INTER S.A. (BIDI11) teve receitas da intermediação financeira de R$ 723,6 milhões e prejuízo líquido de R$ 27,3 milhões no exercício de 2022 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2022, distribuiu R$ 38,1 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2017 a 2022. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/BIDI11
 ---
@@ -29,7 +29,7 @@ EN BANCO INTER S.A. (BIDI11), a Brazilian listed company, reported financial int
 
 - Patrim. líq. · R$ 8,4 bi · 2022
 
-- ROE · -0,3% · LL / PL
+- ROE · -0,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

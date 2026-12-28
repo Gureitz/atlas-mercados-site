@@ -1,5 +1,5 @@
 ---
-title: ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO (OBTC3) — análise financeira | Atlas Mercados
+title: ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO (OBTC3) — análise financeira · financials and market cap | Atlas Mercados
 description: ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO (OBTC3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 470,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,2 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,69 sobre o último exercício.
 url: https://atlasmercados.com.br/empresa/OBTC3
 ---
@@ -29,7 +29,7 @@ EN ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO (OBTC3), a Brazilian listed compan
 
 - Patrim. líq. · R$ 1,7 bi · 2025
 
-- ROE · -27,7% · LL / PL
+- ROE · -27,7% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: Expectativa do mercado para a Selic (mediana Focus): 13,75% ao ano (09/12/2026) — Atlas Mercados
+title: Expectativa do mercado para a Selic (mediana Focus): 13,75% ao ano (09/12/2026) · Market expectation for the Selic rate (Focus median) — Atlas Mercados
 description: A mediana das expectativas do mercado para a Selic no fim de 2026 era de 13,75% ao ano com dados até 09/12/2026, segundo a pesquisa Focus do Banco Central (143 respondentes); quatro semanas antes, em 11/11/2026, era de 13,75% ao ano. Para a Selic no fim de 2027, a mediana era de 13,00% ao ano.
 url: https://atlasmercados.com.br/indicador/expectativa-selic
 ---

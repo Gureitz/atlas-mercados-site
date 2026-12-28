@@ -1,5 +1,5 @@
 ---
-title: POSITIVO TECNOLOGIA S.A. (POSI3) — análise financeira | Atlas Mercados
+title: POSITIVO TECNOLOGIA S.A. (POSI3) — análise financeira · financials and market cap | Atlas Mercados
 description: POSITIVO TECNOLOGIA S.A. (POSI3) teve receita líquida de R$ 3,4 bilhões e lucro líquido de R$ 12,2 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 312,6 milhões, margem EBITDA de 9,3% sobre a receita. O valor de mercado era de R$ 472,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 54,7 e P/VPA de 0,30 sobre o último exercício. Em 2025, distribuiu R$ 25,0 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/POSI3
 ---
@@ -29,7 +29,7 @@ EN POSITIVO TECNOLOGIA S.A. (POSI3), a Brazilian listed company, reported net re
 
 - Patrim. líq. · R$ 1,6 bi · 2025
 
-- ROE · 0,8% · LL / PL
+- ROE · 0,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

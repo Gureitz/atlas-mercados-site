@@ -1,5 +1,5 @@
 ---
-title: PETTENATI S.A. INDUSTRIA TEXTIL (PTNT3) — análise financeira | Atlas Mercados
+title: PETTENATI S.A. INDUSTRIA TEXTIL (PTNT3) — análise financeira · financials and market cap | Atlas Mercados
 description: PETTENATI S.A. INDUSTRIA TEXTIL (PTNT3) teve receita líquida de R$ 815,1 milhões e lucro líquido de R$ 36,6 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 313,9 milhões em 27/05/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,7 e P/VPA de 0,91 sobre o último exercício. Em 2026, distribuiu R$ 6,9 milhões em dividendos (DMPL). A série anual disponível vai de 2011 a 2026. Não teve negociação na B3 nos últimos 90 dias (último pregão em 27/05/2026, segundo o COTAHIST).
 url: https://atlasmercados.com.br/empresa/PTNT3
 ---
@@ -29,7 +29,7 @@ EN PETTENATI S.A. INDUSTRIA TEXTIL (PTNT3), a Brazilian listed company, reported
 
 - Patrim. líq. · R$ 426,3 mi · 2026
 
-- ROE · 8,6% · LL / PL
+- ROE · 6,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

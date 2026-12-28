@@ -1,5 +1,5 @@
 ---
-title: ARANDU INVESTIMENTOS S.A. (ARND3) — análise financeira | Atlas Mercados
+title: ARANDU INVESTIMENTOS S.A. (ARND3) — análise financeira · financials and market cap | Atlas Mercados
 description: ARANDU INVESTIMENTOS S.A. (ARND3) teve receitas da intermediação financeira de R$ 70,9 milhões e prejuízo líquido de R$ 459,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 102,9 milhões em 18/11/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,89 sobre o último exercício. A série anual disponível vai de 2022 a 2025. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/ARND3
 ---
@@ -29,7 +29,7 @@ EN ARANDU INVESTIMENTOS S.A. (ARND3), a Brazilian listed company, reported finan
 
 - Patrim. líq. · R$ 133,1 mi · 2025
 
-- ROE · -345,4% · LL / PL
+- ROE · -396,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

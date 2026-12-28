@@ -1,5 +1,5 @@
 ---
-title: CIA DE ELETRICIDADE DO ESTADO DA BAHIA - COELBA (CEEB3) — análise financeira | Atlas Mercados
+title: CIA DE ELETRICIDADE DO ESTADO DA BAHIA - COELBA (CEEB3) — análise financeira · financials and market cap | Atlas Mercados
 description: CIA DE ELETRICIDADE DO ESTADO DA BAHIA - COELBA (CEEB3) teve receita líquida de R$ 18,4 bilhões e lucro líquido de R$ 2,0 bilhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 1,5 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 7,0 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CEEB3
 ---
@@ -29,7 +29,7 @@ EN CIA DE ELETRICIDADE DO ESTADO DA BAHIA - COELBA (CEEB3), a Brazilian listed c
 
 - Patrim. líq. · R$ 7,8 bi · 2025
 
-- ROE · 24,9% · LL / PL
+- ROE · 24,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

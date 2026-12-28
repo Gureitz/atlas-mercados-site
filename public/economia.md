@@ -29,6 +29,8 @@ IBGE · Contas Nacionais Trimestrais 3º trimestre de 2026 · PAS, PIA e PAIC 20
 
 [Agropecuária · 2025 R$ 928,0 bi valor da produção das lavouras](https://atlasmercados.com.br/economia/agropecuaria)
 
+[PIB até a empresa · 2024 231 nós do grande setor ao grupo da CNAE, com as empresas de cada atividade](https://atlasmercados.com.br/pib)
+
 ## Crescimento e peso de cada atividade — Contas Nacionais Trimestrais · 3º trimestre de 2026 · peso no valor adicionado dos 4 trimestres de 4º tri 2025 a 3º tri 2026
 
 | Atividade | Peso no VA (calc.) | Valor adicionado · 4 tri | Contra tri anterior | Contra mesmo tri | Acum. 4 tri |

@@ -1,5 +1,5 @@
 ---
-title: Emprego formal por UF × seção e divisão CNAE (CEMPRE) — dados em Parquet e CSV — Atlas Mercados
+title: Emprego formal por UF × seção e divisão CNAE (CEMPRE) — dados em Parquet e CSV · Formal employment by state × CNAE section and division (CEMPRE) — Atlas Mercados
 description: Emprego formal por UF × seção e divisão CNAE (CEMPRE): 36.624 linhas, de 2022 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/cempre_uf
 ---

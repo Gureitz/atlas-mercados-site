@@ -1,5 +1,5 @@
 ---
-title: BRAVA ENERGIA S.A. (BRAV3) — análise financeira | Atlas Mercados
+title: BRAVA ENERGIA S.A. (BRAV3) — análise financeira · financials and market cap | Atlas Mercados
 description: BRAVA ENERGIA S.A. (BRAV3) teve receita líquida de R$ 11,6 bilhões e lucro líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,7 bilhões, margem EBITDA de 40,0% sobre a receita. O valor de mercado era de R$ 5,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,5 e P/VPA de 0,42 sobre o último exercício. Em 2025, distribuiu R$ 57,4 milhões em dividendos (DMPL). A série anual disponível vai de 2019 a 2025. Pela participação nos contratos dos campos, produziu em média 79,7 mil de barris de óleo equivalente por dia de 10/2025 a 09/2026 (62,9 mil de barris de petróleo e 2,67 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
 url: https://atlasmercados.com.br/empresa/BRAV3
 ---
@@ -29,7 +29,7 @@ EN BRAVA ENERGIA S.A. (BRAV3), a Brazilian listed company, reported net revenue 
 
 - Patrim. líq. · R$ 11,8 bi · 2025
 
-- ROE · 12,0% · LL / PL
+- ROE · 12,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: UPTICK PARTICIPACOES S.A. - EM LIQUIDAÇÃO (UPKP3) — análise financeira | Atlas Mercados
+title: UPTICK PARTICIPACOES S.A. - EM LIQUIDAÇÃO (UPKP3) — análise financeira · financials and market cap | Atlas Mercados
 description: UPTICK PARTICIPACOES S.A. - EM LIQUIDAÇÃO (UPKP3) teve receita líquida de R$ 0 e lucro líquido de R$ 33,4 milhões no exercício de 2023 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2023, distribuiu R$ 28,0 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/UPKP3
 ---
@@ -29,7 +29,7 @@ EN UPTICK PARTICIPACOES S.A. - EM LIQUIDAÇÃO (UPKP3), a Brazilian listed compa
 
 - Patrim. líq. · R$ 114,2 mi · 2023
 
-- ROE · 29,3% · LL / PL
+- ROE · 29,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

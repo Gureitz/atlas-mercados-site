@@ -1,5 +1,5 @@
 ---
-title: Vendas de móveis (volume, 12 meses): -2,6% (outubro de 2026) — Atlas Mercados
+title: Vendas de móveis (volume, 12 meses): -2,6% (outubro de 2026) · Brazil furniture sales volume, 12-month change — Atlas Mercados
 description: O volume de vendas de móveis variou -2,6% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de -4,3%. Um ano antes, até outubro de 2025, o acumulado era -2,8%.
 url: https://atlasmercados.com.br/indicador/vendas-moveis
 ---

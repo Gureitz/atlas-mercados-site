@@ -1,5 +1,5 @@
 ---
-title: Pulso mensal da indústria e dos serviços — PIM-PF e PMS por atividade e UF — dados em Parquet e CSV — Atlas Mercados
+title: Pulso mensal da indústria e dos serviços — PIM-PF e PMS por atividade e UF — dados em Parquet e CSV · Monthly industry and services pulse — PIM-PF and PMS by activity and state — Atlas Mercados
 description: Pulso mensal da indústria e dos serviços — PIM-PF e PMS por atividade e UF: 301.326 linhas, de 2002-01 a 2026-10, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/pulso_industria_servicos
 ---

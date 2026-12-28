@@ -1,5 +1,5 @@
 ---
-title: GAMA PARTICIPAÇÕES S.A. (OPGM3) — análise financeira | Atlas Mercados
+title: GAMA PARTICIPAÇÕES S.A. (OPGM3) — análise financeira · financials and market cap | Atlas Mercados
 description: GAMA PARTICIPAÇÕES S.A. (OPGM3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 24.000 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/OPGM3
 ---
@@ -29,7 +29,7 @@ EN GAMA PARTICIPAÇÕES S.A. (OPGM3), a Brazilian listed company, reported net r
 
 - Patrim. líq. · R$ 984 mil · 2025
 
-- ROE · -2,4% · LL / PL
+- ROE · -2,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

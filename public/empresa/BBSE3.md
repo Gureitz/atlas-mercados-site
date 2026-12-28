@@ -1,5 +1,5 @@
 ---
-title: BB SEGURIDADE PARTICIPAÇÕES S.A. (BBSE3) — análise financeira | Atlas Mercados
+title: BB SEGURIDADE PARTICIPAÇÕES S.A. (BBSE3) — análise financeira · financials and market cap | Atlas Mercados
 description: BB SEGURIDADE PARTICIPAÇÕES S.A. (BBSE3) teve receitas operacionais de R$ 0 e lucro líquido de R$ 9,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 70,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,8 e P/VPA de 6,78 sobre o último exercício. Em 2025, distribuiu R$ 8,7 bilhões em dividendos (DMPL). A série anual disponível vai de 2012 a 2025.
 url: https://atlasmercados.com.br/empresa/BBSE3
 ---
@@ -29,7 +29,7 @@ EN BB SEGURIDADE PARTICIPAÇÕES S.A. (BBSE3), a Brazilian listed company, repor
 
 - Patrim. líq. · R$ 10,4 bi · 2025
 
-- ROE · 86,8% · LL / PL
+- ROE · 86,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

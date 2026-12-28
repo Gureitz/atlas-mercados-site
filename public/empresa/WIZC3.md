@@ -1,5 +1,5 @@
 ---
-title: WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A. (WIZC3) — análise financeira | Atlas Mercados
+title: WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A. (WIZC3) — análise financeira · financials and market cap | Atlas Mercados
 description: WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A. (WIZC3) teve receitas operacionais de R$ 1,4 bilhão e lucro líquido de R$ 367,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 893,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 4,4 e P/VPA de 1,28 sobre o último exercício. Em 2025, distribuiu R$ 50,3 milhões em dividendos (DMPL). A série anual disponível vai de 2014 a 2025.
 url: https://atlasmercados.com.br/empresa/WIZC3
 ---
@@ -29,7 +29,7 @@ EN WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A. (WIZC3), a Brazilian list
 
 - Patrim. líq. · R$ 1,3 bi · 2025
 
-- ROE · 28,4% · LL / PL
+- ROE · 28,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

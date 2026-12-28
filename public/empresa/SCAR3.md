@@ -1,5 +1,5 @@
 ---
-title: SAO CARLOS EMPREEND E PARTICIPACOES S.A. (SCAR3) — análise financeira | Atlas Mercados
+title: SAO CARLOS EMPREEND E PARTICIPACOES S.A. (SCAR3) — análise financeira · financials and market cap | Atlas Mercados
 description: SAO CARLOS EMPREEND E PARTICIPACOES S.A. (SCAR3) teve receita líquida de R$ 299,8 milhões e prejuízo líquido de R$ 48,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 131,5 milhões, margem EBITDA de 43,8% sobre a receita. O valor de mercado era de R$ 587,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,55 sobre o último exercício. Em 2025, distribuiu R$ 406,2 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/SCAR3
 ---
@@ -29,7 +29,7 @@ EN SAO CARLOS EMPREEND E PARTICIPACOES S.A. (SCAR3), a Brazilian listed company,
 
 - Patrim. líq. · R$ 1,1 bi · 2025
 
-- ROE · -4,5% · LL / PL
+- ROE · -6,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,6 +1,6 @@
 ---
-title: PADTEC HOLDING S.A. (PDTC3) — análise financeira | Atlas Mercados
-description: PADTEC HOLDING S.A. (PDTC3) teve receita líquida de R$ 291.854 e lucro líquido de R$ 6.961 no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
+title: PADTEC HOLDING S.A. (PDTC3) — análise financeira · financials and market cap | Atlas Mercados
+description: PADTEC HOLDING S.A. (PDTC3) teve receita líquida de R$ 291,9 milhões e lucro líquido de R$ 7,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 125,6 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 18,0 e P/VPA de 0,93 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/PDTC3
 ---
 <!-- https://atlasmercados.com.br/empresa/PDTC3 — versão Markdown da página -->
@@ -13,23 +13,23 @@ PDTC3, IDNT3 · CD_CVM 18414 · Emp. Adm. Part. - Telecomunicações · SP · DF
 
 [Consolidado](https://atlasmercados.com.br/empresa/PDTC3?base=con) [Individual](https://atlasmercados.com.br/empresa/PDTC3?base=ind)
 
-> PADTEC HOLDING S.A. (PDTC3) teve receita líquida de R$ 291.854 e lucro líquido de R$ 6.961 no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
+> PADTEC HOLDING S.A. (PDTC3) teve receita líquida de R$ 291,9 milhões e lucro líquido de R$ 7,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 125,6 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 18,0 e P/VPA de 0,93 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
-EN PADTEC HOLDING S.A. (PDTC3), a Brazilian listed company, reported net revenue of BRL 291,854 and net income of BRL 6,961 in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+EN PADTEC HOLDING S.A. (PDTC3), a Brazilian listed company, reported net revenue of BRL 291.9 million and net income of BRL 7.0 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 125.6 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 18.0 and P/B of 0.93 on the latest fiscal year.
 
-- Receita líq. · R$ 292 mil · 2025
+- Receita líq. · R$ 291,9 mi · 2025
 
-- Lucro líq. · R$ 7 mil · 2025
+- Lucro líq. · R$ 7,0 mi · 2025
 
 - Margem líq. · 2,4% · LL / receita
 
-- EBIT · R$ 23 mil · result. oper.
+- EBIT · R$ 23,1 mi · result. oper.
 
-- Ativo total · R$ 653 mil · 2025
+- Ativo total · R$ 653,1 mi · 2025
 
-- Patrim. líq. · R$ 135 mil · 2025
+- Patrim. líq. · R$ 135,0 mi · 2025
 
-- ROE · 5,2% · LL / PL
+- ROE · 5,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 
@@ -51,41 +51,41 @@ Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimest
 
 | Conta | Descrição | Valor (R$) |
 |---|---|---|
-| 3.01 | Receita de Venda de Bens e/ou Serviços | 291.854 |
-| 3.02 | Custo dos Bens e/ou Serviços Vendidos | -187.259 |
-| 3.03 | Resultado Bruto | 104.595 |
-| 3.04 | Despesas/Receitas Operacionais | -81.449 |
-| 3.04.01 | Despesas com Vendas | -35.118 |
-| 3.04.02 | Despesas Gerais e Administrativas | -50.967 |
-| 3.04.02.01 | Despesas Gerais Administrativas | -30.145 |
-| 3.04.02.02 | Despesas P&D | -20.822 |
+| 3.01 | Receita de Venda de Bens e/ou Serviços | 291.854.000 |
+| 3.02 | Custo dos Bens e/ou Serviços Vendidos | -187.259.000 |
+| 3.03 | Resultado Bruto | 104.595.000 |
+| 3.04 | Despesas/Receitas Operacionais | -81.449.000 |
+| 3.04.01 | Despesas com Vendas | -35.118.000 |
+| 3.04.02 | Despesas Gerais e Administrativas | -50.967.000 |
+| 3.04.02.01 | Despesas Gerais Administrativas | -30.145.000 |
+| 3.04.02.02 | Despesas P&D | -20.822.000 |
 | 3.04.03 | Perdas pela Não Recuperabilidade de Ativos | 0 |
-| 3.04.04 | Outras Receitas Operacionais | 4.636 |
+| 3.04.04 | Outras Receitas Operacionais | 4.636.000 |
 | 3.04.05 | Outras Despesas Operacionais | 0 |
 | 3.04.06 | Resultado de Equivalência Patrimonial | 0 |
 | 3.04.06.01 | Equivalencia Patrimonial | 0 |
 | 3.04.06.02 | Ganho/Perda de Investimentos | 0 |
 | 3.04.06.03 | Reversão Passivo Descoberto | 0 |
-| 3.05 | Resultado Antes do Resultado Financeiro e dos Tributos | 23.146 |
-| 3.06 | Resultado Financeiro | -15.714 |
-| 3.06.01 | Receitas Financeiras | 32.347 |
-| 3.06.02 | Despesas Financeiras | -48.061 |
-| 3.07 | Resultado Antes dos Tributos sobre o Lucro | 7.432 |
-| 3.08 | Imposto de Renda e Contribuição Social sobre o Lucro | -471 |
-| 3.08.01 | Corrente | -471 |
+| 3.05 | Resultado Antes do Resultado Financeiro e dos Tributos | 23.146.000 |
+| 3.06 | Resultado Financeiro | -15.714.000 |
+| 3.06.01 | Receitas Financeiras | 32.347.000 |
+| 3.06.02 | Despesas Financeiras | -48.061.000 |
+| 3.07 | Resultado Antes dos Tributos sobre o Lucro | 7.432.000 |
+| 3.08 | Imposto de Renda e Contribuição Social sobre o Lucro | -471.000 |
+| 3.08.01 | Corrente | -471.000 |
 | 3.08.02 | Diferido | 0 |
-| 3.09 | Resultado Líquido das Operações Continuadas | 6.961 |
+| 3.09 | Resultado Líquido das Operações Continuadas | 6.961.000 |
 | 3.10 | Resultado Líquido de Operações Descontinuadas | 0 |
 | 3.10.01 | Lucro/Prejuízo Líquido das Operações Descontinuadas | 0 |
 | 3.10.02 | Ganhos/Perdas Líquidas sobre Ativos de Operações Descontinuadas | 0 |
-| 3.11 | Lucro/Prejuízo Consolidado do Período | 6.961 |
+| 3.11 | Lucro/Prejuízo Consolidado do Período | 6.961.000 |
 | 3.11.01 | Atribuído a Sócios da Empresa Controladora | 0 |
 | 3.11.02 | Atribuído a Sócios Não Controladores | 0 |
 | 3.99 | Lucro por Ação - (Reais / Ação) | 0 |
 | 3.99.01 | Lucro Básico por Ação | 0 |
-| 3.99.01.01 | ON | 0 |
+| 3.99.01.01 | ON | 88 |
 | 3.99.02 | Lucro Diluído por Ação | 0 |
-| 3.99.02.01 | ON | 0 |
+| 3.99.02.01 | ON | 88 |
 
 DRE · DFP · consolidado · 2025 · 35 linhas · R$
 

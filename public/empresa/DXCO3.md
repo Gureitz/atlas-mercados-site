@@ -1,5 +1,5 @@
 ---
-title: DEXCO S.A. (DXCO3) — análise financeira | Atlas Mercados
+title: DEXCO S.A. (DXCO3) — análise financeira · financials and market cap | Atlas Mercados
 description: DEXCO S.A. (DXCO3) teve receita líquida de R$ 8,2 bilhões e lucro líquido de R$ 63,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,0 bilhões, margem EBITDA de 24,2% sobre a receita. O valor de mercado era de R$ 3,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3226,7 e P/VPA de 0,56 sobre o último exercício. Em 2025, distribuiu R$ 5,6 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/DXCO3
 ---
@@ -29,7 +29,7 @@ EN DEXCO S.A. (DXCO3), a Brazilian listed company, reported net revenue of BRL 8
 
 - Patrim. líq. · R$ 7,2 bi · 2025
 
-- ROE · 0,9% · LL / PL
+- ROE · 0,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

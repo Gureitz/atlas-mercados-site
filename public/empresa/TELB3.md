@@ -1,5 +1,5 @@
 ---
-title: TELEC. BRASILEIRAS S.A. - TELEBRÁS (TELB3) — análise financeira | Atlas Mercados
+title: TELEC. BRASILEIRAS S.A. - TELEBRÁS (TELB3) — análise financeira · financials and market cap | Atlas Mercados
 description: TELEC. BRASILEIRAS S.A. - TELEBRÁS (TELB3) teve receita líquida de R$ 491,0 milhões e lucro líquido de R$ 140,5 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,0 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,4 e P/VPA de 0,59 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/TELB3
 ---
@@ -29,7 +29,7 @@ EN TELEC. BRASILEIRAS S.A. - TELEBRÁS (TELB3), a Brazilian listed company, repo
 
 - Patrim. líq. · R$ 1,8 bi · 2025
 
-- ROE · 8,0% · LL / PL
+- ROE · 8,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

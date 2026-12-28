@@ -1,5 +1,5 @@
 ---
-title: CTC - CENTRO DE TECNOLOGIA CANAVIEIRA S.A. (CTCA3) — análise financeira | Atlas Mercados
+title: CTC - CENTRO DE TECNOLOGIA CANAVIEIRA S.A. (CTCA3) — análise financeira · financials and market cap | Atlas Mercados
 description: CTC - CENTRO DE TECNOLOGIA CANAVIEIRA S.A. (CTCA3) teve receita líquida de R$ 470,6 milhões e lucro líquido de R$ 216,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2026, distribuiu R$ 59,5 milhões em dividendos (DMPL). A série anual disponível vai de 2019 a 2026. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/CTCA3
 ---
@@ -29,7 +29,7 @@ EN CTC - CENTRO DE TECNOLOGIA CANAVIEIRA S.A. (CTCA3), a Brazilian listed compan
 
 - Patrim. líq. · R$ 1,3 bi · 2026
 
-- ROE · 16,8% · LL / PL
+- ROE · 16,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: EMAE - EMPRESA METROP.AGUAS ENERGIA S.A. (EMAE4) — análise financeira | Atlas Mercados
+title: EMAE - EMPRESA METROP.AGUAS ENERGIA S.A. (EMAE4) — análise financeira · financials and market cap | Atlas Mercados
 description: EMAE - EMPRESA METROP.AGUAS ENERGIA S.A. (EMAE4) teve receita líquida de R$ 476,9 milhões e prejuízo líquido de R$ 133,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 327,1 milhões, margem EBITDA de -68,6% sobre a receita. O valor de mercado era de R$ 2,2 bilhões em 23/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 3,66 sobre o último exercício. Em 2024, distribuiu R$ 29,9 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. O registro de companhia aberta consta como cancelado no cadastro da CVM. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 961 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/EMAE4
 ---
@@ -29,7 +29,7 @@ EN EMAE - EMPRESA METROP.AGUAS ENERGIA S.A. (EMAE4), a Brazilian listed company,
 
 - Patrim. líq. · R$ 594,8 mi · 2025
 
-- ROE · -22,4% · LL / PL
+- ROE · -22,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

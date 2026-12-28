@@ -1,5 +1,5 @@
 ---
-title: ALPER CONSULTORIA E CORRETORA DE SEGUROS S.A. (APER3) — análise financeira | Atlas Mercados
+title: ALPER CONSULTORIA E CORRETORA DE SEGUROS S.A. (APER3) — análise financeira · financials and market cap | Atlas Mercados
 description: ALPER CONSULTORIA E CORRETORA DE SEGUROS S.A. (APER3) teve receitas operacionais de R$ 510,8 milhões e lucro líquido de R$ 15,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/APER3
 ---
@@ -29,7 +29,7 @@ EN ALPER CONSULTORIA E CORRETORA DE SEGUROS S.A. (APER3), a Brazilian listed com
 
 - Patrim. líq. · R$ 665,3 mi · 2025
 
-- ROE · 2,3% · LL / PL
+- ROE · 2,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

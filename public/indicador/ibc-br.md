@@ -1,5 +1,5 @@
 ---
-title: IBC-Br (atividade econômica): 109,95 (outubro de 2026) — Atlas Mercados
+title: IBC-Br (atividade econômica): 109,95 (outubro de 2026) · IBC-Br economic activity index (Central Bank) — Atlas Mercados
 description: O IBC-Br, índice de atividade econômica, ficou em 109,95 em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 24364, com ajuste sazonal). Um ano antes, em outubro de 2025, estava em 108,86.
 url: https://atlasmercados.com.br/indicador/ibc-br
 ---

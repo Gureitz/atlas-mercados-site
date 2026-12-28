@@ -1,5 +1,5 @@
 ---
-title: GAFISA SA (GFSA3) — análise financeira | Atlas Mercados
+title: GAFISA SA (GFSA3) — análise financeira · financials and market cap | Atlas Mercados
 description: GAFISA SA (GFSA3) teve receita líquida de R$ 619,7 milhões e prejuízo líquido de R$ 544,5 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 399,1 milhões, margem EBITDA de -64,4% sobre a receita. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/GFSA3
 ---
@@ -29,7 +29,7 @@ EN GAFISA SA (GFSA3), a Brazilian listed company, reported net revenue of BRL 61
 
 - Patrim. líq. · R$ 1,5 bi · 2025
 
-- ROE · -35,4% · LL / PL
+- ROE · -35,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

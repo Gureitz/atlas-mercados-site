@@ -1,5 +1,5 @@
 ---
-title: ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A. (ECOR3) — análise financeira | Atlas Mercados
+title: ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A. (ECOR3) — análise financeira · financials and market cap | Atlas Mercados
 description: ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A. (ECOR3) teve receita líquida de R$ 11,5 bilhões e lucro líquido de R$ 866,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 5,6 bilhões, margem EBITDA de 49,0% sobre a receita. O valor de mercado era de R$ 4,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,4 e P/VPA de 1,16 sobre o último exercício. Em 2025, distribuiu R$ 210,4 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/ECOR3
 ---
@@ -29,7 +29,7 @@ EN ECORODOVIAS INFRAESTRUTURA E LOGÍSTICA S.A. (ECOR3), a Brazilian listed comp
 
 - Patrim. líq. · R$ 4,4 bi · 2025
 
-- ROE · 19,8% · LL / PL
+- ROE · 21,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

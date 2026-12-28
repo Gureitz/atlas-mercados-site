@@ -1,5 +1,5 @@
 ---
-title: LINX S.A. (LINX3) — análise financeira | Atlas Mercados
+title: LINX S.A. (LINX3) — análise financeira · financials and market cap | Atlas Mercados
 description: LINX S.A. (LINX3) teve receita líquida de R$ 876,4 milhões e prejuízo líquido de R$ 80,1 milhões no exercício de 2020 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 111,1 milhões, margem EBITDA de 12,7% sobre a receita. Em 2020, distribuiu R$ 10,3 milhões em dividendos (DMPL). A série anual disponível vai de 2011 a 2020. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/LINX3
 ---
@@ -29,7 +29,7 @@ EN LINX S.A. (LINX3), a Brazilian listed company, reported net revenue of BRL 87
 
 - Patrim. líq. · R$ 1,6 bi · 2020
 
-- ROE · -4,9% · LL / PL
+- ROE · -4,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

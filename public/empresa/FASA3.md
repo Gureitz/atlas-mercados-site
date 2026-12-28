@@ -1,5 +1,5 @@
 ---
-title: FASA S.A. - EM RECUPERAÇÃO JUDICIAL (FASA3) — análise financeira | Atlas Mercados
+title: FASA S.A. - EM RECUPERAÇÃO JUDICIAL (FASA3) — análise financeira · financials and market cap | Atlas Mercados
 description: FASA S.A. - EM RECUPERAÇÃO JUDICIAL (FASA3) teve receita líquida de R$ 77,1 milhões e prejuízo líquido de R$ 23,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 132,0 milhões em 01/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 3,40 sobre o último exercício. A série anual disponível vai de 2017 a 2025.
 url: https://atlasmercados.com.br/empresa/FASA3
 ---
@@ -29,7 +29,7 @@ EN FASA S.A. - EM RECUPERAÇÃO JUDICIAL (FASA3), a Brazilian listed company, re
 
 - Patrim. líq. · R$ 38,9 mi · 2025
 
-- ROE · -60,3% · LL / PL
+- ROE · -60,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: Campos de petróleo e gás e seus concessionários — participação e operador (ANP) — dados em Parquet e CSV — Atlas Mercados
+title: Campos de petróleo e gás e seus concessionários — participação e operador (ANP) — dados em Parquet e CSV · Oil and gas fields and their concessionaires — stake and operator (ANP) — Atlas Mercados
 description: Campos de petróleo e gás e seus concessionários — participação e operador (ANP): 536 linhas, referência 2026-10-27, em Parquet e CSV (dado oficial como publicado), coletado em 27/10/2026.
 url: https://atlasmercados.com.br/dados/anp_campos
 ---

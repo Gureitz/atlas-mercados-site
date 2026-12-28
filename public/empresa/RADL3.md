@@ -1,5 +1,5 @@
 ---
-title: RAIA DROGASIL S.A. (RADL3) — análise financeira | Atlas Mercados
+title: RAIA DROGASIL S.A. (RADL3) — análise financeira · financials and market cap | Atlas Mercados
 description: RAIA DROGASIL S.A. (RADL3) teve receita líquida de R$ 44,3 bilhões e lucro líquido de R$ 1,3 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,8 bilhões, margem EBITDA de 10,9% sobre a receita. O valor de mercado era de R$ 28,1 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,7 e P/VPA de 3,84 sobre o último exercício. Em 2025, distribuiu R$ 949,2 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2025.
 url: https://atlasmercados.com.br/empresa/RADL3
 ---
@@ -29,7 +29,7 @@ EN RAIA DROGASIL S.A. (RADL3), a Brazilian listed company, reported net revenue 
 
 - Patrim. líq. · R$ 7,3 bi · 2025
 
-- ROE · 17,7% · LL / PL
+- ROE · 17,7% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: CIELO S.A. - INSTITUIÇÃO DE PAGAMENTO (CIEL3) — análise financeira | Atlas Mercados
+title: CIELO S.A. - INSTITUIÇÃO DE PAGAMENTO (CIEL3) — análise financeira · financials and market cap | Atlas Mercados
 description: CIELO S.A. - INSTITUIÇÃO DE PAGAMENTO (CIEL3) teve receitas da intermediação financeira de R$ 10,9 bilhões e lucro líquido de R$ 2,3 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2024, distribuiu R$ 4,2 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/CIEL3
 ---
@@ -29,7 +29,7 @@ EN CIELO S.A. - INSTITUIÇÃO DE PAGAMENTO (CIEL3), a Brazilian listed company, 
 
 - Patrim. líq. · R$ 14,0 bi · 2025
 
-- ROE · 16,3% · LL / PL
+- ROE · 17,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

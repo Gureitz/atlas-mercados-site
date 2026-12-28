@@ -1,5 +1,5 @@
 ---
-title: IPCA-15 no mês: 0,67% (dezembro de 2026) — Atlas Mercados
+title: IPCA-15 no mês: 0,67% (dezembro de 2026) · Brazil's IPCA-15 consumer inflation, monthly — Atlas Mercados
 description: O IPCA-15 de dezembro de 2026 foi de 0,67%, segundo o IBGE (série 7478 do SGS do Banco Central). Em novembro de 2026 havia sido 0,22%.
 url: https://atlasmercados.com.br/indicador/ipca-15
 ---

@@ -1,5 +1,5 @@
 ---
-title: Crédito em relação ao PIB: 55,18% do PIB (outubro de 2026) — Atlas Mercados
+title: Crédito em relação ao PIB: 55,18% do PIB (outubro de 2026) · Credit as a share of GDP — Atlas Mercados
 description: O saldo da carteira de crédito do sistema financeiro equivalia a 55,18% do PIB em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20622); um ano antes, em outubro de 2025, era 54,72% do PIB.
 url: https://atlasmercados.com.br/indicador/credito-pib
 ---

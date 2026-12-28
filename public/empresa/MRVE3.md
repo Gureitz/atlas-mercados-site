@@ -1,5 +1,5 @@
 ---
-title: MRV ENGENHARIA E PARTICIPAÇÕES S/A (MRVE3) — análise financeira | Atlas Mercados
+title: MRV ENGENHARIA E PARTICIPAÇÕES S/A (MRVE3) — análise financeira · financials and market cap | Atlas Mercados
 description: MRV ENGENHARIA E PARTICIPAÇÕES S/A (MRVE3) teve receita líquida de R$ 10,9 bilhões e prejuízo líquido de R$ 1,0 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 644,5 milhões, margem EBITDA de 5,9% sobre a receita. O valor de mercado era de R$ 2,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,50 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/MRVE3
 ---
@@ -29,7 +29,7 @@ EN MRV ENGENHARIA E PARTICIPAÇÕES S/A (MRVE3), a Brazilian listed company, rep
 
 - Patrim. líq. · R$ 6,2 bi · 2025
 
-- ROE · -16,9% · LL / PL
+- ROE · -19,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

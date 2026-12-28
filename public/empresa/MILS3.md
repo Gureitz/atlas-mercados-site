@@ -1,5 +1,5 @@
 ---
-title: MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A. (MILS3) — análise financeira | Atlas Mercados
+title: MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A. (MILS3) — análise financeira · financials and market cap | Atlas Mercados
 description: MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A. (MILS3) teve receita líquida de R$ 1,8 bilhão e lucro líquido de R$ 301,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 898,4 milhões, margem EBITDA de 48,9% sobre a receita. O valor de mercado era de R$ 3,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,0 e P/VPA de 2,48 sobre o último exercício. Em 2025, distribuiu R$ 255,1 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025.
 url: https://atlasmercados.com.br/empresa/MILS3
 ---
@@ -29,7 +29,7 @@ EN MILLS LOCAÇÃO, SERVIÇOS E LOGÍSTICA S.A. (MILS3), a Brazilian listed comp
 
 - Patrim. líq. · R$ 1,6 bi · 2025
 
-- ROE · 19,1% · LL / PL
+- ROE · 19,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

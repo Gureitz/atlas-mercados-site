@@ -1,5 +1,5 @@
 ---
-title: MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A. (MOTV3) — análise financeira | Atlas Mercados
+title: MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A. (MOTV3) — análise financeira · financials and market cap | Atlas Mercados
 description: MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A. (MOTV3) teve receita líquida de R$ 18,9 bilhões e lucro líquido de R$ 3,5 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,8 bilhões, margem EBITDA de 46,7% sobre a receita. O valor de mercado era de R$ 32,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,8 e P/VPA de 2,03 sobre o último exercício. Em 2025, distribuiu R$ 443,7 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/MOTV3
 ---
@@ -29,7 +29,7 @@ EN MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A. (MOTV3), a Brazilian listed company,
 
 - Patrim. líq. · R$ 16,3 bi · 2025
 
-- ROE · 21,5% · LL / PL
+- ROE · 20,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

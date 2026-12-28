@@ -1,5 +1,5 @@
 ---
-title: Inadimplência do crédito: 5,1% (outubro de 2026) — Atlas Mercados
+title: Inadimplência do crédito: 5,1% (outubro de 2026) · Credit delinquency rate (90+ days) — Atlas Mercados
 description: A inadimplência da carteira de crédito — parcela com pelo menos uma prestação em atraso há mais de 90 dias — era de 5,1% em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 21082); um ano antes, em outubro de 2025, era de 4,18%.
 url: https://atlasmercados.com.br/indicador/inadimplencia
 ---

@@ -1,5 +1,5 @@
 ---
-title: PIB trimestral — variação contra o trimestre anterior: -0,4% (3º trimestre de 2026) — Atlas Mercados
+title: PIB trimestral — variação contra o trimestre anterior: -0,4% (3º trimestre de 2026) · Brazil's quarterly GDP, change vs. previous quarter (seasonally adjusted) — Atlas Mercados
 description: O PIB do Brasil variou -0,4% no 3º trimestre de 2026 em relação ao trimestre anterior, com ajuste sazonal, segundo as Contas Nacionais Trimestrais do IBGE (SIDRA, tabela 5932); contra o mesmo trimestre do ano anterior, a variação foi de 1,1%, e no acumulado de quatro trimestres, de 2,0%. No 2º trimestre de 2026, a variação contra o trimestre anterior havia sido de 0,3%.
 url: https://atlasmercados.com.br/indicador/pib-trimestral
 ---

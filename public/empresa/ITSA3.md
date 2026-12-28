@@ -1,5 +1,5 @@
 ---
-title: ITAUSA S.A. (ITSA3) — análise financeira | Atlas Mercados
+title: ITAUSA S.A. (ITSA3) — análise financeira · financials and market cap | Atlas Mercados
 description: ITAUSA S.A. (ITSA3) teve receitas da intermediação financeira de R$ 8,2 bilhões e lucro líquido de R$ 16,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 145,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,8 e P/VPA de 1,63 sobre o último exercício. Em 2025, distribuiu R$ 18,7 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/ITSA3
 ---
@@ -29,7 +29,7 @@ EN ITAUSA S.A. (ITSA3), a Brazilian listed company, reported financial intermedi
 
 - Patrim. líq. · R$ 93,4 bi · 2025
 
-- ROE · 17,7% · LL / PL
+- ROE · 18,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

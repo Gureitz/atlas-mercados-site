@@ -1,5 +1,5 @@
 ---
-title: Produção de bens de capital — variação contra o mês anterior: -0,8% (outubro de 2026) — Atlas Mercados
+title: Produção de bens de capital — variação contra o mês anterior: -0,8% (outubro de 2026) · Brazil's capital goods output, change vs. previous month — Atlas Mercados
 description: A produção de bens de capital variou -0,8% em outubro de 2026 em relação ao mês anterior, com ajuste sazonal, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8887); contra o mesmo mês do ano anterior, a variação foi de -8,1%, e no acumulado de 12 meses, de -5,6%.
 url: https://atlasmercados.com.br/indicador/producao-bens-de-capital
 ---

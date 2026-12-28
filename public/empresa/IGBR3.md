@@ -1,5 +1,5 @@
 ---
-title: IGB ELETRÔNICA S.A. - EM RECUPERAÇÃO JUDICIAL (IGBR3) — análise financeira | Atlas Mercados
+title: IGB ELETRÔNICA S.A. - EM RECUPERAÇÃO JUDICIAL (IGBR3) — análise financeira · financials and market cap | Atlas Mercados
 description: IGB ELETRÔNICA S.A. - EM RECUPERAÇÃO JUDICIAL (IGBR3) teve receita líquida de R$ 5,5 milhões e prejuízo líquido de R$ 54,2 milhões no exercício de 2021 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2021. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/IGBR3
 ---

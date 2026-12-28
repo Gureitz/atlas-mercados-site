@@ -1,5 +1,5 @@
 ---
-title: Vendas de farmácias e perfumarias (volume, 12 meses): 5,0% (outubro de 2026) — Atlas Mercados
+title: Vendas de farmácias e perfumarias (volume, 12 meses): 5,0% (outubro de 2026) · Brazil pharmacy and perfumery sales volume, 12-month change — Atlas Mercados
 description: O volume de vendas de artigos farmacêuticos, médicos, ortopédicos, de perfumaria e cosméticos variou 5,0% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de 3,0%. Um ano antes, até outubro de 2025, o acumulado era 4,0%.
 url: https://atlasmercados.com.br/indicador/vendas-farmacias
 ---

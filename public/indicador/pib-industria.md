@@ -1,5 +1,5 @@
 ---
-title: PIB da indústria (trimestral) — variação contra o trimestre anterior: 1,0% (3º trimestre de 2026) — Atlas Mercados
+title: PIB da indústria (trimestral) — variação contra o trimestre anterior: 1,0% (3º trimestre de 2026) · Brazil's industry GDP, change vs. previous quarter — Atlas Mercados
 description: O valor adicionado da indústria variou 1,0% no 3º trimestre de 2026 em relação ao trimestre anterior, com ajuste sazonal, segundo as Contas Nacionais Trimestrais do IBGE (SIDRA, tabela 5932); contra o mesmo trimestre do ano anterior, a variação foi de 1,4%, e no acumulado de quatro trimestres, de 1,5%. No 2º trimestre de 2026, a variação contra o trimestre anterior havia sido de 0,6%.
 url: https://atlasmercados.com.br/indicador/pib-industria
 ---

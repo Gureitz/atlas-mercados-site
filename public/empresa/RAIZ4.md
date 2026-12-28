@@ -1,5 +1,5 @@
 ---
-title: RAÍZEN S.A. (RAIZ4) — análise financeira | Atlas Mercados
+title: RAÍZEN S.A. (RAIZ4) — análise financeira · financials and market cap | Atlas Mercados
 description: RAÍZEN S.A. (RAIZ4) teve receita líquida de R$ 225,8 bilhões e prejuízo líquido de R$ 27,1 bilhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,1 bilhões em 30/10/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,4 GW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/RAIZ4
 ---

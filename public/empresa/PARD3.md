@@ -1,5 +1,5 @@
 ---
-title: INSTITUTO HERMES PARDINI S/A (PARD3) — análise financeira | Atlas Mercados
+title: INSTITUTO HERMES PARDINI S/A (PARD3) — análise financeira · financials and market cap | Atlas Mercados
 description: INSTITUTO HERMES PARDINI S/A (PARD3) teve receita líquida de R$ 2,1 bilhões e lucro líquido de R$ 173,0 milhões no exercício de 2022 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 458,8 milhões, margem EBITDA de 21,9% sobre a receita. Em 2022, distribuiu R$ 61,7 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2016 a 2022. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/PARD3
 ---
@@ -29,7 +29,7 @@ EN INSTITUTO HERMES PARDINI S/A (PARD3), a Brazilian listed company, reported ne
 
 - Patrim. líq. · R$ 984,0 mi · 2022
 
-- ROE · 17,6% · LL / PL
+- ROE · 17,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

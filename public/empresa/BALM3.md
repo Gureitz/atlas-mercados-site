@@ -1,5 +1,5 @@
 ---
-title: BAUMER SA (BALM3) — análise financeira | Atlas Mercados
+title: BAUMER SA (BALM3) — análise financeira · financials and market cap | Atlas Mercados
 description: BAUMER SA (BALM3) teve receita líquida de R$ 213,7 milhões e lucro líquido de R$ 22,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 40,2 milhões, margem EBITDA de 18,8% sobre a receita. O valor de mercado era de R$ 178,6 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,9 e P/VPA de 1,17 sobre o último exercício. Em 2025, distribuiu R$ 44,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BALM3
 ---
@@ -29,7 +29,7 @@ EN BAUMER SA (BALM3), a Brazilian listed company, reported net revenue of BRL 21
 
 - Patrim. líq. · R$ 144,0 mi · 2025
 
-- ROE · 15,4% · LL / PL
+- ROE · 11,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

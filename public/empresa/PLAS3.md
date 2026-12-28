@@ -1,5 +1,5 @@
 ---
-title: PLASCAR PARTICIPAÇÕES INDUSTRIAIS S.A (PLAS3) — análise financeira | Atlas Mercados
+title: PLASCAR PARTICIPAÇÕES INDUSTRIAIS S.A (PLAS3) — análise financeira · financials and market cap | Atlas Mercados
 description: PLASCAR PARTICIPAÇÕES INDUSTRIAIS S.A (PLAS3) teve receita líquida de R$ 1,2 bilhão e prejuízo líquido de R$ 203,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/PLAS3
 ---

@@ -1,5 +1,5 @@
 ---
-title: Produção Agrícola e da Pecuária Municipal — quantidade, área e valor por produto e UF — dados em Parquet e CSV — Atlas Mercados
+title: Produção Agrícola e da Pecuária Municipal — quantidade, área e valor por produto e UF — dados em Parquet e CSV · Municipal Agricultural and Livestock Production (PAM/PPM) — quantity, area and value by product and state — Atlas Mercados
 description: Produção Agrícola e da Pecuária Municipal — quantidade, área e valor por produto e UF: 139.832 linhas, de 2015 a 2025, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/economia_agro_pam_ppm
 ---

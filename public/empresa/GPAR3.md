@@ -1,5 +1,5 @@
 ---
-title: COMPANHIA CELG DE PARTICIPAÇÕES - CELGPAR (GPAR3) — análise financeira | Atlas Mercados
+title: COMPANHIA CELG DE PARTICIPAÇÕES - CELGPAR (GPAR3) — análise financeira · financials and market cap | Atlas Mercados
 description: COMPANHIA CELG DE PARTICIPAÇÕES - CELGPAR (GPAR3) teve receita líquida de R$ 0 e lucro líquido de R$ 0 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,6 bilhão em 09/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 2,69 sobre o último exercício. Em 2024, distribuiu R$ 2.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/GPAR3
 ---
@@ -29,7 +29,7 @@ EN COMPANHIA CELG DE PARTICIPAÇÕES - CELGPAR (GPAR3), a Brazilian listed compa
 
 - Patrim. líq. · R$ 590,5 mi · 2025
 
-- ROE · 0,0% · LL / PL
+- ROE · 0,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

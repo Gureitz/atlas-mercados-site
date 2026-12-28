@@ -1,5 +1,5 @@
 ---
-title: SMILES FIDELIDADE S.A. (SMLS3) — análise financeira | Atlas Mercados
+title: SMILES FIDELIDADE S.A. (SMLS3) — análise financeira · financials and market cap | Atlas Mercados
 description: SMILES FIDELIDADE S.A. (SMLS3) teve receita líquida de R$ 572,9 milhões e lucro líquido de R$ 196,0 milhões no exercício de 2020 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2020, distribuiu R$ 53,9 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2017 a 2020. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/SMLS3
 ---
@@ -29,7 +29,7 @@ EN SMILES FIDELIDADE S.A. (SMLS3), a Brazilian listed company, reported net reve
 
 - Patrim. líq. · R$ 1,4 bi · 2020
 
-- ROE · 14,5% · LL / PL
+- ROE · 14,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: TREVISA INVESTIMENTOS SA (LUXM4) — análise financeira | Atlas Mercados
+title: TREVISA INVESTIMENTOS SA (LUXM4) — análise financeira · financials and market cap | Atlas Mercados
 description: TREVISA INVESTIMENTOS SA (LUXM4) teve receita líquida de R$ 158,1 milhões e lucro líquido de R$ 22,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 116,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,1 e P/VPA de 0,68 sobre o último exercício. Em 2025, distribuiu R$ 5,5 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/LUXM4
 ---
@@ -29,7 +29,7 @@ EN TREVISA INVESTIMENTOS SA (LUXM4), a Brazilian listed company, reported net re
 
 - Patrim. líq. · R$ 170,5 mi · 2025
 
-- ROE · 13,4% · LL / PL
+- ROE · 13,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

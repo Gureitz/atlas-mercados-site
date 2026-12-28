@@ -1,5 +1,5 @@
 ---
-title: COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA (CEDO3) — análise financeira | Atlas Mercados
+title: COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA (CEDO3) — análise financeira · financials and market cap | Atlas Mercados
 description: COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA (CEDO3) teve receita líquida de R$ 828,8 milhões e prejuízo líquido de R$ 32,7 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 58,9 milhões em 22/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,21 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/CEDO3
 ---
@@ -29,7 +29,7 @@ EN COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA (CEDO3), a Brazilian listed c
 
 - Patrim. líq. · R$ 277,7 mi · 2025
 
-- ROE · -11,8% · LL / PL
+- ROE · -11,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

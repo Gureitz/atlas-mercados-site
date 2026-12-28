@@ -1,5 +1,5 @@
 ---
-title: HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A. (HAPV3) — análise financeira | Atlas Mercados
+title: HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A. (HAPV3) — análise financeira · financials and market cap | Atlas Mercados
 description: HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A. (HAPV3) teve receita líquida de R$ 31,6 bilhões e prejuízo líquido de R$ 142,2 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,0 bilhões, margem EBITDA de 9,6% sobre a receita. O valor de mercado era de R$ 2,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,05 sobre o último exercício. A série anual disponível vai de 2017 a 2025.
 url: https://atlasmercados.com.br/empresa/HAPV3
 ---
@@ -29,7 +29,7 @@ EN HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A. (HAPV3), a Brazilian listed comp
 
 - Patrim. líq. · R$ 48,3 bi · 2025
 
-- ROE · -0,3% · LL / PL
+- ROE · -0,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

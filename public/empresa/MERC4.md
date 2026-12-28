@@ -1,5 +1,5 @@
 ---
-title: MERCANTIL FINANCEIRA S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTO (MERC4) — análise financeira | Atlas Mercados
+title: MERCANTIL FINANCEIRA S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTO (MERC4) — análise financeira · financials and market cap | Atlas Mercados
 description: MERCANTIL FINANCEIRA S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTO (MERC4) teve receitas da intermediação financeira de R$ 116,2 milhões e lucro líquido de R$ 31,5 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 06/03/2026, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/MERC4
 ---
@@ -29,7 +29,7 @@ EN MERCANTIL FINANCEIRA S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTO (MERC4), a B
 
 - Patrim. líq. · R$ 589,7 mi · 2025
 
-- ROE · 5,3% · LL / PL
+- ROE · 5,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

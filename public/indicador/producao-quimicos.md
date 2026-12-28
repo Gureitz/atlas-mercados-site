@@ -1,5 +1,5 @@
 ---
-title: Produção de químicos — variação contra o mesmo mês do ano anterior: -4,6% (outubro de 2026) — Atlas Mercados
+title: Produção de químicos — variação contra o mesmo mês do ano anterior: -4,6% (outubro de 2026) · Brazil's chemicals output, change vs. same month a year earlier — Atlas Mercados
 description: A produção de produtos químicos variou -4,6% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de -3,7%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de -1,3%.
 url: https://atlasmercados.com.br/indicador/producao-quimicos
 ---

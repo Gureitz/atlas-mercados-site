@@ -1,5 +1,5 @@
 ---
-title: BARDELLA S.A. INDUSTRIAS MECANICAS - EM RECUPERAÇÃO JUDICIAL (BDLL3) — análise financeira | Atlas Mercados
+title: BARDELLA S.A. INDUSTRIAS MECANICAS - EM RECUPERAÇÃO JUDICIAL (BDLL3) — análise financeira · financials and market cap | Atlas Mercados
 description: BARDELLA S.A. INDUSTRIAS MECANICAS - EM RECUPERAÇÃO JUDICIAL (BDLL3) teve receita líquida de R$ 48,1 milhões e prejuízo líquido de R$ 20,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 26,5 milhões, margem EBITDA de -55,0% sobre a receita. O valor de mercado era de R$ 5,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BDLL3
 ---

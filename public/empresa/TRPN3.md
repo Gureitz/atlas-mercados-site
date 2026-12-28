@@ -1,5 +1,5 @@
 ---
-title: TARPON INVESTIMENTOS S/A (TRPN3) — análise financeira | Atlas Mercados
+title: TARPON INVESTIMENTOS S/A (TRPN3) — análise financeira · financials and market cap | Atlas Mercados
 description: TARPON INVESTIMENTOS S/A (TRPN3) teve receitas da intermediação financeira de R$ 126,5 milhões e lucro líquido de R$ 56,2 milhões no exercício de 2018 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2018, distribuiu R$ 52,0 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2018. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/TRPN3
 ---
@@ -29,7 +29,7 @@ EN TARPON INVESTIMENTOS S/A (TRPN3), a Brazilian listed company, reported financ
 
 - Patrim. líq. · R$ 58,6 mi · 2018
 
-- ROE · 95,8% · LL / PL
+- ROE · 95,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

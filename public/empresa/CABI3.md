@@ -1,5 +1,5 @@
 ---
-title: CABINDA PARTICIPAÇÕES SA (CABI3) — análise financeira | Atlas Mercados
+title: CABINDA PARTICIPAÇÕES SA (CABI3) — análise financeira · financials and market cap | Atlas Mercados
 description: CABINDA PARTICIPAÇÕES SA (CABI3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 44.000 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/CABI3
 ---
@@ -29,7 +29,7 @@ EN CABINDA PARTICIPAÇÕES SA (CABI3), a Brazilian listed company, reported net 
 
 - Patrim. líq. · R$ 45 mil · 2025
 
-- ROE · -97,8% · LL / PL
+- ROE · -97,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

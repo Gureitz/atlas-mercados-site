@@ -1,5 +1,5 @@
 ---
-title: CIA. DISTRIB. DE GÁS DO RIO DE JANEIRO (CEGR3) — análise financeira | Atlas Mercados
+title: CIA. DISTRIB. DE GÁS DO RIO DE JANEIRO (CEGR3) — análise financeira · financials and market cap | Atlas Mercados
 description: CIA. DISTRIB. DE GÁS DO RIO DE JANEIRO (CEGR3) teve receita líquida de R$ 4,8 bilhões e lucro líquido de R$ 615,3 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 169,1 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/CEGR3
 ---
@@ -29,7 +29,7 @@ EN CIA. DISTRIB. DE GÁS DO RIO DE JANEIRO (CEGR3), a Brazilian listed company, 
 
 - Patrim. líq. · R$ 2,0 bi · 2025
 
-- ROE · 30,1% · LL / PL
+- ROE · 30,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

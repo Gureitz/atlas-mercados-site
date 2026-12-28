@@ -1,5 +1,5 @@
 ---
-title: Contas Nacionais Trimestrais — PIB e componentes, taxas de volume e valores correntes — dados em Parquet e CSV — Atlas Mercados
+title: Contas Nacionais Trimestrais — PIB e componentes, taxas de volume e valores correntes — dados em Parquet e CSV · Quarterly National Accounts — GDP and components, volume rates and current values — Atlas Mercados
 description: Contas Nacionais Trimestrais — PIB e componentes, taxas de volume e valores correntes: 13.653 linhas, de 1996-01 a 2026-09, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/pib_trimestral_cnt
 ---

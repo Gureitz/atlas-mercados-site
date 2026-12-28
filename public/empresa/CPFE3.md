@@ -1,5 +1,5 @@
 ---
-title: CPFL ENERGIA SA (CPFE3) — análise financeira | Atlas Mercados
+title: CPFL ENERGIA SA (CPFE3) — análise financeira · financials and market cap | Atlas Mercados
 description: CPFL ENERGIA SA (CPFE3) teve receita líquida de R$ 44,4 bilhões e lucro líquido de R$ 5,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 13,5 bilhões, margem EBITDA de 30,3% sobre a receita. O valor de mercado era de R$ 48,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,9 e P/VPA de 2,17 sobre o último exercício. Em 2025, distribuiu R$ 3,2 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 4,2 GW de potência fiscalizada (SIGA, 01/12/2026) e as 4 distribuidoras controladas atendiam 10,7 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CPFE3
 ---
@@ -29,7 +29,7 @@ EN CPFL ENERGIA SA (CPFE3), a Brazilian listed company, reported net revenue of 
 
 - Patrim. líq. · R$ 23,5 bi · 2025
 
-- ROE · 24,4% · LL / PL
+- ROE · 24,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

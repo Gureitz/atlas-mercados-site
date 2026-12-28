@@ -1,5 +1,5 @@
 ---
-title: OUROFINO S.A. (OFSA3) — análise financeira | Atlas Mercados
+title: OUROFINO S.A. (OFSA3) — análise financeira · financials and market cap | Atlas Mercados
 description: OUROFINO S.A. (OFSA3) teve receita líquida de R$ 1,2 bilhão e lucro líquido de R$ 222,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 274,8 milhões, margem EBITDA de 22,4% sobre a receita. O valor de mercado era de R$ 1,5 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,6 e P/VPA de 1,83 sobre o último exercício. Em 2025, distribuiu R$ 62,4 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2014 a 2025.
 url: https://atlasmercados.com.br/empresa/OFSA3
 ---
@@ -29,7 +29,7 @@ EN OUROFINO S.A. (OFSA3), a Brazilian listed company, reported net revenue of BR
 
 - Patrim. líq. · R$ 796,9 mi · 2025
 
-- ROE · 27,9% · LL / PL
+- ROE · 27,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

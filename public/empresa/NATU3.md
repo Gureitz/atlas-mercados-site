@@ -1,5 +1,5 @@
 ---
-title: NATURA COSMETICOS SA (NATU3) — análise financeira | Atlas Mercados
+title: NATURA COSMETICOS SA (NATU3) — análise financeira · financials and market cap | Atlas Mercados
 description: NATURA COSMETICOS SA (NATU3) teve receita líquida de R$ 21,8 bilhões e prejuízo líquido de R$ 1,8 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,2 bilhões, margem EBITDA de 10,2% sobre a receita. O valor de mercado era de R$ 5,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,43 sobre o último exercício. Em 2024, distribuiu R$ 406,9 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/NATU3
 ---
@@ -29,7 +29,7 @@ EN NATURA COSMETICOS SA (NATU3), a Brazilian listed company, reported net revenu
 
 - Patrim. líq. · R$ 13,0 bi · 2025
 
-- ROE · -13,8% · LL / PL
+- ROE · -13,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

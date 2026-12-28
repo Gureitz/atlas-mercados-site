@@ -1,5 +1,5 @@
 ---
-title: CEMEPE INVESTIMENTOS SA (MAPT3) — análise financeira | Atlas Mercados
+title: CEMEPE INVESTIMENTOS SA (MAPT3) — análise financeira · financials and market cap | Atlas Mercados
 description: CEMEPE INVESTIMENTOS SA (MAPT3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 103.000 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/MAPT3
 ---

@@ -1,5 +1,5 @@
 ---
-title: CONSERVAS ODERICH SA (ODER3) — análise financeira | Atlas Mercados
+title: CONSERVAS ODERICH SA (ODER3) — análise financeira · financials and market cap | Atlas Mercados
 description: CONSERVAS ODERICH SA (ODER3) teve receita líquida de R$ 828,0 milhões e lucro líquido de R$ 75,5 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 4,8 milhões em dividendos (DMPL). A série anual disponível vai de 2021 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/ODER3
 ---
@@ -29,7 +29,7 @@ EN CONSERVAS ODERICH SA (ODER3), a Brazilian listed company, reported net revenu
 
 - Patrim. líq. · R$ 588,9 mi · 2025
 
-- ROE · 12,8% · LL / PL
+- ROE · 12,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: Expectativa do mercado para o resultado primário (mediana Focus): -0,5% do PIB (18/12/2026) — Atlas Mercados
+title: Expectativa do mercado para o resultado primário (mediana Focus): -0,5% do PIB (18/12/2026) · Market expectation for Brazil's primary fiscal balance (Focus median) — Atlas Mercados
 description: A mediana das expectativas do mercado para o resultado primário de 2026 era de -0,5% do PIB com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (63 respondentes); quatro semanas antes, em 19/11/2026, era de -0,5% do PIB. Para o resultado primário de 2027, a mediana era de -0,2% do PIB.
 url: https://atlasmercados.com.br/indicador/expectativa-resultado-primario
 ---

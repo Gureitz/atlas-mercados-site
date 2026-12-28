@@ -1,5 +1,5 @@
 ---
-title: METISA METALÚRGICA TIMBOENSE SA (MTSA4) — análise financeira | Atlas Mercados
+title: METISA METALÚRGICA TIMBOENSE SA (MTSA4) — análise financeira · financials and market cap | Atlas Mercados
 description: METISA METALÚRGICA TIMBOENSE SA (MTSA4) teve receita líquida de R$ 532,6 milhões e lucro líquido de R$ 40,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 49,5 milhões, margem EBITDA de 9,3% sobre a receita. O valor de mercado era de R$ 363,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,9 e P/VPA de 0,80 sobre o último exercício. Em 2025, distribuiu R$ 37,7 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/MTSA4
 ---
@@ -29,7 +29,7 @@ EN METISA METALÚRGICA TIMBOENSE SA (MTSA4), a Brazilian listed company, reporte
 
 - Patrim. líq. · R$ 456,0 mi · 2025
 
-- ROE · 8,9% · LL / PL
+- ROE · 8,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

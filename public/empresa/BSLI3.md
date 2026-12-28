@@ -1,5 +1,5 @@
 ---
-title: BRB BANCO DE BRASILIA SA (BSLI3) — análise financeira | Atlas Mercados
+title: BRB BANCO DE BRASILIA SA (BSLI3) — análise financeira · financials and market cap | Atlas Mercados
 description: BRB BANCO DE BRASILIA SA (BSLI3) teve receitas da intermediação financeira de R$ 8,9 bilhões e lucro líquido de R$ 311,0 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 928,8 milhões em 19/11/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,0 e P/VPA de 0,26 sobre o último exercício. A série anual disponível vai de 2010 a 2024.
 url: https://atlasmercados.com.br/empresa/BSLI3
 ---
@@ -29,7 +29,7 @@ EN BRB BANCO DE BRASILIA SA (BSLI3), a Brazilian listed company, reported financ
 
 - Patrim. líq. · R$ 3,5 bi · 2024
 
-- ROE · 8,8% · LL / PL
+- ROE · 8,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

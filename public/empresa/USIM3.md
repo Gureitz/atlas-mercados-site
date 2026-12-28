@@ -1,5 +1,5 @@
 ---
-title: USINAS SID DE MINAS GERAIS S.A.-USIMINAS (USIM3) — análise financeira | Atlas Mercados
+title: USINAS SID DE MINAS GERAIS S.A.-USIMINAS (USIM3) — análise financeira · financials and market cap | Atlas Mercados
 description: USINAS SID DE MINAS GERAIS S.A.-USIMINAS (USIM3) teve receita líquida de R$ 26,3 bilhões e prejuízo líquido de R$ 2,9 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 89,1 milhões, margem EBITDA de -0,3% sobre a receita. O valor de mercado era de R$ 5,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,27 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 122 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/USIM3
 ---
@@ -29,7 +29,7 @@ EN USINAS SID DE MINAS GERAIS S.A.-USIMINAS (USIM3), a Brazilian listed company,
 
 - Patrim. líq. · R$ 23,7 bi · 2025
 
-- ROE · -12,3% · LL / PL
+- ROE · -14,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

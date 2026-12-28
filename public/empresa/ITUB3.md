@@ -1,5 +1,5 @@
 ---
-title: ITAÚ UNIBANCO HOLDING S.A. (ITUB3) — análise financeira | Atlas Mercados
+title: ITAÚ UNIBANCO HOLDING S.A. (ITUB3) — análise financeira · financials and market cap | Atlas Mercados
 description: ITAÚ UNIBANCO HOLDING S.A. (ITUB3) teve receitas da intermediação financeira de R$ 387,1 bilhões e lucro líquido de R$ 45,8 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 460,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,3 e P/VPA de 2,25 sobre o último exercício. Em 2025, distribuiu R$ 49,2 bilhões em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 46 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/ITUB3
 ---
@@ -29,7 +29,7 @@ EN ITAÚ UNIBANCO HOLDING S.A. (ITUB3), a Brazilian listed company, reported fin
 
 - Patrim. líq. · R$ 215,1 bi · 2025
 
-- ROE · 21,3% · LL / PL
+- ROE · 21,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

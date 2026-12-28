@@ -1,5 +1,5 @@
 ---
-title: Serviços de tecnologia da informação — variação contra o mesmo mês do ano anterior: -0,5% (outubro de 2026) — Atlas Mercados
+title: Serviços de tecnologia da informação — variação contra o mesmo mês do ano anterior: -0,5% (outubro de 2026) · Brazil's IT services, change vs. same month a year earlier — Atlas Mercados
 description: O volume dos serviços de tecnologia da informação variou -0,5% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de 7,7%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 12,4%.
 url: https://atlasmercados.com.br/indicador/servicos-tecnologia-informacao
 ---

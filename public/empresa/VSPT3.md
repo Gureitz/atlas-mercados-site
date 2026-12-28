@@ -1,5 +1,5 @@
 ---
-title: FERROVIA CENTRO-ATLANTICA S.A. (VSPT3) — análise financeira | Atlas Mercados
+title: FERROVIA CENTRO-ATLANTICA S.A. (VSPT3) — análise financeira · financials and market cap | Atlas Mercados
 description: FERROVIA CENTRO-ATLANTICA S.A. (VSPT3) teve receita líquida de R$ 3,6 bilhões e lucro líquido de R$ 43,3 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/VSPT3
 ---
@@ -29,7 +29,7 @@ EN FERROVIA CENTRO-ATLANTICA S.A. (VSPT3), a Brazilian listed company, reported 
 
 - Patrim. líq. · R$ 3,4 bi · 2025
 
-- ROE · 1,3% · LL / PL
+- ROE · 1,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

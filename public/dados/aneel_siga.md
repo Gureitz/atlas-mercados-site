@@ -1,5 +1,5 @@
 ---
-title: Usinas de geração de energia elétrica e seus proprietários (ANEEL, SIGA) — dados em Parquet e CSV — Atlas Mercados
+title: Usinas de geração de energia elétrica e seus proprietários (ANEEL, SIGA) — dados em Parquet e CSV · Power plants and their owners (ANEEL, SIGA) — Atlas Mercados
 description: Usinas de geração de energia elétrica e seus proprietários (ANEEL, SIGA): 25.347 linhas, referência 2026-12-01, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/aneel_siga
 ---

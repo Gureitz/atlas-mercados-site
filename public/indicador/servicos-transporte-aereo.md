@@ -1,5 +1,5 @@
 ---
-title: Transporte aéreo — variação contra o mesmo mês do ano anterior: -14,1% (outubro de 2026) — Atlas Mercados
+title: Transporte aéreo — variação contra o mesmo mês do ano anterior: -14,1% (outubro de 2026) · Brazil's air transport, change vs. same month a year earlier — Atlas Mercados
 description: O volume do transporte aéreo variou -14,1% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de -11,7%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 5,0%.
 url: https://atlasmercados.com.br/indicador/servicos-transporte-aereo
 ---

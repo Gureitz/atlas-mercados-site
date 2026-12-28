@@ -1,5 +1,5 @@
 ---
-title: LOG-IN LOGISTICA INTERMODAL SA (LOGN3) — análise financeira | Atlas Mercados
+title: LOG-IN LOGISTICA INTERMODAL SA (LOGN3) — análise financeira · financials and market cap | Atlas Mercados
 description: LOG-IN LOGISTICA INTERMODAL SA (LOGN3) teve receita líquida de R$ 3,1 bilhões e lucro líquido de R$ 93,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 824,9 milhões, margem EBITDA de 26,8% sobre a receita. O valor de mercado era de R$ 2,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 29,7 e P/VPA de 2,56 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/LOGN3
 ---
@@ -29,7 +29,7 @@ EN LOG-IN LOGISTICA INTERMODAL SA (LOGN3), a Brazilian listed company, reported 
 
 - Patrim. líq. · R$ 1,1 bi · 2025
 
-- ROE · 8,6% · LL / PL
+- ROE · 8,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

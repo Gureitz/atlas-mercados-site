@@ -1,5 +1,5 @@
 ---
-title: NORDON INDUSTRIAS METALURGICAS S.A. (NORD3) — análise financeira | Atlas Mercados
+title: NORDON INDUSTRIAS METALURGICAS S.A. (NORD3) — análise financeira · financials and market cap | Atlas Mercados
 description: NORDON INDUSTRIAS METALURGICAS S.A. (NORD3) teve receita líquida de R$ 2,7 milhões e prejuízo líquido de R$ 12,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/NORD3
 ---

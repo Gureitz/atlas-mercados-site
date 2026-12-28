@@ -1,5 +1,5 @@
 ---
-title: ATACADÃO S.A. (CRFB3) — análise financeira | Atlas Mercados
+title: ATACADÃO S.A. (CRFB3) — análise financeira · financials and market cap | Atlas Mercados
 description: ATACADÃO S.A. (CRFB3) teve receita líquida de R$ 115,6 bilhões e lucro líquido de R$ 1,9 bilhão no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 6,1 bilhões, margem EBITDA de 5,3% sobre a receita. Em 2024, distribuiu R$ 201,0 milhões em dividendos (DMPL). A série anual disponível vai de 2016 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 30/05/2025, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/CRFB3
 ---
@@ -29,7 +29,7 @@ EN ATACADÃO S.A. (CRFB3), a Brazilian listed company, reported net revenue of B
 
 - Patrim. líq. · R$ 22,6 bi · 2024
 
-- ROE · 8,6% · LL / PL
+- ROE · 8,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

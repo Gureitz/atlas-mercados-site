@@ -1,5 +1,5 @@
 ---
-title: BANCO DO ESTADO DO PARÁ S/A. (BPAR3) — análise financeira | Atlas Mercados
+title: BANCO DO ESTADO DO PARÁ S/A. (BPAR3) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO DO ESTADO DO PARÁ S/A. (BPAR3) teve receitas da intermediação financeira de R$ 3,8 bilhões e lucro líquido de R$ 200,9 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,7 bilhão em 04/05/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,5 e P/VPA de 0,76 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 04/05/2026, segundo o COTAHIST).
 url: https://atlasmercados.com.br/empresa/BPAR3
 ---
@@ -29,7 +29,7 @@ EN BANCO DO ESTADO DO PARÁ S/A. (BPAR3), a Brazilian listed company, reported f
 
 - Patrim. líq. · R$ 2,2 bi · 2025
 
-- ROE · 9,0% · LL / PL
+- ROE · 9,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

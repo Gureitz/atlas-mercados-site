@@ -1,5 +1,5 @@
 ---
-title: MPM CORPÓREOS S.A. (ESPA3) — análise financeira | Atlas Mercados
+title: MPM CORPÓREOS S.A. (ESPA3) — análise financeira · financials and market cap | Atlas Mercados
 description: MPM CORPÓREOS S.A. (ESPA3) teve receita líquida de R$ 1,1 bilhão e lucro líquido de R$ 13,2 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 263,7 milhões, margem EBITDA de 24,1% sobre a receita. O valor de mercado era de R$ 214,3 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,7 e P/VPA de 0,25 sobre o último exercício. Em 2025, distribuiu R$ 13,5 milhões em dividendos (DMPL). A série anual disponível vai de 2019 a 2025.
 url: https://atlasmercados.com.br/empresa/ESPA3
 ---
@@ -29,7 +29,7 @@ EN MPM CORPÓREOS S.A. (ESPA3), a Brazilian listed company, reported net revenue
 
 - Patrim. líq. · R$ 856,0 mi · 2025
 
-- ROE · 1,5% · LL / PL
+- ROE · 1,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

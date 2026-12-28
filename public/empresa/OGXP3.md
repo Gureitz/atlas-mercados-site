@@ -1,5 +1,5 @@
 ---
-title: ÓLEO E GÁS PARTICIPAÇÕES S/A (OGXP3) — análise financeira | Atlas Mercados
+title: ÓLEO E GÁS PARTICIPAÇÕES S/A (OGXP3) — análise financeira · financials and market cap | Atlas Mercados
 description: ÓLEO E GÁS PARTICIPAÇÕES S/A (OGXP3) teve receita líquida de R$ 0 e lucro líquido de R$ 357,2 milhões no exercício de 2017 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2017. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/OGXP3
 ---

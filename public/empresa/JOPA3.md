@@ -1,5 +1,5 @@
 ---
-title: JOSAPAR-JOAQUIM OLIVEIRA S.A. - PARTICIP (JOPA3) — análise financeira | Atlas Mercados
+title: JOSAPAR-JOAQUIM OLIVEIRA S.A. - PARTICIP (JOPA3) — análise financeira · financials and market cap | Atlas Mercados
 description: JOSAPAR-JOAQUIM OLIVEIRA S.A. - PARTICIP (JOPA3) teve receita líquida de R$ 1,8 bilhão e lucro líquido de R$ 16,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 103,4 milhões, margem EBITDA de 5,7% sobre a receita. O valor de mercado era de R$ 210,8 milhões em 22/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 17,7 e P/VPA de 0,34 sobre o último exercício. Em 2025, distribuiu R$ 3,4 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/JOPA3
 ---
@@ -29,7 +29,7 @@ EN JOSAPAR-JOAQUIM OLIVEIRA S.A. - PARTICIP (JOPA3), a Brazilian listed company,
 
 - Patrim. líq. · R$ 767,0 mi · 2025
 
-- ROE · 2,2% · LL / PL
+- ROE · 1,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

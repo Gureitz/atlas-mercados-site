@@ -1,5 +1,5 @@
 ---
-title: SUDESTE SA (OPSE3) — análise financeira | Atlas Mercados
+title: SUDESTE SA (OPSE3) — análise financeira · financials and market cap | Atlas Mercados
 description: SUDESTE SA (OPSE3) teve receita líquida de R$ 0 e lucro líquido de R$ 4,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 1,4 milhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/OPSE3
 ---
@@ -29,7 +29,7 @@ EN SUDESTE SA (OPSE3), a Brazilian listed company, reported net revenue of BRL 0
 
 - Patrim. líq. · R$ 134,7 mi · 2025
 
-- ROE · 3,4% · LL / PL
+- ROE · 3,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

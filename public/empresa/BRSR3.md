@@ -1,5 +1,5 @@
 ---
-title: BANCO DO ESTADO DO RIO GRANDE DO SUL SA (BRSR3) — análise financeira | Atlas Mercados
+title: BANCO DO ESTADO DO RIO GRANDE DO SUL SA (BRSR3) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO DO ESTADO DO RIO GRANDE DO SUL SA (BRSR3) teve receitas da intermediação financeira de R$ 21,7 bilhões e lucro líquido de R$ 1,7 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,4 e P/VPA de 0,51 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BRSR3
 ---
@@ -29,7 +29,7 @@ EN BANCO DO ESTADO DO RIO GRANDE DO SUL SA (BRSR3), a Brazilian listed company, 
 
 - Patrim. líq. · R$ 11,5 bi · 2025
 
-- ROE · 15,0% · LL / PL
+- ROE · 15,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

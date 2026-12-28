@@ -1,5 +1,5 @@
 ---
-title: Vendas de combustíveis (volume, 12 meses): 1,7% (outubro de 2026) — Atlas Mercados
+title: Vendas de combustíveis (volume, 12 meses): 1,7% (outubro de 2026) · Brazil fuel sales volume, 12-month change — Atlas Mercados
 description: O volume de vendas de combustíveis e lubrificantes variou 1,7% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de 1,9%. Um ano antes, até outubro de 2025, o acumulado era 0,5%.
 url: https://atlasmercados.com.br/indicador/vendas-combustiveis
 ---

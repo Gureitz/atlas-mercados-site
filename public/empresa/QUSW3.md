@@ -1,5 +1,5 @@
 ---
-title: QUALITY SOFTWARE S.A. (QUSW3) — análise financeira | Atlas Mercados
+title: QUALITY SOFTWARE S.A. (QUSW3) — análise financeira · financials and market cap | Atlas Mercados
 description: QUALITY SOFTWARE S.A. (QUSW3) teve receita líquida de R$ 65,7 milhões e lucro líquido de R$ 25,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 44,7 milhões, margem EBITDA de 68,1% sobre a receita. Em 2025, distribuiu R$ 6,1 milhões em dividendos (DMPL). A série anual disponível vai de 2015 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/QUSW3
 ---
@@ -29,7 +29,7 @@ EN QUALITY SOFTWARE S.A. (QUSW3), a Brazilian listed company, reported net reven
 
 - Patrim. líq. · R$ 122,8 mi · 2025
 
-- ROE · 21,0% · LL / PL
+- ROE · 21,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

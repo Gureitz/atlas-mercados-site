@@ -1,5 +1,5 @@
 ---
-title: DIAGNOSTICOS DA AMERICA SA (DASA3) — análise financeira | Atlas Mercados
+title: DIAGNOSTICOS DA AMERICA SA (DASA3) — análise financeira · financials and market cap | Atlas Mercados
 description: DIAGNOSTICOS DA AMERICA SA (DASA3) teve receita líquida de R$ 11,2 bilhões e prejuízo líquido de R$ 1,1 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,0 bilhões, margem EBITDA de 18,1% sobre a receita. O valor de mercado era de R$ 3,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,51 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/DASA3
 ---
@@ -29,7 +29,7 @@ EN DIAGNOSTICOS DA AMERICA SA (DASA3), a Brazilian listed company, reported net 
 
 - Patrim. líq. · R$ 6,9 bi · 2025
 
-- ROE · -16,5% · LL / PL
+- ROE · -16,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: CONSORCIO ALFA DE ADMINISTRACAO S.A (BRGE11) — análise financeira | Atlas Mercados
+title: CONSORCIO ALFA DE ADMINISTRACAO S.A (BRGE11) — análise financeira · financials and market cap | Atlas Mercados
 description: CONSORCIO ALFA DE ADMINISTRACAO S.A (BRGE11) teve receitas da intermediação financeira de R$ 3,6 milhões e lucro líquido de R$ 49,1 milhões no exercício de 2023 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2023, distribuiu R$ 6,0 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/BRGE11
 ---
@@ -29,7 +29,7 @@ EN CONSORCIO ALFA DE ADMINISTRACAO S.A (BRGE11), a Brazilian listed company, rep
 
 - Patrim. líq. · R$ 1,9 bi · 2023
 
-- ROE · 2,6% · LL / PL
+- ROE · 2,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

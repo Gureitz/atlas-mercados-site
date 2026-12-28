@@ -1,5 +1,5 @@
 ---
-title: BANCO DO NORDESTE DO BRASIL SA (BNBR3) — análise financeira | Atlas Mercados
+title: BANCO DO NORDESTE DO BRASIL SA (BNBR3) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO DO NORDESTE DO BRASIL SA (BNBR3) teve receitas da intermediação financeira de R$ 10,1 bilhões e lucro líquido de R$ 3,1 bilhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BNBR3
 ---
@@ -29,7 +29,7 @@ EN BANCO DO NORDESTE DO BRASIL SA (BNBR3), a Brazilian listed company, reported 
 
 - Patrim. líq. · R$ 16,1 bi · 2025
 
-- ROE · 19,2% · LL / PL
+- ROE · 19,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

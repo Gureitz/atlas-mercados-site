@@ -1,5 +1,5 @@
 ---
-title: HERCULES S/A - FABRICA DE TALHERES (HETA4) — análise financeira | Atlas Mercados
+title: HERCULES S/A - FABRICA DE TALHERES (HETA4) — análise financeira · financials and market cap | Atlas Mercados
 description: HERCULES S/A - FABRICA DE TALHERES (HETA4) teve receita líquida de R$ 4,7 milhões e lucro líquido de R$ 943.000 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/HETA4
 ---

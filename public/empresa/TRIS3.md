@@ -1,5 +1,5 @@
 ---
-title: TRISUL S/A (TRIS3) — análise financeira | Atlas Mercados
+title: TRISUL S/A (TRIS3) — análise financeira · financials and market cap | Atlas Mercados
 description: TRISUL S/A (TRIS3) teve receita líquida de R$ 1,4 bilhão e lucro líquido de R$ 213,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 236,6 milhões, margem EBITDA de 17,2% sobre a receita. O valor de mercado era de R$ 1,1 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,4 e P/VPA de 0,76 sobre o último exercício. Em 2025, distribuiu R$ 213,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/TRIS3
 ---
@@ -29,7 +29,7 @@ EN TRISUL S/A (TRIS3), a Brazilian listed company, reported net revenue of BRL 1
 
 - Patrim. líq. · R$ 1,5 bi · 2025
 
-- ROE · 14,4% · LL / PL
+- ROE · 14,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: LOJAS HERING SA (LHER3) — análise financeira | Atlas Mercados
+title: LOJAS HERING SA (LHER3) — análise financeira · financials and market cap | Atlas Mercados
 description: LOJAS HERING SA (LHER3) teve receita líquida de R$ 3,3 milhões e lucro líquido de R$ 362.000 no exercício de 2018 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2018. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/LHER3
 ---
@@ -29,7 +29,7 @@ EN LOJAS HERING SA (LHER3), a Brazilian listed company, reported net revenue of 
 
 - Patrim. líq. · R$ 18,6 mi · 2018
 
-- ROE · 2,0% · LL / PL
+- ROE · 2,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

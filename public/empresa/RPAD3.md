@@ -1,5 +1,5 @@
 ---
-title: ALFA HOLDINGS S.A. (RPAD3) — análise financeira | Atlas Mercados
+title: ALFA HOLDINGS S.A. (RPAD3) — análise financeira · financials and market cap | Atlas Mercados
 description: ALFA HOLDINGS S.A. (RPAD3) teve receitas da intermediação financeira de R$ 0 e lucro líquido de R$ 82,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 739,1 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,0 e P/VPA de 0,73 sobre o último exercício. Em 2025, distribuiu R$ 432.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/RPAD3
 ---
@@ -29,7 +29,7 @@ EN ALFA HOLDINGS S.A. (RPAD3), a Brazilian listed company, reported financial in
 
 - Patrim. líq. · R$ 1,0 bi · 2025
 
-- ROE · 8,1% · LL / PL
+- ROE · 8,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

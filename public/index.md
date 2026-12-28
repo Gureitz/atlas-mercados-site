@@ -1,5 +1,5 @@
 ---
-title: Visão geral do mercado — Atlas Mercados
+title: Visão geral do mercado — Atlas Mercados · Brazil economy and markets open data
 description: A maior companhia aberta brasileira por valor de mercado é PETROLEO BRASILEIRO S.A. PETROBRAS (PETR3), com R$ 568,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). O acervo reúne as demonstrações financeiras de 1.235 companhias abertas registradas na CVM, de 2010 a 2026; as 303 negociadas na B3 nos últimos 90 dias somaram receita líquida de R$ 5,14 trilhões no último exercício de cada uma (soma simples: holding e controlada listadas contam as duas); o PIB e o tamanho de cada setor por segmento e UF vêm do IBGE, o comércio exterior do MDIC e a macro, o crédito e as expectativas de mercado, do Banco Central.
 url: https://atlasmercados.com.br/
 ---

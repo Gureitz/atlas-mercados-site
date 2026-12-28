@@ -1,5 +1,5 @@
 ---
-title: FINANCEIRA ALFA S.A.- C.F.I (CRIV3) — análise financeira | Atlas Mercados
+title: FINANCEIRA ALFA S.A.- C.F.I (CRIV3) — análise financeira · financials and market cap | Atlas Mercados
 description: FINANCEIRA ALFA S.A.- C.F.I (CRIV3) teve receitas da intermediação financeira de R$ 2,1 bilhões e lucro líquido de R$ 23,0 milhões no exercício de 2023 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2020 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/CRIV3
 ---
@@ -29,7 +29,7 @@ EN FINANCEIRA ALFA S.A.- C.F.I (CRIV3), a Brazilian listed company, reported fin
 
 - Patrim. líq. · R$ 1,1 bi · 2023
 
-- ROE · 2,1% · LL / PL
+- ROE · 1,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

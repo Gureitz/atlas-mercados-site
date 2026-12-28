@@ -1,5 +1,5 @@
 ---
-title: EMBPAR PARTICIPAÇÕES S/A (EPAR3) — análise financeira | Atlas Mercados
+title: EMBPAR PARTICIPAÇÕES S/A (EPAR3) — análise financeira · financials and market cap | Atlas Mercados
 description: EMBPAR PARTICIPAÇÕES S/A (EPAR3) teve receita líquida de R$ 2,4 milhões e prejuízo líquido de R$ 2,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 15,5 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,39 sobre o último exercício. Em 2025, distribuiu R$ 13,0 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/EPAR3
 ---
@@ -29,7 +29,7 @@ EN EMBPAR PARTICIPAÇÕES S/A (EPAR3), a Brazilian listed company, reported net 
 
 - Patrim. líq. · R$ 39,4 mi · 2025
 
-- ROE · -7,3% · LL / PL
+- ROE · -7,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

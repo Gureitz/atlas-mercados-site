@@ -1,5 +1,5 @@
 ---
-title: BANCO ALFA DE INVESTIMENTO S.A. (BRIV3) — análise financeira | Atlas Mercados
+title: BANCO ALFA DE INVESTIMENTO S.A. (BRIV3) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO ALFA DE INVESTIMENTO S.A. (BRIV3) teve receitas da intermediação financeira de R$ 3,3 bilhões e lucro líquido de R$ 7,2 milhões no exercício de 2023 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/BRIV3
 ---
@@ -29,7 +29,7 @@ EN BANCO ALFA DE INVESTIMENTO S.A. (BRIV3), a Brazilian listed company, reported
 
 - Patrim. líq. · R$ 1,7 bi · 2023
 
-- ROE · 0,4% · LL / PL
+- ROE · 0,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

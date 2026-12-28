@@ -1,5 +1,5 @@
 ---
-title: Vendas de veículos e peças (volume, 12 meses): 0,3% (outubro de 2026) — Atlas Mercados
+title: Vendas de veículos e peças (volume, 12 meses): 0,3% (outubro de 2026) · Brazil vehicle and parts sales volume, 12-month change — Atlas Mercados
 description: O volume de vendas de veículos, motocicletas, partes e peças variou 0,3% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8883); contra o mesmo mês do ano anterior, a variação foi de -9,3%. Um ano antes, até outubro de 2025, o acumulado era -1,9%.
 url: https://atlasmercados.com.br/indicador/vendas-veiculos
 ---

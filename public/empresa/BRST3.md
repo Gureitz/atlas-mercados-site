@@ -1,5 +1,5 @@
 ---
-title: BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A. (BRST3) — análise financeira | Atlas Mercados
+title: BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A. (BRST3) — análise financeira · financials and market cap | Atlas Mercados
 description: BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A. (BRST3) teve receita líquida de R$ 1,7 bilhão e lucro líquido de R$ 40,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,1 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 25,8 e P/VPA de 0,68 sobre o último exercício. Em 2025, distribuiu R$ 8,2 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2023 a 2025.
 url: https://atlasmercados.com.br/empresa/BRST3
 ---
@@ -29,7 +29,7 @@ EN BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A. (BRST3), a Brazilian listed com
 
 - Patrim. líq. · R$ 1,6 bi · 2025
 
-- ROE · 2,6% · LL / PL
+- ROE · 2,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: BIOMM SA (BIOM3) — análise financeira | Atlas Mercados
+title: BIOMM SA (BIOM3) — análise financeira · financials and market cap | Atlas Mercados
 description: BIOMM SA (BIOM3) teve receita líquida de R$ 269,3 milhões e prejuízo líquido de R$ 6,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,3 milhões, margem EBITDA de 1,2% sobre a receita. O valor de mercado era de R$ 697,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 2,23 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BIOM3
 ---
@@ -29,7 +29,7 @@ EN BIOMM SA (BIOM3), a Brazilian listed company, reported net revenue of BRL 269
 
 - Patrim. líq. · R$ 313,5 mi · 2025
 
-- ROE · -2,1% · LL / PL
+- ROE · -2,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

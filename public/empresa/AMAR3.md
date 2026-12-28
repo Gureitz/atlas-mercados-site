@@ -1,5 +1,5 @@
 ---
-title: MARISA LOJAS SA (AMAR3) — análise financeira | Atlas Mercados
+title: MARISA LOJAS SA (AMAR3) — análise financeira · financials and market cap | Atlas Mercados
 description: MARISA LOJAS SA (AMAR3) teve receita líquida de R$ 1,5 bilhão e prejuízo líquido de R$ 60,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 297,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,33 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/AMAR3
 ---
@@ -29,7 +29,7 @@ EN MARISA LOJAS SA (AMAR3), a Brazilian listed company, reported net revenue of 
 
 - Patrim. líq. · R$ 224,2 mi · 2025
 
-- ROE · -26,8% · LL / PL
+- ROE · -26,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: CIMS SA (CMFA3) — análise financeira | Atlas Mercados
+title: CIMS SA (CMFA3) — análise financeira · financials and market cap | Atlas Mercados
 description: CIMS SA (CMFA3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 224.855 no exercício de 2023 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/CMFA3
 ---
@@ -29,7 +29,7 @@ EN CIMS SA (CMFA3), a Brazilian listed company, reported net revenue of BRL 0 an
 
 - Patrim. líq. · R$ 8 mil · 2023
 
-- ROE · -2.962,5% · LL / PL
+- ROE · -2.962,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

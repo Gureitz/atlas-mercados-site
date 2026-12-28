@@ -1,5 +1,5 @@
 ---
-title: Produção de petróleo e gás natural por campo e mês (ANP) — dados em Parquet e CSV — Atlas Mercados
+title: Produção de petróleo e gás natural por campo e mês (ANP) — dados em Parquet e CSV · Oil and natural gas production by field and month (ANP) — Atlas Mercados
 description: Produção de petróleo e gás natural por campo e mês (ANP): 5.690 linhas, de 2025-01-01 a 2026-09-01, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/anp_producao
 ---

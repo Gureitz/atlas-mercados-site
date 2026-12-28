@@ -1,5 +1,5 @@
 ---
-title: CIA. DE SANEAMENTO DO PARANÁ - SANEPAR (SAPR11) — análise financeira | Atlas Mercados
+title: CIA. DE SANEAMENTO DO PARANÁ - SANEPAR (SAPR11) — análise financeira · financials and market cap | Atlas Mercados
 description: CIA. DE SANEAMENTO DO PARANÁ - SANEPAR (SAPR11) teve receita líquida de R$ 7,2 bilhões e lucro líquido de R$ 2,1 bilhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 10,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,0 e P/VPA de 0,85 sobre o último exercício. Em 2025, distribuiu R$ 589,7 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/SAPR11
 ---
@@ -29,7 +29,7 @@ EN CIA. DE SANEAMENTO DO PARANÁ - SANEPAR (SAPR11), a Brazilian listed company,
 
 - Patrim. líq. · R$ 12,3 bi · 2025
 
-- ROE · 16,8% · LL / PL
+- ROE · 16,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

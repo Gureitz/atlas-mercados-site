@@ -1,5 +1,5 @@
 ---
-title: COMPANHIA ESTADUAL DE GERAÇÃO DE ENERGIA ELÉTRICA - CEEE-G (CGEE3) — análise financeira | Atlas Mercados
+title: COMPANHIA ESTADUAL DE GERAÇÃO DE ENERGIA ELÉTRICA - CEEE-G (CGEE3) — análise financeira · financials and market cap | Atlas Mercados
 description: COMPANHIA ESTADUAL DE GERAÇÃO DE ENERGIA ELÉTRICA - CEEE-G (CGEE3) teve receita líquida de R$ 364,0 milhões e prejuízo líquido de R$ 3,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 195,3 milhões, margem EBITDA de 53,6% sobre a receita. Em 2025, distribuiu R$ 296.000 em dividendos (DMPL). A série anual disponível vai de 2021 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/CGEE3
 ---
@@ -29,7 +29,7 @@ EN COMPANHIA ESTADUAL DE GERAÇÃO DE ENERGIA ELÉTRICA - CEEE-G (CGEE3), a Braz
 
 - Patrim. líq. · R$ 895,0 mi · 2025
 
-- ROE · -0,4% · LL / PL
+- ROE · -0,4% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

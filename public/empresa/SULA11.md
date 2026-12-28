@@ -1,5 +1,5 @@
 ---
-title: SUL AMERICA S/A (SULA11) — análise financeira | Atlas Mercados
+title: SUL AMERICA S/A (SULA11) — análise financeira · financials and market cap | Atlas Mercados
 description: SUL AMERICA S/A (SULA11) teve receitas operacionais de R$ 20,4 bilhões e lucro líquido de R$ 332,7 milhões no exercício de 2021 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2021, distribuiu R$ 90,0 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2021. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/SULA11
 ---
@@ -29,7 +29,7 @@ EN SUL AMERICA S/A (SULA11), a Brazilian listed company, reported operating reve
 
 - Patrim. líq. · R$ 8,1 bi · 2021
 
-- ROE · 4,1% · LL / PL
+- ROE · 4,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

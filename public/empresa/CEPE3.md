@@ -1,5 +1,5 @@
 ---
-title: CIA ENERGÉTICA DE PERNAMBUCO - CELPE (CEPE3) — análise financeira | Atlas Mercados
+title: CIA ENERGÉTICA DE PERNAMBUCO - CELPE (CEPE3) — análise financeira · financials and market cap | Atlas Mercados
 description: CIA ENERGÉTICA DE PERNAMBUCO - CELPE (CEPE3) teve receita líquida de R$ 8,7 bilhões e lucro líquido de R$ 659,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 196,0 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/CEPE3
 ---
@@ -29,7 +29,7 @@ EN CIA ENERGÉTICA DE PERNAMBUCO - CELPE (CEPE3), a Brazilian listed company, re
 
 - Patrim. líq. · R$ 2,6 bi · 2025
 
-- ROE · 25,5% · LL / PL
+- ROE · 25,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

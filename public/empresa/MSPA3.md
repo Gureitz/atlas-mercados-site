@@ -1,5 +1,5 @@
 ---
-title: COMPANHIA MELHORAMENTOS DE SÃO PAULO (MSPA3) — análise financeira | Atlas Mercados
+title: COMPANHIA MELHORAMENTOS DE SÃO PAULO (MSPA3) — análise financeira · financials and market cap | Atlas Mercados
 description: COMPANHIA MELHORAMENTOS DE SÃO PAULO (MSPA3) teve receita líquida de R$ 177,1 milhões e prejuízo líquido de R$ 32,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 12,7 milhões, margem EBITDA de 7,2% sobre a receita. O valor de mercado era de R$ 235,3 milhões em 27/11/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,29 sobre o último exercício. Em 2025, distribuiu R$ 787.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/MSPA3
 ---
@@ -29,7 +29,7 @@ EN COMPANHIA MELHORAMENTOS DE SÃO PAULO (MSPA3), a Brazilian listed company, re
 
 - Patrim. líq. · R$ 812,0 mi · 2025
 
-- ROE · -4,0% · LL / PL
+- ROE · -4,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: EMBRAER S.A. (EMBJ3) — análise financeira | Atlas Mercados
+title: EMBRAER S.A. (EMBJ3) — análise financeira · financials and market cap | Atlas Mercados
 description: EMBRAER S.A. (EMBJ3) teve receita líquida de R$ 41,9 bilhões e lucro líquido de R$ 2,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,8 bilhões, margem EBITDA de 11,4% sobre a receita. O valor de mercado era de R$ 85,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 43,8 e P/VPA de 4,51 sobre o último exercício. Em 2025, distribuiu R$ 524,9 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/EMBJ3
 ---
@@ -29,7 +29,7 @@ EN EMBRAER S.A. (EMBJ3), a Brazilian listed company, reported net revenue of BRL
 
 - Patrim. líq. · R$ 21,0 bi · 2025
 
-- ROE · 9,5% · LL / PL
+- ROE · 10,3% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

@@ -1,5 +1,5 @@
 ---
-title: LWSA S/A (LWSA3) — análise financeira | Atlas Mercados
+title: LWSA S/A (LWSA3) — análise financeira · financials and market cap | Atlas Mercados
 description: LWSA S/A (LWSA3) teve receita líquida de R$ 1,5 bilhão e prejuízo líquido de R$ 225,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 134,7 milhões, margem EBITDA de -9,0% sobre a receita. O valor de mercado era de R$ 1,7 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,70 sobre o último exercício. Em 2025, distribuiu R$ 28,6 milhões em dividendos (DMPL). A série anual disponível vai de 2018 a 2025.
 url: https://atlasmercados.com.br/empresa/LWSA3
 ---
@@ -29,7 +29,7 @@ EN LWSA S/A (LWSA3), a Brazilian listed company, reported net revenue of BRL 1.5
 
 - Patrim. líq. · R$ 2,5 bi · 2025
 
-- ROE · -9,1% · LL / PL
+- ROE · -9,1% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

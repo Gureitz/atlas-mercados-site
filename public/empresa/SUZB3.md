@@ -1,5 +1,5 @@
 ---
-title: SUZANO S.A. (SUZB3) — análise financeira | Atlas Mercados
+title: SUZANO S.A. (SUZB3) — análise financeira · financials and market cap | Atlas Mercados
 description: SUZANO S.A. (SUZB3) teve receita líquida de R$ 50,1 bilhões e lucro líquido de R$ 13,4 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 61,1 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 4,6 e P/VPA de 1,40 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,9 GW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/SUZB3
 ---
@@ -29,7 +29,7 @@ EN SUZANO S.A. (SUZB3), a Brazilian listed company, reported net revenue of BRL 
 
 - Patrim. líq. · R$ 44,0 bi · 2025
 
-- ROE · 30,6% · LL / PL
+- ROE · 30,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

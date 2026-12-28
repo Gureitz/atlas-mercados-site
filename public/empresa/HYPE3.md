@@ -1,5 +1,5 @@
 ---
-title: HYPERA S/A (HYPE3) — análise financeira | Atlas Mercados
+title: HYPERA S/A (HYPE3) — análise financeira · financials and market cap | Atlas Mercados
 description: HYPERA S/A (HYPE3) teve receita líquida de R$ 7,7 bilhões e lucro líquido de R$ 1,2 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,1 bilhões, margem EBITDA de 27,0% sobre a receita. O valor de mercado era de R$ 15,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,2 e P/VPA de 1,26 sobre o último exercício. Em 2025, distribuiu R$ 740,1 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/HYPE3
 ---
@@ -29,7 +29,7 @@ EN HYPERA S/A (HYPE3), a Brazilian listed company, reported net revenue of BRL 7
 
 - Patrim. líq. · R$ 12,5 bi · 2025
 
-- ROE · 9,5% · LL / PL
+- ROE · 9,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

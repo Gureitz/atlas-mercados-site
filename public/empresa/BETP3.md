@@ -1,5 +1,5 @@
 ---
-title: BETAPART PARTICIPAÇÕES SA (BETP3) — análise financeira | Atlas Mercados
+title: BETAPART PARTICIPAÇÕES SA (BETP3) — análise financeira · financials and market cap | Atlas Mercados
 description: BETAPART PARTICIPAÇÕES SA (BETP3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 100.000 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/BETP3
 ---
@@ -29,7 +29,7 @@ EN BETAPART PARTICIPAÇÕES SA (BETP3), a Brazilian listed company, reported net
 
 - Patrim. líq. · R$ 358 mil · 2025
 
-- ROE · -27,9% · LL / PL
+- ROE · -27,9% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

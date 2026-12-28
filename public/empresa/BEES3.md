@@ -1,5 +1,5 @@
 ---
-title: BANESTES SA BANCO DO ESTADO DO ESPIRITO SANTO (BEES3) — análise financeira | Atlas Mercados
+title: BANESTES SA BANCO DO ESTADO DO ESPIRITO SANTO (BEES3) — análise financeira · financials and market cap | Atlas Mercados
 description: BANESTES SA BANCO DO ESTADO DO ESPIRITO SANTO (BEES3) teve receitas da intermediação financeira de R$ 5,5 bilhões e lucro líquido de R$ 339,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,6 e P/VPA de 1,35 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/BEES3
 ---
@@ -29,7 +29,7 @@ EN BANESTES SA BANCO DO ESTADO DO ESPIRITO SANTO (BEES3), a Brazilian listed com
 
 - Patrim. líq. · R$ 2,4 bi · 2025
 
-- ROE · 14,0% · LL / PL
+- ROE · 14,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

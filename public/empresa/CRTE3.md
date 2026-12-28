@@ -1,5 +1,5 @@
 ---
-title: CONCESSIONARIA RIO-TERESOPOLIS SA (CRTE3) — análise financeira | Atlas Mercados
+title: CONCESSIONARIA RIO-TERESOPOLIS SA (CRTE3) — análise financeira · financials and market cap | Atlas Mercados
 description: CONCESSIONARIA RIO-TERESOPOLIS SA (CRTE3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 5,4 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 url: https://atlasmercados.com.br/empresa/CRTE3
 ---
@@ -29,7 +29,7 @@ EN CONCESSIONARIA RIO-TERESOPOLIS SA (CRTE3), a Brazilian listed company, report
 
 - Patrim. líq. · R$ 25,0 mi · 2025
 
-- ROE · -21,6% · LL / PL
+- ROE · -21,6% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

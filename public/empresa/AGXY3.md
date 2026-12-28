@@ -1,5 +1,5 @@
 ---
-title: AGROGALAXY PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL (AGXY3) — análise financeira | Atlas Mercados
+title: AGROGALAXY PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL (AGXY3) — análise financeira · financials and market cap | Atlas Mercados
 description: AGROGALAXY PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL (AGXY3) teve receita líquida de R$ 4,6 bilhões e prejuízo líquido de R$ 3,0 bilhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 1,8 bilhão, margem EBITDA de -39,3% sobre a receita. O valor de mercado era de R$ 2,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2019 a 2024.
 url: https://atlasmercados.com.br/empresa/AGXY3
 ---

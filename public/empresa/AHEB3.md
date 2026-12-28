@@ -1,5 +1,5 @@
 ---
-title: SÃO PAULO TURISMO S.A. (AHEB3) — análise financeira | Atlas Mercados
+title: SÃO PAULO TURISMO S.A. (AHEB3) — análise financeira · financials and market cap | Atlas Mercados
 description: SÃO PAULO TURISMO S.A. (AHEB3) teve receita líquida de R$ 570,1 milhões e lucro líquido de R$ 39,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 196,5 milhões em 09/10/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,0 e P/VPA de 0,69 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/AHEB3
 ---
@@ -29,7 +29,7 @@ EN SÃO PAULO TURISMO S.A. (AHEB3), a Brazilian listed company, reported net rev
 
 - Patrim. líq. · R$ 284,0 mi · 2025
 
-- ROE · 13,8% · LL / PL
+- ROE · 13,8% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

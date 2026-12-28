@@ -1,5 +1,5 @@
 ---
-title: AZEVEDO & TRAVASSOS ENERGIA S.A. (AZTE3) — análise financeira | Atlas Mercados
+title: AZEVEDO & TRAVASSOS ENERGIA S.A. (AZTE3) — análise financeira · financials and market cap | Atlas Mercados
 description: AZEVEDO & TRAVASSOS ENERGIA S.A. (AZTE3) teve receita líquida de R$ 2,9 milhões e prejuízo líquido de R$ 9,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 24,0 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,10 sobre o último exercício. A série anual disponível vai de 2024 a 2025.
 url: https://atlasmercados.com.br/empresa/AZTE3
 ---
@@ -29,7 +29,7 @@ EN AZEVEDO & TRAVASSOS ENERGIA S.A. (AZTE3), a Brazilian listed company, reporte
 
 - Patrim. líq. · R$ 248,0 mi · 2025
 
-- ROE · -4,0% · LL / PL
+- ROE · -4,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

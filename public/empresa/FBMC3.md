@@ -1,5 +1,5 @@
 ---
-title: FIBAM CIA INDUSTRIAL (FBMC3) — análise financeira | Atlas Mercados
+title: FIBAM CIA INDUSTRIAL (FBMC3) — análise financeira · financials and market cap | Atlas Mercados
 description: FIBAM CIA INDUSTRIAL (FBMC3) teve receita líquida de R$ 40,2 milhões e prejuízo líquido de R$ 24,5 milhões no exercício de 2017 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2017. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 url: https://atlasmercados.com.br/empresa/FBMC3
 ---

@@ -1,5 +1,5 @@
 ---
-title: CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS SA (CVCB3) — análise financeira | Atlas Mercados
+title: CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS SA (CVCB3) — análise financeira · financials and market cap | Atlas Mercados
 description: CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS SA (CVCB3) teve receita líquida de R$ 1,5 bilhão e prejuízo líquido de R$ 40,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 505,0 milhões, margem EBITDA de 33,9% sobre a receita. O valor de mercado era de R$ 325,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,68 sobre o último exercício. A série anual disponível vai de 2012 a 2025.
 url: https://atlasmercados.com.br/empresa/CVCB3
 ---
@@ -29,7 +29,7 @@ EN CVC BRASIL OPERADORA E AGÊNCIA DE VIAGENS SA (CVCB3), a Brazilian listed com
 
 - Patrim. líq. · R$ 478,8 mi · 2025
 
-- ROE · -8,5% · LL / PL
+- ROE · -8,5% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

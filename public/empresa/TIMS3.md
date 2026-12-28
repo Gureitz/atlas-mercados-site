@@ -1,5 +1,5 @@
 ---
-title: TIM S.A. (TIMS3) — análise financeira | Atlas Mercados
+title: TIM S.A. (TIMS3) — análise financeira · financials and market cap | Atlas Mercados
 description: TIM S.A. (TIMS3) teve receita líquida de R$ 26,6 bilhões e lucro líquido de R$ 4,3 bilhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 51,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,0 e P/VPA de 2,17 sobre o último exercício. Em 2025, distribuiu R$ 6,1 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2018 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 41 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/TIMS3
 ---
@@ -29,7 +29,7 @@ EN TIM S.A. (TIMS3), a Brazilian listed company, reported net revenue of BRL 26.
 
 - Patrim. líq. · R$ 24,0 bi · 2025
 
-- ROE · 18,0% · LL / PL
+- ROE · 18,0% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 

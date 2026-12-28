@@ -1,5 +1,5 @@
 ---
-title: Expectativa do mercado para o desemprego (mediana Focus): 5,14% (18/12/2026) — Atlas Mercados
+title: Expectativa do mercado para o desemprego (mediana Focus): 5,14% (18/12/2026) · Market expectation for Brazil's unemployment rate (Focus median) — Atlas Mercados
 description: A mediana das expectativas do mercado para a taxa de desocupação de 2026 era de 5,14% com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (78 respondentes); quatro semanas antes, em 19/11/2026, era de 5,2%. Para a taxa de desocupação de 2027, a mediana era de 5,7%.
 url: https://atlasmercados.com.br/indicador/expectativa-desemprego
 ---

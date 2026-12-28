@@ -1,5 +1,5 @@
 ---
-title: BANCO SANTANDER (BRASIL) S.A. (SANB11) — análise financeira | Atlas Mercados
+title: BANCO SANTANDER (BRASIL) S.A. (SANB11) — análise financeira · financials and market cap | Atlas Mercados
 description: BANCO SANTANDER (BRASIL) S.A. (SANB11) teve receitas da intermediação financeira de R$ 162,5 bilhões e lucro líquido de R$ 13,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 100,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,9 e P/VPA de 0,80 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 12 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/SANB11
 ---
@@ -29,7 +29,7 @@ EN BANCO SANTANDER (BRASIL) S.A. (SANB11), a Brazilian listed company, reported 
 
 - Patrim. líq. · R$ 126,6 bi · 2025
 
-- ROE · 10,2% · LL / PL
+- ROE · 10,2% · LL / PL dos controladores
 
 ## Receita líquida — por exercício (DFP, R$)
 
