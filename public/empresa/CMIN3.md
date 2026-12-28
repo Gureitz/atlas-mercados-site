@@ -1,6 +1,6 @@
 ---
 title: CSN MINERAÇÃO S.A. (CMIN3) — análise financeira | Atlas Mercados
-description: CSN MINERAÇÃO S.A. (CMIN3) teve receita líquida de R$ 18,0 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 26,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 15,9 e P/VPA de 3,94 sobre o último exercício. Em 2025, distribuiu R$ 3,4 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 157 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: CSN MINERAÇÃO S.A. (CMIN3) teve receita líquida de R$ 18,0 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 26,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 15,9 e P/VPA de 3,94 sobre o último exercício. Em 2025, distribuiu R$ 3,4 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 157 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CMIN3
 ---
 <!-- https://atlasmercados.com.br/empresa/CMIN3 — versão Markdown da página -->
@@ -13,7 +13,9 @@ CMIN3 · CD_CVM 25585 · Extração Mineral · MG · DFP 7a · ITR 7a · último
 
 [Consolidado](https://atlasmercados.com.br/empresa/CMIN3?base=con) [Individual](https://atlasmercados.com.br/empresa/CMIN3?base=ind)
 
-> CSN MINERAÇÃO S.A. (CMIN3) teve receita líquida de R$ 18,0 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 26,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 15,9 e P/VPA de 3,94 sobre o último exercício. Em 2025, distribuiu R$ 3,4 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 157 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> CSN MINERAÇÃO S.A. (CMIN3) teve receita líquida de R$ 18,0 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 26,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 15,9 e P/VPA de 3,94 sobre o último exercício. Em 2025, distribuiu R$ 3,4 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 157 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+
+EN CSN MINERAÇÃO S.A. (CMIN3), a Brazilian listed company, reported net revenue of BRL 18.0 billion and net income of BRL 1.6 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 26.3 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 15.9 and P/B of 3.94 on the latest fiscal year.
 
 - Receita líq. · R$ 18,0 bi · 2025
 
@@ -54,7 +56,7 @@ CMIN3 · CD_CVM 25585 · Extração Mineral · MG · DFP 7a · ITR 7a · último
 | Quebra Queixo | Hídrica | SC | 120 MW | 100,0% | 120 |
 | Passo Real | Hídrica | RS | 158 MW | 23,3% | 37 |
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

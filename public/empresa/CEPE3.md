@@ -15,6 +15,8 @@ CEPE3, CEPE5, CEPE6 · CD_CVM 14362 · Energia Elétrica · PE · DFP 16a · ITR
 
 > CIA ENERGÉTICA DE PERNAMBUCO - CELPE (CEPE3) teve receita líquida de R$ 8,7 bilhões e lucro líquido de R$ 659,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 196,0 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN CIA ENERGÉTICA DE PERNAMBUCO - CELPE (CEPE3), a Brazilian listed company, reported net revenue of BRL 8.7 billion and net income of BRL 659.0 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 8,7 bi · 2025
 
 - Lucro líq. · R$ 659,0 mi · 2025

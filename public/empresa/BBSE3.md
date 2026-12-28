@@ -15,6 +15,8 @@ BBSE3 · CD_CVM 23159 · Emp. Adm. Part. - Seguradoras e Corretoras · DF · DFP
 
 > BB SEGURIDADE PARTICIPAÇÕES S.A. (BBSE3) teve receitas operacionais de R$ 0 e lucro líquido de R$ 9,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 70,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,8 e P/VPA de 6,78 sobre o último exercício. Em 2025, distribuiu R$ 8,7 bilhões em dividendos (DMPL). A série anual disponível vai de 2012 a 2025.
 
+EN BB SEGURIDADE PARTICIPAÇÕES S.A. (BBSE3), a Brazilian listed company, reported operating revenue of BRL 0 and net income of BRL 9.0 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 70.4 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 7.8 and P/B of 6.78 on the latest fiscal year.
+
 - Receita líq. · R$ 0 · 2025
 
 - Lucro líq. · R$ 9,0 bi · 2025

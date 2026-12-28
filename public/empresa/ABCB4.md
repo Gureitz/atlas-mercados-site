@@ -15,6 +15,8 @@ ABCB4 · CD_CVM 20958 · Bancos · SP · DFP 16a · ITR 16a · último pregão 2
 
 > BANCO ABC BRASIL S/A (ABCB4) teve receitas da intermediação financeira de R$ 8,5 bilhões e lucro líquido de R$ 1,0 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 6,2 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,1 e P/VPA de 0,91 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN BANCO ABC BRASIL S/A (ABCB4), a Brazilian listed company, reported financial intermediation revenue of BRL 8.5 billion and net income of BRL 1.0 billion in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 6.2 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 6.1 and P/B of 0.91 on the latest fiscal year.
+
 - Receita líq. · R$ 8,5 bi · 2025
 
 - Lucro líq. · R$ 1,0 bi · 2025

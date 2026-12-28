@@ -15,6 +15,8 @@ DXCO3, DTEX3 · CD_CVM 21091 · Construção Civil, Mat. Constr. e Decoração �
 
 > DEXCO S.A. (DXCO3) teve receita líquida de R$ 8,2 bilhões e lucro líquido de R$ 63,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,0 bilhões, margem EBITDA de 24,2% sobre a receita. O valor de mercado era de R$ 3,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3226,7 e P/VPA de 0,56 sobre o último exercício. Em 2025, distribuiu R$ 5,6 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN DEXCO S.A. (DXCO3), a Brazilian listed company, reported net revenue of BRL 8.2 billion and net income of BRL 63.1 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 3.8 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 3226.7 and P/B of 0.56 on the latest fiscal year.
+
 - Receita líq. · R$ 8,2 bi · 2025
 
 - Lucro líq. · R$ 63,1 mi · 2025

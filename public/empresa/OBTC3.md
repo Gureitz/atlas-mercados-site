@@ -15,6 +15,8 @@ OBTC3 · CD_CVM 27910 · Educação · SP · DFP 1a · ITR 2a · último pregão
 
 > ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO (OBTC3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 470,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,2 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,69 sobre o último exercício.
 
+EN ORANJEBTC S.A. - EDUCAÇÃO E INVESTIMENTO (OBTC3), a Brazilian listed company, reported net revenue of BRL 0 and a net loss of BRL 470.0 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 1.2 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/B of 0.69 on the latest fiscal year.
+
 - Receita líq. · R$ 0 · 2025
 
 - Lucro líq. · -R$ 470,0 mi · 2025

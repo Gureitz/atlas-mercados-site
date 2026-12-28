@@ -11,6 +11,8 @@ ANEEL · dado oficial como publicado · aneel_societaria
 
 > Composição societária dos agentes do setor elétrico — participações diretas (ANEEL): 7.520 linhas, de 2020-09-30 a 2026-09-30, em Parquet e CSV (dado oficial como publicado), coletado em 26/10/2026.
 
+EN Ownership of power sector agents — direct stakes (ANEEL): 7,520 rows, from 2020-09-30 to 2026-09-30, in Parquet and CSV (official data as published, source: ANEEL (Brazil's electricity regulator)), collected on Oct 26, 2026.
+
 - Linhas · 7.520 · 6 colunas
 
 - Período · 2020-09-30 – 2026-09-30 · cobertura temporal

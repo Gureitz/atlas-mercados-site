@@ -15,6 +15,8 @@ MOSI3 · CD_CVM 25470 · Comunicação e Informática · RJ · DFP 2a · ITR 2a
 
 > MOSAICO TECNOLOGIA AO CONSUMIDOR S.A. (MOSI3) teve receita líquida de R$ 231,3 milhões e lucro líquido de R$ 60,4 milhões no exercício de 2020 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 68,7 milhões, margem EBITDA de 29,7% sobre a receita. Em 2020, distribuiu R$ 14,3 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2019 a 2020. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN MOSAICO TECNOLOGIA AO CONSUMIDOR S.A. (MOSI3), a Brazilian listed company, reported net revenue of BRL 231.3 million and net income of BRL 60.4 million in fiscal year 2020 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 231,3 mi · 2020
 
 - Lucro líq. · R$ 60,4 mi · 2020

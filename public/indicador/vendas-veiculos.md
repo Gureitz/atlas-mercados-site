@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > O volume de vendas de veículos, motocicletas, partes e peças variou 0,3% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8883); contra o mesmo mês do ano anterior, a variação foi de -9,3%. Um ano antes, até outubro de 2025, o acumulado era -1,9%.
 
+EN Brazil vehicle and parts sales volume, 12-month change: 0.3% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8883). A year earlier (October 2025): -1.9%.
+
 - Último · 0,3% · outubro de 2026
 
 - Anterior · 0,7% · setembro de 2026

@@ -15,6 +15,8 @@ BRGE11, BRGE12, BRGE3, BRGE5, BRGE6, BRGE7, BRGE8 · CD_CVM 4707 · Emp. Adm. Pa
 
 > CONSORCIO ALFA DE ADMINISTRACAO S.A (BRGE11) teve receitas da intermediação financeira de R$ 3,6 milhões e lucro líquido de R$ 49,1 milhões no exercício de 2023 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2023, distribuiu R$ 6,0 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN CONSORCIO ALFA DE ADMINISTRACAO S.A (BRGE11), a Brazilian listed company, reported financial intermediation revenue of BRL 3.6 million and net income of BRL 49.1 million in fiscal year 2023 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 3,6 mi · 2023
 
 - Lucro líq. · R$ 49,1 mi · 2023

@@ -15,6 +15,8 @@ LCAM3 · CD_CVM 22691 · Serviços Transporte e Logística · MG · DFP 15a · I
 
 > COMPANHIA DE LOCAÇÃO DAS AMERICAS (LCAM3) teve receita líquida de R$ 8,5 bilhões e lucro líquido de R$ 834,8 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,5 bilhões, margem EBITDA de 29,8% sobre a receita. Em 2024, distribuiu R$ 1,1 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN COMPANHIA DE LOCAÇÃO DAS AMERICAS (LCAM3), a Brazilian listed company, reported net revenue of BRL 8.5 billion and net income of BRL 834.8 million in fiscal year 2024 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 8,5 bi · 2024
 
 - Lucro líq. · R$ 834,8 mi · 2024

@@ -58,7 +58,7 @@ Comércio exterior do Pará
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 19,7 bi | US$ 2,6 bi | jan–set |
+| 2026 | US$ 23,4 bi | US$ 3,4 bi | jan–nov |
 | 2025 | US$ 24,3 bi | US$ 2,7 bi | ano |
 | 2024 | US$ 23,0 bi | US$ 2,1 bi | ano |
 | 2023 | US$ 22,3 bi | US$ 1,9 bi | ano |

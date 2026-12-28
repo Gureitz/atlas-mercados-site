@@ -15,6 +15,8 @@ TIET11, TIET3, TIET4 · CD_CVM 18970 · Emp. Adm. Part. - Energia Elétrica · S
 
 > AES TIETÊ ENERGIA S.A (TIET11) teve receita líquida de R$ 2,0 bilhões e lucro líquido de R$ 848,0 milhões no exercício de 2020 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,1 bilhões, margem EBITDA de 103,1% sobre a receita. Em 2020, distribuiu R$ 420,5 milhões em proventos (DMPL). A série anual disponível vai de 2010 a 2020. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN AES TIETÊ ENERGIA S.A (TIET11), a Brazilian listed company, reported net revenue of BRL 2.0 billion and net income of BRL 848.0 million in fiscal year 2020 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 2,0 bi · 2020
 
 - Lucro líq. · R$ 848,0 mi · 2020

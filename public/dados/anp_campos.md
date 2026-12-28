@@ -11,6 +11,8 @@ ANP · dado oficial como publicado · anp_campos
 
 > Campos de petróleo e gás e seus concessionários — participação e operador (ANP): 536 linhas, referência 2026-10-27, em Parquet e CSV (dado oficial como publicado), coletado em 27/10/2026.
 
+EN Oil and gas fields and their concessionaires — stake and operator (ANP): 536 rows, reference 2026-10-27, in Parquet and CSV (official data as published, source: ANP (Brazil's oil and gas regulator)), collected on Oct 27, 2026.
+
 - Linhas · 536 · 14 colunas
 
 - Período · 2026-10-27 – 2026-10-27 · cobertura temporal

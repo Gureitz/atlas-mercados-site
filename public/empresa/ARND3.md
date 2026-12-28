@@ -15,6 +15,8 @@ ARND3, NINJ3 · CD_CVM 25887 · Emp. Adm. Part. - Intermediação Financeira · 
 
 > ARANDU INVESTIMENTOS S.A. (ARND3) teve receitas da intermediação financeira de R$ 70,9 milhões e prejuízo líquido de R$ 459,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 102,9 milhões em 18/11/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,89 sobre o último exercício. A série anual disponível vai de 2022 a 2025. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN ARANDU INVESTIMENTOS S.A. (ARND3), a Brazilian listed company, reported financial intermediation revenue of BRL 70.9 million and a net loss of BRL 459.7 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 102.9 million on Nov 18, 2026 (B3 price × shares reported to CVM), with P/B of 0.89 on the latest fiscal year.
+
 - Receita líq. · R$ 70,9 mi · 2025
 
 - Lucro líq. · -R$ 459,7 mi · 2025

@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2011 a outubro de 2026 · 190 ob
 
 > O saldo da carteira de crédito em cartão de crédito de pessoas físicas era de R$ 740,2 bilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20590); um ano antes, em outubro de 2025, era de R$ 678,3 bilhões.
 
+EN Credit card balances (outstanding): BRL 740.2 billion in October 2026, according to the Central Bank of Brazil (SGS series 20590). A year earlier (October 2025): BRL 678.3 billion.
+
 - Último · R$ 740,2 bilhões · outubro de 2026
 
 - Anterior · R$ 740,2 bilhões · setembro de 2026

@@ -15,6 +15,8 @@ BAZA3 · CD_CVM 922 · Bancos · PA · DFP 16a · ITR 16a · último pregão 23/
 
 > BANCO DA AMAZÔNIA S.A. (BAZA3) teve receitas da intermediação financeira de R$ 6,4 bilhões e lucro líquido de R$ 1,1 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,0 e P/VPA de 0,47 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN BANCO DA AMAZÔNIA S.A. (BAZA3), a Brazilian listed company, reported financial intermediation revenue of BRL 6.4 billion and net income of BRL 1.1 billion in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 3.4 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 3.0 and P/B of 0.47 on the latest fiscal year.
+
 - Receita líq. · R$ 6,4 bi · 2025
 
 - Lucro líq. · R$ 1,1 bi · 2025

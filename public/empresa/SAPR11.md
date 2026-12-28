@@ -15,6 +15,8 @@ SAPR11, SAPR3, SAPR4 · CD_CVM 18627 · Saneamento, Serv. Água e Gás · PR · 
 
 > CIA. DE SANEAMENTO DO PARANÁ - SANEPAR (SAPR11) teve receita líquida de R$ 7,2 bilhões e lucro líquido de R$ 2,1 bilhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 10,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,0 e P/VPA de 0,85 sobre o último exercício. Em 2025, distribuiu R$ 589,7 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN CIA. DE SANEAMENTO DO PARANÁ - SANEPAR (SAPR11), a Brazilian listed company, reported net revenue of BRL 7.2 billion and net income of BRL 2.1 billion in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 10.5 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 5.0 and P/B of 0.85 on the latest fiscal year.
+
 - Receita líq. · R$ 7,2 bi · 2025
 
 - Lucro líq. · R$ 2,1 bi · 2025

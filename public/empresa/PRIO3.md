@@ -15,6 +15,8 @@ PRIO3 · CD_CVM 22187 · Petróleo e Gás · RJ · DFP 16a · ITR 16a · último
 
 > PRIO S.A. (PRIO3) teve receita líquida de R$ 15,6 bilhões e lucro líquido de R$ 2,3 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 49,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 1,91 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pela participação nos contratos dos campos, produziu em média 163,0 mil de barris de óleo equivalente por dia de 10/2025 a 09/2026 (153,4 mil de barris de petróleo e 1,53 milhão de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
 
+EN PRIO S.A. (PRIO3), a Brazilian listed company, reported net revenue of BRL 15.6 billion and net income of BRL 2.3 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 49.3 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 21.9 and P/B of 1.91 on the latest fiscal year.
+
 - Receita líq. · R$ 15,6 bi · 2025
 
 - Lucro líq. · R$ 2,3 bi · 2025

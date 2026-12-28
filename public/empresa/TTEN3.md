@@ -15,6 +15,8 @@ TTEN3 · CD_CVM 25950 · Agricultura (Açúcar, Álcool e Cana) · RS · DFP 6a 
 
 > TRÊS TENTOS AGROINDUSTRIAL S.A. (TTEN3) teve receita líquida de R$ 16,4 bilhões e lucro líquido de R$ 808,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,0 e P/VPA de 1,22 sobre o último exercício. Em 2025, distribuiu R$ 159,9 milhões em dividendos (DMPL). A série anual disponível vai de 2022 a 2025.
 
+EN TRÊS TENTOS AGROINDUSTRIAL S.A. (TTEN3), a Brazilian listed company, reported net revenue of BRL 16.4 billion and net income of BRL 808.7 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 5.7 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 7.0 and P/B of 1.22 on the latest fiscal year.
+
 - Receita líq. · R$ 16,4 bi · 2025
 
 - Lucro líq. · R$ 808,7 mi · 2025

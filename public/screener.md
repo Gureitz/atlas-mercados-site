@@ -24,8 +24,8 @@ url: https://atlasmercados.com.br/screener
 | ABEV3 | AMBEV S.A. | Bebidas e Fumo | SP | R$ 232,1 bi | R$ 88,2 bi | R$ 16,0 bi | 18,1% | 15,0× | 2,6× | 7,5% | 18,0% | 2025 |
 | ASAI3 | SENDAS DISTRIBUIDORA S.A. | Comércio (Atacado e Varejo) | SP | R$ 13,4 bi | R$ 77,3 bi | R$ 497,0 mi | 0,6% | 26,9× | 2,4× | 1,0% | 8,9% | 2025 |
 | BRKM3 | BRASKEM S.A. | Petroquímicos e Borracha | BA | R$ 2,1 bi | R$ 70,7 bi | -R$ 11,0 bi | -15,5% | n/d | n/d | n/d | n/d | 2025 |
-| GGBR3 | GERDAU S.A. | Metalurgia e Siderurgia | SP | R$ 46,3 bi | R$ 69,9 bi | R$ 1,4 bi | 2,0% | 33,4× | 0,9× | 2,7% | 2,6% | 2025 |
 | GOAU3 | METALURGICA GERDAU S.A. | Emp. Adm. Part. - Metalurgia e Siderurgia | SP | R$ 14,1 bi | R$ 69,9 bi | R$ 1,4 bi | 2,0% | 29,6× | 0,7× | 2,5% | 2,6% | 2025 |
+| GGBR3 | GERDAU S.A. | Metalurgia e Siderurgia | SP | R$ 46,3 bi | R$ 69,9 bi | R$ 1,4 bi | 2,0% | 33,4× | 0,9× | 2,7% | 2,6% | 2025 |
 | VIVT3 | TELEFÔNICA BRASIL S.A | Telecomunicações | SP | R$ 116,5 bi | R$ 59,6 bi | R$ 6,2 bi | 10,4% | 18,9× | 1,7× | 2,9% | 9,0% | 2025 |
 | RDOR3 | REDE D'OR SÃO LUIZ S.A. | Serviços Médicos | SP | R$ 82,1 bi | R$ 55,7 bi | R$ 4,8 bi | 8,7% | 17,5× | 4,2× | 11,5% | 22,4% | 2025 |
 | BEEF3 | MINERVA S.A. | Alimentos | SP | R$ 3,8 bi | R$ 54,8 bi | R$ 848,3 mi | 1,5% | 4,7× | 2,9× | 5,1% | 44,8% | 2025 |

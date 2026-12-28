@@ -58,7 +58,7 @@ Comércio exterior de Mato Grosso do Sul
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 9,2 bi | US$ 1,8 bi | jan–set |
+| 2026 | US$ 11,3 bi | US$ 2,2 bi | jan–nov |
 | 2025 | US$ 10,8 bi | US$ 2,7 bi | ano |
 | 2024 | US$ 10,0 bi | US$ 2,8 bi | ano |
 | 2023 | US$ 10,6 bi | US$ 3,0 bi | ano |

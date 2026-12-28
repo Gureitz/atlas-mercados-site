@@ -15,6 +15,8 @@ MNDL3 · CD_CVM 5312 · Têxtil e Vestuário · SP · DFP 16a · ITR 16a · últ
 
 > MUNDIAL S.A - PRODUTOS DE CONSUMO (MNDL3) teve receita líquida de R$ 1,0 bilhão e prejuízo líquido de R$ 22,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 159,8 milhões, margem EBITDA de 15,7% sobre a receita. O valor de mercado era de R$ 174,6 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,30 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN MUNDIAL S.A - PRODUTOS DE CONSUMO (MNDL3), a Brazilian listed company, reported net revenue of BRL 1.0 billion and a net loss of BRL 22.0 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 174.6 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/B of 1.30 on the latest fiscal year.
+
 - Receita líq. · R$ 1,0 bi · 2025
 
 - Lucro líq. · -R$ 22,0 mi · 2025

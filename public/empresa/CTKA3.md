@@ -15,6 +15,8 @@ CTKA3, CTKA4 · CD_CVM 4146 · Têxtil e Vestuário · SC · DFP 16a · ITR 16a 
 
 > KARSTEN SA (CTKA3) teve receita líquida de R$ 759,0 milhões e lucro líquido de R$ 70,5 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 114,6 milhões, margem EBITDA de 15,1% sobre a receita. O valor de mercado era de R$ 192,3 milhões em 22/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 2,7 e P/VPA de 2,53 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN KARSTEN SA (CTKA3), a Brazilian listed company, reported net revenue of BRL 759.0 million and net income of BRL 70.5 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 192.3 million on Dec 22, 2026 (B3 price × shares reported to CVM), with P/E of 2.7 and P/B of 2.53 on the latest fiscal year.
+
 - Receita líq. · R$ 759,0 mi · 2025
 
 - Lucro líq. · R$ 70,5 mi · 2025

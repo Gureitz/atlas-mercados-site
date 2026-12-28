@@ -15,6 +15,8 @@ EALT3, EALT4 · CD_CVM 5380 · Metalurgia e Siderurgia · SC · DFP 16a · ITR 1
 
 > ELECTRO AÇO ALTONA S/A (EALT3) teve receita líquida de R$ 556,1 milhões e lucro líquido de R$ 91,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 79,8 milhões, margem EBITDA de 14,3% sobre a receita. O valor de mercado era de R$ 248,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 2,7 e P/VPA de 0,70 sobre o último exercício. Em 2025, distribuiu R$ 25,3 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2018 a 2025.
 
+EN ELECTRO AÇO ALTONA S/A (EALT3), a Brazilian listed company, reported net revenue of BRL 556.1 million and net income of BRL 91.0 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 248.8 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 2.7 and P/B of 0.70 on the latest fiscal year.
+
 - Receita líq. · R$ 556,1 mi · 2025
 
 - Lucro líq. · R$ 91,0 mi · 2025

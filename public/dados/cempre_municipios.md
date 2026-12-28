@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · cempre_municipios
 
 > Empresas e emprego por município × seção e divisão CNAE (CEMPRE): 1.030.022 linhas, referência 2024, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Firms and employment by municipality × CNAE section and division (CEMPRE): 1,030,022 rows, reference 2024, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Dec 28, 2026.
+
 - Linhas · 1.030.022 · 12 colunas
 
 - Período · 2024 – 2024 · cobertura temporal

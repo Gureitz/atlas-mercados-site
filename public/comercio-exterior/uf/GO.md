@@ -58,7 +58,7 @@ Comércio exterior de Goiás
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 10,7 bi | US$ 4,5 bi | jan–set |
+| 2026 | US$ 13,0 bi | US$ 5,4 bi | jan–nov |
 | 2025 | US$ 13,5 bi | US$ 5,4 bi | ano |
 | 2024 | US$ 12,3 bi | US$ 5,6 bi | ano |
 | 2023 | US$ 14,0 bi | US$ 4,9 bi | ano |

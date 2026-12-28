@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > O volume de vendas de móveis e eletrodomésticos variou 0,0% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de -13,6%. Um ano antes, até outubro de 2025, o acumulado era 4,2%.
 
+EN Brazil furniture and appliance sales volume, 12-month change: 0.0% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8882). A year earlier (October 2025): 4.2%.
+
 - Último · 0,0% · outubro de 2026
 
 - Anterior · 1,4% · setembro de 2026

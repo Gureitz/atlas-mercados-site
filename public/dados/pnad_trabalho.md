@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · pnad_trabalho
 
 > Mercado de trabalho por UF — desocupação, informalidade, rendimento e ocupação (PNAD Contínua): 32.816 linhas, de 2012-01 a 2026-09, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Labor market by state — unemployment, informality, income and employment (PNAD Contínua): 32,816 rows, from 2012-01 to 2026-09, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Dec 28, 2026.
+
 - Linhas · 32.816 · 15 colunas
 
 - Período · 2012-01 – 2026-09 · cobertura temporal

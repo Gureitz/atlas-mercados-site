@@ -15,6 +15,8 @@ PNVL3, PNVL4 · CD_CVM 9342 · Comércio (Atacado e Varejo) · RS · DFP 16a · 
 
 > DIMED SA DISTRIBUIDORA DE MEDICAMENTOS (PNVL3) teve receita líquida de R$ 5,5 bilhões e lucro líquido de R$ 124,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 487,2 milhões, margem EBITDA de 8,8% sobre a receita. O valor de mercado era de R$ 1,7 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,7 e P/VPA de 1,33 sobre o último exercício. Em 2025, distribuiu R$ 54,5 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN DIMED SA DISTRIBUIDORA DE MEDICAMENTOS (PNVL3), a Brazilian listed company, reported net revenue of BRL 5.5 billion and net income of BRL 124.6 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 1.7 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 13.7 and P/B of 1.33 on the latest fiscal year.
+
 - Receita líq. · R$ 5,5 bi · 2025
 
 - Lucro líq. · R$ 124,6 mi · 2025

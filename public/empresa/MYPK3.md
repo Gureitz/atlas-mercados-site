@@ -15,6 +15,8 @@ MYPK3 · CD_CVM 11932 · Máquinas, Equipamentos, Veículos e Peças · SP · DF
 
 > IOCHPE MAXION SA (MYPK3) teve receita líquida de R$ 15,4 bilhões e lucro líquido de R$ 217,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,5 bilhão, margem EBITDA de 9,7% sobre a receita. O valor de mercado era de R$ 1,6 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 16,1 e P/VPA de 0,37 sobre o último exercício. Em 2025, distribuiu R$ 46,0 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN IOCHPE MAXION SA (MYPK3), a Brazilian listed company, reported net revenue of BRL 15.4 billion and net income of BRL 217.1 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 1.6 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 16.1 and P/B of 0.37 on the latest fiscal year.
+
 - Receita líq. · R$ 15,4 bi · 2025
 
 - Lucro líq. · R$ 217,1 mi · 2025

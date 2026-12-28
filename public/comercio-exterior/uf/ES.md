@@ -58,7 +58,7 @@ Comércio exterior do Espírito Santo
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 7,8 bi | US$ 11,8 bi | jan–set |
+| 2026 | US$ 9,7 bi | US$ 14,1 bi | jan–nov |
 | 2025 | US$ 10,5 bi | US$ 13,8 bi | ano |
 | 2024 | US$ 10,7 bi | US$ 13,9 bi | ano |
 | 2023 | US$ 9,5 bi | US$ 9,8 bi | ano |

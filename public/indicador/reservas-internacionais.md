@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2015 a novembro de 2026 · 143 o
 
 > As reservas internacionais do Brasil somavam US$ 359,8 bilhões em novembro de 2026, segundo o Banco Central do Brasil (SGS, série 3546). Um ano antes, em novembro de 2025, eram US$ 360,6 bilhões.
 
+EN Brazil's international reserves: USD 359.8 billion in November 2026, according to the Central Bank of Brazil (SGS series 3546). A year earlier (November 2025): USD 360.6 billion.
+
 - Último · US$ 359,8 bilhões · novembro de 2026
 
 - Anterior · US$ 365,0 bilhões · outubro de 2026

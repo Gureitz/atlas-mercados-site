@@ -15,6 +15,8 @@ CEAB3 · CD_CVM 24848 · Têxtil e Vestuário · SP · DFP 8a · ITR 8a · últi
 
 > C&A MODAS S.A. (CEAB3) teve receita líquida de R$ 8,0 bilhões e lucro líquido de R$ 587,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,8 bilhão, margem EBITDA de 22,1% sobre a receita. O valor de mercado era de R$ 2,2 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,7 e P/VPA de 0,58 sobre o último exercício. Em 2025, distribuiu R$ 158,0 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2018 a 2025.
 
+EN C&A MODAS S.A. (CEAB3), a Brazilian listed company, reported net revenue of BRL 8.0 billion and net income of BRL 587.1 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 2.2 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 3.7 and P/B of 0.58 on the latest fiscal year.
+
 - Receita líq. · R$ 8,0 bi · 2025
 
 - Lucro líq. · R$ 587,1 mi · 2025

@@ -11,6 +11,8 @@ IBGE · anual · 2001 a 2026 · 22 observações · coletado em 28/12/2026
 
 > A população estimada do Brasil era de 214,21 milhões de pessoas em 2026 (referência 1º de julho), segundo as Estimativas de População do IBGE (SIDRA, tabela 6579); o Censo Demográfico 2022 contou 203.080.756 pessoas.
 
+EN Brazil's population (IBGE estimate): 214.21 million people in 2026, according to IBGE, Brazil's statistics office (SIDRA table 6579). A year earlier (2025): 213.42 million people.
+
 - Último · 214,21 milhões de pessoas · 2026
 
 - Anterior · 213,42 milhões de pessoas · 2025

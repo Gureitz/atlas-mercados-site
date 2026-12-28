@@ -15,6 +15,8 @@ ONCO3 · CD_CVM 26123 · Serviços Médicos · SP · DFP 6a · ITR 6a · último
 
 > ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A. (ONCO3) teve receita líquida de R$ 5,7 bilhões e prejuízo líquido de R$ 3,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 1,7 bilhão, margem EBITDA de -29,5% sobre a receita. O valor de mercado era de R$ 488,1 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,54 sobre o último exercício. A série anual disponível vai de 2020 a 2025.
 
+EN ONCOCLÍNICAS DO BRASIL SERVIÇOS MÉDICOS S.A. (ONCO3), a Brazilian listed company, reported net revenue of BRL 5.7 billion and a net loss of BRL 3.7 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 488.1 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/B of 0.54 on the latest fiscal year.
+
 - Receita líq. · R$ 5,7 bi · 2025
 
 - Lucro líq. · -R$ 3,7 bi · 2025

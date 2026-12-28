@@ -15,6 +15,8 @@ ELPL3 · CD_CVM 14176 · Energia Elétrica · SP · DFP 16a · ITR 16a
 
 > ELETROPAULO METROP. ELET. SAO PAULO S.A. (ELPL3) teve receita líquida de R$ 22,4 bilhões e lucro líquido de R$ 944,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 239,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN ELETROPAULO METROP. ELET. SAO PAULO S.A. (ELPL3), a Brazilian listed company, reported net revenue of BRL 22.4 billion and net income of BRL 944.0 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 22,4 bi · 2025
 
 - Lucro líq. · R$ 944,0 mi · 2025

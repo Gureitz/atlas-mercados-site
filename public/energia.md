@@ -1,19 +1,19 @@
 ---
 title: Energia no Brasil — geração por fonte e UF, distribuidoras e produção de petróleo e gás (ANEEL, ANP) — Atlas Mercados
-description: O Brasil tinha 220,7 GW de capacidade de geração em operação em 01/10/2026, segundo o SIGA da ANEEL (potência fiscalizada): hídrica 50,0%, eólica 15,8%, fóssil 14,4% e solar 10,7% (participações são cálculo do site). As 103 distribuidoras atendiam 96,6 milhões de consumidores em 08/2026 e faturaram 459 TWh na tarifa de uso da rede em 12 meses — 43,7% dessa energia foi de consumidores livres (cálculo do site) —, segundo o SAMP da ANEEL. O Brasil produziu em média 5,48 milhões de barris de óleo equivalente por dia de 10/2025 a 09/2026 (4,21 milhões de barris de petróleo e condensado e 203 milhões de m³ de gás por dia), 95,6% no mar, segundo a produção por poço publicada pela ANP; pela participação nos contratos, as listadas produziram PETR3 3,41 milhões, PRIO3 163,0 mil, BRAV3 79,7 mil, ENEV3 38,2 mil boe/d (cálculo do site).
+description: O Brasil tinha 221,3 GW de capacidade de geração em operação em 01/12/2026, segundo o SIGA da ANEEL (potência fiscalizada): hídrica 49,8%, eólica 16,1%, fóssil 14,2% e solar 10,8% (participações são cálculo do site). As 103 distribuidoras atendiam 96,6 milhões de consumidores em 08/2026 e faturaram 459 TWh na tarifa de uso da rede em 12 meses — 43,7% dessa energia foi de consumidores livres (cálculo do site) —, segundo o SAMP da ANEEL. O Brasil produziu em média 5,48 milhões de barris de óleo equivalente por dia de 10/2025 a 09/2026 (4,21 milhões de barris de petróleo e condensado e 203 milhões de m³ de gás por dia), 95,6% no mar, segundo a produção por poço publicada pela ANP; pela participação nos contratos, as listadas produziram PETR3 3,41 milhões, PRIO3 163,0 mil, BRAV3 79,7 mil, ENEV3 38,2 mil boe/d (cálculo do site).
 url: https://atlasmercados.com.br/energia
 ---
 <!-- https://atlasmercados.com.br/energia — versão Markdown da página -->
 
 # Energia
 
-ANEEL — SIGA (usinas, 01/10/2026) · SAMP (mercado das distribuidoras, 08/2026) · composição societária dos agentes · [JSON](https://atlasmercados.com.br/energia.json)
+ANEEL — SIGA (usinas, 01/12/2026) · SAMP (mercado das distribuidoras, 08/2026) · composição societária dos agentes · [JSON](https://atlasmercados.com.br/energia.json)
 
-> O Brasil tinha 220,7 GW de capacidade de geração em operação em 01/10/2026, segundo o SIGA da ANEEL (potência fiscalizada): hídrica 50,0%, eólica 15,8%, fóssil 14,4% e solar 10,7% (participações são cálculo do site). As 103 distribuidoras atendiam 96,6 milhões de consumidores em 08/2026 e faturaram 459 TWh na tarifa de uso da rede em 12 meses — 43,7% dessa energia foi de consumidores livres (cálculo do site) —, segundo o SAMP da ANEEL. O Brasil produziu em média 5,48 milhões de barris de óleo equivalente por dia de 10/2025 a 09/2026 (4,21 milhões de barris de petróleo e condensado e 203 milhões de m³ de gás por dia), 95,6% no mar, segundo a produção por poço publicada pela ANP; pela participação nos contratos, as listadas produziram PETR3 3,41 milhões, PRIO3 163,0 mil, BRAV3 79,7 mil, ENEV3 38,2 mil boe/d (cálculo do site).
+> O Brasil tinha 221,3 GW de capacidade de geração em operação em 01/12/2026, segundo o SIGA da ANEEL (potência fiscalizada): hídrica 49,8%, eólica 16,1%, fóssil 14,2% e solar 10,8% (participações são cálculo do site). As 103 distribuidoras atendiam 96,6 milhões de consumidores em 08/2026 e faturaram 459 TWh na tarifa de uso da rede em 12 meses — 43,7% dessa energia foi de consumidores livres (cálculo do site) —, segundo o SAMP da ANEEL. O Brasil produziu em média 5,48 milhões de barris de óleo equivalente por dia de 10/2025 a 09/2026 (4,21 milhões de barris de petróleo e condensado e 203 milhões de m³ de gás por dia), 95,6% no mar, segundo a produção por poço publicada pela ANP; pela participação nos contratos, as listadas produziram PETR3 3,41 milhões, PRIO3 163,0 mil, BRAV3 79,7 mil, ENEV3 38,2 mil boe/d (cálculo do site).
 
-- Capacidade em operação · 220,7 GW · potência fiscalizada · 4.372 usinas de 1 MW ou mais
+- Capacidade em operação · 221,3 GW · potência fiscalizada · 4.406 usinas de 1 MW ou mais
 
-- Em construção · 9,0 GW · + 87,3 GW outorgados, obra não iniciada
+- Em construção · 8,9 GW · + 81,6 GW outorgados, obra não iniciada
 
 - Consumidores · 96,6 mi · 103 distribuidoras · 08/2026
 
@@ -25,44 +25,44 @@ ANEEL — SIGA (usinas, 01/10/2026) · SAMP (mercado das distribuidoras, 08/2026
 
 | Fonte | Share (calc.) | Potência | Usinas ≥ 1 MW |
 |---|---|---|---|
-| Hídrica | 50,0% | 110.227 MW | 977 |
-| Eólica | 15,8% | 34.937 MW | 1.127 |
-| Fóssil | 14,4% | 31.839 MW | 916 |
-| Solar | 10,7% | 23.615 MW | 732 |
-| Biomassa | 8,2% | 18.051 MW | 618 |
+| Hídrica | 49,8% | 110.244 MW | 978 |
+| Eólica | 16,1% | 35.690 MW | 1.154 |
+| Fóssil | 14,2% | 31.533 MW | 914 |
+| Solar | 10,8% | 23.849 MW | 741 |
+| Biomassa | 8,1% | 18.022 MW | 617 |
 | Nuclear | 0,9% | 1.990 MW | 2 |
 
-Por tipo: UHE 103,2 GW · UTE 49,9 GW · EOL 34,9 GW · UFV 23,6 GW · PCH 6,1 GW · UTN 2,0 GW · CGH 0,9 GW. UHE hidrelétrica, UTE termelétrica, EOL eólica, UFV solar fotovoltaica, PCH/CGH pequenas centrais, UTN nuclear. Micro e minigeração distribuída (telhados) não está no SIGA.
+Por tipo: UHE 103,2 GW · UTE 49,6 GW · EOL 35,7 GW · UFV 23,8 GW · PCH 6,1 GW · UTN 2,0 GW · CGH 0,9 GW. UHE hidrelétrica, UTE termelétrica, EOL eólica, UFV solar fotovoltaica, PCH/CGH pequenas centrais, UTN nuclear. Micro e minigeração distribuída (telhados) não está no SIGA.
 
 ## Capacidade por UF — em operação · SIGA
 
 | UF | Potência | Share (calc.) | Fonte principal |
 |---|---|---|---|
-| SP | 25.475 MW | 11,5% | Hídrica |
-| MG | 25.257 MW | 11,4% | Hídrica |
-| PA | 23.467 MW | 10,6% | Hídrica |
-| BA | 22.031 MW | 10,0% | Eólica |
+| MG | 25.268 MW | 11,4% | Hídrica |
+| SP | 25.198 MW | 11,4% | Hídrica |
+| PA | 23.470 MW | 10,6% | Hídrica |
+| BA | 22.195 MW | 10,0% | Eólica |
 | PR | 17.712 MW | 8,0% | Hídrica |
-| RN | 13.137 MW | 6,0% | Eólica |
+| RN | 13.242 MW | 6,0% | Eólica |
 | RJ | 12.655 MW | 5,7% | Fóssil |
-| RS | 9.904 MW | 4,5% | Hídrica |
-| GO | 8.229 MW | 3,7% | Hídrica |
+| RS | 9.899 MW | 4,5% | Hídrica |
 | RO | 8.213 MW | 3,7% | Hídrica |
-| PI | 7.078 MW | 3,2% | Eólica |
+| GO | 8.199 MW | 3,7% | Hídrica |
+| PI | 7.123 MW | 3,2% | Eólica |
 | CE | 6.724 MW | 3,0% | Eólica |
 | PE | 6.339 MW | 2,9% | Fóssil |
-| SC | 5.107 MW | 2,3% | Hídrica |
+| SC | 5.126 MW | 2,3% | Hídrica |
 | SE | 4.892 MW | 2,2% | Hídrica |
-| MA | 4.481 MW | 2,0% | Fóssil |
+| MA | 4.486 MW | 2,0% | Fóssil |
 | MT | 4.256 MW | 1,9% | Hídrica |
 | MS | 4.176 MW | 1,9% | Biomassa |
-| AM | 2.696 MW | 1,2% | Fóssil |
-| PB | 2.573 MW | 1,2% | Eólica |
+| PB | 3.221 MW | 1,5% | Eólica |
+| AM | 2.713 MW | 1,2% | Fóssil |
 | TO | 1.973 MW | 0,9% | Hídrica |
 | ES | 1.822 MW | 0,8% | Fóssil |
 | AP | 974 MW | 0,4% | Hídrica |
 | AL | 784 MW | 0,4% | Hídrica |
-| RR | 511 MW | 0,2% | Fóssil |
+| RR | 475 MW | 0,2% | Fóssil |
 | AC | 143 MW | 0,1% | Fóssil |
 | DF | 50 MW | 0,0% | Hídrica |
 
@@ -70,17 +70,17 @@ Por tipo: UHE 103,2 GW · UTE 49,9 GW · EOL 34,9 GW · UFV 23,6 GW · PCH 6,1 G
 
 | Companhia | Capacidade em controladas | Capacidade proporcional | Garantia física (controladas) | Consumidores (controladas) | Energia 12m (controladas) | Distribuidoras controladas |
 |---|---|---|---|---|---|---|
-| AXIA3 AXIA ENERGIA S.A. | 35.466 MW | 43.782 MW | 18.739 MWm | — | — |  |
+| AXIA3 AXIA ENERGIA S.A. | 36.237 MW | 44.150 MW | 18.946 MWm | — | — |  |
 | EQTL3 EQUATORIAL S.A. | 1.700 MW | 1.874 MW | 642 MWm | 14.988.067 | 51,0 TWh | EQUATORIAL GO, EQUATORIAL PA, EQUATORIAL MA, CEEE-D, EQUATORIAL PI, EQUATORIAL AL, CEA |
-| CMIG3 CIA ENERGETICA DE MINAS GERAIS - C | 3.535 MW | 4.891 MW | 1.720 MWm | 9.908.893 | 44,5 TWh | CEMIG-D |
+| CMIG3 CIA ENERGETICA DE MINAS GERAIS - C | 3.555 MW | 4.903 MW | 1.732 MWm | 9.908.893 | 44,5 TWh | CEMIG-D |
 | CPFE3 CPFL ENERGIA S.A. | 4.174 MW | 3.295 MW | 1.864 MWm | 10.748.709 | 68,4 TWh | CPFL-PAULISTA, RGE SUL, CPFL-PIRATINING, CPFL JAGUARI |
 | CPLE3 CIA PARANAENSE DE ENERGIA - COPEL | 6.068 MW | 6.156 MW | 2.614 MWm | 5.379.521 | 30,7 TWh | COPEL-DIS |
 | EGIE3 ENGIE BRASIL ENERGIA S.A. | 10.347 MW | 10.339 MW | 5.025 MWm | — | — |  |
 | ENGI11 ENERGISA S.A. | 129 MW | 127 MW | 0 MWm | 9.108.776 | 37,1 TWh | EPB, EMT, EMS, ESE, ESS, ERO, ETO, EMR, EAC |
 | AURE3 AUREN ENERGIA S.A. | 8.130 MW | 7.890 MW | 3.752 MWm | — | — |  |
 | CEEB3 CIA ELETRICIDADE EST. DA BAHIA - C | — | — | — | 6.978.010 | 21,9 TWh | COELBA |
-| ENEV3 ENEVA S.A | 6.332 MW | 5.968 MW | 2.720 MWm | — | — |  |
-| PETR3 PETROLEO BRASILEIRO S.A. PETROBRAS | 5.359 MW | 5.641 MW | 2.229 MWm | — | — |  |
+| ENEV3 ENEVA S.A | 6.337 MW | 6.117 MW | 2.720 MWm | — | — |  |
+| PETR3 PETROLEO BRASILEIRO S.A. PETROBRAS | 5.362 MW | 5.644 MW | 2.229 MWm | — | — |  |
 | LIGT3 LIGHT S.A. | 872 MW | 1.152 MW | 594 MWm | 4.103.251 | 22,3 TWh | LIGHT SESA |
 | REDE3 REDE ENERGIA PARTICIPAÇÕES S.A. | 3 MW | 3 MW | — | 4.544.478 | 21,6 TWh | EMT, EMS, ESS, ETO |
 | COCE3 CIA ENERGETICA DO CEARA - COELCE | — | — | — | 4.118.685 | 13,4 TWh | ENEL CE |
@@ -94,7 +94,7 @@ Por tipo: UHE 103,2 GW · UTE 49,9 GW · EOL 34,9 GW · UFV 23,6 GW · PCH 6,1 G
 | SUZB3 SUZANO S.A. | 1.863 MW | 1.802 MW | 128 MWm | — | — |  |
 | ENMT3 ENERGISA MATO GROSSO-DISTRIBUIDORA | — | — | — | 1.744.457 | 9,3 TWh | EMT |
 | VALE3 VALE S.A. | 2.920 MW | 1.689 MW | 1.344 MWm | — | — |  |
-| RAIZ4 RAÍZEN S.A. | 1.325 MW | 1.380 MW | 210 MWm | — | — |  |
+| RAIZ4 RAÍZEN S.A. | 1.366 MW | 1.421 MW | 210 MWm | — | — |  |
 | CBAV3 COMPANHIA BRASILEIRA DE ALUMÍNIO | 1.158 MW | 1.319 MW | 421 MWm | — | — |  |
 | SBSP3 CIA SANEAMENTO BASICO EST SAO PAUL | 1.445 MW | 1.250 MW | 307 MWm | — | — |  |
 | EMAE4 EMAE - EMPRESA METROP. DE AGUAS E | 961 MW | 961 MW | 156 MWm | — | — |  |
@@ -103,7 +103,7 @@ Por tipo: UHE 103,2 GW · UTE 49,9 GW · EOL 34,9 GW · UFV 23,6 GW · PCH 6,1 G
 | ALUP11 ALUPAR INVESTIMENTO S/A | 670 MW | 631 MW | 340 MWm | — | — |  |
 | GGBR3 GERDAU S.A. | 756 MW | 626 MW | 264 MWm | — | — |  |
 | BRKM3 BRASKEM S.A. | 235 MW | 576 MW | — | — | — |  |
-| CSAN3 COSAN S.A. | — | 463 MW | — | — | — |  |
+| CSAN3 COSAN S.A. | — | 476 MW | — | — | — |  |
 | SMTO3 SAO MARTINHO S.A. | 335 MW | 335 MW | 103 MWm | — | — |  |
 | VIVT3 TELEFÔNICA BRASIL S.A | 192 MW | 192 MW | 57 MWm | — | — |  |
 | FESA3 CIA FERRO LIGAS DA BAHIA - FERBASA | 170 MW | 188 MW | 81 MWm | — | — |  |
@@ -121,7 +121,6 @@ Por tipo: UHE 103,2 GW · UTE 49,9 GW · EOL 34,9 GW · UFV 23,6 GW · PCH 6,1 G
 | TIMS3 TIM S.A. | 41 MW | 41 MW | 21 MWm | — | — |  |
 | VULC3 VULCABRAS S.A. | 12 MW | 23 MW | — | — | — |  |
 | RANI3 IRANI PAPEL E EMBALAGEM S.A. | 22 MW | 22 MW | — | — | — |  |
-| GPAR3 CIA CELG DE PARTICIPACOES - CELGPA | 18 MW | 18 MW | 10 MWm | — | — |  |
 | PCAR3 CIA BRASILEIRA DE DISTRIBUICAO | 17 MW | 17 MW | — | — | — |  |
 | CAML3 CAMIL ALIMENTOS S.A. | 14 MW | 14 MW | 0 MWm | — | — |  |
 | SANB11 BCO SANTANDER (BRASIL) S.A. | 12 MW | 12 MW | — | — | — |  |

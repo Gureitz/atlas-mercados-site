@@ -15,6 +15,8 @@ EPAR3 · CD_CVM 15458 · Emp. Adm. Part. - Sem Setor Principal · SC · DFP 16a 
 
 > EMBPAR PARTICIPAÇÕES S/A (EPAR3) teve receita líquida de R$ 2,4 milhões e prejuízo líquido de R$ 2,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 15,5 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,39 sobre o último exercício. Em 2025, distribuiu R$ 13,0 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN EMBPAR PARTICIPAÇÕES S/A (EPAR3), a Brazilian listed company, reported net revenue of BRL 2.4 million and a net loss of BRL 2.9 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 15.5 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/B of 0.39 on the latest fiscal year.
+
 - Receita líq. · R$ 2,4 mi · 2025
 
 - Lucro líq. · -R$ 2,9 mi · 2025

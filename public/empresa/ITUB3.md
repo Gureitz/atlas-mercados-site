@@ -1,6 +1,6 @@
 ---
 title: ITAÚ UNIBANCO HOLDING S.A. (ITUB3) — análise financeira | Atlas Mercados
-description: ITAÚ UNIBANCO HOLDING S.A. (ITUB3) teve receitas da intermediação financeira de R$ 387,1 bilhões e lucro líquido de R$ 45,8 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 460,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,3 e P/VPA de 2,25 sobre o último exercício. Em 2025, distribuiu R$ 49,2 bilhões em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 46 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: ITAÚ UNIBANCO HOLDING S.A. (ITUB3) teve receitas da intermediação financeira de R$ 387,1 bilhões e lucro líquido de R$ 45,8 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 460,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,3 e P/VPA de 2,25 sobre o último exercício. Em 2025, distribuiu R$ 49,2 bilhões em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 46 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/ITUB3
 ---
 <!-- https://atlasmercados.com.br/empresa/ITUB3 — versão Markdown da página -->
@@ -13,7 +13,9 @@ ITUB3, ITUB4 · CD_CVM 19348 · Bancos · SP · DFP 16a · ITR 16a · último pr
 
 [Consolidado](https://atlasmercados.com.br/empresa/ITUB3?base=con) [Individual](https://atlasmercados.com.br/empresa/ITUB3?base=ind)
 
-> ITAÚ UNIBANCO HOLDING S.A. (ITUB3) teve receitas da intermediação financeira de R$ 387,1 bilhões e lucro líquido de R$ 45,8 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 460,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,3 e P/VPA de 2,25 sobre o último exercício. Em 2025, distribuiu R$ 49,2 bilhões em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 46 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> ITAÚ UNIBANCO HOLDING S.A. (ITUB3) teve receitas da intermediação financeira de R$ 387,1 bilhões e lucro líquido de R$ 45,8 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 460,4 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,3 e P/VPA de 2,25 sobre o último exercício. Em 2025, distribuiu R$ 49,2 bilhões em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 46 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+
+EN ITAÚ UNIBANCO HOLDING S.A. (ITUB3), a Brazilian listed company, reported financial intermediation revenue of BRL 387.1 billion and net income of BRL 45.8 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 460.4 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 10.3 and P/B of 2.25 on the latest fiscal year.
 
 - Receita líq. · R$ 387,1 bi · 2025
 
@@ -57,7 +59,7 @@ ITUB3, ITUB4 · CD_CVM 19348 · Bancos · SP · DFP 16a · ITR 16a · último pr
 | Itaú Unibanco - Tatuapé | Fóssil | SP | 8 MW | 100,0% | 8 |
 | Centro Alternativo Campinas | Fóssil | SP | 4 MW | 100,0% | 4 |
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

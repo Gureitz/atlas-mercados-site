@@ -11,6 +11,8 @@ Banco Central do Brasil · semanal · 02/01/2015 a 18/12/2026 · 625 observaçõ
 
 > A mediana das expectativas do mercado para o IGP-M de 2026 era de 6,77% com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (70 respondentes); quatro semanas antes, em 19/11/2026, era de 6,33%. Para o IGP-M de 2027, a mediana era de 4,73%.
 
+EN Market expectation for the IGP-M index (Focus median) for 2026: 6.77% as of Dec 18, 2026, according to the Central Bank of Brazil's Focus market survey; four weeks earlier (Nov 19, 2026) it was 6.33%.
+
 - Último · 6,77% · 18/12/2026
 
 - Anterior · 6,77% · 11/12/2026

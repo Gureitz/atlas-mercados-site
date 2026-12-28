@@ -15,6 +15,8 @@ OPTS3 · CD_CVM 16438 · Emp. Adm. Part. - Telecomunicações · RJ · DFP 16a �
 
 > SUL 116 PARTICIPAÇÕES S.A. - EM LIQUIDAÇÃO (OPTS3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 157.000 no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN SUL 116 PARTICIPAÇÕES S.A. - EM LIQUIDAÇÃO (OPTS3), a Brazilian listed company, reported net revenue of BRL 0 and a net loss of BRL 157,000 in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 0 · 2025
 
 - Lucro líq. · -R$ 157 mil · 2025

@@ -15,6 +15,8 @@ CASH3 · CD_CVM 25232 · Comunicação e Informática · SP · DFP 7a · ITR 7a 
 
 > MELIUZ S.A. (CASH3) teve receita líquida de R$ 460,2 milhões e prejuízo líquido de R$ 1,1 milhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 37,2 milhões, margem EBITDA de 8,1% sobre a receita. O valor de mercado era de R$ 377,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,74 sobre o último exercício. A série anual disponível vai de 2020 a 2025.
 
+EN MELIUZ S.A. (CASH3), a Brazilian listed company, reported net revenue of BRL 460.2 million and a net loss of BRL 1.1 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 377.9 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/B of 0.74 on the latest fiscal year.
+
 - Receita líq. · R$ 460,2 mi · 2025
 
 - Lucro líq. · -R$ 1,1 mi · 2025

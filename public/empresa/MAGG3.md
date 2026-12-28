@@ -15,6 +15,8 @@ MAGG3 · CD_CVM 20842 · Emp. Adm. Part. - Extração Mineral · MG · DFP 8a ·
 
 > MAGNESITA REFRATARIOS S.A. (MAGG3) teve receita líquida de R$ 3,7 bilhões e prejuízo líquido de R$ 183,1 milhões no exercício de 2017 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 217,8 milhões, margem EBITDA de 5,9% sobre a receita. Em 2017, distribuiu R$ 49,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2017. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN MAGNESITA REFRATARIOS S.A. (MAGG3), a Brazilian listed company, reported net revenue of BRL 3.7 billion and a net loss of BRL 183.1 million in fiscal year 2017 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 3,7 bi · 2017
 
 - Lucro líq. · -R$ 183,1 mi · 2017

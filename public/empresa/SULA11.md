@@ -15,6 +15,8 @@ SULA11, SULA3, SULA4 · CD_CVM 21121 · Emp. Adm. Part. - Seguradoras e Corretor
 
 > SUL AMERICA S/A (SULA11) teve receitas operacionais de R$ 20,4 bilhões e lucro líquido de R$ 332,7 milhões no exercício de 2021 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2021, distribuiu R$ 90,0 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2021. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN SUL AMERICA S/A (SULA11), a Brazilian listed company, reported operating revenue of BRL 20.4 billion and net income of BRL 332.7 million in fiscal year 2021 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 20,4 bi · 2021
 
 - Lucro líq. · R$ 332,7 mi · 2021

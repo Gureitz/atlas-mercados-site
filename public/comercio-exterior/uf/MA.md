@@ -58,7 +58,7 @@ Comércio exterior do Maranhão
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 4,0 bi | US$ 3,9 bi | jan–set |
+| 2026 | US$ 4,7 bi | US$ 5,5 bi | jan–nov |
 | 2025 | US$ 5,0 bi | US$ 4,8 bi | ano |
 | 2024 | US$ 5,6 bi | US$ 4,0 bi | ano |
 | 2023 | US$ 5,5 bi | US$ 4,9 bi | ano |

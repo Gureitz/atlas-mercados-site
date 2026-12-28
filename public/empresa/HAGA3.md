@@ -15,6 +15,8 @@ HAGA3, HAGA4 · CD_CVM 13366 · Metalurgia e Siderurgia · RJ · DFP 16a · ITR 
 
 > HAGA S.A. INDÚSTRIA E COMÉRCIO (HAGA3) teve receita líquida de R$ 28,5 milhões e lucro líquido de R$ 2,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 22,6 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,5 sobre o último exercício. A série anual disponível vai de 2011 a 2025.
 
+EN HAGA S.A. INDÚSTRIA E COMÉRCIO (HAGA3), a Brazilian listed company, reported net revenue of BRL 28.5 million and net income of BRL 2.1 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 22.6 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 10.5 on the latest fiscal year.
+
 - Receita líq. · R$ 28,5 mi · 2025
 
 - Lucro líq. · R$ 2,1 mi · 2025

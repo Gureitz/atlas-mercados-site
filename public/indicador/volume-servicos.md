@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > O volume de serviços no Brasil variou -0,3% em outubro de 2026 em relação ao mês anterior, com ajuste sazonal, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 5906); contra o mesmo mês do ano anterior, a variação foi de -1,3%, e no acumulado de 12 meses, de 1,5%.
 
+EN Brazil's services volume, change vs. previous month: -0.3% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 5906). A year earlier (October 2025): 0.5%.
+
 - Último · -0,3% · outubro de 2026
 
 - Anterior · -0,1% · setembro de 2026

@@ -15,6 +15,8 @@ LUPA3 · CD_CVM 20060 · Máquinas, Equipamentos, Veículos e Peças · SP · DF
 
 > LUPATECH S.A. (LUPA3) teve receita líquida de R$ 52,1 milhões e prejuízo líquido de R$ 60,2 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 58,1 milhões, margem EBITDA de -111,6% sobre a receita. O valor de mercado era de R$ 18,5 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,25 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN LUPATECH S.A. (LUPA3), a Brazilian listed company, reported net revenue of BRL 52.1 million and a net loss of BRL 60.2 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 18.5 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/B of 0.25 on the latest fiscal year.
+
 - Receita líq. · R$ 52,1 mi · 2025
 
 - Lucro líq. · -R$ 60,2 mi · 2025

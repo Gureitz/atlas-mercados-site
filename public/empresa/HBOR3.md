@@ -15,6 +15,8 @@ HBOR3 · CD_CVM 20877 · Construção Civil, Mat. Constr. e Decoração · SP ·
 
 > HELBOR EMPREENDIMENTOS S/A (HBOR3) teve receita líquida de R$ 1,1 bilhão e lucro líquido de R$ 92,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 139,6 milhões, margem EBITDA de 12,4% sobre a receita. O valor de mercado era de R$ 151,3 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,4 e P/VPA de 0,10 sobre o último exercício. Em 2025, distribuiu R$ 17,7 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN HELBOR EMPREENDIMENTOS S/A (HBOR3), a Brazilian listed company, reported net revenue of BRL 1.1 billion and net income of BRL 92.0 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 151.3 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 13.4 and P/B of 0.10 on the latest fiscal year.
+
 - Receita líq. · R$ 1,1 bi · 2025
 
 - Lucro líq. · R$ 92,0 mi · 2025

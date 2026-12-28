@@ -11,6 +11,8 @@ Banco Central do Brasil · dado oficial como publicado · macro_bcb
 
 > Banco Central do Brasil — séries macroeconômicas do SGS: 8.198 linhas, de 2015-01-01 a 2026-12-24, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Central Bank of Brazil — macroeconomic time series (SGS): 8,198 rows, from 2015-01-01 to 2026-12-24, in Parquet and CSV (official data as published, source: the Central Bank of Brazil), collected on Dec 28, 2026.
+
 - Linhas · 8.198 · 6 colunas
 
 - Período · 2015-01-01 – 2026-12-24 · cobertura temporal

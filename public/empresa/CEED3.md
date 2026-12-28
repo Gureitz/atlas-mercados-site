@@ -15,6 +15,8 @@ CEED3, CEED4 · CD_CVM 20648 · Energia Elétrica · RS · DFP 16a · ITR 16a ·
 
 > CIA ESTADUAL DE DISTRIBUIÇÃO DE ENERGIA ELETRICA (CEED3) teve receita líquida de R$ 6,2 bilhões e prejuízo líquido de R$ 704,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 580,2 milhões em 15/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 2,0 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
+EN CIA ESTADUAL DE DISTRIBUIÇÃO DE ENERGIA ELETRICA (CEED3), a Brazilian listed company, reported net revenue of BRL 6.2 billion and a net loss of BRL 704.6 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 580.2 million on Dec 15, 2026 (B3 price × shares reported to CVM).
+
 - Receita líq. · R$ 6,2 bi · 2025
 
 - Lucro líq. · -R$ 704,6 mi · 2025
@@ -53,7 +55,7 @@ CEED3, CEED4 · CD_CVM 20648 · Energia Elétrica · RS · DFP 16a · ITR 16a ·
 |---|---|---|---|---|
 | CEEE-D COMPANHIA ESTADUAL DE DISTRIBUICAO DE EN | 100,0% | 2.035.454 | 8.275 GWh | 08/2026 |
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

@@ -15,6 +15,8 @@ OIBR3, OIBR4 · CD_CVM 11312 · Telecomunicações · RJ · DFP 16a · ITR 16a �
 
 > MASSA FALIDA DE OI S.A. (OIBR3) teve receita líquida de R$ 2,6 bilhões e prejuízo líquido de R$ 36,4 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 3,9 bilhões, margem EBITDA de -150,9% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 24/08/2026, segundo o COTAHIST).
 
+EN MASSA FALIDA DE OI S.A. (OIBR3), a Brazilian listed company, reported net revenue of BRL 2.6 billion and a net loss of BRL 36.4 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 2,6 bi · 2025
 
 - Lucro líq. · -R$ 36,4 bi · 2025

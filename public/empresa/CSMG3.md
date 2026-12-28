@@ -15,6 +15,8 @@ CSMG3 · CD_CVM 19445 · Saneamento, Serv. Água e Gás · MG · DFP 16a · ITR 
 
 > COMPANHIA DE SANEAMENTO DE MINAS GERAIS (CSMG3) teve receita líquida de R$ 8,3 bilhões e lucro líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,0 bilhões, margem EBITDA de 35,5% sobre a receita. O valor de mercado era de R$ 21,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 15,5 e P/VPA de 2,56 sobre o último exercício. Em 2025, distribuiu R$ 793,6 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN COMPANHIA DE SANEAMENTO DE MINAS GERAIS (CSMG3), a Brazilian listed company, reported net revenue of BRL 8.3 billion and net income of BRL 1.4 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 21.9 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 15.5 and P/B of 2.56 on the latest fiscal year.
+
 - Receita líq. · R$ 8,3 bi · 2025
 
 - Lucro líq. · R$ 1,4 bi · 2025

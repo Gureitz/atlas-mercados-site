@@ -15,6 +15,8 @@ FIGE3, FIGE4 · CD_CVM 6041 · Bancos · SP · DFP 16a · ITR 16a · último pre
 
 > INVESTIMENTOS BEMGE S.A. (FIGE3) teve receitas da intermediação financeira de R$ 24,5 milhões e lucro líquido de R$ 15,3 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
 
+EN INVESTIMENTOS BEMGE S.A. (FIGE3), a Brazilian listed company, reported financial intermediation revenue of BRL 24.5 million and net income of BRL 15.3 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 24,5 mi · 2025
 
 - Lucro líq. · R$ 15,3 mi · 2025

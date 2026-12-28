@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · março de 2011 a outubro de 2026 · 188 obs
 
 > A inadimplência da carteira de crédito de pessoas físicas — parcela com pelo menos uma prestação em atraso há mais de 90 dias — era de 6,13% em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 21084); um ano antes, em outubro de 2025, era de 4,99%.
 
+EN Household credit delinquency rate (90+ days): 6.13% in October 2026, according to the Central Bank of Brazil (SGS series 21084). A year earlier (October 2025): 4.99%.
+
 - Último · 6,13% · outubro de 2026
 
 - Anterior · 5,99% · setembro de 2026

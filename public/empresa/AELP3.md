@@ -15,6 +15,8 @@ AELP3 · CD_CVM 19313 · Emp. Adm. Part. - Energia Elétrica · SP · DFP 8a · 
 
 > AES ELPA SA (AELP3) teve receita líquida de R$ 0 e lucro líquido de R$ 154.000 no exercício de 2017 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2017. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN AES ELPA SA (AELP3), a Brazilian listed company, reported net revenue of BRL 0 and net income of BRL 154,000 in fiscal year 2017 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 0 · 2017
 
 - Lucro líq. · R$ 154 mil · 2017

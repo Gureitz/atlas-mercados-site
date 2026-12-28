@@ -15,6 +15,8 @@ DOHL3, DOHL4 · CD_CVM 5207 · Têxtil e Vestuário · SC · DFP 16a · ITR 16a 
 
 > DOHLER S.A. (DOHL3) teve receita líquida de R$ 623,1 milhões e lucro líquido de R$ 10,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 410,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 40,0 e P/VPA de 0,59 sobre o último exercício. Em 2025, distribuiu R$ 3,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN DOHLER S.A. (DOHL3), a Brazilian listed company, reported net revenue of BRL 623.1 million and net income of BRL 10.2 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 410.2 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 40.0 and P/B of 0.59 on the latest fiscal year.
+
 - Receita líq. · R$ 623,1 mi · 2025
 
 - Lucro líq. · R$ 10,2 mi · 2025

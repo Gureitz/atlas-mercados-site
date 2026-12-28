@@ -15,6 +15,8 @@ CSAB3, CSAB4 · CD_CVM 3115 · Seguradoras e Corretoras · BA · DFP 13a · ITR 
 
 > CIA SEGUROS ALIANCA DA BAHIA (CSAB3) teve receitas operacionais de R$ 4,5 milhões e lucro líquido de R$ 18,2 milhões no exercício de 2022 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2022, distribuiu R$ 4,9 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2022. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN CIA SEGUROS ALIANCA DA BAHIA (CSAB3), a Brazilian listed company, reported operating revenue of BRL 4.5 million and net income of BRL 18.2 million in fiscal year 2022 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 4,5 mi · 2022
 
 - Lucro líq. · R$ 18,2 mi · 2022

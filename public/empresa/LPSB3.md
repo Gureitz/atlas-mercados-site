@@ -15,6 +15,8 @@ LPSB3 · CD_CVM 20370 · Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoraç�
 
 > LPS BRASIL CONSULTORIA DE IMOVEIS S/A (LPSB3) teve receita líquida de R$ 203,1 milhões e lucro líquido de R$ 52,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 69,7 milhões, margem EBITDA de 34,3% sobre a receita. O valor de mercado era de R$ 140,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,2 e P/VPA de 0,59 sobre o último exercício. Em 2025, distribuiu R$ 36,1 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN LPS BRASIL CONSULTORIA DE IMOVEIS S/A (LPSB3), a Brazilian listed company, reported net revenue of BRL 203.1 million and net income of BRL 52.1 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 140.2 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 3.2 and P/B of 0.59 on the latest fiscal year.
+
 - Receita líq. · R$ 203,1 mi · 2025
 
 - Lucro líq. · R$ 52,1 mi · 2025

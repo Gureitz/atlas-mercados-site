@@ -15,6 +15,8 @@ WEGE3 · CD_CVM 5410 · Emp. Adm. Part. - Máqs., Equip., Veíc. e Peças · SC 
 
 > WEG SA (WEGE3) teve receita líquida de R$ 40,8 bilhões e lucro líquido de R$ 6,8 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 9,0 bilhões, margem EBITDA de 22,1% sobre a receita. O valor de mercado era de R$ 197,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 31,0 e P/VPA de 11,35 sobre o último exercício. Em 2025, distribuiu R$ 5,1 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN WEG SA (WEGE3), a Brazilian listed company, reported net revenue of BRL 40.8 billion and net income of BRL 6.8 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 197.7 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 31.0 and P/B of 11.35 on the latest fiscal year.
+
 - Receita líq. · R$ 40,8 bi · 2025
 
 - Lucro líq. · R$ 6,8 bi · 2025

@@ -15,6 +15,8 @@ BPAR3 · CD_CVM 1171 · Bancos · PA · DFP 16a · ITR 16a · último pregão 04
 
 > BANCO DO ESTADO DO PARÁ S/A. (BPAR3) teve receitas da intermediação financeira de R$ 3,8 bilhões e lucro líquido de R$ 200,9 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,7 bilhão em 04/05/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,5 e P/VPA de 0,76 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 04/05/2026, segundo o COTAHIST).
 
+EN BANCO DO ESTADO DO PARÁ S/A. (BPAR3), a Brazilian listed company, reported financial intermediation revenue of BRL 3.8 billion and net income of BRL 200.9 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 1.7 billion on May 4, 2026 (B3 price × shares reported to CVM), with P/E of 8.5 and P/B of 0.76 on the latest fiscal year.
+
 - Receita líq. · R$ 3,8 bi · 2025
 
 - Lucro líq. · R$ 200,9 mi · 2025

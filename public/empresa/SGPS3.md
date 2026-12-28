@@ -15,6 +15,8 @@ SGPS3 · CD_CVM 20966 · Emp. Adm. Part. - Têxtil e Vestuário · MG · DFP 15a
 
 > SPRINGS GLOBAL PARTICIPAÇÕES S/A - EM RECUPERAÇÃO JUDICIAL (SGPS3) teve receita líquida de R$ 439,4 milhões e prejuízo líquido de R$ 613,4 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 310,2 milhões, margem EBITDA de -70,6% sobre a receita. A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN SPRINGS GLOBAL PARTICIPAÇÕES S/A - EM RECUPERAÇÃO JUDICIAL (SGPS3), a Brazilian listed company, reported net revenue of BRL 439.4 million and a net loss of BRL 613.4 million in fiscal year 2024 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 439,4 mi · 2024
 
 - Lucro líq. · -R$ 613,4 mi · 2024

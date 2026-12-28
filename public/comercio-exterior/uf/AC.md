@@ -58,7 +58,7 @@ Comércio exterior do Acre
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 98,7 mi | US$ 2,9 mi | jan–set |
+| 2026 | US$ 116,6 mi | US$ 3,2 mi | jan–nov |
 | 2025 | US$ 98,8 mi | US$ 5,2 mi | ano |
 | 2024 | US$ 87,3 mi | US$ 4,4 mi | ano |
 | 2023 | US$ 45,8 mi | US$ 5,2 mi | ano |

@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > A produção de produtos químicos variou -4,6% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de -3,7%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de -1,3%.
 
+EN Brazil's chemicals output, change vs. same month a year earlier: -4.6% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8888). A year earlier (October 2025): -1.3%.
+
 - Último · -4,6% · outubro de 2026
 
 - Anterior · -1,8% · setembro de 2026

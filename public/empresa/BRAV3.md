@@ -15,6 +15,8 @@ BRAV3, RRRP3 · CD_CVM 25291 · Petróleo e Gás · RJ · DFP 7a · ITR 7a · ú
 
 > BRAVA ENERGIA S.A. (BRAV3) teve receita líquida de R$ 11,6 bilhões e lucro líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,7 bilhões, margem EBITDA de 40,0% sobre a receita. O valor de mercado era de R$ 5,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,5 e P/VPA de 0,42 sobre o último exercício. Em 2025, distribuiu R$ 57,4 milhões em dividendos (DMPL). A série anual disponível vai de 2019 a 2025. Pela participação nos contratos dos campos, produziu em média 79,7 mil de barris de óleo equivalente por dia de 10/2025 a 09/2026 (62,9 mil de barris de petróleo e 2,67 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
 
+EN BRAVA ENERGIA S.A. (BRAV3), a Brazilian listed company, reported net revenue of BRL 11.6 billion and net income of BRL 1.4 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 5.0 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 3.5 and P/B of 0.42 on the latest fiscal year.
+
 - Receita líq. · R$ 11,6 bi · 2025
 
 - Lucro líq. · R$ 1,4 bi · 2025

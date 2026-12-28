@@ -15,6 +15,8 @@ BIED3, BAHI3 · CD_CVM 701 · Emp. Adm. Part. - Educação · SP · DFP 16a · I
 
 > BIOMA EDUCAÇÃO S.A. (BIED3) teve receita líquida de R$ 332,7 milhões e prejuízo líquido de R$ 61,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 12,5 milhões, margem EBITDA de 3,8% sobre a receita. O valor de mercado era de R$ 64,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 3,36 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN BIOMA EDUCAÇÃO S.A. (BIED3), a Brazilian listed company, reported net revenue of BRL 332.7 million and a net loss of BRL 61.6 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 64.2 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/B of 3.36 on the latest fiscal year.
+
 - Receita líq. · R$ 332,7 mi · 2025
 
 - Lucro líq. · -R$ 61,6 mi · 2025

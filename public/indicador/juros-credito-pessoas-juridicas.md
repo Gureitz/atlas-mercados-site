@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · março de 2011 a outubro de 2026 · 188 obs
 
 > A taxa média de juros das novas operações de crédito a pessoas jurídicas foi de 21,29% ao ano em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20715); um ano antes, em outubro de 2025, era de 21,66% ao ano.
 
+EN Average lending rate to companies: 21.29% per year in October 2026, according to the Central Bank of Brazil (SGS series 20715). A year earlier (October 2025): 21.66% per year.
+
 - Último · 21,29% ao ano · outubro de 2026
 
 - Anterior · 19,40% ao ano · setembro de 2026

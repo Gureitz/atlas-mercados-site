@@ -15,6 +15,8 @@ BBAS3 · CD_CVM 1023 · Bancos · DF · DFP 16a · ITR 16a · último pregão 23
 
 > BANCO DO BRASIL S.A. (BBAS3) teve receitas da intermediação financeira de R$ 319,5 bilhões e lucro líquido de R$ 16,8 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 82,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,0 e P/VPA de 0,44 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN BANCO DO BRASIL S.A. (BBAS3), a Brazilian listed company, reported financial intermediation revenue of BRL 319.5 billion and net income of BRL 16.8 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 82.8 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 6.0 and P/B of 0.44 on the latest fiscal year.
+
 - Receita líq. · R$ 319,5 bi · 2025
 
 - Lucro líq. · R$ 16,8 bi · 2025

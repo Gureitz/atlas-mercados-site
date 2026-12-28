@@ -15,6 +15,8 @@ TECN3 · CD_CVM 22519 · Comércio (Atacado e Varejo) · RJ · DFP 16a · ITR 16
 
 > TECHNOS SA (TECN3) teve receita líquida de R$ 478,4 milhões e lucro líquido de R$ 71,5 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 86,3 milhões, margem EBITDA de 18,0% sobre a receita. O valor de mercado era de R$ 528,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,4 e P/VPA de 1,21 sobre o último exercício. Em 2025, distribuiu R$ 28,7 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN TECHNOS SA (TECN3), a Brazilian listed company, reported net revenue of BRL 478.4 million and net income of BRL 71.5 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 528.9 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 7.4 and P/B of 1.21 on the latest fiscal year.
+
 - Receita líq. · R$ 478,4 mi · 2025
 
 - Lucro líq. · R$ 71,5 mi · 2025

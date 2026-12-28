@@ -11,6 +11,8 @@ Banco Central do Brasil · diária · 28/12/2017 a 24/12/2026 · 2.255 observaç
 
 > O euro fechou a R$ 6,0765 por euro (venda) em 24/12/2026, segundo o Banco Central do Brasil (SGS, série 21619). Um ano antes, em 24/12/2025, estava a R$ 6,5236.
 
+EN Euro exchange rate in Brazil (BRL per EUR, sell): BRL 6.0765 on Dec 24, 2026, according to the Central Bank of Brazil (SGS series 21619). A year earlier (Dec 24, 2025): BRL 6.5236.
+
 - Último · R$ 6,0765 · 24/12/2026
 
 - Anterior · R$ 6,0358 · 23/12/2026

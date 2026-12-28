@@ -15,6 +15,8 @@ BIDI11, BIDI3, BIDI4 · CD_CVM 24406 · Bancos · MG · DFP 6a · ITR 5a
 
 > BANCO INTER S.A. (BIDI11) teve receitas da intermediação financeira de R$ 723,6 milhões e prejuízo líquido de R$ 27,3 milhões no exercício de 2022 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2022, distribuiu R$ 38,1 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2017 a 2022. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN BANCO INTER S.A. (BIDI11), a Brazilian listed company, reported financial intermediation revenue of BRL 723.6 million and a net loss of BRL 27.3 million in fiscal year 2022 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 723,6 mi · 2022
 
 - Lucro líq. · -R$ 27,3 mi · 2022

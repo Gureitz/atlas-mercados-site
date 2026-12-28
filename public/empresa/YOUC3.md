@@ -15,6 +15,8 @@ YOUC3 · CD_CVM 23604 · Construção Civil, Mat. Constr. e Decoração · SP ·
 
 > YOU INC INCORPORADORA E PARTICIPAÇÃO S.A (YOUC3) teve receita líquida de R$ 629,9 milhões e prejuízo líquido de R$ 329,5 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 240,8 milhões, margem EBITDA de -38,2% sobre a receita. A série anual disponível vai de 2014 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN YOU INC INCORPORADORA E PARTICIPAÇÃO S.A (YOUC3), a Brazilian listed company, reported net revenue of BRL 629.9 million and a net loss of BRL 329.5 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 629,9 mi · 2025
 
 - Lucro líq. · -R$ 329,5 mi · 2025

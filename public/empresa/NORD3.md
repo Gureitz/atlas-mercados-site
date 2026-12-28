@@ -15,6 +15,8 @@ NORD3 · CD_CVM 9083 · Metalurgia e Siderurgia · SP · DFP 16a · ITR 16a · �
 
 > NORDON INDUSTRIAS METALURGICAS S.A. (NORD3) teve receita líquida de R$ 2,7 milhões e prejuízo líquido de R$ 12,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
 
+EN NORDON INDUSTRIAS METALURGICAS S.A. (NORD3), a Brazilian listed company, reported net revenue of BRL 2.7 million and a net loss of BRL 12.2 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 2,7 mi · 2025
 
 - Lucro líq. · -R$ 12,2 mi · 2025

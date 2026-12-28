@@ -15,6 +15,8 @@ FHER3 · CD_CVM 20621 · Petroquímicos e Borracha · SP · DFP 16a · ITR 16a �
 
 > FERTILIZANTES HERINGER S.A. (FHER3) teve receita líquida de R$ 4,1 bilhões e prejuízo líquido de R$ 172,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 141,6 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025.
 
+EN FERTILIZANTES HERINGER S.A. (FHER3), a Brazilian listed company, reported net revenue of BRL 4.1 billion and a net loss of BRL 172.2 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 141.6 million on Dec 23, 2026 (B3 price × shares reported to CVM).
+
 - Receita líq. · R$ 4,1 bi · 2025
 
 - Lucro líq. · -R$ 172,2 mi · 2025

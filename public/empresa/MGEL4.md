@@ -15,6 +15,8 @@ MGEL4, MGEL3 · CD_CVM 8397 · Emp. Adm. Part. - Metalurgia e Siderurgia · SP �
 
 > MANGELS INDUSTRIAL S.A. (MGEL4) teve receita líquida de R$ 1,1 bilhão e lucro líquido de R$ 48,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 95,8 milhões, margem EBITDA de 9,0% sobre a receita. O valor de mercado era de R$ 29,3 milhões em 16/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 0,6 e P/VPA de 0,62 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN MANGELS INDUSTRIAL S.A. (MGEL4), a Brazilian listed company, reported net revenue of BRL 1.1 billion and net income of BRL 48.0 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 29.3 million on Dec 16, 2026 (B3 price × shares reported to CVM), with P/E of 0.6 and P/B of 0.62 on the latest fiscal year.
+
 - Receita líq. · R$ 1,1 bi · 2025
 
 - Lucro líq. · R$ 48,0 mi · 2025

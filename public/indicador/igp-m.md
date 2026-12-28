@@ -11,6 +11,8 @@ FGV IBRE · mensal · janeiro de 2015 a novembro de 2026 · 143 observações ·
 
 > O IGP-M de novembro de 2026 foi de 1,24%, segundo a FGV IBRE (série 189 do SGS do Banco Central). Em outubro de 2026 havia sido 1,47%.
 
+EN Brazil's IGP-M general price index, monthly: 1.24% in November 2026, according to FGV IBRE, via the Central Bank of Brazil (SGS series 189). A year earlier (November 2025): 0.27%.
+
 - Último · 1,24% · novembro de 2026
 
 - Anterior · 1,47% · outubro de 2026

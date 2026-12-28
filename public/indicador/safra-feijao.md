@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a novembro de 2026 · 25 observações · col
 
 > A estimativa do IBGE para a safra de feijão (três safras somadas) de 2026 era de 2,9 milhões de toneladas em novembro de 2026, segundo o Levantamento Sistemático da Produção Agrícola (SIDRA, tabela 6588); no mês anterior, a estimativa era de 2,8 milhões de toneladas, e a primeira estimativa do ano, em janeiro de 2026, de 3,0 milhões de toneladas. A estimativa de dezembro para a safra de 2025 foi de 3,0 milhões de toneladas.
 
+EN Brazil's bean harvest estimate for 2026: 2.9 million tonnes as of November 2026, according to the LSPA crop survey of IBGE, Brazil's statistics office (SIDRA table 6588).
+
 - Último · 2,9 milhões de toneladas · novembro de 2026
 
 - Anterior · 2,8 milhões de toneladas · outubro de 2026

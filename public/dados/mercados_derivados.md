@@ -11,6 +11,8 @@ Atlas Mercados · estimativa (derivado) · mercados_derivados
 
 > Estimativa — receita das classes do varejo por UF (rateio pelo CEMPRE): 1.080 linhas, referência 2024, em Parquet e CSV (estimativa do site, com método declarado), coletado em 15/10/2026.
 
+EN Estimate — retail class revenue by state (allocated by CEMPRE): 1,080 rows, reference 2024, in Parquet and CSV (site estimate with declared method, source: Atlas Mercados (site estimate)), collected on Oct 15, 2026.
+
 - Linhas · 1.080 · 22 colunas
 
 - Período · 2024 – 2024 · cobertura temporal

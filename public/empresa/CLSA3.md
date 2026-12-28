@@ -15,6 +15,8 @@ CLSA3 · CD_CVM 26093 · Comunicação e Informática · SP · DFP 5a · ITR 5a 
 
 > CLEAR SALE S.A (CLSA3) teve receita líquida de R$ 474,6 milhões e prejuízo líquido de R$ 28,6 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 27,8 milhões, margem EBITDA de -5,9% sobre a receita. A série anual disponível vai de 2020 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 01/04/2025, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN CLEAR SALE S.A (CLSA3), a Brazilian listed company, reported net revenue of BRL 474.6 million and a net loss of BRL 28.6 million in fiscal year 2024 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 474,6 mi · 2024
 
 - Lucro líq. · -R$ 28,6 mi · 2024

@@ -15,6 +15,8 @@ AGRO3 · CD_CVM 20036 · Agricultura (Açúcar, Álcool e Cana) · SP · DFP 16a
 
 > BRASILAGRO CIA BRAS DE PROP AGRICOLAS (AGRO3) teve receita líquida de R$ 924,7 milhões e prejuízo líquido de R$ 90,0 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,6 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,80 sobre o último exercício. Em 2026, distribuiu R$ 42,2 milhões em dividendos (DMPL). A série anual disponível vai de 2011 a 2026.
 
+EN BRASILAGRO CIA BRAS DE PROP AGRICOLAS (AGRO3), a Brazilian listed company, reported net revenue of BRL 924.7 million and a net loss of BRL 90.0 million in fiscal year 2026 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 1.6 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/B of 0.80 on the latest fiscal year.
+
 - Receita líq. · R$ 924,7 mi · 2026
 
 - Lucro líq. · -R$ 90,0 mi · 2026

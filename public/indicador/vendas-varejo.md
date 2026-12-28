@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > O volume de vendas do comércio varejista variou 1,7% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8880). Um ano antes, até outubro de 2025, a variação era 1,7%.
 
+EN Brazil retail sales volume, 12-month change: 1.7% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8880). A year earlier (October 2025): 1.7%.
+
 - Último · 1,7% · outubro de 2026
 
 - Anterior · 1,7% · setembro de 2026

@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2011 a outubro de 2026 · 190 ob
 
 > A taxa média de juros das novas operações de crédito para aquisição de veículos por pessoas físicas foi de 26,32% ao ano em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20749); um ano antes, em outubro de 2025, era de 27,43% ao ano.
 
+EN Vehicle financing rate: 26.32% per year in October 2026, according to the Central Bank of Brazil (SGS series 20749). A year earlier (October 2025): 27.43% per year.
+
 - Último · 26,32% ao ano · outubro de 2026
 
 - Anterior · 26,18% ao ano · setembro de 2026

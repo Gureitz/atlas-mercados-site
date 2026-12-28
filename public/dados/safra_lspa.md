@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · safra_lspa
 
 > Safra do ano corrente — estimativas mensais do LSPA por produto e UF: 131.600 linhas, de 2024-11 a 2026-11, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Current-year harvest — monthly LSPA estimates by product and state: 131,600 rows, from 2024-11 to 2026-11, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Dec 28, 2026.
+
 - Linhas · 131.600 · 18 colunas
 
 - Período · 2024-11 – 2026-11 · cobertura temporal

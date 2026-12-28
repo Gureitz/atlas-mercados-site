@@ -15,6 +15,8 @@ WIZC3, WIZS3 · CD_CVM 23590 · Seguradoras e Corretoras · DF · DFP 12a · ITR
 
 > WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A. (WIZC3) teve receitas operacionais de R$ 1,4 bilhão e lucro líquido de R$ 367,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 893,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 4,4 e P/VPA de 1,28 sobre o último exercício. Em 2025, distribuiu R$ 50,3 milhões em dividendos (DMPL). A série anual disponível vai de 2014 a 2025.
 
+EN WIZ CO PARTICIPAÇÕES E CORRETAGEM DE SEGUROS S.A. (WIZC3), a Brazilian listed company, reported operating revenue of BRL 1.4 billion and net income of BRL 367.7 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 893.9 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 4.4 and P/B of 1.28 on the latest fiscal year.
+
 - Receita líq. · R$ 1,4 bi · 2025
 
 - Lucro líq. · R$ 367,7 mi · 2025

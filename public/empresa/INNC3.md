@@ -15,6 +15,8 @@ INNC3, INNT3 · CD_CVM 24279 · Construção Civil, Mat. Constr. e Decoração �
 
 > INC EMPREENDIMENTOS IMOBILIÁRIOS S.A. (INNC3) teve receita líquida de R$ 560,6 milhões e lucro líquido de R$ 75,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 79,8 milhões, margem EBITDA de 14,2% sobre a receita. Em 2025, distribuiu R$ 48,0 milhões em dividendos (DMPL). A série anual disponível vai de 2018 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN INC EMPREENDIMENTOS IMOBILIÁRIOS S.A. (INNC3), a Brazilian listed company, reported net revenue of BRL 560.6 million and net income of BRL 75.9 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 560,6 mi · 2025
 
 - Lucro líq. · R$ 75,9 mi · 2025

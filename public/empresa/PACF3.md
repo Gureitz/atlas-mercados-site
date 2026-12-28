@@ -15,6 +15,8 @@ PACF3 · CD_CVM 24163 · Emp. Adm. Part. - Sem Setor Principal · SP · DFP 3a �
 
 > PACIFIC RDSL PARTICIPAÇÕES S.A. (PACF3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 111,9 milhões no exercício de 2018 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2017, distribuiu R$ 82,5 milhões em dividendos (DMPL). A série anual disponível vai de 2016 a 2018. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN PACIFIC RDSL PARTICIPAÇÕES S.A. (PACF3), a Brazilian listed company, reported net revenue of BRL 0 and a net loss of BRL 111.9 million in fiscal year 2018 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 0 · 2018
 
 - Lucro líq. · -R$ 111,9 mi · 2018

@@ -15,6 +15,8 @@ TELB3, TELB4 · CD_CVM 11258 · Telecomunicações · DF · DFP 16a · ITR 16a �
 
 > TELEC. BRASILEIRAS S.A. - TELEBRÁS (TELB3) teve receita líquida de R$ 491,0 milhões e lucro líquido de R$ 140,5 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,0 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,4 e P/VPA de 0,59 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN TELEC. BRASILEIRAS S.A. - TELEBRÁS (TELB3), a Brazilian listed company, reported net revenue of BRL 491.0 million and net income of BRL 140.5 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 1.0 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 7.4 and P/B of 0.59 on the latest fiscal year.
+
 - Receita líq. · R$ 491,0 mi · 2025
 
 - Lucro líq. · R$ 140,5 mi · 2025

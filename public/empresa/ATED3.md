@@ -15,6 +15,8 @@ ATED3 · CD_CVM 27677 · Educação · SP · DFP 2a · ITR 3a · último pregão
 
 > ATOM EDUCAÇÃO E EDITORA S.A. (ATED3) teve receita líquida de R$ 26,5 milhões e prejuízo líquido de R$ 3,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2024, distribuiu R$ 871.000 em dividendos (DMPL). A série anual disponível vai de 2024 a 2025.
 
+EN ATOM EDUCAÇÃO E EDITORA S.A. (ATED3), a Brazilian listed company, reported net revenue of BRL 26.5 million and a net loss of BRL 3.9 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 26,5 mi · 2025
 
 - Lucro líq. · -R$ 3,9 mi · 2025

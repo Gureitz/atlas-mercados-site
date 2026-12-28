@@ -15,6 +15,8 @@ MERC4, MERC3 · CD_CVM 8540 · Bancos · MG · DFP 16a · ITR 15a · último pre
 
 > MERCANTIL FINANCEIRA S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTO (MERC4) teve receitas da intermediação financeira de R$ 116,2 milhões e lucro líquido de R$ 31,5 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 06/03/2026, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN MERCANTIL FINANCEIRA S.A. CRÉDITO, FINANCIAMENTO E INVESTIMENTO (MERC4), a Brazilian listed company, reported financial intermediation revenue of BRL 116.2 million and net income of BRL 31.5 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 116,2 mi · 2025
 
 - Lucro líq. · R$ 31,5 mi · 2025

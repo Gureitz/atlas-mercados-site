@@ -15,6 +15,8 @@ ITSA3, ITSA4 · CD_CVM 7617 · Emp. Adm. Part. - Intermediação Financeira · S
 
 > ITAUSA S.A. (ITSA3) teve receitas da intermediação financeira de R$ 8,2 bilhões e lucro líquido de R$ 16,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 145,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 8,8 e P/VPA de 1,63 sobre o último exercício. Em 2025, distribuiu R$ 18,7 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN ITAUSA S.A. (ITSA3), a Brazilian listed company, reported financial intermediation revenue of BRL 8.2 billion and net income of BRL 16.6 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 145.0 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 8.8 and P/B of 1.63 on the latest fiscal year.
+
 - Receita líq. · R$ 8,2 bi · 2025
 
 - Lucro líq. · R$ 16,6 bi · 2025

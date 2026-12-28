@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · agro_municipios
 
 > Agropecuária por município — produção, valor e área de cada produto (PAM e PPM): 503.379 linhas, referência 2025, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Agriculture by municipality — production, value and area of each product (PAM and PPM): 503,379 rows, reference 2025, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Dec 28, 2026.
+
 - Linhas · 503.379 · 13 colunas
 
 - Período · 2025 – 2025 · cobertura temporal

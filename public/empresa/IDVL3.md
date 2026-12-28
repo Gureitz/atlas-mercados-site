@@ -15,6 +15,8 @@ IDVL3, IDVL4 · CD_CVM 20885 · Bancos · SP · DFP 10a · ITR 10a
 
 > BANCO VOITER S.A. (IDVL3) teve receitas da intermediação financeira de R$ 109,4 milhões e prejuízo líquido de R$ 17,7 milhões no exercício de 2019 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2019. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN BANCO VOITER S.A. (IDVL3), a Brazilian listed company, reported financial intermediation revenue of BRL 109.4 million and a net loss of BRL 17.7 million in fiscal year 2019 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 109,4 mi · 2019
 
 - Lucro líq. · -R$ 17,7 mi · 2019

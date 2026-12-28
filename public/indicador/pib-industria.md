@@ -11,6 +11,8 @@ IBGE · trimestral · 2º trimestre de 1996 a 3º trimestre de 2026 · 122 obser
 
 > O valor adicionado da indústria variou 1,0% no 3º trimestre de 2026 em relação ao trimestre anterior, com ajuste sazonal, segundo as Contas Nacionais Trimestrais do IBGE (SIDRA, tabela 5932); contra o mesmo trimestre do ano anterior, a variação foi de 1,4%, e no acumulado de quatro trimestres, de 1,5%. No 2º trimestre de 2026, a variação contra o trimestre anterior havia sido de 0,6%.
 
+EN Brazil's industry GDP, change vs. previous quarter: 1.0% in Q3 2026, according to IBGE, Brazil's statistics office (SIDRA table 5932). A year earlier (Q3 2025): 1.5%.
+
 - Último · 1,0% · 3º trimestre de 2026
 
 - Anterior · 0,6% · 2º trimestre de 2026

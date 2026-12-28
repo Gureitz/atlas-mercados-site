@@ -15,6 +15,8 @@ TRPN3 · CD_CVM 21717 · Emp. Adm. Part. - Intermediação Financeira · SP · D
 
 > TARPON INVESTIMENTOS S/A (TRPN3) teve receitas da intermediação financeira de R$ 126,5 milhões e lucro líquido de R$ 56,2 milhões no exercício de 2018 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2018, distribuiu R$ 52,0 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2018. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN TARPON INVESTIMENTOS S/A (TRPN3), a Brazilian listed company, reported financial intermediation revenue of BRL 126.5 million and net income of BRL 56.2 million in fiscal year 2018 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 126,5 mi · 2018
 
 - Lucro líq. · R$ 56,2 mi · 2018

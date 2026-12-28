@@ -15,6 +15,8 @@ BMOB3 · CD_CVM 25500 · Comunicação e Informática · RJ · DFP 7a · ITR 7a 
 
 > BEMOBI MOBILE TECH S.A. (BMOB3) teve receita líquida de R$ 1,7 bilhão e lucro líquido de R$ 161,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 213,1 milhões, margem EBITDA de 12,6% sobre a receita. O valor de mercado era de R$ 2,1 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,6 e P/VPA de 2,24 sobre o último exercício. Em 2025, distribuiu R$ 222,7 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2020 a 2025.
 
+EN BEMOBI MOBILE TECH S.A. (BMOB3), a Brazilian listed company, reported net revenue of BRL 1.7 billion and net income of BRL 161.3 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 2.1 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 13.6 and P/B of 2.24 on the latest fiscal year.
+
 - Receita líq. · R$ 1,7 bi · 2025
 
 - Lucro líq. · R$ 161,3 mi · 2025

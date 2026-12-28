@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > A produção de derivados do petróleo e biocombustíveis variou 0,7% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de 0,5%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de -11,1%.
 
+EN Brazil's oil products and biofuels output, change vs. same month a year earlier: 0.7% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8888). A year earlier (October 2025): -11.1%.
+
 - Último · 0,7% · outubro de 2026
 
 - Anterior · -4,5% · setembro de 2026

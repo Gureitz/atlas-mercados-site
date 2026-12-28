@@ -15,6 +15,8 @@ TOYB3, TOYB4 · CD_CVM 14133 · Máquinas, Equipamentos, Veículos e Peças · A
 
 > TEC TOY S/A (TOYB3) teve receita líquida de R$ 16,4 milhões e prejuízo líquido de R$ 2,2 milhões no exercício de 2018 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 1,8 milhão, margem EBITDA de -10,8% sobre a receita. A série anual disponível vai de 2010 a 2018. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN TEC TOY S/A (TOYB3), a Brazilian listed company, reported net revenue of BRL 16.4 million and a net loss of BRL 2.2 million in fiscal year 2018 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 16,4 mi · 2018
 
 - Lucro líq. · -R$ 2,2 mi · 2018

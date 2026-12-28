@@ -15,6 +15,8 @@ ODER3, ODER4 · CD_CVM 4693 · Alimentos · RS · DFP 16a · ITR 16a
 
 > CONSERVAS ODERICH SA (ODER3) teve receita líquida de R$ 828,0 milhões e lucro líquido de R$ 75,5 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 4,8 milhões em dividendos (DMPL). A série anual disponível vai de 2021 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN CONSERVAS ODERICH SA (ODER3), a Brazilian listed company, reported net revenue of BRL 828.0 million and net income of BRL 75.5 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 828,0 mi · 2025
 
 - Lucro líq. · R$ 75,5 mi · 2025

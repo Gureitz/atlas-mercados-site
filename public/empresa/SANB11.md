@@ -1,6 +1,6 @@
 ---
 title: BANCO SANTANDER (BRASIL) S.A. (SANB11) — análise financeira | Atlas Mercados
-description: BANCO SANTANDER (BRASIL) S.A. (SANB11) teve receitas da intermediação financeira de R$ 162,5 bilhões e lucro líquido de R$ 13,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 100,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,9 e P/VPA de 0,80 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 12 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: BANCO SANTANDER (BRASIL) S.A. (SANB11) teve receitas da intermediação financeira de R$ 162,5 bilhões e lucro líquido de R$ 13,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 100,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,9 e P/VPA de 0,80 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 12 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/SANB11
 ---
 <!-- https://atlasmercados.com.br/empresa/SANB11 — versão Markdown da página -->
@@ -13,7 +13,9 @@ SANB11, SANB3, SANB4 · CD_CVM 20532 · Bancos · SP · DFP 16a · ITR 16a · ú
 
 [Consolidado](https://atlasmercados.com.br/empresa/SANB11?base=con) [Individual](https://atlasmercados.com.br/empresa/SANB11?base=ind)
 
-> BANCO SANTANDER (BRASIL) S.A. (SANB11) teve receitas da intermediação financeira de R$ 162,5 bilhões e lucro líquido de R$ 13,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 100,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,9 e P/VPA de 0,80 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 12 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> BANCO SANTANDER (BRASIL) S.A. (SANB11) teve receitas da intermediação financeira de R$ 162,5 bilhões e lucro líquido de R$ 13,0 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 100,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,9 e P/VPA de 0,80 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 12 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+
+EN BANCO SANTANDER (BRASIL) S.A. (SANB11), a Brazilian listed company, reported financial intermediation revenue of BRL 162.5 billion and net income of BRL 13.0 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 100.6 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 7.9 and P/B of 0.80 on the latest fiscal year.
 
 - Receita líq. · R$ 162,5 bi · 2025
 
@@ -54,7 +56,7 @@ SANB11, SANB3, SANB4 · CD_CVM 20532 · Bancos · SP · DFP 16a · ITR 16a · ú
 | Torre Santander | Fóssil | SP | 9 MW | 100,0% | 9 |
 | Banco Santander Brasil | Fóssil | SP | 2 MW | 100,0% | 2 |
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

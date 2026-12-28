@@ -15,6 +15,8 @@ MOAR3 · CD_CVM 8893 · Emp. Adm. Part. - Sem Setor Principal · RJ · DFP 15a �
 
 > MONTEIRO ARANHA SA (MOAR3) teve receita líquida de R$ 0 e lucro líquido de R$ 72,6 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 749,9 milhões em 29/01/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,3 e P/VPA de 0,55 sobre o último exercício. Em 2024, distribuiu R$ 235,0 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 29/01/2026, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN MONTEIRO ARANHA SA (MOAR3), a Brazilian listed company, reported net revenue of BRL 0 and net income of BRL 72.6 million in fiscal year 2024 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 749.9 million on Jan 29, 2026 (B3 price × shares reported to CVM), with P/E of 10.3 and P/B of 0.55 on the latest fiscal year.
+
 - Receita líq. · R$ 0 · 2024
 
 - Lucro líq. · R$ 72,6 mi · 2024

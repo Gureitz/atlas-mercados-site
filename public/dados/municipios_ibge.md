@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · municipios_ibge
 
 > Municípios — PIB, valor adicionado e população (IBGE): 55.702 linhas, de 2022 a 2026, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Municipalities — GDP, value added and population (IBGE): 55,702 rows, from 2022 to 2026, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Dec 28, 2026.
+
 - Linhas · 55.702 · 9 colunas
 
 - Período · 2022 – 2026 · cobertura temporal

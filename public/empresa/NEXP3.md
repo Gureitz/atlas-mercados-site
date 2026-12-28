@@ -15,6 +15,8 @@ NEXP3, BBRK3 · CD_CVM 21180 · Emp. Adm. Part. - Const. Civil, Mat. Const. e De
 
 > NEXPE PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL (NEXP3) teve receita líquida de R$ 659.000 e lucro líquido de R$ 107,5 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 119,2 milhões, margem EBITDA de 18083,3% sobre a receita. O valor de mercado era de R$ 4,1 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 0,0 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN NEXPE PARTICIPAÇÕES S.A. - EM RECUPERAÇÃO JUDICIAL (NEXP3), a Brazilian listed company, reported net revenue of BRL 659,000 and net income of BRL 107.5 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 4.1 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 0.0 on the latest fiscal year.
+
 - Receita líq. · R$ 659 mil · 2025
 
 - Lucro líq. · R$ 107,5 mi · 2025

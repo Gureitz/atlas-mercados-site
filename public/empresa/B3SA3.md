@@ -15,6 +15,8 @@ B3SA3, BVMF11, BVMF3 · CD_CVM 21610 · Bolsas de Valores/Mercadorias e Futuros 
 
 > B3 S.A. - BRASIL, BOLSA, BALCÃO (B3SA3) teve receita líquida de R$ 11,1 bilhões e lucro líquido de R$ 4,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 7,0 bilhões, margem EBITDA de 63,2% sobre a receita. O valor de mercado era de R$ 77,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 16,9 e P/VPA de 4,44 sobre o último exercício. Em 2025, distribuiu R$ 3,0 bilhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN B3 S.A. - BRASIL, BOLSA, BALCÃO (B3SA3), a Brazilian listed company, reported net revenue of BRL 11.1 billion and net income of BRL 4.6 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 77.5 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 16.9 and P/B of 4.44 on the latest fiscal year.
+
 - Receita líq. · R$ 11,1 bi · 2025
 
 - Lucro líq. · R$ 4,6 bi · 2025

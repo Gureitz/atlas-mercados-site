@@ -15,6 +15,8 @@ FIEI3, CRDE3 · CD_CVM 20630 · Construção Civil, Mat. Constr. e Decoração �
 
 > FICA EMPREENDIMENTOS IMOBILIARIOS S.A. (FIEI3) teve receita líquida de -R$ 29.000 e prejuízo líquido de R$ 8,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 5,3 milhões, margem EBITDA de 18110,3% sobre a receita. O valor de mercado era de R$ 123,3 milhões em 17/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,73 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN FICA EMPREENDIMENTOS IMOBILIARIOS S.A. (FIEI3), a Brazilian listed company, reported net revenue of -BRL 29,000 and a net loss of BRL 8.3 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 123.3 million on Dec 17, 2026 (B3 price × shares reported to CVM), with P/B of 1.73 on the latest fiscal year.
+
 - Receita líq. · -R$ 29 mil · 2025
 
 - Lucro líq. · -R$ 8,3 mi · 2025

@@ -15,6 +15,8 @@ AFLT3 · CD_CVM 22179 · Energia Elétrica · RJ · DFP 16a · ITR 16a · últim
 
 > AFLUENTE TRANSMISSÃO DE ENERGIA ELETRICA S/A (AFLT3) teve receita líquida de R$ 49,2 milhões e lucro líquido de R$ 23,8 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 29,5 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN AFLUENTE TRANSMISSÃO DE ENERGIA ELETRICA S/A (AFLT3), a Brazilian listed company, reported net revenue of BRL 49.2 million and net income of BRL 23.8 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 49,2 mi · 2025
 
 - Lucro líq. · R$ 23,8 mi · 2025

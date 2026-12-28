@@ -11,6 +11,8 @@ Banco Central do Brasil · semanal · 02/01/2015 a 09/12/2026 · 593 observaçõ
 
 > A mediana das expectativas do mercado para a Selic no fim de 2026 era de 13,75% ao ano com dados até 09/12/2026, segundo a pesquisa Focus do Banco Central (143 respondentes); quatro semanas antes, em 11/11/2026, era de 13,75% ao ano. Para a Selic no fim de 2027, a mediana era de 13,00% ao ano.
 
+EN Market expectation for the Selic rate (Focus median) for 2026: 13.75% per year as of Dec 9, 2026, according to the Central Bank of Brazil's Focus market survey; four weeks earlier (Nov 11, 2026) it was 13.75% per year.
+
 - Último · 13,75% ao ano · 09/12/2026
 
 - Anterior · 13,75% ao ano · 04/12/2026

@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · catalogo_fontes
 
 > Catálogo de proveniência dos dados de mercado: 55 linhas, em Parquet e CSV (dado oficial como publicado).
 
+EN Provenance catalog of the market data: 55 rows, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office).
+
 - Linhas · 55 · 18 colunas
 
 - Período · — · cobertura temporal

@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > A produção de máquinas e equipamentos variou -12,0% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); no acumulado de 12 meses, a variação foi de -7,1%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 2,9%.
 
+EN Brazil's machinery and equipment output, change vs. same month a year earlier: -12.0% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8888). A year earlier (October 2025): 2.9%.
+
 - Último · -12,0% · outubro de 2026
 
 - Anterior · -9,0% · setembro de 2026

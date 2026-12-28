@@ -15,6 +15,8 @@ SOMA3 · CD_CVM 25011 · Têxtil e Vestuário · RJ · DFP 5a · ITR 5a
 
 > GRUPO DE MODA SOMA S.A. (SOMA3) teve receita líquida de R$ 5,4 bilhões e prejuízo líquido de R$ 1,6 bilhão no exercício de 2023 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 2,2 bilhões, margem EBITDA de -40,7% sobre a receita. Em 2022, distribuiu R$ 79,6 milhões em dividendos (DMPL). A série anual disponível vai de 2019 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN GRUPO DE MODA SOMA S.A. (SOMA3), a Brazilian listed company, reported net revenue of BRL 5.4 billion and a net loss of BRL 1.6 billion in fiscal year 2023 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 5,4 bi · 2023
 
 - Lucro líq. · -R$ 1,6 bi · 2023

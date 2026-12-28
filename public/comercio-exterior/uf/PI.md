@@ -58,7 +58,7 @@ Comércio exterior do Piauí
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 1,1 bi | US$ 94,4 mi | jan–set |
+| 2026 | US$ 1,4 bi | US$ 132,7 mi | jan–nov |
 | 2025 | US$ 1,2 bi | US$ 305,7 mi | ano |
 | 2024 | US$ 1,4 bi | US$ 277,8 mi | ano |
 | 2023 | US$ 1,7 bi | US$ 534,0 mi | ano |

@@ -15,6 +15,8 @@ MITG03, MITG04 · CD_CVM 8605 · Metalurgia e Siderurgia · PR · DFP 13a · ITR
 
 > METALGRAFICA IGUACU SA (MITG03) teve receita líquida de R$ 50,3 milhões e prejuízo líquido de R$ 56,8 milhões no exercício de 2022 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2022. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN METALGRAFICA IGUACU SA (MITG03), a Brazilian listed company, reported net revenue of BRL 50.3 million and a net loss of BRL 56.8 million in fiscal year 2022 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 50,3 mi · 2022
 
 - Lucro líq. · -R$ 56,8 mi · 2022

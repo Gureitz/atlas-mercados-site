@@ -15,6 +15,8 @@ CEDO3, CEDO4 · CD_CVM 3077 · Têxtil e Vestuário · MG · DFP 16a · ITR 16a 
 
 > COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA (CEDO3) teve receita líquida de R$ 828,8 milhões e prejuízo líquido de R$ 32,7 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 58,9 milhões em 22/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,21 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN COMPANHIA DE FIACAO E TECIDOS CEDRO E CACHOEIRA (CEDO3), a Brazilian listed company, reported net revenue of BRL 828.8 million and a net loss of BRL 32.7 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 58.9 million on Dec 22, 2026 (B3 price × shares reported to CVM), with P/B of 0.21 on the latest fiscal year.
+
 - Receita líq. · R$ 828,8 mi · 2025
 
 - Lucro líq. · -R$ 32,7 mi · 2025

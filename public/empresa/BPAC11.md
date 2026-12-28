@@ -1,6 +1,6 @@
 ---
 title: BANCO BTG PACTUAL S/A (BPAC11) — análise financeira | Atlas Mercados
-description: BANCO BTG PACTUAL S/A (BPAC11) teve receitas da intermediação financeira de R$ 28,1 bilhões e lucro líquido de R$ 16,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 218,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,7 e P/VPA de 2,98 sobre o último exercício. Em 2025, distribuiu R$ 4,7 bilhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 139 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: BANCO BTG PACTUAL S/A (BPAC11) teve receitas da intermediação financeira de R$ 28,1 bilhões e lucro líquido de R$ 16,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 218,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,7 e P/VPA de 2,98 sobre o último exercício. Em 2025, distribuiu R$ 4,7 bilhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 139 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/BPAC11
 ---
 <!-- https://atlasmercados.com.br/empresa/BPAC11 — versão Markdown da página -->
@@ -13,7 +13,9 @@ BPAC11, BPAC3, BPAC5 · CD_CVM 22616 · Bancos · RJ · DFP 16a · ITR 16a · ú
 
 [Consolidado](https://atlasmercados.com.br/empresa/BPAC11?base=con) [Individual](https://atlasmercados.com.br/empresa/BPAC11?base=ind)
 
-> BANCO BTG PACTUAL S/A (BPAC11) teve receitas da intermediação financeira de R$ 28,1 bilhões e lucro líquido de R$ 16,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 218,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,7 e P/VPA de 2,98 sobre o último exercício. Em 2025, distribuiu R$ 4,7 bilhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 139 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> BANCO BTG PACTUAL S/A (BPAC11) teve receitas da intermediação financeira de R$ 28,1 bilhões e lucro líquido de R$ 16,7 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 218,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,7 e P/VPA de 2,98 sobre o último exercício. Em 2025, distribuiu R$ 4,7 bilhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2011 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 139 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+
+EN BANCO BTG PACTUAL S/A (BPAC11), a Brazilian listed company, reported financial intermediation revenue of BRL 28.1 billion and net income of BRL 16.7 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 218.9 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 13.7 and P/B of 2.98 on the latest fiscal year.
 
 - Receita líq. · R$ 28,1 bi · 2025
 
@@ -55,7 +57,7 @@ BPAC11, BPAC3, BPAC5 · CD_CVM 22616 · Bancos · RJ · DFP 16a · ITR 16a · ú
 | Anemus Wind 2 | Eólica | RN | 46 MW | 75,5% | 35 |
 | Anemus Wind 1 (Antiga Queimadas I) | Eólica | RN | 38 MW | 75,5% | 29 |
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

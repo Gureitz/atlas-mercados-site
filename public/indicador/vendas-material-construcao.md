@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > O volume de vendas de material de construção variou -2,1% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8883); contra o mesmo mês do ano anterior, a variação foi de -10,4%. Um ano antes, até outubro de 2025, o acumulado era 0,6%.
 
+EN Brazil building materials sales volume, 12-month change: -2.1% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8883). A year earlier (October 2025): 0.6%.
+
 - Último · -2,1% · outubro de 2026
 
 - Anterior · -1,6% · setembro de 2026

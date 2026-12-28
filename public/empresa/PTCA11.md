@@ -15,6 +15,8 @@ PTCA11, PTCA3 · CD_CVM 24546 · Emp. Adm. Part. - Máqs., Equip., Veíc. e Peç
 
 > PRÁTICA PRODUTOS S.A. (PTCA11) teve receita líquida de R$ 388,7 milhões e lucro líquido de R$ 20,2 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 44,6 milhões, margem EBITDA de 11,5% sobre a receita. Em 2025, distribuiu R$ 24,0 milhões em dividendos (DMPL). A série anual disponível vai de 2017 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN PRÁTICA PRODUTOS S.A. (PTCA11), a Brazilian listed company, reported net revenue of BRL 388.7 million and net income of BRL 20.2 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 388,7 mi · 2025
 
 - Lucro líq. · R$ 20,2 mi · 2025

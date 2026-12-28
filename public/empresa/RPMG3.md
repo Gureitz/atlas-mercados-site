@@ -15,6 +15,8 @@ RPMG3 · CD_CVM 9989 · Petróleo e Gás · RJ · DFP 15a · ITR 15a · último 
 
 > REFINARIA DE PETRÓLEOS DE MANGUINHOS S.A. - EM RECUPERAÇÃO JUDICIAL (RPMG3) teve receita líquida de R$ 7,0 bilhões e prejuízo líquido de R$ 1,0 bilhão no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 1,2 bilhão, margem EBITDA de -17,8% sobre a receita. A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 10/08/2026, segundo o COTAHIST).
 
+EN REFINARIA DE PETRÓLEOS DE MANGUINHOS S.A. - EM RECUPERAÇÃO JUDICIAL (RPMG3), a Brazilian listed company, reported net revenue of BRL 7.0 billion and a net loss of BRL 1.0 billion in fiscal year 2024 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 7,0 bi · 2024
 
 - Lucro líq. · -R$ 1,0 bi · 2024

@@ -15,6 +15,8 @@ BRIV3, BRIV4 · CD_CVM 1384 · Bancos · SP · DFP 14a · ITR 13a
 
 > BANCO ALFA DE INVESTIMENTO S.A. (BRIV3) teve receitas da intermediação financeira de R$ 3,3 bilhões e lucro líquido de R$ 7,2 milhões no exercício de 2023 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN BANCO ALFA DE INVESTIMENTO S.A. (BRIV3), a Brazilian listed company, reported financial intermediation revenue of BRL 3.3 billion and net income of BRL 7.2 million in fiscal year 2023 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 3,3 bi · 2023
 
 - Lucro líq. · R$ 7,2 mi · 2023

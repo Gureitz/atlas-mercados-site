@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2011 a outubro de 2026 · 190 ob
 
 > A taxa média de juros das novas operações de crédito pessoal consignado foi de 28,28% ao ano em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20747); um ano antes, em outubro de 2025, era de 27,19% ao ano.
 
+EN Payroll-deductible loan rate: 28.28% per year in October 2026, according to the Central Bank of Brazil (SGS series 20747). A year earlier (October 2025): 27.19% per year.
+
 - Último · 28,28% ao ano · outubro de 2026
 
 - Anterior · 28,64% ao ano · setembro de 2026

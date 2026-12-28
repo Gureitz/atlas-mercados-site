@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · populacao_ibge
 
 > População residente — estimativas anuais e Censo 2022, Brasil e UFs: 644 linhas, de 2001 a 2026, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Resident population — annual estimates and 2022 Census, Brazil and states: 644 rows, from 2001 to 2026, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Dec 28, 2026.
+
 - Linhas · 644 · 25 colunas
 
 - Período · 2001 – 2026 · cobertura temporal

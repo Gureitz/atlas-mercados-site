@@ -15,6 +15,8 @@ BMIN3, BMIN4 · CD_CVM 1309 · Bancos · MG · DFP 16a · ITR 16a · último pre
 
 > BANCO MERCANTIL DE INVESTIMENTOS S.A. (BMIN3) teve receitas da intermediação financeira de R$ 71,7 milhões e lucro líquido de R$ 10,4 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
 
+EN BANCO MERCANTIL DE INVESTIMENTOS S.A. (BMIN3), a Brazilian listed company, reported financial intermediation revenue of BRL 71.7 million and net income of BRL 10.4 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 71,7 mi · 2025
 
 - Lucro líq. · R$ 10,4 mi · 2025

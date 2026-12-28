@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · mercados_pmc
 
 > Pesquisa Mensal de Comércio — índices de volume e receita por atividade e UF: 277.964 linhas, de 2000-01 a 2026-10, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Monthly Trade Survey (PMC) — retail volume and revenue indices by activity and state: 277,964 rows, from 2000-01 to 2026-10, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Dec 28, 2026.
+
 - Linhas · 277.964 · 20 colunas
 
 - Período · 2000-01 – 2026-10 · cobertura temporal

@@ -1,6 +1,6 @@
 ---
 title: Dados para download — Parquet e CSV com proveniência — Atlas Mercados
-description: 28 conjuntos de dados oficiais da economia e dos mercados do Brasil, com 4.518.415 linhas no total, em Parquet e CSV: PIB trimestral, pesquisas anuais de comércio, serviços, indústria e construção, produção agrícola e pecuária, Pesquisa Mensal de Comércio, CEMPRE, Contas Regionais e população do IBGE, séries e expectativas de mercado (Focus) do Banco Central, comércio exterior do MDIC, usinas, distribuidoras e composição societária do setor elétrico da ANEEL, produção de petróleo e gás por campo da ANP e o catálogo de proveniência.
+description: 28 conjuntos de dados oficiais da economia e dos mercados do Brasil, com 4.519.202 linhas no total, em Parquet e CSV: PIB trimestral, pesquisas anuais de comércio, serviços, indústria e construção, produção agrícola e pecuária, Pesquisa Mensal de Comércio, CEMPRE, Contas Regionais e população do IBGE, séries e expectativas de mercado (Focus) do Banco Central, comércio exterior do MDIC, usinas, distribuidoras e composição societária do setor elétrico da ANEEL, produção de petróleo e gás por campo da ANP e o catálogo de proveniência.
 url: https://atlasmercados.com.br/dados
 ---
 <!-- https://atlasmercados.com.br/dados — versão Markdown da página -->
@@ -9,7 +9,7 @@ url: https://atlasmercados.com.br/dados
 
 28 conjuntos · Parquet e CSV · IBGE e Banco Central · licença [CC BY 4.0](https://atlasmercados.com.br/licenca) na compilação
 
-> 28 conjuntos de dados oficiais da economia e dos mercados do Brasil, com 4.518.415 linhas no total, em Parquet e CSV: PIB trimestral, pesquisas anuais de comércio, serviços, indústria e construção, produção agrícola e pecuária, Pesquisa Mensal de Comércio, CEMPRE, Contas Regionais e população do IBGE, séries e expectativas de mercado (Focus) do Banco Central, comércio exterior do MDIC, usinas, distribuidoras e composição societária do setor elétrico da ANEEL, produção de petróleo e gás por campo da ANP e o catálogo de proveniência.
+> 28 conjuntos de dados oficiais da economia e dos mercados do Brasil, com 4.519.202 linhas no total, em Parquet e CSV: PIB trimestral, pesquisas anuais de comércio, serviços, indústria e construção, produção agrícola e pecuária, Pesquisa Mensal de Comércio, CEMPRE, Contas Regionais e população do IBGE, séries e expectativas de mercado (Focus) do Banco Central, comércio exterior do MDIC, usinas, distribuidoras e composição societária do setor elétrico da ANEEL, produção de petróleo e gás por campo da ANP e o catálogo de proveniência.
 
 | Conjunto | Fonte | Período | Linhas | Tipo | Coletado em | Arquivos |
 |---|---|---|---|---|---|---|
@@ -33,8 +33,8 @@ url: https://atlasmercados.com.br/dados
 | Municípios — PIB, valor adicionado e população (IBGE)municipios_ibge | IBGE | 2022–2026 | 55.702 | bruto | 2026-12-28 | parquet · csv |
 | Empresas e emprego por município × seção e divisão CNAE (CEMPRE)cempre_municipios | IBGE | 2024–2024 | 1.030.022 | bruto | 2026-12-28 | parquet · csv.gz |
 | Emprego formal por UF × seção e divisão CNAE (CEMPRE)cempre_uf | IBGE | 2022–2024 | 36.624 | bruto | 2026-12-28 | parquet · csv |
-| Comércio exterior do Brasil — exportações e importações por UF, produto (SH4), país e mêscomex_mdic | MDIC/SECEX | 2015–2026-09 | 350.607 | bruto | 2026-10-18 | parquet · csv.gz |
-| Usinas de geração de energia elétrica e seus proprietários (ANEEL, SIGA)aneel_siga | ANEEL | 2026-10-01–2026-10-01 | 25.624 | bruto | 2026-10-26 | parquet · csv |
+| Comércio exterior do Brasil — exportações e importações por UF, produto (SH4), país e mêscomex_mdic | MDIC/SECEX | 2015–2026-11 | 351.671 | bruto | 2026-12-28 | parquet · csv.gz |
+| Usinas de geração de energia elétrica e seus proprietários (ANEEL, SIGA)aneel_siga | ANEEL | 2026-12-01–2026-12-01 | 25.347 | bruto | 2026-12-28 | parquet · csv |
 | Mercado das distribuidoras de energia — consumidores, energia e receitas por mês (ANEEL, SAMP)aneel_samp | ANEEL | 2024-01-01–2026-09-01 | 1.079.868 | bruto | 2026-12-28 | parquet · csv.gz |
 | Composição societária dos agentes do setor elétrico — participações diretas (ANEEL)aneel_societaria | ANEEL | 2020-09-30–2026-09-30 | 7.520 | bruto | 2026-10-26 | parquet · csv |
 | Produção de petróleo e gás natural por campo e mês (ANP)anp_producao | ANP | 2025-01-01–2026-09-01 | 5.690 | bruto | 2026-12-28 | parquet · csv |

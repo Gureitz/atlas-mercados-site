@@ -15,6 +15,8 @@ RVEE3 · CD_CVM 27650 · Emp. Adm. Part. - Brinquedos e Lazer · SP · DFP 3a ·
 
 > REVEE S.A. (RVEE3) teve receita líquida de R$ 1,1 milhão e lucro líquido de R$ 12,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 67,3 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,6 e P/VPA de 0,51 sobre o último exercício.
 
+EN REVEE S.A. (RVEE3), a Brazilian listed company, reported net revenue of BRL 1.1 million and net income of BRL 12.0 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 67.3 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 5.6 and P/B of 0.51 on the latest fiscal year.
+
 - Receita líq. · R$ 1,1 mi · 2025
 
 - Lucro líq. · R$ 12,0 mi · 2025

@@ -15,6 +15,8 @@ MNZC3 · CD_CVM 18538 · Serviços Transporte e Logística · RJ · DFP 15a · I
 
 > TERMINAL GARAGEM MENEZES CORTES SA (MNZC3) teve receita líquida de R$ 22,6 milhões e lucro líquido de R$ 13,1 milhões no exercício de 2024 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2023, distribuiu R$ 630.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN TERMINAL GARAGEM MENEZES CORTES SA (MNZC3), a Brazilian listed company, reported net revenue of BRL 22.6 million and net income of BRL 13.1 million in fiscal year 2024 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 22,6 mi · 2024
 
 - Lucro líq. · R$ 13,1 mi · 2024

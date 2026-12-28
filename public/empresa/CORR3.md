@@ -15,6 +15,8 @@ CORR3, CORR4 · CD_CVM 4863 · Construção Civil, Mat. Constr. e Decoração ·
 
 > CORRÊA RIBEIRO S/A COMÉRCIO E INDÚSTRIA (CORR3) teve receita líquida de R$ 2,3 milhões e lucro líquido de R$ 9,2 milhões no exercício de 2022 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2022, distribuiu R$ 1,7 milhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2022. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN CORRÊA RIBEIRO S/A COMÉRCIO E INDÚSTRIA (CORR3), a Brazilian listed company, reported net revenue of BRL 2.3 million and net income of BRL 9.2 million in fiscal year 2022 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 2,3 mi · 2022
 
 - Lucro líq. · R$ 9,2 mi · 2022

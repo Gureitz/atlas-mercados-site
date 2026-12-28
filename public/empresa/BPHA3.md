@@ -15,6 +15,8 @@ BPHA3 · CD_CVM 22500 · Farmacêutico e Higiene · SP · DFP 9a · ITR 9a
 
 > MASSA FALIDA DA BRASIL PHARMA SA (BPHA3) teve receita líquida de R$ 9,5 milhões e lucro líquido de R$ 1,0 bilhão no exercício de 2018 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 15,1 milhões, margem EBITDA de -158,3% sobre a receita. A série anual disponível vai de 2010 a 2018. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN MASSA FALIDA DA BRASIL PHARMA SA (BPHA3), a Brazilian listed company, reported net revenue of BRL 9.5 million and net income of BRL 1.0 billion in fiscal year 2018 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 9,5 mi · 2018
 
 - Lucro líq. · R$ 1,0 bi · 2018

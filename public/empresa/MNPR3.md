@@ -15,6 +15,8 @@ MNPR3 · CD_CVM 13765 · Emp. Adm. Part. - Alimentos · RS · DFP 16a · ITR 16a
 
 > MINUPAR PARTICIPACOES SA (MNPR3) teve receita líquida de R$ 436,3 milhões e lucro líquido de R$ 516,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 193,7 milhões, margem EBITDA de 44,4% sobre a receita. O valor de mercado era de R$ 248,5 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 0,5 e P/VPA de 1,31 sobre o último exercício. Em 2025, distribuiu R$ 9,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN MINUPAR PARTICIPACOES SA (MNPR3), a Brazilian listed company, reported net revenue of BRL 436.3 million and net income of BRL 516.1 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 248.5 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 0.5 and P/B of 1.31 on the latest fiscal year.
+
 - Receita líq. · R$ 436,3 mi · 2025
 
 - Lucro líq. · R$ 516,1 mi · 2025

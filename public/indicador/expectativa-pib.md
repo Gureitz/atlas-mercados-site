@@ -11,6 +11,8 @@ Banco Central do Brasil · semanal · 02/01/2015 a 18/12/2026 · 625 observaçõ
 
 > A mediana das expectativas do mercado para o crescimento do PIB em 2026 era de 1,69% com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (125 respondentes); quatro semanas antes, em 19/11/2026, era de 1,7%. Para o crescimento do PIB em 2027, a mediana era de 0,6%.
 
+EN Market expectation for Brazil's GDP growth (Focus median) for 2026: 1.69% as of Dec 18, 2026, according to the Central Bank of Brazil's Focus market survey; four weeks earlier (Nov 19, 2026) it was 1.7%.
+
 - Último · 1,69% · 18/12/2026
 
 - Anterior · 1,7% · 11/12/2026

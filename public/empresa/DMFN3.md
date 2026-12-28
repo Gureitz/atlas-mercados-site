@@ -15,6 +15,8 @@ DMFN3, FNCN3 · CD_CVM 6076 · Bancos · SP · DFP 15a · ITR 15a
 
 > DM FINANCEIRA S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTO (DMFN3) teve receitas da intermediação financeira de R$ 412,1 milhões e prejuízo líquido de R$ 238,8 milhões no exercício de 2024 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN DM FINANCEIRA S.A. - CRÉDITO, FINANCIAMENTO E INVESTIMENTO (DMFN3), a Brazilian listed company, reported financial intermediation revenue of BRL 412.1 million and a net loss of BRL 238.8 million in fiscal year 2024 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 412,1 mi · 2024
 
 - Lucro líq. · -R$ 238,8 mi · 2024

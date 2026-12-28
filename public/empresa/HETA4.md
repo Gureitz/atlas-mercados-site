@@ -15,6 +15,8 @@ HETA4, HETA3 · CD_CVM 6629 · Metalurgia e Siderurgia · SP · DFP 16a · ITR 1
 
 > HERCULES S/A - FABRICA DE TALHERES (HETA4) teve receita líquida de R$ 4,7 milhões e lucro líquido de R$ 943.000 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
 
+EN HERCULES S/A - FABRICA DE TALHERES (HETA4), a Brazilian listed company, reported net revenue of BRL 4.7 million and net income of BRL 943,000 in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 4,7 mi · 2025
 
 - Lucro líq. · R$ 943 mil · 2025

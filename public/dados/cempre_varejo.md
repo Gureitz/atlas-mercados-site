@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · cempre_varejo
 
 > CEMPRE — unidades locais, pessoal e salários do varejo por classe CNAE e UF: 15.456 linhas, de 2022 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 15/10/2026.
 
+EN CEMPRE — retail local units, employment and wages by CNAE class and state: 15,456 rows, from 2022 to 2024, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Oct 15, 2026.
+
 - Linhas · 15.456 · 21 colunas
 
 - Período · 2022 – 2024 · cobertura temporal

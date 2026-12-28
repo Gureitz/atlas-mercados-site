@@ -1,29 +1,31 @@
 ---
-title: Importações do Brasil no mês: US$ 26,7 bilhões (setembro de 2026) — Atlas Mercados
-description: As importações brasileiras somaram US$ 26,7 bilhões em setembro de 2026, segundo o Comex Stat do MDIC (US$ FOB); nos 12 meses até lá, US$ 291,0 bilhões. Em setembro de 2025, as importações do mês haviam somado US$ 27,3 bilhões.
+title: Importações do Brasil no mês: US$ 27,4 bilhões (novembro de 2026) — Atlas Mercados
+description: As importações brasileiras somaram US$ 27,4 bilhões em novembro de 2026, segundo o Comex Stat do MDIC (US$ FOB); nos 12 meses até lá, US$ 299,7 bilhões. Em novembro de 2025, as importações do mês haviam somado US$ 22,4 bilhões.
 url: https://atlasmercados.com.br/indicador/importacoes
 ---
 <!-- https://atlasmercados.com.br/indicador/importacoes — versão Markdown da página -->
 
 # Importações do Brasil no mês
 
-Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) · mensal · janeiro de 1997 a setembro de 2026 · 357 observações · coletado em 18/10/2026
+Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) · mensal · janeiro de 1997 a novembro de 2026 · 359 observações · coletado em 28/12/2026
 
-> As importações brasileiras somaram US$ 26,7 bilhões em setembro de 2026, segundo o Comex Stat do MDIC (US$ FOB); nos 12 meses até lá, US$ 291,0 bilhões. Em setembro de 2025, as importações do mês haviam somado US$ 27,3 bilhões.
+> As importações brasileiras somaram US$ 27,4 bilhões em novembro de 2026, segundo o Comex Stat do MDIC (US$ FOB); nos 12 meses até lá, US$ 299,7 bilhões. Em novembro de 2025, as importações do mês haviam somado US$ 22,4 bilhões.
 
-- Último · US$ 26,7 bilhões · setembro de 2026
+EN Brazil's imports in the month: USD 27.4 billion in November 2026, according to Brazil's Ministry of Development, Industry, Trade and Services (MDIC, Comex Stat). A year earlier (November 2025): USD 22.4 billion.
 
-- Anterior · US$ 25,8 bilhões · agosto de 2026
+- Último · US$ 27,4 bilhões · novembro de 2026
 
-- Um ano antes · US$ 27,3 bilhões · setembro de 2025
+- Anterior · US$ 28,6 bilhões · outubro de 2026
 
-- Máximo da série · US$ 27,3 bilhões · setembro de 2025
+- Um ano antes · US$ 22,4 bilhões · novembro de 2025
+
+- Máximo da série · US$ 28,6 bilhões · outubro de 2026
 
 - Mínimo da série · US$ 2,6 bilhões · janeiro de 1997
 
 - Próxima leitura · mensal, na primeira semana do mês seguinte · calendário da fonte
 
-## Série histórica — Importações do Brasil no mês · mensal · janeiro de 1997 a setembro de 2026
+## Série histórica — Importações do Brasil no mês · mensal · janeiro de 1997 a novembro de 2026
 
 Valor mensal em dólares (US$ FOB) do comércio exterior brasileiro, do Comex Stat do MDIC/SECEX (API oficial). O saldo é exportações menos importações; o acumulado em 12 meses é a soma dos últimos 12 meses — os dois calculados aqui a partir dos valores publicados. Os meses recentes podem ser revisados pela fonte.
 
@@ -31,6 +33,8 @@ Valor mensal em dólares (US$ FOB) do comércio exterior brasileiro, do Comex St
 
 | Período | Importações do Brasil no mês | Acumulado em 12 meses (calc.) |
 |---|---|---|
+| novembro de 2026 | US$ 27,4 bilhões | US$ 299,7 bilhões |
+| outubro de 2026 | US$ 28,6 bilhões | US$ 294,7 bilhões |
 | setembro de 2026 | US$ 26,7 bilhões | US$ 291,0 bilhões |
 | agosto de 2026 | US$ 25,8 bilhões | US$ 291,6 bilhões |
 | julho de 2026 | US$ 27,2 bilhões | US$ 289,4 bilhões |
@@ -53,8 +57,6 @@ Valor mensal em dólares (US$ FOB) do comércio exterior brasileiro, do Comex St
 | fevereiro de 2025 | US$ 23,2 bilhões | US$ 270,4 bilhões |
 | janeiro de 2025 | US$ 23,1 bilhões | US$ 265,4 bilhões |
 | dezembro de 2024 | US$ 20,2 bilhões | US$ 262,9 bilhões |
-| novembro de 2024 | US$ 21,1 bilhões | US$ 262,1 bilhões |
-| outubro de 2024 | US$ 25,2 bilhões | US$ 260,1 bilhões |
 
 Fonte. MDIC/SECEX — Comex Stat, importações do brasil no mês (US$ FOB). O valor é o publicado pela fonte, sem transformação; "um ano antes", máximo, mínimo e o fim de mês das séries diárias são leituras da própria série. Dado bruto da fonte: [https://comexstat.mdic.gov.br/](https://comexstat.mdic.gov.br/). Licença: [CC BY 4.0 (compilação Atlas Mercados; dado público do IBGE)](https://creativecommons.org/licenses/by/4.0/deed.pt-br). Série completa: [JSON](https://atlasmercados.com.br/indicador/importacoes.json) · [CSV](https://atlasmercados.com.br/indicador/importacoes.csv). Outros indicadores: [painel](https://atlasmercados.com.br/indicadores).
 

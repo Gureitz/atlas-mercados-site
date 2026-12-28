@@ -15,6 +15,8 @@ BETP3 · CD_CVM 17884 · Emp. Adm. Part. - Crédito Imobiliário · RJ · DFP 16
 
 > BETAPART PARTICIPAÇÕES SA (BETP3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 100.000 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN BETAPART PARTICIPAÇÕES SA (BETP3), a Brazilian listed company, reported net revenue of BRL 0 and a net loss of BRL 100,000 in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 0 · 2025
 
 - Lucro líq. · -R$ 100 mil · 2025

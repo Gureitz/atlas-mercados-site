@@ -11,6 +11,8 @@ Companhias abertas BR · panorama a partir da CVM · último exercício disponí
 
 > A maior companhia aberta brasileira por valor de mercado é PETROLEO BRASILEIRO S.A. PETROBRAS (PETR3), com R$ 568,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). O acervo reúne as demonstrações financeiras de 1.235 companhias abertas registradas na CVM, de 2010 a 2026; as 303 negociadas na B3 nos últimos 90 dias somaram receita líquida de R$ 5,14 trilhões no último exercício de cada uma (soma simples: holding e controlada listadas contam as duas); o PIB e o tamanho de cada setor por segmento e UF vêm do IBGE, o comércio exterior do MDIC e a macro, o crédito e as expectativas de mercado, do Banco Central.
 
+EN Atlas Mercados is an independent open-data site that compiles official data on Brazil's economy and markets: financial statements of 1,235 listed companies filed with CVM (2010–2026), GDP and sector size by segment and state (IBGE), foreign trade (MDIC), and macroeconomic, credit and market-expectation series (Central Bank of Brazil), in machine-readable form (HTML, Markdown, JSON, CSV, Parquet) under CC BY 4.0. The largest Brazilian listed company by market capitalization is PETROLEO BRASILEIRO S.A. PETROBRAS (PETR3), with BRL 568.5 billion on Dec 23, 2026.
+
 - Companhias · 1.235 · emissores na base CVM
 
 - Receita agregada · R$ 5,1 tri · soma das 303 negociadas · DFP

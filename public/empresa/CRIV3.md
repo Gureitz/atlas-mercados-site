@@ -15,6 +15,8 @@ CRIV3, CRIV4 · CD_CVM 3891 · Bancos · SP · DFP 14a · ITR 13a
 
 > FINANCEIRA ALFA S.A.- C.F.I (CRIV3) teve receitas da intermediação financeira de R$ 2,1 bilhões e lucro líquido de R$ 23,0 milhões no exercício de 2023 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2020 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN FINANCEIRA ALFA S.A.- C.F.I (CRIV3), a Brazilian listed company, reported financial intermediation revenue of BRL 2.1 billion and net income of BRL 23.0 million in fiscal year 2023 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 2,1 bi · 2023
 
 - Lucro líq. · R$ 23,0 mi · 2023

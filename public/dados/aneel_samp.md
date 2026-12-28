@@ -11,6 +11,8 @@ ANEEL · dado oficial como publicado · aneel_samp
 
 > Mercado das distribuidoras de energia — consumidores, energia e receitas por mês (ANEEL, SAMP): 1.079.868 linhas, de 2024-01-01 a 2026-09-01, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Electricity distributors' market — customers, energy and revenue by month (ANEEL, SAMP): 1,079,868 rows, from 2024-01-01 to 2026-09-01, in Parquet and CSV (official data as published, source: ANEEL (Brazil's electricity regulator)), collected on Dec 28, 2026.
+
 - Linhas · 1.079.868 · 10 colunas
 
 - Período · 2024-01-01 – 2026-09-01 · cobertura temporal

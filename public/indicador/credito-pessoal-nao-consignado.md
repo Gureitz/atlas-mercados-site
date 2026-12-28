@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2011 a outubro de 2026 · 190 ob
 
 > O saldo da carteira de crédito em crédito pessoal não consignado era de R$ 399,1 bilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20574); um ano antes, em outubro de 2025, era de R$ 382,6 bilhões.
 
+EN Non-payroll personal loans (outstanding): BRL 399.1 billion in October 2026, according to the Central Bank of Brazil (SGS series 20574). A year earlier (October 2025): BRL 382.6 billion.
+
 - Último · R$ 399,1 bilhões · outubro de 2026
 
 - Anterior · R$ 398,6 bilhões · setembro de 2026

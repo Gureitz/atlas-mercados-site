@@ -15,6 +15,8 @@ CYRE3, CYRE4 · CD_CVM 14460 · Construção Civil, Mat. Constr. e Decoração �
 
 > CYRELA BRAZIL REALTY S.A.EMPREEND E PART (CYRE3) teve receita líquida de R$ 9,4 bilhões e lucro líquido de R$ 2,4 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,4 bilhões, margem EBITDA de 25,8% sobre a receita. O valor de mercado era de R$ 9,2 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,3 e P/VPA de 0,90 sobre o último exercício. Em 2025, distribuiu R$ 999,1 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN CYRELA BRAZIL REALTY S.A.EMPREEND E PART (CYRE3), a Brazilian listed company, reported net revenue of BRL 9.4 billion and net income of BRL 2.4 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 9.2 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 3.3 and P/B of 0.90 on the latest fiscal year.
+
 - Receita líq. · R$ 9,4 bi · 2025
 
 - Lucro líq. · R$ 2,4 bi · 2025

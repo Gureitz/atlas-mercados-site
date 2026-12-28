@@ -11,6 +11,8 @@ Banco Central do Brasil · dado oficial como publicado · focus_expectativas
 
 > Expectativas de mercado (pesquisa Focus) — IPCA, Selic, PIB, câmbio e fiscal, por ano de referência: 213.004 linhas, de 2015-01-02 a 2026-12-18, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Market expectations (Focus survey) — IPCA, Selic, GDP, exchange rate and fiscal, by reference year: 213,004 rows, from 2015-01-02 to 2026-12-18, in Parquet and CSV (official data as published, source: the Central Bank of Brazil), collected on Dec 28, 2026.
+
 - Linhas · 213.004 · 12 colunas
 
 - Período · 2015-01-02 – 2026-12-18 · cobertura temporal

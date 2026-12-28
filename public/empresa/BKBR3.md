@@ -15,6 +15,8 @@ BKBR3, ZAMP3 · CD_CVM 24317 · Alimentos · SP · DFP 10a · ITR 10a · último
 
 > ZAMP S.A. (BKBR3) teve receita líquida de R$ 5,2 bilhões e prejuízo líquido de R$ 107,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 719,5 milhões, margem EBITDA de 13,8% sobre a receita. A série anual disponível vai de 2016 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 02/12/2025, segundo o COTAHIST).
 
+EN ZAMP S.A. (BKBR3), a Brazilian listed company, reported net revenue of BRL 5.2 billion and a net loss of BRL 107.1 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 5,2 bi · 2025
 
 - Lucro líq. · -R$ 107,1 mi · 2025

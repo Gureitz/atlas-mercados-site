@@ -1,15 +1,15 @@
 ---
 title: Comércio exterior do Brasil — exportações e importações por UF, produto e país — Atlas Mercados
-description: Em 2025, o Brasil exportou US$ 348,3 bilhões e importou US$ 280,2 bilhões, com superávit comercial de US$ 68,1 bilhões, segundo o Comex Stat do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC); os maiores produtos exportados foram óleos brutos de petróleo ou de minerais betuminosos (US$ 44,5 bilhões), soja, mesmo triturada (US$ 43,5 bilhões) e minérios de ferro e seus concentrados (US$ 29,0 bilhões), e os principais destinos, China (28,7%), Estados Unidos (10,8%) e Argentina (5,2%). De janeiro a setembro de 2026, as exportações somaram US$ 284,0 bilhões (+10,1% sobre o mesmo período de 2025) e as importações, US$ 222,3 bilhões.
+description: Em 2025, o Brasil exportou US$ 348,3 bilhões e importou US$ 280,2 bilhões, com superávit comercial de US$ 68,1 bilhões, segundo o Comex Stat do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC); os maiores produtos exportados foram óleos brutos de petróleo ou de minerais betuminosos (US$ 44,5 bilhões), soja, mesmo triturada (US$ 43,5 bilhões) e minérios de ferro e seus concentrados (US$ 29,0 bilhões), e os principais destinos, China (28,7%), Estados Unidos (10,8%) e Argentina (5,2%). De janeiro a novembro de 2026, as exportações somaram US$ 356,7 bilhões (+12,3% sobre o mesmo período de 2025) e as importações, US$ 278,3 bilhões.
 url: https://atlasmercados.com.br/comercio-exterior
 ---
 <!-- https://atlasmercados.com.br/comercio-exterior — versão Markdown da página -->
 
 # Comércio exterior do Brasil
 
-Comex Stat (MDIC/SECEX) · 2025 e jan–set 2026 · US$ FOB · [JSON](https://atlasmercados.com.br/comercio-exterior.json)
+Comex Stat (MDIC/SECEX) · 2025 e jan–nov 2026 · US$ FOB · [JSON](https://atlasmercados.com.br/comercio-exterior.json)
 
-> Em 2025, o Brasil exportou US$ 348,3 bilhões e importou US$ 280,2 bilhões, com superávit comercial de US$ 68,1 bilhões, segundo o Comex Stat do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC); os maiores produtos exportados foram óleos brutos de petróleo ou de minerais betuminosos (US$ 44,5 bilhões), soja, mesmo triturada (US$ 43,5 bilhões) e minérios de ferro e seus concentrados (US$ 29,0 bilhões), e os principais destinos, China (28,7%), Estados Unidos (10,8%) e Argentina (5,2%). De janeiro a setembro de 2026, as exportações somaram US$ 284,0 bilhões (+10,1% sobre o mesmo período de 2025) e as importações, US$ 222,3 bilhões.
+> Em 2025, o Brasil exportou US$ 348,3 bilhões e importou US$ 280,2 bilhões, com superávit comercial de US$ 68,1 bilhões, segundo o Comex Stat do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC); os maiores produtos exportados foram óleos brutos de petróleo ou de minerais betuminosos (US$ 44,5 bilhões), soja, mesmo triturada (US$ 43,5 bilhões) e minérios de ferro e seus concentrados (US$ 29,0 bilhões), e os principais destinos, China (28,7%), Estados Unidos (10,8%) e Argentina (5,2%). De janeiro a novembro de 2026, as exportações somaram US$ 356,7 bilhões (+12,3% sobre o mesmo período de 2025) e as importações, US$ 278,3 bilhões.
 
 - Exportações 2025 · US$ 348,3 bi · US$ FOB
 
@@ -17,7 +17,7 @@ Comex Stat (MDIC/SECEX) · 2025 e jan–set 2026 · US$ FOB · [JSON](https://at
 
 - Saldo 2025 · US$ 68,1 bi · exportações − importações (calc.)
 
-- Exportações jan–set 2026 · US$ 284,0 bi · importações US$ 222,3 bi
+- Exportações jan–nov 2026 · US$ 356,7 bi · importações US$ 278,3 bi
 
 [Exportações no mêssérie mensal desde 1997](https://atlasmercados.com.br/indicador/exportacoes)
 
@@ -165,7 +165,7 @@ Comex Stat (MDIC/SECEX) · 2025 e jan–set 2026 · US$ FOB · [JSON](https://at
 
 | Ano | Exportações | Importações | Saldo (calc.) | Meses |
 |---|---|---|---|---|
-| 2026 | US$ 284,0 bi | US$ 222,3 bi | US$ 61,7 bi | jan–set |
+| 2026 | US$ 356,7 bi | US$ 278,3 bi | US$ 78,5 bi | jan–nov |
 | 2025 | US$ 348,3 bi | US$ 280,2 bi | US$ 68,1 bi | ano |
 | 2024 | US$ 337,0 bi | US$ 262,9 bi | US$ 74,2 bi | ano |
 | 2023 | US$ 339,7 bi | US$ 240,8 bi | US$ 98,9 bi | ano |

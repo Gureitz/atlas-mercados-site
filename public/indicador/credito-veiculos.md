@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2011 a outubro de 2026 · 190 ob
 
 > O saldo da carteira de crédito em financiamento de veículos a pessoas físicas era de R$ 421,6 bilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20581); um ano antes, em outubro de 2025, era de R$ 385,3 bilhões.
 
+EN Vehicle financing (outstanding): BRL 421.6 billion in October 2026, according to the Central Bank of Brazil (SGS series 20581). A year earlier (October 2025): BRL 385.3 billion.
+
 - Último · R$ 421,6 bilhões · outubro de 2026
 
 - Anterior · R$ 417,5 bilhões · setembro de 2026

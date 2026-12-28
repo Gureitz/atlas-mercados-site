@@ -15,6 +15,8 @@ BPAN4 · CD_CVM 21199 · Bancos · SP · DFP 15a · ITR 15a · último pregão 2
 
 > BANCO PAN SA (BPAN4) teve receitas da intermediação financeira de R$ 13,1 bilhões e lucro líquido de R$ 528,2 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 16,2 bilhões em 23/01/2026 (cotação da B3 × ações informadas à CVM), com P/L de 30,6 e P/VPA de 2,16 sobre o último exercício. Em 2024, distribuiu R$ 302,0 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 23/01/2026, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN BANCO PAN SA (BPAN4), a Brazilian listed company, reported financial intermediation revenue of BRL 13.1 billion and net income of BRL 528.2 million in fiscal year 2024 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 16.2 billion on Jan 23, 2026 (B3 price × shares reported to CVM), with P/E of 30.6 and P/B of 2.16 on the latest fiscal year.
+
 - Receita líq. · R$ 13,1 bi · 2024
 
 - Lucro líq. · R$ 528,2 mi · 2024

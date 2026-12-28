@@ -15,6 +15,8 @@ LUXM4 · CD_CVM 8192 · Emp. Adm. Part. - Sem Setor Principal · RS · DFP 16a �
 
 > TREVISA INVESTIMENTOS SA (LUXM4) teve receita líquida de R$ 158,1 milhões e lucro líquido de R$ 22,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 116,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,1 e P/VPA de 0,68 sobre o último exercício. Em 2025, distribuiu R$ 5,5 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN TREVISA INVESTIMENTOS SA (LUXM4), a Brazilian listed company, reported net revenue of BRL 158.1 million and net income of BRL 22.8 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 116.8 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 5.1 and P/B of 0.68 on the latest fiscal year.
+
 - Receita líq. · R$ 158,1 mi · 2025
 
 - Lucro líq. · R$ 22,8 mi · 2025

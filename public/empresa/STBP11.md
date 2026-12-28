@@ -15,6 +15,8 @@ STBP11, STBP3, STPB3 · CD_CVM 17892 · Emp. Adm. Part. - Serviços Transporte e
 
 > SANTOS BRASIL PARTICIPAÇÕES S.A. (STBP11) teve receita líquida de R$ 3,6 bilhões e lucro líquido de R$ 871,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 2,0 bilhões, margem EBITDA de 54,5% sobre a receita. Em 2025, distribuiu R$ 243,9 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 02/10/2025, segundo o COTAHIST).
 
+EN SANTOS BRASIL PARTICIPAÇÕES S.A. (STBP11), a Brazilian listed company, reported net revenue of BRL 3.6 billion and net income of BRL 871.7 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 3,6 bi · 2025
 
 - Lucro líq. · R$ 871,7 mi · 2025

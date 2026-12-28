@@ -15,6 +15,8 @@ BMEB3, BMEB4 · CD_CVM 1325 · Bancos · MG · DFP 16a · ITR 16a · último pre
 
 > BANCO MERCANTIL BRASIL SA (BMEB3) teve receitas da intermediação financeira de R$ 8,3 bilhões e lucro líquido de R$ 640,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,1 e P/VPA de 2,46 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN BANCO MERCANTIL BRASIL SA (BMEB3), a Brazilian listed company, reported financial intermediation revenue of BRL 8.3 billion and net income of BRL 640.8 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 5.6 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 9.1 and P/B of 2.46 on the latest fiscal year.
+
 - Receita líq. · R$ 8,3 bi · 2025
 
 - Lucro líq. · R$ 640,8 mi · 2025

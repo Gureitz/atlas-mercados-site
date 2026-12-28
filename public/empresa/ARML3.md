@@ -15,6 +15,8 @@ ARML3 · CD_CVM 26069 · Serviços Transporte e Logística · SP · DFP 7a · IT
 
 > ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A. (ARML3) teve receita líquida de R$ 1,9 bilhão e lucro líquido de R$ 73,8 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 662,9 milhões, margem EBITDA de 35,1% sobre a receita. O valor de mercado era de R$ 1,4 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,2 e P/VPA de 1,11 sobre o último exercício. Em 2025, distribuiu R$ 41,9 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2021 a 2025.
 
+EN ARMAC LOCAÇÃO, LOGÍSTICA E SERVIÇOS S.A. (ARML3), a Brazilian listed company, reported net revenue of BRL 1.9 billion and net income of BRL 73.8 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 1.4 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 21.2 and P/B of 1.11 on the latest fiscal year.
+
 - Receita líq. · R$ 1,9 bi · 2025
 
 - Lucro líq. · R$ 73,8 mi · 2025

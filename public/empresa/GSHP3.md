@@ -15,6 +15,8 @@ GSHP3 · CD_CVM 21008 · Comércio (Atacado e Varejo) · SP · DFP 16a · ITR 16
 
 > GENERAL SHOPPING E OUTLETS DO BRASIL BRASIL S.A. (GSHP3) teve receita líquida de R$ 190,2 milhões e lucro líquido de R$ 22,2 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 8,8 milhões, margem EBITDA de -4,6% sobre a receita. O valor de mercado era de R$ 5,3 milhões em 22/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 0,2 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN GENERAL SHOPPING E OUTLETS DO BRASIL BRASIL S.A. (GSHP3), a Brazilian listed company, reported net revenue of BRL 190.2 million and net income of BRL 22.2 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 5.3 million on Dec 22, 2026 (B3 price × shares reported to CVM), with P/E of 0.2 on the latest fiscal year.
+
 - Receita líq. · R$ 190,2 mi · 2025
 
 - Lucro líq. · R$ 22,2 mi · 2025

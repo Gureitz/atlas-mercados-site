@@ -15,6 +15,8 @@ KLAS3 · CD_CVM 25798 · Construção Civil, Mat. Constr. e Decoração · SP ·
 
 > KALLAS INCORPORAÇÕES E CONSTRUÇÕES S.A. (KLAS3) teve receita líquida de R$ 923,1 milhões e prejuízo líquido de R$ 155,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 112,7 milhões, margem EBITDA de -12,2% sobre a receita. Em 2024, distribuiu R$ 89,6 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN KALLAS INCORPORAÇÕES E CONSTRUÇÕES S.A. (KLAS3), a Brazilian listed company, reported net revenue of BRL 923.1 million and a net loss of BRL 155.4 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 923,1 mi · 2025
 
 - Lucro líq. · -R$ 155,4 mi · 2025

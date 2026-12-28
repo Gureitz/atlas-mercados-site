@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · economia_agro_pam_ppm
 
 > Produção Agrícola e da Pecuária Municipal — quantidade, área e valor por produto e UF: 139.832 linhas, de 2015 a 2025, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Municipal Agricultural and Livestock Production (PAM/PPM) — quantity, area and value by product and state: 139,832 rows, from 2015 to 2025, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Dec 28, 2026.
+
 - Linhas · 139.832 · 25 colunas
 
 - Período · 2015 – 2025 · cobertura temporal

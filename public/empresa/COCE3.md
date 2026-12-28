@@ -15,6 +15,8 @@ COCE3, COCE5, COCE6 · CD_CVM 14869 · Energia Elétrica · CE · DFP 16a · ITR
 
 > CIA ENERG CEARA - COELCE (COCE3) teve receita líquida de R$ 9,2 bilhões e lucro líquido de R$ 394,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,7 e P/VPA de 0,48 sobre o último exercício. Em 2025, distribuiu R$ 63,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 4,1 milhões de consumidores em 09/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
+EN CIA ENERG CEARA - COELCE (COCE3), a Brazilian listed company, reported net revenue of BRL 9.2 billion and net income of BRL 394.0 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 2.6 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 6.7 and P/B of 0.48 on the latest fiscal year.
+
 - Receita líq. · R$ 9,2 bi · 2025
 
 - Lucro líq. · R$ 394,0 mi · 2025
@@ -53,7 +55,7 @@ COCE3, COCE5, COCE6 · CD_CVM 14869 · Energia Elétrica · CE · DFP 16a · ITR
 |---|---|---|---|---|
 | ENEL CE COMPANHIA ENERGETICA DO CEARA | 100,0% | 4.118.685 | 13.389 GWh | 09/2026 |
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

@@ -15,6 +15,8 @@ OPSE3 · CD_CVM 16586 · Emp. Adm. Part. - Sem Setor Principal · RJ · DFP 16a 
 
 > SUDESTE SA (OPSE3) teve receita líquida de R$ 0 e lucro líquido de R$ 4,6 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 1,4 milhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN SUDESTE SA (OPSE3), a Brazilian listed company, reported net revenue of BRL 0 and net income of BRL 4.6 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 0 · 2025
 
 - Lucro líq. · R$ 4,6 mi · 2025

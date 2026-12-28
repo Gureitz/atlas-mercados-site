@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2011 a outubro de 2026 · 190 ob
 
 > O saldo da carteira de crédito do sistema financeiro era de R$ 7,47 trilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20539); um ano antes, em outubro de 2025, era de R$ 6,92 trilhões.
 
+EN Brazil's total outstanding credit: BRL 7.47 trillion in October 2026, according to the Central Bank of Brazil (SGS series 20539). A year earlier (October 2025): BRL 6.92 trillion.
+
 - Último · R$ 7,47 trilhões · outubro de 2026
 
 - Anterior · R$ 7,44 trilhões · setembro de 2026

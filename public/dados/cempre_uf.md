@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · cempre_uf
 
 > Emprego formal por UF × seção e divisão CNAE (CEMPRE): 36.624 linhas, de 2022 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Formal employment by state × CNAE section and division (CEMPRE): 36,624 rows, from 2022 to 2024, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Dec 28, 2026.
+
 - Linhas · 36.624 · 12 colunas
 
 - Período · 2022 – 2024 · cobertura temporal

@@ -15,6 +15,8 @@ BRST3 · CD_CVM 27693 · Telecomunicações · CE · DFP 3a · ITR 3a · último
 
 > BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A. (BRST3) teve receita líquida de R$ 1,7 bilhão e lucro líquido de R$ 40,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,1 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 25,8 e P/VPA de 0,68 sobre o último exercício. Em 2025, distribuiu R$ 8,2 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2023 a 2025.
 
+EN BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S.A. (BRST3), a Brazilian listed company, reported net revenue of BRL 1.7 billion and net income of BRL 40.9 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 1.1 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 25.8 and P/B of 0.68 on the latest fiscal year.
+
 - Receita líq. · R$ 1,7 bi · 2025
 
 - Lucro líq. · R$ 40,9 mi · 2025

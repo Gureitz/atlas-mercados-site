@@ -11,6 +11,8 @@ IBGE · mensal · janeiro de 2015 a outubro de 2026 · 142 observações · cole
 
 > A taxa de desocupação foi de 5,1% no trimestre móvel encerrado em outubro de 2026, segundo a PNAD Contínua do IBGE (série 24369 do SGS do Banco Central). Um ano antes, no trimestre encerrado em outubro de 2025, era 5,4%.
 
+EN Brazil's unemployment rate (PNAD Contínua): 5.1% in the three months to October 2026, according to IBGE, Brazil's statistics office, via the Central Bank of Brazil (SGS series 24369). A year earlier (three months to October 2025): 5.4%.
+
 - Último · 5,1% · outubro de 2026
 
 - Anterior · 5,2% · setembro de 2026

@@ -15,6 +15,8 @@ TXRX4, TRXR3 · CD_CVM 7544 · Têxtil e Vestuário · SC · DFP 16a · ITR 16a 
 
 > TÊXTIL RENAUXVIEW S/A (TXRX4) teve receita líquida de R$ 115,9 milhões e prejuízo líquido de R$ 57,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
 
+EN TÊXTIL RENAUXVIEW S/A (TXRX4), a Brazilian listed company, reported net revenue of BRL 115.9 million and a net loss of BRL 57.1 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 115,9 mi · 2025
 
 - Lucro líq. · -R$ 57,1 mi · 2025

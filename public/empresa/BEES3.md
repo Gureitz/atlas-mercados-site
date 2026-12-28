@@ -15,6 +15,8 @@ BEES3, BEES4 · CD_CVM 1155 · Bancos · ES · DFP 16a · ITR 16a · último pre
 
 > BANESTES SA BANCO DO ESTADO DO ESPIRITO SANTO (BEES3) teve receitas da intermediação financeira de R$ 5,5 bilhões e lucro líquido de R$ 339,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,6 e P/VPA de 1,35 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN BANESTES SA BANCO DO ESTADO DO ESPIRITO SANTO (BEES3), a Brazilian listed company, reported financial intermediation revenue of BRL 5.5 billion and net income of BRL 339.9 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 3.3 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 9.6 and P/B of 1.35 on the latest fiscal year.
+
 - Receita líq. · R$ 5,5 bi · 2025
 
 - Lucro líq. · R$ 339,9 mi · 2025

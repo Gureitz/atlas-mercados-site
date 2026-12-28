@@ -15,6 +15,8 @@ POMO3, POMO4 · CD_CVM 8451 · Máquinas, Equipamentos, Veículos e Peças · RS
 
 > MARCOPOLO SA (POMO3) teve receita líquida de R$ 9,1 bilhões e lucro líquido de R$ 1,2 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,5 bilhão, margem EBITDA de 16,6% sobre a receita. O valor de mercado era de R$ 3,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,1 e P/VPA de 1,00 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN MARCOPOLO SA (POMO3), a Brazilian listed company, reported net revenue of BRL 9.1 billion and net income of BRL 1.2 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 3.8 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 3.1 and P/B of 1.00 on the latest fiscal year.
+
 - Receita líq. · R$ 9,1 bi · 2025
 
 - Lucro líq. · R$ 1,2 bi · 2025

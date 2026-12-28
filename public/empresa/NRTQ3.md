@@ -15,6 +15,8 @@ NRTQ3 · CD_CVM 22985 · Farmacêutico e Higiene · RJ · DFP 14a · ITR 14a
 
 > NORTEC QUIMICA S.A. (NRTQ3) teve receita líquida de R$ 245,8 milhões e lucro líquido de R$ 9,0 milhões no exercício de 2024 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2024, distribuiu R$ 2,1 milhões em dividendos (DMPL). A série anual disponível vai de 2011 a 2024. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN NORTEC QUIMICA S.A. (NRTQ3), a Brazilian listed company, reported net revenue of BRL 245.8 million and net income of BRL 9.0 million in fiscal year 2024 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 245,8 mi · 2024
 
 - Lucro líq. · R$ 9,0 mi · 2024

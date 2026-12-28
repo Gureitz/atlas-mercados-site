@@ -15,6 +15,8 @@ BIOM3 · CD_CVM 19305 · Farmacêutico e Higiene · MG · DFP 16a · ITR 16a · 
 
 > BIOMM SA (BIOM3) teve receita líquida de R$ 269,3 milhões e prejuízo líquido de R$ 6,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,3 milhões, margem EBITDA de 1,2% sobre a receita. O valor de mercado era de R$ 697,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 2,23 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN BIOMM SA (BIOM3), a Brazilian listed company, reported net revenue of BRL 269.3 million and a net loss of BRL 6.7 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 697.9 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/B of 2.23 on the latest fiscal year.
+
 - Receita líq. · R$ 269,3 mi · 2025
 
 - Lucro líq. · -R$ 6,7 mi · 2025

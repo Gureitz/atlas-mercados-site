@@ -15,6 +15,8 @@ AESB3 · CD_CVM 25640 · Energia Elétrica · SP · DFP 6a · ITR 7a
 
 > AUREN PARTICIPAÇÕES S.A. (AESB3) teve receita líquida de R$ 4,1 bilhões e prejuízo líquido de R$ 368,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,8 bilhão, margem EBITDA de 44,7% sobre a receita. Em 2025, distribuiu R$ 746,5 milhões em dividendos (DMPL). A série anual disponível vai de 2021 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN AUREN PARTICIPAÇÕES S.A. (AESB3), a Brazilian listed company, reported net revenue of BRL 4.1 billion and a net loss of BRL 368.9 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 4,1 bi · 2025
 
 - Lucro líq. · -R$ 368,9 mi · 2025

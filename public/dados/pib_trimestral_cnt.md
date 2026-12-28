@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · pib_trimestral_cnt
 
 > Contas Nacionais Trimestrais — PIB e componentes, taxas de volume e valores correntes: 13.653 linhas, de 1996-01 a 2026-09, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Quarterly National Accounts — GDP and components, volume rates and current values: 13,653 rows, from 1996-01 to 2026-09, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Dec 28, 2026.
+
 - Linhas · 13.653 · 25 colunas
 
 - Período · 1996-01 – 2026-09 · cobertura temporal

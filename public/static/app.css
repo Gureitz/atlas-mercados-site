@@ -162,3 +162,6 @@ footer.ft a{color:var(--dim)}
 .citar .t{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--dim2);margin-bottom:6px}
 .citar p{margin:0 0 6px;color:var(--tx);font-size:11.5px;line-height:1.5}
 .citar code{color:var(--acc)}
+
+.resposta-en{color:var(--dim);font-size:12px;margin:-6px 0 14px;line-height:1.55}
+.resposta-en .mono{font-size:9px;border:1px solid var(--bd);border-radius:4px;padding:1px 4px;margin-right:4px;color:var(--dim2)}

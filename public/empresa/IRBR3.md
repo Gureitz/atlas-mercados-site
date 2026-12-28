@@ -15,6 +15,8 @@ IRBR3 · CD_CVM 24180 · Seguradoras e Corretoras · RJ · DFP 10a · ITR 10a ·
 
 > IRB - BRASIL RESSEGUROS S.A. (IRBR3) teve receitas operacionais de R$ 5,2 bilhões e lucro líquido de R$ 390,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 4,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 12,2 e P/VPA de 0,90 sobre o último exercício. Em 2025, distribuiu R$ 48,6 milhões em dividendos (DMPL). A série anual disponível vai de 2016 a 2025.
 
+EN IRB - BRASIL RESSEGUROS S.A. (IRBR3), a Brazilian listed company, reported operating revenue of BRL 5.2 billion and net income of BRL 390.9 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 4.8 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 12.2 and P/B of 0.90 on the latest fiscal year.
+
 - Receita líq. · R$ 5,2 bi · 2025
 
 - Lucro líq. · R$ 390,9 mi · 2025

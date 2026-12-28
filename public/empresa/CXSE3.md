@@ -15,6 +15,8 @@ CXSE3 · CD_CVM 23795 · Emp. Adm. Part. - Seguradoras e Corretoras · DF · DFP
 
 > CAIXA SEGURIDADE PARTICIPAÇÕES S.A. (CXSE3) teve receitas operacionais de R$ 0 e lucro líquido de R$ 4,3 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 56,5 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,2 e P/VPA de 4,17 sobre o último exercício. Em 2025, distribuiu R$ 3,9 bilhões em dividendos (DMPL). A série anual disponível vai de 2015 a 2025.
 
+EN CAIXA SEGURIDADE PARTICIPAÇÕES S.A. (CXSE3), a Brazilian listed company, reported operating revenue of BRL 0 and net income of BRL 4.3 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 56.5 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 13.2 and P/B of 4.17 on the latest fiscal year.
+
 - Receita líq. · R$ 0 · 2025
 
 - Lucro líq. · R$ 4,3 bi · 2025

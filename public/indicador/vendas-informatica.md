@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > O volume de vendas de equipamentos e materiais para escritório, informática e comunicação variou 9,3% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de 3,4%. Um ano antes, até outubro de 2025, o acumulado era -0,4%.
 
+EN Brazil IT and communication equipment sales volume, 12-month change: 9.3% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8882). A year earlier (October 2025): -0.4%.
+
 - Último · 9,3% · outubro de 2026
 
 - Anterior · 9,7% · setembro de 2026

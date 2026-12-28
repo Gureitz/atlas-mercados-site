@@ -58,7 +58,7 @@ Comércio exterior de Roraima
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 179,2 mi | US$ 46,6 mi | jan–set |
+| 2026 | US$ 253,5 mi | US$ 56,3 mi | jan–nov |
 | 2025 | US$ 240,6 mi | US$ 45,6 mi | ano |
 | 2024 | US$ 313,9 mi | US$ 32,3 mi | ano |
 | 2023 | US$ 368,7 mi | US$ 31,1 mi | ano |

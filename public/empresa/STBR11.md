@@ -15,6 +15,8 @@ STBR11 · CD_CVM 16446 · Emp. Adm. Part. - Serviços Transporte e Logística ·
 
 > NUMERAL 80 PARTICIPAÇÕES S.A. (STBR11) teve receita líquida de R$ 0 e prejuízo líquido de R$ 135.000 no exercício de 2019 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2019. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN NUMERAL 80 PARTICIPAÇÕES S.A. (STBR11), a Brazilian listed company, reported net revenue of BRL 0 and a net loss of BRL 135,000 in fiscal year 2019 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 0 · 2019
 
 - Lucro líq. · -R$ 135 mil · 2019

@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · economia_construcao_paic
 
 > Pesquisa Anual da Indústria da Construção — valor das obras, receita e pessoal por divisão, porte e UF: 6.802 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Annual Construction Survey (PAIC) — construction value, revenue and employment by division, size and state: 6,802 rows, from 2007 to 2024, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Dec 28, 2026.
+
 - Linhas · 6.802 · 25 colunas
 
 - Período · 2007 – 2024 · cobertura temporal

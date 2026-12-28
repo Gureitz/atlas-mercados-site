@@ -15,6 +15,8 @@ BRAP3, BRAP4 · CD_CVM 18724 · Emp. Adm. Part. - Extração Mineral · SP · DF
 
 > BRADESPAR S/A (BRAP3) teve receita líquida de R$ 0 e lucro líquido de R$ 547,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 10,5 e P/VPA de 0,75 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN BRADESPAR S/A (BRAP3), a Brazilian listed company, reported net revenue of BRL 0 and net income of BRL 547.0 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 5.7 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 10.5 and P/B of 0.75 on the latest fiscal year.
+
 - Receita líq. · R$ 0 · 2025
 
 - Lucro líq. · R$ 547,0 mi · 2025

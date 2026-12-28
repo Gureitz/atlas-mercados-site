@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > A produção de bens de consumo semiduráveis e não duráveis variou 0,4% em outubro de 2026 em relação ao mês anterior, com ajuste sazonal, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8887); contra o mesmo mês do ano anterior, a variação foi de -6,6%, e no acumulado de 12 meses, de -0,9%.
 
+EN Brazil's semi- and non-durable goods output, change vs. previous month: 0.4% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8887). A year earlier (October 2025): 0.7%.
+
 - Último · 0,4% · outubro de 2026
 
 - Anterior · -1,4% · setembro de 2026

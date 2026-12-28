@@ -15,6 +15,8 @@ APTI3, APTI4 · CD_CVM 12823 · Emp. Adm. Part. - Agricultura (Açúcar, Álcool
 
 > ALIPERTI S.A. (APTI3) teve receita líquida de R$ 45,3 milhões e lucro líquido de R$ 16,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 21,2 milhões, margem EBITDA de 46,9% sobre a receita. Em 2025, distribuiu R$ 32,0 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN ALIPERTI S.A. (APTI3), a Brazilian listed company, reported net revenue of BRL 45.3 million and net income of BRL 16.9 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 45,3 mi · 2025
 
 - Lucro líq. · R$ 16,9 mi · 2025

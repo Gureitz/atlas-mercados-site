@@ -58,7 +58,7 @@ Comércio exterior do Rio Grande do Sul
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 16,5 bi | US$ 9,7 bi | jan–set |
+| 2026 | US$ 21,4 bi | US$ 12,0 bi | jan–nov |
 | 2025 | US$ 21,5 bi | US$ 13,4 bi | ano |
 | 2024 | US$ 21,9 bi | US$ 13,0 bi | ano |
 | 2023 | US$ 22,3 bi | US$ 13,8 bi | ano |

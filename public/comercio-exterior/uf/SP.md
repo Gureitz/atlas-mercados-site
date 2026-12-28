@@ -58,7 +58,7 @@ Comércio exterior de São Paulo
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 55,7 bi | US$ 69,8 bi | jan–set |
+| 2026 | US$ 69,8 bi | US$ 86,5 bi | jan–nov |
 | 2025 | US$ 71,4 bi | US$ 86,5 bi | ano |
 | 2024 | US$ 71,4 bi | US$ 75,9 bi | ano |
 | 2023 | US$ 71,5 bi | US$ 71,8 bi | ano |

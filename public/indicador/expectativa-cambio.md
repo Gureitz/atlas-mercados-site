@@ -11,6 +11,8 @@ Banco Central do Brasil · semanal · 02/01/2015 a 18/12/2026 · 625 observaçõ
 
 > A mediana das expectativas do mercado para o dólar no fim de 2026 era de R$ 5,68 com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (121 respondentes); quatro semanas antes, em 19/11/2026, era de R$ 5,55. Para o dólar no fim de 2027, a mediana era de R$ 5,55.
 
+EN Market expectation for the BRL/USD exchange rate (Focus median) for 2026: BRL 5.68 as of Dec 18, 2026, according to the Central Bank of Brazil's Focus market survey; four weeks earlier (Nov 19, 2026) it was BRL 5.55.
+
 - Último · R$ 5,68 · 18/12/2026
 
 - Anterior · R$ 5,60 · 11/12/2026

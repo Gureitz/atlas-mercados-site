@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2011 a outubro de 2026 · 190 ob
 
 > O saldo da carteira de crédito em capital de giro a empresas era de R$ 481,0 bilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20550); um ano antes, em outubro de 2025, era de R$ 496,5 bilhões.
 
+EN Working capital loans (outstanding): BRL 481.0 billion in October 2026, according to the Central Bank of Brazil (SGS series 20550). A year earlier (October 2025): BRL 496.5 billion.
+
 - Último · R$ 481,0 bilhões · outubro de 2026
 
 - Anterior · R$ 483,8 bilhões · setembro de 2026

@@ -15,6 +15,8 @@ CBEE3 · CD_CVM 3050 · Energia Elétrica · RJ · DFP 16a · ITR 16a · último
 
 > AMPLA ENERGIA E SERVIÇOS S.A. (CBEE3) teve receita líquida de R$ 9,8 bilhões e prejuízo líquido de R$ 9,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2024, distribuiu R$ 159,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, a distribuidora controlada atendia 2,8 milhões de consumidores em 09/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 
+EN AMPLA ENERGIA E SERVIÇOS S.A. (CBEE3), a Brazilian listed company, reported net revenue of BRL 9.8 billion and a net loss of BRL 9.0 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 9,8 bi · 2025
 
 - Lucro líq. · -R$ 9,0 mi · 2025
@@ -53,7 +55,7 @@ CBEE3 · CD_CVM 3050 · Energia Elétrica · RJ · DFP 16a · ITR 16a · último
 |---|---|---|---|---|
 | ENEL RJ AMPLA ENERGIA E SERVICOS S.A. | 100,0% | 2.781.444 | 10.549 GWh | 09/2026 |
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

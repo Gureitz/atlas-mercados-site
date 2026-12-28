@@ -15,6 +15,8 @@ BRBI11 · CD_CVM 25860 · Emp. Adm. Part. - Bancos · SP · DFP 6a · ITR 6a · 
 
 > BRBI BR PARTNERS S.A (BRBI11) teve receitas da intermediação financeira de R$ 319,8 milhões e lucro líquido de R$ 175,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 2,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 16,4 e P/VPA de 3,66 sobre o último exercício. Em 2025, distribuiu R$ 195,3 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2025.
 
+EN BRBI BR PARTNERS S.A (BRBI11), a Brazilian listed company, reported financial intermediation revenue of BRL 319.8 million and net income of BRL 175.1 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 2.9 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 16.4 and P/B of 3.66 on the latest fiscal year.
+
 - Receita líq. · R$ 319,8 mi · 2025
 
 - Lucro líq. · R$ 175,1 mi · 2025

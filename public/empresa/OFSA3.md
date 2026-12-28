@@ -15,6 +15,8 @@ OFSA3 · CD_CVM 23507 · Comércio (Atacado e Varejo) · SP · DFP 12a · ITR 13
 
 > OUROFINO S.A. (OFSA3) teve receita líquida de R$ 1,2 bilhão e lucro líquido de R$ 222,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 274,8 milhões, margem EBITDA de 22,4% sobre a receita. O valor de mercado era de R$ 1,5 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,6 e P/VPA de 1,83 sobre o último exercício. Em 2025, distribuiu R$ 62,4 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2014 a 2025.
 
+EN OUROFINO S.A. (OFSA3), a Brazilian listed company, reported net revenue of BRL 1.2 billion and net income of BRL 222.3 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 1.5 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 6.6 and P/B of 1.83 on the latest fiscal year.
+
 - Receita líq. · R$ 1,2 bi · 2025
 
 - Lucro líq. · R$ 222,3 mi · 2025

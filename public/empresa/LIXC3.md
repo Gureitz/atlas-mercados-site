@@ -15,6 +15,8 @@ LIXC3, LIXC4 · CD_CVM 4774 · Construção Civil, Mat. Constr. e Decoração ·
 
 > CONST LIX DA CUNHA SA (LIXC3) teve receita líquida de R$ 447.000 e lucro líquido de R$ 2,8 milhões no exercício de 2018 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 11,2 milhões, margem EBITDA de -2513,4% sobre a receita. A série anual disponível vai de 2010 a 2018. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN CONST LIX DA CUNHA SA (LIXC3), a Brazilian listed company, reported net revenue of BRL 447,000 and net income of BRL 2.8 million in fiscal year 2018 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 447 mil · 2018
 
 - Lucro líq. · R$ 2,8 mi · 2018

@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · março de 2011 a outubro de 2026 · 188 obs
 
 > A inadimplência da carteira de crédito de pessoas jurídicas — parcela com pelo menos uma prestação em atraso há mais de 90 dias — era de 3,32% em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 21083); um ano antes, em outubro de 2025, era de 2,82%.
 
+EN Corporate credit delinquency rate (90+ days): 3.32% in October 2026, according to the Central Bank of Brazil (SGS series 21083). A year earlier (October 2025): 2.82%.
+
 - Último · 3,32% · outubro de 2026
 
 - Anterior · 3,3% · setembro de 2026

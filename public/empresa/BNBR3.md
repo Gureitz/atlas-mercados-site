@@ -15,6 +15,8 @@ BNBR3 · CD_CVM 1228 · Bancos · CE · DFP 16a · ITR 16a · último pregão 23
 
 > BANCO DO NORDESTE DO BRASIL SA (BNBR3) teve receitas da intermediação financeira de R$ 10,1 bilhões e lucro líquido de R$ 3,1 bilhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
 
+EN BANCO DO NORDESTE DO BRASIL SA (BNBR3), a Brazilian listed company, reported financial intermediation revenue of BRL 10.1 billion and net income of BRL 3.1 billion in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 10,1 bi · 2025
 
 - Lucro líq. · R$ 3,1 bi · 2025

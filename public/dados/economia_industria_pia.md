@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · economia_industria_pia
 
 > Pesquisa Industrial Anual — receita, valor da transformação industrial e pessoal por divisão CNAE e UF: 198.612 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Annual Industrial Survey (PIA) — revenue, industrial transformation value and employment by CNAE division and state: 198,612 rows, from 2007 to 2024, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Dec 28, 2026.
+
 - Linhas · 198.612 · 25 colunas
 
 - Período · 2007 – 2024 · cobertura temporal

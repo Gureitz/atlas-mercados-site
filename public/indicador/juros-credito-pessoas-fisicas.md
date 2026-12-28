@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · março de 2011 a outubro de 2026 · 188 obs
 
 > A taxa média de juros das novas operações de crédito a pessoas físicas foi de 38,40% ao ano em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20716); um ano antes, em outubro de 2025, era de 36,79% ao ano.
 
+EN Average lending rate to households: 38.40% per year in October 2026, according to the Central Bank of Brazil (SGS series 20716). A year earlier (October 2025): 36.79% per year.
+
 - Último · 38,40% ao ano · outubro de 2026
 
 - Anterior · 38,54% ao ano · setembro de 2026

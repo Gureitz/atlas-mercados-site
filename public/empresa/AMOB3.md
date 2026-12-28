@@ -15,6 +15,8 @@ AMOB3 · CD_CVM 27707 · Serviços Transporte e Logística · SP · DFP 3a · IT
 
 > AUTOMOB PARTICIPAÇÕES S.A. (AMOB3) teve receita líquida de R$ 12,8 bilhões e prejuízo líquido de R$ 285,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 425,9 milhões, margem EBITDA de 3,3% sobre a receita. O valor de mercado era de R$ 344,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,17 sobre o último exercício. A série anual disponível vai de 2023 a 2025.
 
+EN AUTOMOB PARTICIPAÇÕES S.A. (AMOB3), a Brazilian listed company, reported net revenue of BRL 12.8 billion and a net loss of BRL 285.6 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 344.8 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/B of 0.17 on the latest fiscal year.
+
 - Receita líq. · R$ 12,8 bi · 2025
 
 - Lucro líq. · -R$ 285,6 mi · 2025

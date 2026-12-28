@@ -15,6 +15,8 @@ RIOS3 · CD_CVM 25720 · Energia Elétrica · SP · DFP 6a · ITR 6a · último 
 
 > RIO ALTO ENERGIAS RENOVÁVEIS S.A. - EM RECUPERAÇÃO JUDICIAL (RIOS3) teve receita líquida de R$ 139,9 milhões e prejuízo líquido de R$ 537,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 24,3 milhões, margem EBITDA de -17,3% sobre a receita. A série anual disponível vai de 2020 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 24/02/2026, segundo o COTAHIST).
 
+EN RIO ALTO ENERGIAS RENOVÁVEIS S.A. - EM RECUPERAÇÃO JUDICIAL (RIOS3), a Brazilian listed company, reported net revenue of BRL 139.9 million and a net loss of BRL 537.4 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 139,9 mi · 2025
 
 - Lucro líq. · -R$ 537,4 mi · 2025

@@ -11,6 +11,8 @@ IBGE · anual · 2002 a 2023 · 22 observações · coletado em 15/10/2026
 
 > O PIB do Brasil a preços correntes foi de R$ 10,94 trilhões em 2023, segundo as Contas Regionais do IBGE (SIDRA, tabela 5938). Em 2022 havia sido R$ 10,08 trilhões.
 
+EN Brazil's GDP at current prices: BRL 10.94 trillion in 2023, according to IBGE, Brazil's statistics office (SIDRA table 5938). A year earlier (2022): BRL 10.08 trillion.
+
 - Último · R$ 10,94 trilhões · 2023
 
 - Anterior · R$ 10,08 trilhões · 2022

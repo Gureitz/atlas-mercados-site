@@ -15,6 +15,8 @@ CASN3, CASN4 · CD_CVM 16861 · Saneamento, Serv. Água e Gás · SC · DFP 16a 
 
 > CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN (CASN3) teve receita líquida de R$ 2,2 bilhões e lucro líquido de R$ 387,1 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,8 bilhões em 23/11/2026 (cotação da B3 × ações informadas à CVM), com P/L de 14,9 e P/VPA de 2,22 sobre o último exercício. Em 2025, distribuiu R$ 143,9 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN CIA CAT. DE ÁGUAS E SANEAMENTO - CASAN (CASN3), a Brazilian listed company, reported net revenue of BRL 2.2 billion and net income of BRL 387.1 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 5.8 billion on Nov 23, 2026 (B3 price × shares reported to CVM), with P/E of 14.9 and P/B of 2.22 on the latest fiscal year.
+
 - Receita líq. · R$ 2,2 bi · 2025
 
 - Lucro líq. · R$ 387,1 mi · 2025

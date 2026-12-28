@@ -15,6 +15,8 @@ BSLI3, BSLI4, BSLI03, BSLI04 · CD_CVM 14206 · Bancos · DF · DFP 15a · ITR 1
 
 > BRB BANCO DE BRASILIA SA (BSLI3) teve receitas da intermediação financeira de R$ 8,9 bilhões e lucro líquido de R$ 311,0 milhões no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 928,8 milhões em 19/11/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,0 e P/VPA de 0,26 sobre o último exercício. A série anual disponível vai de 2010 a 2024.
 
+EN BRB BANCO DE BRASILIA SA (BSLI3), a Brazilian listed company, reported financial intermediation revenue of BRL 8.9 billion and net income of BRL 311.0 million in fiscal year 2024 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 928.8 million on Nov 19, 2026 (B3 price × shares reported to CVM), with P/E of 3.0 and P/B of 0.26 on the latest fiscal year.
+
 - Receita líq. · R$ 8,9 bi · 2024
 
 - Lucro líq. · R$ 311,0 mi · 2024

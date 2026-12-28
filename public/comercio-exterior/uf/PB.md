@@ -58,7 +58,7 @@ Comércio exterior da Paraíba
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 100,2 mi | US$ 386,0 mi | jan–set |
+| 2026 | US$ 137,8 mi | US$ 480,3 mi | jan–nov |
 | 2025 | US$ 178,5 mi | US$ 991,6 mi | ano |
 | 2024 | US$ 165,3 mi | US$ 1,5 bi | ano |
 | 2023 | US$ 192,3 mi | US$ 1,1 bi | ano |

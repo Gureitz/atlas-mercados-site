@@ -15,6 +15,8 @@ TEND3 · CD_CVM 21148 · Construção Civil, Mat. Constr. e Decoração · SP ·
 
 > CONSTRUTORA TENDA S/A (TEND3) teve receita líquida de R$ 4,2 bilhões e lucro líquido de R$ 484,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 583,2 milhões, margem EBITDA de 14,0% sobre a receita. O valor de mercado era de R$ 2,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,9 e P/VPA de 1,64 sobre o último exercício. Em 2025, distribuiu R$ 150,0 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN CONSTRUTORA TENDA S/A (TEND3), a Brazilian listed company, reported net revenue of BRL 4.2 billion and net income of BRL 484.4 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 2.0 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 3.9 and P/B of 1.64 on the latest fiscal year.
+
 - Receita líq. · R$ 4,2 bi · 2025
 
 - Lucro líq. · R$ 484,4 mi · 2025

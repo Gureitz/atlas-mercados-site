@@ -11,6 +11,8 @@ Banco Central do Brasil · semanal · 17/09/2021 a 18/12/2026 · 275 observaçõ
 
 > A mediana das expectativas do mercado para a taxa de desocupação de 2026 era de 5,14% com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (78 respondentes); quatro semanas antes, em 19/11/2026, era de 5,2%. Para a taxa de desocupação de 2027, a mediana era de 5,7%.
 
+EN Market expectation for Brazil's unemployment rate (Focus median) for 2026: 5.14% as of Dec 18, 2026, according to the Central Bank of Brazil's Focus market survey; four weeks earlier (Nov 19, 2026) it was 5.2%.
+
 - Último · 5,14% · 18/12/2026
 
 - Anterior · 5,14% · 11/12/2026

@@ -97,9 +97,9 @@ url: https://atlasmercados.com.br/indicadores
 | Safra de feijão (estimativa) | 2,9 milhões de toneladas | novembro de 2026 |  | IBGE · ibge-sidra:6588/v35/n1/feijao-1a-safra+feijao-2a-safra+feijao-3a-safra | mensal |
 | Safra de laranja (estimativa) | 14,8 milhões de toneladas | novembro de 2026 |  | IBGE · ibge-sidra:6588/v35/n1/laranja | mensal |
 | Comércio exterior |  |  |  |  |  |
-| Exportações do Brasil no mês | US$ 33,9 bilhões | setembro de 2026 | US$ 30,5 bilhões | Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) · mdic-comexstat:mensal/exportacao | mensal |
-| Importações do Brasil no mês | US$ 26,7 bilhões | setembro de 2026 | US$ 27,3 bilhões | Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) · mdic-comexstat:mensal/importacao | mensal |
-| Saldo da balança comercial no mês | US$ 7,2 bilhões | setembro de 2026 | US$ 3,1 bilhões | Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) · mdic-comexstat:mensal/saldo | mensal |
+| Exportações do Brasil no mês | US$ 35,0 bilhões | novembro de 2026 | US$ 28,2 bilhões | Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) · mdic-comexstat:mensal/exportacao | mensal |
+| Importações do Brasil no mês | US$ 27,4 bilhões | novembro de 2026 | US$ 22,4 bilhões | Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) · mdic-comexstat:mensal/importacao | mensal |
+| Saldo da balança comercial no mês | US$ 7,7 bilhões | novembro de 2026 | US$ 5,8 bilhões | Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) · mdic-comexstat:mensal/saldo | mensal |
 | Crédito |  |  |  |  |  |
 | Saldo da carteira de crédito | R$ 7,47 trilhões | outubro de 2026 | R$ 6,92 trilhões | Banco Central do Brasil · bcb-sgs:20539 | mensal |
 | Crédito a pessoas físicas (saldo) | R$ 4,72 trilhões | outubro de 2026 | R$ 4,33 trilhões | Banco Central do Brasil · bcb-sgs:20541 | mensal |

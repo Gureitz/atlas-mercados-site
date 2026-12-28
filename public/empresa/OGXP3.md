@@ -15,6 +15,8 @@ OGXP3 · CD_CVM 20168 · Emp. Adm. Part. - Petróleo e Gás · RJ · DFP 8a · I
 
 > ÓLEO E GÁS PARTICIPAÇÕES S/A (OGXP3) teve receita líquida de R$ 0 e lucro líquido de R$ 357,2 milhões no exercício de 2017 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2017. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN ÓLEO E GÁS PARTICIPAÇÕES S/A (OGXP3), a Brazilian listed company, reported net revenue of BRL 0 and net income of BRL 357.2 million in fiscal year 2017 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 0 · 2017
 
 - Lucro líq. · R$ 357,2 mi · 2017

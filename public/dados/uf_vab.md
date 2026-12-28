@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · uf_vab
 
 > Contas Regionais — PIB e VAB por atividade, Brasil e UFs: 4.312 linhas, de 2002 a 2023, em Parquet e CSV (dado oficial como publicado), coletado em 15/10/2026.
 
+EN Regional Accounts — GDP and gross value added by activity, Brazil and states: 4,312 rows, from 2002 to 2023, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Oct 15, 2026.
+
 - Linhas · 4.312 · 14 colunas
 
 - Período · 2002 – 2023 · cobertura temporal

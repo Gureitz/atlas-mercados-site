@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · mercados_pac
 
 > Pesquisa Anual de Comércio — receita, VAB, pessoal e unidades locais por segmento e UF: 70.469 linhas, de 2007 a 2024, em Parquet e CSV (dado oficial como publicado), coletado em 15/10/2026.
 
+EN Annual Trade Survey (PAC) — revenue, value added, employment and local units by segment and state: 70,469 rows, from 2007 to 2024, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Oct 15, 2026.
+
 - Linhas · 70.469 · 23 colunas
 
 - Período · 2007 – 2024 · cobertura temporal

@@ -15,6 +15,8 @@ LIPR3 · CD_CVM 15784 · Emp. Adm. Part. - Energia Elétrica · RJ · DFP 15a ·
 
 > ELETROBRÁS PARTICIPAÇÕES S.A. - ELETROPAR (LIPR3) teve receita líquida de R$ 0 e lucro líquido de R$ 26,0 milhões no exercício de 2024 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2024, distribuiu R$ 16,7 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 27/05/2025, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN ELETROBRÁS PARTICIPAÇÕES S.A. - ELETROPAR (LIPR3), a Brazilian listed company, reported net revenue of BRL 0 and net income of BRL 26.0 million in fiscal year 2024 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 0 · 2024
 
 - Lucro líq. · R$ 26,0 mi · 2024

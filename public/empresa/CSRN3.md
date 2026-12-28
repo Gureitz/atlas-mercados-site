@@ -15,6 +15,8 @@ CSRN3, CSRN5, CSRN6 · CD_CVM 18139 · Energia Elétrica · RN · DFP 16a · ITR
 
 > CIA ENERGÉTICA DO RIO GRANDE DO NORTE (CSRN3) teve receita líquida de R$ 4,2 bilhões e lucro líquido de R$ 683,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 950,0 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN CIA ENERGÉTICA DO RIO GRANDE DO NORTE (CSRN3), a Brazilian listed company, reported net revenue of BRL 4.2 billion and net income of BRL 683.0 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 4,2 bi · 2025
 
 - Lucro líq. · R$ 683,0 mi · 2025

@@ -15,6 +15,8 @@ VSPT3, VSPT4 · CD_CVM 15369 · Serviços Transporte e Logística · MG · DFP 1
 
 > FERROVIA CENTRO-ATLANTICA S.A. (VSPT3) teve receita líquida de R$ 3,6 bilhões e lucro líquido de R$ 43,3 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN FERROVIA CENTRO-ATLANTICA S.A. (VSPT3), a Brazilian listed company, reported net revenue of BRL 3.6 billion and net income of BRL 43.3 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 3,6 bi · 2025
 
 - Lucro líq. · R$ 43,3 mi · 2025

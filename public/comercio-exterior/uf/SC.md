@@ -58,7 +58,7 @@ Comércio exterior de Santa Catarina
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 9,5 bi | US$ 27,8 bi | jan–set |
+| 2026 | US$ 11,6 bi | US$ 34,7 bi | jan–nov |
 | 2025 | US$ 12,2 bi | US$ 34,0 bi | ano |
 | 2024 | US$ 11,7 bi | US$ 33,8 bi | ano |
 | 2023 | US$ 11,6 bi | US$ 28,8 bi | ano |

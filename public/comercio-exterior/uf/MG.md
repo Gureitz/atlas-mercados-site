@@ -58,7 +58,7 @@ Comércio exterior de Minas Gerais
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 32,7 bi | US$ 15,3 bi | jan–set |
+| 2026 | US$ 40,1 bi | US$ 18,7 bi | jan–nov |
 | 2025 | US$ 45,8 bi | US$ 18,3 bi | ano |
 | 2024 | US$ 42,1 bi | US$ 17,0 bi | ano |
 | 2023 | US$ 40,2 bi | US$ 15,5 bi | ano |

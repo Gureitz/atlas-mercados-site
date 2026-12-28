@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2015 a outubro de 2026 · 142 ob
 
 > O IBC-Br, índice de atividade econômica, ficou em 109,95 em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 24364, com ajuste sazonal). Um ano antes, em outubro de 2025, estava em 108,86.
 
+EN IBC-Br economic activity index (Central Bank): 109.95 in October 2026, according to the Central Bank of Brazil (SGS series 24364). A year earlier (October 2025): 108.86.
+
 - Último · 109,95 · outubro de 2026
 
 - Anterior · 109,82 · setembro de 2026

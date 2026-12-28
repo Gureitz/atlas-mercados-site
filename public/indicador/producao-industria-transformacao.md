@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > A produção da indústria de transformação variou -0,2% em outubro de 2026 em relação ao mês anterior, com ajuste sazonal, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); contra o mesmo mês do ano anterior, a variação foi de -3,7%, e no acumulado de 12 meses, de -1,1%.
 
+EN Brazil's manufacturing output, change vs. previous month: -0.2% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8888). A year earlier (October 2025): -0.6%.
+
 - Último · -0,2% · outubro de 2026
 
 - Anterior · -1,3% · setembro de 2026

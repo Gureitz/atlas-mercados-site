@@ -15,6 +15,8 @@ PPAR3 · CD_CVM 13447 · Emp. Adm. Part. - Sem Setor Principal · SP · DFP 16a 
 
 > POLPAR S.A. (PPAR3) teve receita líquida de R$ 0 e lucro líquido de R$ 3,9 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 2,8 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN POLPAR S.A. (PPAR3), a Brazilian listed company, reported net revenue of BRL 0 and net income of BRL 3.9 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 0 · 2025
 
 - Lucro líq. · R$ 3,9 mi · 2025

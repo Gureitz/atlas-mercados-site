@@ -1,6 +1,6 @@
 ---
 title: JALLES MACHADO S.A. (JALL3) — análise financeira | Atlas Mercados
-description: JALLES MACHADO S.A. (JALL3) teve receita líquida de R$ 2,1 bilhões e lucro líquido de R$ 9,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 646,5 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 68,1 e P/VPA de 0,32 sobre o último exercício. Em 2026, distribuiu R$ 2,4 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 41 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: JALLES MACHADO S.A. (JALL3) teve receita líquida de R$ 2,1 bilhões e lucro líquido de R$ 9,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 646,5 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 68,1 e P/VPA de 0,32 sobre o último exercício. Em 2026, distribuiu R$ 2,4 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 41 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/JALL3
 ---
 <!-- https://atlasmercados.com.br/empresa/JALL3 — versão Markdown da página -->
@@ -13,7 +13,9 @@ JALL3 · CD_CVM 25496 · Agricultura (Açúcar, Álcool e Cana) · GO · DFP 7a 
 
 [Consolidado](https://atlasmercados.com.br/empresa/JALL3?base=con) [Individual](https://atlasmercados.com.br/empresa/JALL3?base=ind)
 
-> JALLES MACHADO S.A. (JALL3) teve receita líquida de R$ 2,1 bilhões e lucro líquido de R$ 9,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 646,5 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 68,1 e P/VPA de 0,32 sobre o último exercício. Em 2026, distribuiu R$ 2,4 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 41 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> JALLES MACHADO S.A. (JALL3) teve receita líquida de R$ 2,1 bilhões e lucro líquido de R$ 9,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 646,5 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 68,1 e P/VPA de 0,32 sobre o último exercício. Em 2026, distribuiu R$ 2,4 milhões em dividendos (DMPL). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 41 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+
+EN JALLES MACHADO S.A. (JALL3), a Brazilian listed company, reported net revenue of BRL 2.1 billion and net income of BRL 9.5 million in fiscal year 2026 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 646.5 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 68.1 and P/B of 0.32 on the latest fiscal year.
 
 - Receita líq. · R$ 2,1 bi · 2026
 
@@ -55,7 +57,7 @@ JALL3 · CD_CVM 25496 · Agricultura (Açúcar, Álcool e Cana) · GO · DFP 7a 
 | Codora coligada | Biomassa | GO | 78 MW | 35,0% | 27 |
 | Esplanada (Antiga Jalles Machado) coligada | Biomassa | GO | 65 MW | 40,0% | 26 |
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

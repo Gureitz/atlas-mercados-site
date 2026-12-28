@@ -15,6 +15,8 @@ MEND3, MEND5, MEND6 · CD_CVM 4782 · Construção Civil, Mat. Constr. e Decora�
 
 > MENDES JUNIOR ENGENHARIA SA (MEND3) teve receita líquida de R$ 2,6 milhões e prejuízo líquido de R$ 557,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN MENDES JUNIOR ENGENHARIA SA (MEND3), a Brazilian listed company, reported net revenue of BRL 2.6 million and a net loss of BRL 557.0 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 2,6 mi · 2025
 
 - Lucro líq. · -R$ 557,0 mi · 2025

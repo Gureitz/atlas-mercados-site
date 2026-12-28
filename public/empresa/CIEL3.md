@@ -15,6 +15,8 @@ CIEL3 · CD_CVM 21733 · Intermediação Financeira · SP · DFP 16a · ITR 16a
 
 > CIELO S.A. - INSTITUIÇÃO DE PAGAMENTO (CIEL3) teve receitas da intermediação financeira de R$ 10,9 bilhões e lucro líquido de R$ 2,3 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2024, distribuiu R$ 4,2 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN CIELO S.A. - INSTITUIÇÃO DE PAGAMENTO (CIEL3), a Brazilian listed company, reported financial intermediation revenue of BRL 10.9 billion and net income of BRL 2.3 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 10,9 bi · 2025
 
 - Lucro líq. · R$ 2,3 bi · 2025

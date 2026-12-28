@@ -15,6 +15,8 @@ LOGG3 · CD_CVM 23272 · Construção Civil, Mat. Constr. e Decoração · MG ·
 
 > LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES (LOGG3) teve receita líquida de R$ 248,8 milhões e lucro líquido de R$ 363,5 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 603,4 milhões, margem EBITDA de 242,6% sobre a receita. O valor de mercado era de R$ 1,7 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 4,8 e P/VPA de 0,47 sobre o último exercício. Em 2025, distribuiu R$ 346,1 milhões em dividendos (DMPL). A série anual disponível vai de 2012 a 2025.
 
+EN LOG COMMERCIAL PROPERTIES E PARTICIPAÇÕES (LOGG3), a Brazilian listed company, reported net revenue of BRL 248.8 million and net income of BRL 363.5 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 1.7 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 4.8 and P/B of 0.47 on the latest fiscal year.
+
 - Receita líq. · R$ 248,8 mi · 2025
 
 - Lucro líq. · R$ 363,5 mi · 2025

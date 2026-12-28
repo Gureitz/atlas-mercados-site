@@ -15,6 +15,8 @@ INEP3, INEP4 · CD_CVM 7595 · Máquinas, Equipamentos, Veículos e Peças · PR
 
 > INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL (INEP3) teve receita líquida de R$ 6,5 milhões e prejuízo líquido de R$ 513,2 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 389,4 milhões, margem EBITDA de -5988,3% sobre a receita. A série anual disponível vai de 2010 a 2025.
 
+EN INEPAR S.A. INDUSTRIA E CONSTRUCOES EM RECUPERACAO JUDICIAL (INEP3), a Brazilian listed company, reported net revenue of BRL 6.5 million and a net loss of BRL 513.2 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 6,5 mi · 2025
 
 - Lucro líq. · -R$ 513,2 mi · 2025

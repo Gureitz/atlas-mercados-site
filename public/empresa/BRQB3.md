@@ -15,6 +15,8 @@ BRQB3 · CD_CVM 23817 · Comunicação e Informática · SP · DFP 12a · ITR 12
 
 > BRQ SOLUÇÕES EM INFORMÁTICA S.A. (BRQB3) teve receita líquida de R$ 593,7 milhões e lucro líquido de R$ 68,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 268,3 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2014 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN BRQ SOLUÇÕES EM INFORMÁTICA S.A. (BRQB3), a Brazilian listed company, reported net revenue of BRL 593.7 million and net income of BRL 68.4 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 593,7 mi · 2025
 
 - Lucro líq. · R$ 68,4 mi · 2025

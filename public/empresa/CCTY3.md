@@ -15,6 +15,8 @@ CCTY3 · CD_CVM 27570 · Construção Civil, Mat. Constr. e Decoração · SP ·
 
 > BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A. (CCTY3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 3,4 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2023 a 2025.
 
+EN BELORA RDVC CITY DESENVOLVIMENTO IMOBILIÁRIO S.A. (CCTY3), a Brazilian listed company, reported net revenue of BRL 0 and a net loss of BRL 3.4 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 0 · 2025
 
 - Lucro líq. · -R$ 3,4 mi · 2025

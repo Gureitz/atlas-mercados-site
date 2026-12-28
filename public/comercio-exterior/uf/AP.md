@@ -58,7 +58,7 @@ Comércio exterior do Amapá
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 116,0 mi | US$ 45,4 mi | jan–set |
+| 2026 | US$ 158,7 mi | US$ 55,2 mi | jan–nov |
 | 2025 | US$ 144,2 mi | US$ 285,5 mi | ano |
 | 2024 | US$ 161,3 mi | US$ 546,7 mi | ano |
 | 2023 | US$ 179,1 mi | US$ 1,1 bi | ano |

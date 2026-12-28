@@ -15,6 +15,8 @@ CTCA3 · CD_CVM 23981 · Agricultura (Açúcar, Álcool e Cana) · SP · DFP 11a
 
 > CTC - CENTRO DE TECNOLOGIA CANAVIEIRA S.A. (CTCA3) teve receita líquida de R$ 470,6 milhões e lucro líquido de R$ 216,5 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2026, distribuiu R$ 59,5 milhões em dividendos (DMPL). A série anual disponível vai de 2019 a 2026. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN CTC - CENTRO DE TECNOLOGIA CANAVIEIRA S.A. (CTCA3), a Brazilian listed company, reported net revenue of BRL 470.6 million and net income of BRL 216.5 million in fiscal year 2026 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 470,6 mi · 2026
 
 - Lucro líq. · R$ 216,5 mi · 2026

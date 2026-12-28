@@ -58,7 +58,7 @@ Comércio exterior do Amazonas
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 954,1 mi | US$ 14,5 bi | jan–set |
+| 2026 | US$ 1,2 bi | US$ 17,3 bi | jan–nov |
 | 2025 | US$ 939,5 mi | US$ 16,1 bi | ano |
 | 2024 | US$ 970,4 mi | US$ 16,1 bi | ano |
 | 2023 | US$ 922,7 mi | US$ 12,6 bi | ano |

@@ -15,6 +15,8 @@ CGAS3, CGAS5 · CD_CVM 15636 · Emp. Adm. Part. - Saneamento, Serv. Água e Gás
 
 > COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS (CGAS3) teve receita líquida de R$ 11,6 bilhões e lucro líquido de R$ 1,5 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 14,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,4 e P/VPA de 10,12 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN COMPANHIA DE GÁS DE SÃO PAULO - COMGÁS (CGAS3), a Brazilian listed company, reported net revenue of BRL 11.6 billion and net income of BRL 1.5 billion in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 14.6 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 9.4 and P/B of 10.12 on the latest fiscal year.
+
 - Receita líq. · R$ 11,6 bi · 2025
 
 - Lucro líq. · R$ 1,5 bi · 2025

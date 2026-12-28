@@ -15,6 +15,8 @@ AMAR3 · CD_CVM 22055 · Comércio (Atacado e Varejo) · SP · DFP 16a · ITR 16
 
 > MARISA LOJAS SA (AMAR3) teve receita líquida de R$ 1,5 bilhão e prejuízo líquido de R$ 60,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 297,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,33 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN MARISA LOJAS SA (AMAR3), a Brazilian listed company, reported net revenue of BRL 1.5 billion and a net loss of BRL 60.0 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 297.8 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/B of 1.33 on the latest fiscal year.
+
 - Receita líq. · R$ 1,5 bi · 2025
 
 - Lucro líq. · -R$ 60,0 mi · 2025

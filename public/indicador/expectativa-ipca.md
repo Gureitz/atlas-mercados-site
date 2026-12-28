@@ -11,6 +11,8 @@ Banco Central do Brasil · semanal · 02/01/2015 a 18/12/2026 · 625 observaçõ
 
 > A mediana das expectativas do mercado para o IPCA de 2026 era de 5,2% com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (149 respondentes); quatro semanas antes, em 19/11/2026, era de 5,15%. Para o IPCA de 2027, a mediana era de 5,38%.
 
+EN Market expectation for Brazil's IPCA inflation (Focus median) for 2026: 5.2% as of Dec 18, 2026, according to the Central Bank of Brazil's Focus market survey; four weeks earlier (Nov 19, 2026) it was 5.15%.
+
 - Último · 5,2% · 18/12/2026
 
 - Anterior · 5,2% · 11/12/2026

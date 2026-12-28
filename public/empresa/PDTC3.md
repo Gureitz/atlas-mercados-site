@@ -15,6 +15,8 @@ PDTC3, IDNT3 · CD_CVM 18414 · Emp. Adm. Part. - Telecomunicações · SP · DF
 
 > PADTEC HOLDING S.A. (PDTC3) teve receita líquida de R$ 291.854 e lucro líquido de R$ 6.961 no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025.
 
+EN PADTEC HOLDING S.A. (PDTC3), a Brazilian listed company, reported net revenue of BRL 291,854 and net income of BRL 6,961 in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 292 mil · 2025
 
 - Lucro líq. · R$ 7 mil · 2025

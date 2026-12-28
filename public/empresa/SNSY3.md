@@ -15,6 +15,8 @@ SNSY3, SNSY5, SNSY6 · CD_CVM 12696 · Petroquímicos e Borracha · BA · DFP 16
 
 > SANSUY SA INDÚSTRIA DE PLASTICOS (SNSY3) teve receita líquida de R$ 975,9 milhões e prejuízo líquido de R$ 284,2 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 3,5 milhões, margem EBITDA de -0,4% sobre a receita. O valor de mercado era de R$ 37,2 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025.
 
+EN SANSUY SA INDÚSTRIA DE PLASTICOS (SNSY3), a Brazilian listed company, reported net revenue of BRL 975.9 million and a net loss of BRL 284.2 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 37.2 million on Dec 23, 2026 (B3 price × shares reported to CVM).
+
 - Receita líq. · R$ 975,9 mi · 2025
 
 - Lucro líq. · -R$ 284,2 mi · 2025

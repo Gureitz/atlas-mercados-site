@@ -58,7 +58,7 @@ Comércio exterior de Pernambuco
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 1,4 bi | US$ 6,1 bi | jan–set |
+| 2026 | US$ 2,1 bi | US$ 7,6 bi | jan–nov |
 | 2025 | US$ 2,5 bi | US$ 7,2 bi | ano |
 | 2024 | US$ 2,2 bi | US$ 7,4 bi | ano |
 | 2023 | US$ 2,1 bi | US$ 7,1 bi | ano |

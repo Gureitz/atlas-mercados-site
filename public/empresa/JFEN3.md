@@ -15,6 +15,8 @@ JFEN3 · CD_CVM 7811 · Construção Civil, Mat. Constr. e Decoração · RJ · 
 
 > JOAO FORTES ENGENHARIA SA - EM RECUPERAÇÃO JUDICIAL (JFEN3) teve receita líquida de R$ 175,0 milhões e prejuízo líquido de R$ 223,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 191,1 milhões, margem EBITDA de -109,2% sobre a receita. O valor de mercado era de R$ 7,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2010 a 2025.
 
+EN JOAO FORTES ENGENHARIA SA - EM RECUPERAÇÃO JUDICIAL (JFEN3), a Brazilian listed company, reported net revenue of BRL 175.0 million and a net loss of BRL 223.6 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 7.9 million on Dec 23, 2026 (B3 price × shares reported to CVM).
+
 - Receita líq. · R$ 175,0 mi · 2025
 
 - Lucro líq. · -R$ 223,6 mi · 2025

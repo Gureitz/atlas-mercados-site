@@ -15,6 +15,8 @@ MSPA3, MSPA4 · CD_CVM 3654 · Papel e Celulose · SP · DFP 16a · ITR 16a · �
 
 > COMPANHIA MELHORAMENTOS DE SÃO PAULO (MSPA3) teve receita líquida de R$ 177,1 milhões e prejuízo líquido de R$ 32,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 12,7 milhões, margem EBITDA de 7,2% sobre a receita. O valor de mercado era de R$ 235,3 milhões em 27/11/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,29 sobre o último exercício. Em 2025, distribuiu R$ 787.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN COMPANHIA MELHORAMENTOS DE SÃO PAULO (MSPA3), a Brazilian listed company, reported net revenue of BRL 177.1 million and a net loss of BRL 32.7 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 235.3 million on Nov 27, 2026 (B3 price × shares reported to CVM), with P/B of 0.29 on the latest fiscal year.
+
 - Receita líq. · R$ 177,1 mi · 2025
 
 - Lucro líq. · -R$ 32,7 mi · 2025

@@ -15,6 +15,8 @@ CRFB3 · CD_CVM 24171 · Emp. Adm. Part. - Comércio (Atacado e Varejo) · SP ·
 
 > ATACADÃO S.A. (CRFB3) teve receita líquida de R$ 115,6 bilhões e lucro líquido de R$ 1,9 bilhão no exercício de 2024 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 6,1 bilhões, margem EBITDA de 5,3% sobre a receita. Em 2024, distribuiu R$ 201,0 milhões em dividendos (DMPL). A série anual disponível vai de 2016 a 2024. Não teve negociação na B3 nos últimos 90 dias (último pregão em 30/05/2025, segundo o COTAHIST). O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN ATACADÃO S.A. (CRFB3), a Brazilian listed company, reported net revenue of BRL 115.6 billion and net income of BRL 1.9 billion in fiscal year 2024 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 115,6 bi · 2024
 
 - Lucro líq. · R$ 1,9 bi · 2024

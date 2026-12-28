@@ -15,6 +15,8 @@ TCNO3, TCNO4 · CD_CVM 11207 · Construção Civil, Mat. Constr. e Decoração �
 
 > MASSA FALIDA DE TECNOSOLO ENGENHARIA SA (TCNO3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 634.000 no exercício de 2021 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2013 a 2021. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN MASSA FALIDA DE TECNOSOLO ENGENHARIA SA (TCNO3), a Brazilian listed company, reported net revenue of BRL 0 and a net loss of BRL 634,000 in fiscal year 2021 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 0 · 2021
 
 - Lucro líq. · -R$ 634 mil · 2021

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para agentes de IA — como ler e citar o Atlas Mercados · For AI agents</title>
+<meta name="description" content="O Atlas Mercados pode ser lido por agentes de IA sem chave nem cadastro: páginas HTML com frase-resposta e versão Markdown (.md), 22 endpoints JSON/CSV estáticos descritos em /openapi.json e arquivos Parquet e CSV que o DuckDB consulta direto pela URL, sob CC BY 4.0.">
+<link rel="canonical" href="https://atlasmercados.com.br/para-agentes">
+<link rel="alternate" type="text/markdown" href="/para-agentes.md">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Mercados">
+<meta property="og:title" content="Para agentes de IA — como ler e citar o Atlas Mercados · For AI agents">
+<meta property="og:description" content="O Atlas Mercados pode ser lido por agentes de IA sem chave nem cadastro: páginas HTML com frase-resposta e versão Markdown (.md), 22 endpoints JSON/CSV estáticos descritos em /openapi.json e arquivos Parquet e CSV que o DuckDB consulta direto pela URL, sob CC BY 4.0.">
+<meta name="robots" content="index,follow,max-snippet:-1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/app.css">
+<link rel="alternate" type="application/openapi+json" href="/openapi.json" title="OpenAPI">
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://atlasmercados.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Para agentes", "item": "https://atlasmercados.com.br/para-agentes"}]}</script>
+</head>
+<body>
+<div class="app">
+
+  <nav class="rail">
+    <a href="/" class="logo" aria-label="Atlas Mercados"><i></i><b></b></a>
+    
+    <a href="/" class="on" title="Visão">
+      <span class="i">▦</span><span class="l">Visão</span>
+    </a>
+    
+    <a href="/indicadores" class="" title="Indicadores">
+      <span class="i">∿</span><span class="l">Indicadores</span>
+    </a>
+    
+    <a href="/economia" class="" title="Economia">
+      <span class="i">◩</span><span class="l">Economia</span>
+    </a>
+    
+    <a href="/comercio-exterior" class="" title="Comércio ext.">
+      <span class="i">⇄</span><span class="l">Comércio ext.</span>
+    </a>
+    
+    <a href="/trabalho" class="" title="Trabalho">
+      <span class="i">⚒</span><span class="l">Trabalho</span>
+    </a>
+    
+    <a href="/energia" class="" title="Energia">
+      <span class="i">ϟ</span><span class="l">Energia</span>
+    </a>
+    
+    <a href="/mapa" class="" title="Mapa">
+      <span class="i">◍</span><span class="l">Mapa</span>
+    </a>
+    
+    <a href="/mercados" class="" title="Mercados">
+      <span class="i">◫</span><span class="l">Mercados</span>
+    </a>
+    
+    <a href="/empresa" class="" title="Perfil">
+      <span class="i">▤</span><span class="l">Perfil</span>
+    </a>
+    
+    <a href="/screener" class="" title="Triagem">
+      <span class="i">≡</span><span class="l">Triagem</span>
+    </a>
+    
+    <a href="/analise" class="" title="Carteira">
+      <span class="i">◆</span><span class="l">Carteira</span>
+    </a>
+    
+    <a href="/valuation" class="" title="Valuation">
+      <span class="i">∑</span><span class="l">Valuation</span>
+    </a>
+    
+    <div class="brand mono">ATLAS</div>
+  </nav>
+
+  <div class="col">
+    <header class="top">
+      <a href="/" class="brand" style="display:flex;align-items:baseline">
+        <b>Atlas Mercados</b><span class="mono">Dados oficiais · economia e mercados do Brasil</span>
+      </a>
+      <div class="search">
+        <span class="mag">⌕</span>
+        <input id="q" type="text" autocomplete="off" placeholder="Buscar companhia (ticker ou nome)…" aria-label="Buscar companhia">
+        <div class="box scrim" id="results"></div>
+      </div>
+      <div class="status mono">
+        <span class="dot"></span> CVM · BCB · IBGE · B3 · fonte oficial
+        <span id="clock" style="margin-left:10px;border-left:1px solid var(--bd);padding-left:10px"></span>
+      </div>
+    </header>
+
+    <div class="tape">
+      <span class="lab mono">Macro · BCB</span>
+      <div class="run mono">
+        
+        <span class="it"><b>Selic (efetiva)</b>13,65% a.a.</span>
+        
+        <span class="it"><b>IPCA 12 meses</b>4,82%</span>
+        
+        <span class="it"><b>IPCA-15 no mês</b>0,67%</span>
+        
+        <span class="it"><b>IGP-M no mês</b>1,24%</span>
+        
+        <span class="it"><b>Câmbio USD/BRL</b>R$ 5,68</span>
+        
+        <span class="it"><b>Câmbio EUR/BRL</b>R$ 6,08</span>
+        
+        <span class="it"><b>Desemprego (PNADC)</b>5,10%</span>
+        
+        <span class="it"><b>Dívida bruta</b>83,3% do PIB</span>
+        
+        <span class="it"><b>Reservas internacionais</b>US$ 360 bi</span>
+        
+        <span class="it"><b>IBC-Br (atividade)</b>109,9</span>
+        
+        <span class="it"><b>Selic (efetiva)</b>13,65% a.a.</span>
+        
+        <span class="it"><b>IPCA 12 meses</b>4,82%</span>
+        
+        <span class="it"><b>IPCA-15 no mês</b>0,67%</span>
+        
+        <span class="it"><b>IGP-M no mês</b>1,24%</span>
+        
+        <span class="it"><b>Câmbio USD/BRL</b>R$ 5,68</span>
+        
+        <span class="it"><b>Câmbio EUR/BRL</b>R$ 6,08</span>
+        
+        <span class="it"><b>Desemprego (PNADC)</b>5,10%</span>
+        
+        <span class="it"><b>Dívida bruta</b>83,3% do PIB</span>
+        
+        <span class="it"><b>Reservas internacionais</b>US$ 360 bi</span>
+        
+        <span class="it"><b>IBC-Br (atividade)</b>109,9</span>
+        
+      </div>
+    </div>
+
+    <main class="scrim">
+      
+<h1 class="page">Para agentes de IA <span style="color:var(--dim2);font-weight:400">· For AI agents</span></h1>
+<p class="sub">Arquivos estáticos, sem chave e sem limite além do CDN · <a href="/openapi.json" class="acc">openapi.json</a> ·
+  <a href="/llms.txt" class="acc">llms.txt</a> · <a href="/sitemap.xml" class="acc">sitemap.xml</a></p>
+<p class="resposta" data-resposta>O Atlas Mercados pode ser lido por agentes de IA sem chave nem cadastro: páginas HTML com frase-resposta e versão Markdown (.md), 22 endpoints JSON/CSV estáticos descritos em /openapi.json e arquivos Parquet e CSV que o DuckDB consulta direto pela URL, sob CC BY 4.0.</p>
+<p class="resposta-en" lang="en" data-resposta-en><span class="mono">EN</span> Atlas Mercados can be read by AI agents with no key or sign-up: HTML pages with an answer sentence and a Markdown version (.md), 22 static JSON/CSV endpoints described in /openapi.json, and Parquet and CSV files that DuckDB queries straight from the URL, under CC BY 4.0.</p>
+
+<div class="row1">
+  <article class="panel">
+    <h2>Como ler <span class="h">PT</span></h2>
+    <ol style="margin:0;padding-left:18px;line-height:1.7">
+      <li><b>Páginas</b>: HTML renderizado no servidor, com uma frase-resposta no topo (em português e, nos
+        indicadores, companhias e conjuntos, também em inglês) e dados estruturados schema.org.</li>
+      <li><b>Markdown</b>: acrescente <span class="mono">.md</span> a qualquer caminho
+        (<a class="acc" href="/indicador/selic.md">/indicador/selic.md</a>; a inicial é <span class="mono">/index.md</span>).</li>
+      <li><b>JSON</b>: os 22 endpoints abaixo, descritos em <a class="acc" href="/openapi.json">/openapi.json</a>
+        com os valores válidos de cada parâmetro.</li>
+      <li><b>Arquivos inteiros</b>: Parquet e CSV em <a class="acc" href="/dados">/dados</a>; o DuckDB lê direto pela URL.</li>
+    </ol>
+  </article>
+  <article class="panel" lang="en">
+    <h2>How to read <span class="h">EN</span></h2>
+    <ol style="margin:0;padding-left:18px;line-height:1.7">
+      <li><b>Pages</b>: server-rendered HTML with an answer sentence at the top (Portuguese, plus English on
+        indicator, company and dataset pages) and schema.org structured data.</li>
+      <li><b>Markdown</b>: append <span class="mono">.md</span> to any path
+        (<a class="acc" href="/indicador/selic.md">/indicador/selic.md</a>; home is <span class="mono">/index.md</span>).</li>
+      <li><b>JSON</b>: the 22 endpoints below, described in <a class="acc" href="/openapi.json">/openapi.json</a>
+        with the valid values of every parameter.</li>
+      <li><b>Bulk files</b>: Parquet and CSV under <a class="acc" href="/dados">/dados</a>; DuckDB reads them from the URL.</li>
+    </ol>
+  </article>
+</div>
+
+<article class="panel" style="margin-top:16px">
+  <h2>Endpoints <span class="h">GET · sem querystring · CORS aberto em /api e /dados</span></h2>
+  <div class="scrim" style="overflow:auto"><table><thead><tr>
+    <th class="l">Caminho / path</th><th class="l">O que traz</th><th class="l" lang="en">What it returns</th><th class="l">Exemplo</th></tr></thead><tbody>
+  
+    <tr><td class="l mono" style="font-size:11px">/indicador/{slug}.json<br><span style="color:var(--dim2)">slug: 99 valores</span></td>
+      <td class="l">Indicador: último valor, frase-resposta em PT e EN, fonte, identificador da série e histórico.</td><td class="l" lang="en" style="color:var(--dim)">Indicator: latest value, answer sentence in Portuguese and English, source, series id and history.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/indicador/selic.json">/indicador/selic.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/indicador/{slug}.csv<br><span style="color:var(--dim2)">slug: 99 valores</span></td>
+      <td class="l">Série histórica completa do indicador.</td><td class="l" lang="en" style="color:var(--dim)">Full historical series of the indicator.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/indicador/ipca-12-meses.csv">/indicador/ipca-12-meses.csv</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/api/busca.json</td>
+      <td class="l">Lista de todas as companhias (ticker, nome, setor) para achar a página /empresa/{ticker}.</td><td class="l" lang="en" style="color:var(--dim)">All companies (ticker, name, sector), to find the /empresa/{ticker} page.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/api/busca.json">/api/busca.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/companhias/setor/{slug}.json<br><span style="color:var(--dim2)">slug: 29 valores</span></td>
+      <td class="l">Companhias de um setor da CVM, por receita, com valor de mercado.</td><td class="l" lang="en" style="color:var(--dim)">Listed companies in a CVM sector, ranked by revenue, with market capitalization.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/companhias/setor/bancos.json">/companhias/setor/bancos.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/economia.json</td>
+      <td class="l">PIB trimestral e panorama dos setores (IBGE).</td><td class="l" lang="en" style="color:var(--dim)">Quarterly GDP and overview of the sectors (IBGE).</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/economia.json">/economia.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/economia/{setor}.json<br><span style="color:var(--dim2)">setor: 4 valores</span></td>
+      <td class="l">Um setor (serviços, indústria, construção, agropecuária): segmentos, UFs e frase-resposta.</td><td class="l" lang="en" style="color:var(--dim)">One sector (services, industry, construction, agriculture): segments, states and answer sentence.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/economia/industria.json">/economia/industria.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/api/economia/{setor}/uf.json<br><span style="color:var(--dim2)">setor: 4 valores</span></td>
+      <td class="l">Valores do setor por UF.</td><td class="l" lang="en" style="color:var(--dim)">Sector values by state.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/api/economia/servicos/uf.json">/api/economia/servicos/uf.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/economia/servicos/{segmento}.json<br><span style="color:var(--dim2)">segmento: 43 valores</span></td>
+      <td class="l">Segmento dos serviços (PAS).</td><td class="l" lang="en" style="color:var(--dim)">Services segment (PAS survey).</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/economia/servicos/2.1.json">/economia/servicos/2.1.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/economia/industria/{divisao}.json<br><span style="color:var(--dim2)">divisao: 29 valores</span></td>
+      <td class="l">Divisão CNAE da indústria (PIA).</td><td class="l" lang="en" style="color:var(--dim)">Industry CNAE division (PIA survey).</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/economia/industria/10.json">/economia/industria/10.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/economia/agropecuaria/{produto}.json<br><span style="color:var(--dim2)">produto: 88 valores</span></td>
+      <td class="l">Produto agropecuário: produção, área, valor e ranking das UFs (PAM/PPM).</td><td class="l" lang="en" style="color:var(--dim)">Agricultural product: production, area, value and state ranking (PAM/PPM).</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/economia/agropecuaria/soja-em-grao.json">/economia/agropecuaria/soja-em-grao.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/comercio-exterior.json</td>
+      <td class="l">Exportações e importações do Brasil (Comex Stat/MDIC).</td><td class="l" lang="en" style="color:var(--dim)">Brazil&#39;s exports and imports (Comex Stat/MDIC).</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/comercio-exterior.json">/comercio-exterior.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/comercio-exterior/produto/{sh4}.json<br><span style="color:var(--dim2)">sh4: 116 valores</span></td>
+      <td class="l">Um produto (posição SH4): exportação e importação por UF e país.</td><td class="l" lang="en" style="color:var(--dim)">One product (HS4 heading): exports and imports by state and country.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/comercio-exterior/produto/2709.json">/comercio-exterior/produto/2709.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/energia.json</td>
+      <td class="l">Geração por fonte e UF, distribuidoras, grupos listados (ANEEL) e petróleo e gás (ANP).</td><td class="l" lang="en" style="color:var(--dim)">Power generation by source and state, distributors, listed groups (ANEEL), oil and gas (ANP).</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/energia.json">/energia.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/trabalho.json</td>
+      <td class="l">Mercado de trabalho por UF (PNAD Contínua).</td><td class="l" lang="en" style="color:var(--dim)">Labor market by state (PNAD Contínua).</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/trabalho.json">/trabalho.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/calendario.json</td>
+      <td class="l">Próximas divulgações do IBGE.</td><td class="l" lang="en" style="color:var(--dim)">Upcoming IBGE releases.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/calendario.json">/calendario.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/municipios/uf/{uf}.json<br><span style="color:var(--dim2)">uf: 27 valores</span></td>
+      <td class="l">Todos os municípios de uma UF: população, PIB, empresas e emprego.</td><td class="l" lang="en" style="color:var(--dim)">All municipalities of a state: population, GDP, firms and employment.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/municipios/uf/SP.json">/municipios/uf/SP.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/api/mercados/pac/{categoria}.json<br><span style="color:var(--dim2)">categoria: 69 valores</span></td>
+      <td class="l">Segmento do comércio (PAC) por UF e ano, formato tidy.</td><td class="l" lang="en" style="color:var(--dim)">Trade segment (PAC survey) by state and year, tidy format.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/api/mercados/pac/47.7.json">/api/mercados/pac/47.7.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/api/mercados/fontes.json</td>
+      <td class="l">Catálogo de proveniência: tabela, variável, período e data de coleta.</td><td class="l" lang="en" style="color:var(--dim)">Provenance catalog: table, variable, period and collection date.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/api/mercados/fontes.json">/api/mercados/fontes.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/api/macro/paises/{indicador}.json<br><span style="color:var(--dim2)">indicador: 20 valores</span></td>
+      <td class="l">Indicador do Banco Mundial para todos os países.</td><td class="l" lang="en" style="color:var(--dim)">World Bank indicator for every country.</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/api/macro/paises/pib.json">/api/macro/paises/pib.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/api/macro/uf.json</td>
+      <td class="l">PIB por UF (Contas Regionais do IBGE).</td><td class="l" lang="en" style="color:var(--dim)">GDP by state (IBGE Regional Accounts).</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/api/macro/uf.json">/api/macro/uf.json</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/dados/{conjunto}.parquet<br><span style="color:var(--dim2)">conjunto: 28 valores</span></td>
+      <td class="l">Arquivo inteiro do conjunto (Parquet; o DuckDB lê direto pela URL).</td><td class="l" lang="en" style="color:var(--dim)">Whole dataset file (Parquet; DuckDB reads it straight from the URL).</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/dados/macro_bcb.parquet">/dados/macro_bcb.parquet</a></td></tr>
+  
+    <tr><td class="l mono" style="font-size:11px">/dados/{conjunto}.csv<br><span style="color:var(--dim2)">conjunto: 28 valores</span></td>
+      <td class="l">Mesmo conjunto em CSV (acima de 20 MiB, redireciona para .csv.gz).</td><td class="l" lang="en" style="color:var(--dim)">Same dataset as CSV (above 20 MiB it redirects to .csv.gz).</td>
+      <td class="l mono" style="font-size:11px"><a class="acc" href="/dados/focus_expectativas.csv">/dados/focus_expectativas.csv</a></td></tr>
+  
+  </tbody></table></div>
+</article>
+
+<div class="row1" style="margin-top:16px">
+  <article class="panel">
+    <h2>Consulta direta com DuckDB <span class="h">SQL sobre o Parquet publicado</span></h2>
+    <pre class="mono" style="white-space:pre-wrap;font-size:11px;margin:0;color:var(--tx)">INSTALL httpfs; LOAD httpfs;
+SELECT data, valor
+FROM 'https://atlasmercados.com.br/dados/macro_bcb.parquet'
+WHERE serie = 'selic'
+ORDER BY data DESC LIMIT 5;</pre>
+    <p style="margin:10px 0 0;color:var(--dim)">As colunas de cada arquivo estão na página do conjunto (<a class="acc" href="/dados/macro_bcb">/dados/macro_bcb</a>).
+      <span lang="en">Column names are listed on each dataset page.</span></p>
+  </article>
+  <article class="panel">
+    <h2>Como citar <span class="h">How to cite</span></h2>
+    <ul style="margin:0;padding-left:18px;line-height:1.7">
+      <li>Cite a página, a fonte oficial que ela nomeia e a data de acesso. <span lang="en" style="color:var(--dim)">Cite the page, the official source it names and the access date.</span></li>
+      <li>Cada número traz tabela, série ou documento de origem (SIDRA, SGS, DFP). <span lang="en" style="color:var(--dim)">Every number names its source table, series or filing.</span></li>
+      <li>Compilação sob <a class="acc" href="/licenca">CC BY 4.0</a>; robôs de busca, resposta e treino são bem-vindos. <span lang="en" style="color:var(--dim)">Search, answer and training crawlers are welcome.</span></li>
+    </ul>
+  </article>
+</div>
+
+<div class="note"><b>Em preparação / coming soon:</b> servidor MCP <span class="mono">atlas-mercados-mcp</span> (busca de
+  indicadores, companhias e SQL sobre os arquivos) e o conjunto completo no Hugging Face. Correções e pedidos:
+  <a href="mailto:contato@atlasmercados.com.br">contato@atlasmercados.com.br</a>.</div>
+
+
+      <footer class="ft">
+        Fonte: <a href="https://dados.cvm.gov.br/" rel="nofollow">CVM Dados Abertos</a>
+        (DFP/ITR) · valores normalizados em R$ · 1235 companhias ·
+        2010–2026. Metodologia explícita; não é recomendação de investimento.
+        <br>Compilação sob <a href="/licenca">CC BY 4.0</a> — copie, redistribua, treine modelos; cite a fonte.
+        <a href="/dados">Dados</a> · <a href="/indicadores">Indicadores</a> · <a href="/companhias">Companhias por setor</a> · <a href="/sobre">Sobre</a> ·
+        <a href="/metodologia">Metodologia</a> · <a href="/glossario">Glossário</a> · <a href="/para-agentes">Para agentes de IA</a> · <a href="/llms.txt">llms.txt</a> · <a href="/sitemap.xml">sitemap</a> ·
+        <a href="mailto:contato@atlasmercados.com.br">contato@atlasmercados.com.br</a> · <a href="/entrar" rel="nofollow">Entrar</a>
+      </footer>
+    </main>
+  </div>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -15,6 +15,8 @@ FASA3, FICT3, ATOM3 · CD_CVM 15423 · Emp. Adm. Part. - Alimentos · SP · DFP 
 
 > FASA S.A. - EM RECUPERAÇÃO JUDICIAL (FASA3) teve receita líquida de R$ 77,1 milhões e prejuízo líquido de R$ 23,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 132,0 milhões em 01/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 3,40 sobre o último exercício. A série anual disponível vai de 2017 a 2025.
 
+EN FASA S.A. - EM RECUPERAÇÃO JUDICIAL (FASA3), a Brazilian listed company, reported net revenue of BRL 77.1 million and a net loss of BRL 23.4 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 132.0 million on Dec 1, 2026 (B3 price × shares reported to CVM), with P/B of 3.40 on the latest fiscal year.
+
 - Receita líq. · R$ 77,1 mi · 2025
 
 - Lucro líq. · -R$ 23,4 mi · 2025

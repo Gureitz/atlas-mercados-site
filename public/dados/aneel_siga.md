@@ -1,6 +1,6 @@
 ---
 title: Usinas de geração de energia elétrica e seus proprietários (ANEEL, SIGA) — dados em Parquet e CSV — Atlas Mercados
-description: Usinas de geração de energia elétrica e seus proprietários (ANEEL, SIGA): 25.624 linhas, referência 2026-10-01, em Parquet e CSV (dado oficial como publicado), coletado em 26/10/2026.
+description: Usinas de geração de energia elétrica e seus proprietários (ANEEL, SIGA): 25.347 linhas, referência 2026-12-01, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/aneel_siga
 ---
 <!-- https://atlasmercados.com.br/dados/aneel_siga — versão Markdown da página -->
@@ -9,13 +9,15 @@ url: https://atlasmercados.com.br/dados/aneel_siga
 
 ANEEL · dado oficial como publicado · aneel_siga
 
-> Usinas de geração de energia elétrica e seus proprietários (ANEEL, SIGA): 25.624 linhas, referência 2026-10-01, em Parquet e CSV (dado oficial como publicado), coletado em 26/10/2026.
+> Usinas de geração de energia elétrica e seus proprietários (ANEEL, SIGA): 25.347 linhas, referência 2026-12-01, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
-- Linhas · 25.624 · 17 colunas
+EN Power plants and their owners (ANEEL, SIGA): 25,347 rows, reference 2026-12-01, in Parquet and CSV (official data as published, source: ANEEL (Brazil's electricity regulator)), collected on Dec 28, 2026.
 
-- Período · 2026-10-01 – 2026-10-01 · cobertura temporal
+- Linhas · 25.347 · 19 colunas
 
-- Coletado em · 2026-10-26 · última ingestão
+- Período · 2026-12-01 – 2026-12-01 · cobertura temporal
+
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 1,0 MB · baixar
 
@@ -27,7 +29,7 @@ ANEEL · dado oficial como publicado · aneel_siga
 
 Sistema de Informações de Geração da ANEEL: todos os empreendimentos de geração (~25 mil), em operação, em construção e não iniciados, com potência outorgada e fiscalizada, garantia física, fonte, tipo, UF e os proprietários com participação e CNPJ — uma linha por usina × proprietário, lida do texto da fonte.
 
-## Colunas — 17 · tipo no Parquet
+## Colunas — 19 · tipo no Parquet
 
 | Coluna | Tipo | O que é |
 |---|---|---|
@@ -46,8 +48,10 @@ Sistema de Informações de Geração da ANEEL: todos os empreendimentos de gera
 | proprietarios | large_string | Texto original dos proprietários e participações, como o SIGA publica. |
 | participacao | double | Fatia do proprietário na usina (fração, 0–1), lida do texto da fonte. |
 | dono | large_string | Nome do proprietário. |
-| dono_cnpj | large_string | CNPJ do proprietário (14 dígitos). |
+| dono_cnpj | string | CNPJ do proprietário (14 dígitos). |
 | regime | large_string | Regime de exploração do proprietário (PIE, APE, SP, REG…). |
+| dono_vinculo | large_string | Como o CNPJ do dono foi obtido: cnpj da fonte, agentes de geração (ANEEL) ou nome. |
+| dono_raiz | string | Raiz do CNPJ do proprietário (8 dígitos). |
 
 ## Como carregar
 
@@ -57,7 +61,7 @@ import pandas as pd df = pd.read_csv("https://atlasmercados.com.br/dados/aneel_s
 
 | Fonte | Período | Linhas |
 |---|---|---|
-| t/siga ANEEL — SIGA, empreendimentos de geração e proprietários | 2026-10-01–2026-10-01 | 25.624 |
+| t/siga ANEEL — SIGA, empreendimentos de geração e proprietários | 2026-12-01–2026-12-01 | 25.347 |
 
 ## Como citar
 

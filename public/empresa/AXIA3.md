@@ -1,6 +1,6 @@
 ---
 title: AXIA ENERGIA S.A. (AXIA3) — análise financeira | Atlas Mercados
-description: AXIA ENERGIA S.A. (AXIA3) teve receita líquida de R$ 41,3 bilhões e lucro líquido de R$ 6,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,5 bilhões, margem EBITDA de 20,6% sobre a receita. O valor de mercado era de R$ 143,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 1,21 sobre o último exercício. Em 2025, distribuiu R$ 9,8 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 35,5 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: AXIA ENERGIA S.A. (AXIA3) teve receita líquida de R$ 41,3 bilhões e lucro líquido de R$ 6,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,5 bilhões, margem EBITDA de 20,6% sobre a receita. O valor de mercado era de R$ 143,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 1,21 sobre o último exercício. Em 2025, distribuiu R$ 9,8 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 36,2 GW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/AXIA3
 ---
 <!-- https://atlasmercados.com.br/empresa/AXIA3 — versão Markdown da página -->
@@ -13,7 +13,9 @@ AXIA3, AXIA5, AXIA6, AXIA7, ELET3, ELET5, ELET6 · CD_CVM 2437 · Emp. Adm. Part
 
 [Consolidado](https://atlasmercados.com.br/empresa/AXIA3?base=con) [Individual](https://atlasmercados.com.br/empresa/AXIA3?base=ind)
 
-> AXIA ENERGIA S.A. (AXIA3) teve receita líquida de R$ 41,3 bilhões e lucro líquido de R$ 6,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,5 bilhões, margem EBITDA de 20,6% sobre a receita. O valor de mercado era de R$ 143,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 1,21 sobre o último exercício. Em 2025, distribuiu R$ 9,8 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 35,5 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> AXIA ENERGIA S.A. (AXIA3) teve receita líquida de R$ 41,3 bilhões e lucro líquido de R$ 6,6 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,5 bilhões, margem EBITDA de 20,6% sobre a receita. O valor de mercado era de R$ 143,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 21,9 e P/VPA de 1,21 sobre o último exercício. Em 2025, distribuiu R$ 9,8 bilhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 36,2 GW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+
+EN AXIA ENERGIA S.A. (AXIA3), a Brazilian listed company, reported net revenue of BRL 41.3 billion and net income of BRL 6.6 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 143.6 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 21.9 and P/B of 1.21 on the latest fiscal year.
 
 - Receita líq. · R$ 41,3 bi · 2025
 
@@ -39,11 +41,11 @@ AXIA3, AXIA5, AXIA6, AXIA7, ELET3, ELET5, ELET6 · CD_CVM 2437 · Emp. Adm. Part
 
 ## Setor elétrico — ANEEL · usinas (SIGA) e distribuidoras (SAMP) · atribuição pela composição societária (calc.)
 
-- Capacidade em controladas · 35.466 MW · 69 usinas ≥ 1 MW
+- Capacidade em controladas · 36.237 MW · 69 usinas ≥ 1 MW
 
-- Capacidade proporcional · 43.782 MW · inclui coligadas
+- Capacidade proporcional · 44.150 MW · inclui coligadas
 
-- Garantia física · 18.739 MWm · controladas
+- Garantia física · 18.946 MWm · controladas
 
 - Consumidores · — · distribuidoras controladas
 
@@ -71,11 +73,11 @@ AXIA3, AXIA5, AXIA6, AXIA7, ELET3, ELET5, ELET6 · CD_CVM 2437 · Emp. Adm. Part
 | Furnas | Hídrica | MG | 1.216 MW | 100,0% | 1.216 |
 | Sobradinho | Hídrica | BA | 1.050 MW | 100,0% | 1.050 |
 | Estreito (Luiz Carlos Barreto de Carvalho) | Hídrica | SP | 1.050 MW | 100,0% | 1.050 |
-| Paulo Afonso III | Hídrica | BA | 794 MW | 100,0% | 794 |
+| Três Irmãos | Hídrica | SP | 808 MW | 100,0% | 808 |
 
-15 de 94 usinas de 1 MW ou mais com participação do grupo.
+15 de 93 usinas de 1 MW ou mais com participação do grupo.
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

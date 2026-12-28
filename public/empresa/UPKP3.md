@@ -15,6 +15,8 @@ UPKP3 · CD_CVM 16624 · Emp. Adm. Part. - Energia Elétrica · RJ · DFP 14a ·
 
 > UPTICK PARTICIPACOES S.A. - EM LIQUIDAÇÃO (UPKP3) teve receita líquida de R$ 0 e lucro líquido de R$ 33,4 milhões no exercício de 2023 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2023, distribuiu R$ 28,0 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN UPTICK PARTICIPACOES S.A. - EM LIQUIDAÇÃO (UPKP3), a Brazilian listed company, reported net revenue of BRL 0 and net income of BRL 33.4 million in fiscal year 2023 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 0 · 2023
 
 - Lucro líq. · R$ 33,4 mi · 2023

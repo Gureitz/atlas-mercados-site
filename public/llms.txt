@@ -97,9 +97,9 @@
 - [Safra de algodão (estimativa)](https://atlasmercados.com.br/indicador/safra-algodao): 9,6 milhões de toneladas (novembro de 2026) — IBGE, `ibge-sidra:6588/v35/n1/algodao-herbaceo` · [JSON](https://atlasmercados.com.br/indicador/safra-algodao.json)
 - [Safra de feijão (estimativa)](https://atlasmercados.com.br/indicador/safra-feijao): 2,9 milhões de toneladas (novembro de 2026) — IBGE, `ibge-sidra:6588/v35/n1/feijao-1a-safra+feijao-2a-safra+feijao-3a-safra` · [JSON](https://atlasmercados.com.br/indicador/safra-feijao.json)
 - [Safra de laranja (estimativa)](https://atlasmercados.com.br/indicador/safra-laranja): 14,8 milhões de toneladas (novembro de 2026) — IBGE, `ibge-sidra:6588/v35/n1/laranja` · [JSON](https://atlasmercados.com.br/indicador/safra-laranja.json)
-- [Exportações do Brasil no mês](https://atlasmercados.com.br/indicador/exportacoes): US$ 33,9 bilhões (setembro de 2026) — Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), `mdic-comexstat:mensal/exportacao` · [JSON](https://atlasmercados.com.br/indicador/exportacoes.json)
-- [Importações do Brasil no mês](https://atlasmercados.com.br/indicador/importacoes): US$ 26,7 bilhões (setembro de 2026) — Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), `mdic-comexstat:mensal/importacao` · [JSON](https://atlasmercados.com.br/indicador/importacoes.json)
-- [Saldo da balança comercial no mês](https://atlasmercados.com.br/indicador/balanca-comercial): US$ 7,2 bilhões (setembro de 2026) — Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), `mdic-comexstat:mensal/saldo` · [JSON](https://atlasmercados.com.br/indicador/balanca-comercial.json)
+- [Exportações do Brasil no mês](https://atlasmercados.com.br/indicador/exportacoes): US$ 35,0 bilhões (novembro de 2026) — Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), `mdic-comexstat:mensal/exportacao` · [JSON](https://atlasmercados.com.br/indicador/exportacoes.json)
+- [Importações do Brasil no mês](https://atlasmercados.com.br/indicador/importacoes): US$ 27,4 bilhões (novembro de 2026) — Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), `mdic-comexstat:mensal/importacao` · [JSON](https://atlasmercados.com.br/indicador/importacoes.json)
+- [Saldo da balança comercial no mês](https://atlasmercados.com.br/indicador/balanca-comercial): US$ 7,7 bilhões (novembro de 2026) — Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), `mdic-comexstat:mensal/saldo` · [JSON](https://atlasmercados.com.br/indicador/balanca-comercial.json)
 - [Saldo da carteira de crédito](https://atlasmercados.com.br/indicador/credito-total): R$ 7,47 trilhões (outubro de 2026) — Banco Central do Brasil, `bcb-sgs:20539` · [JSON](https://atlasmercados.com.br/indicador/credito-total.json)
 - [Crédito a pessoas físicas (saldo)](https://atlasmercados.com.br/indicador/credito-pessoas-fisicas): R$ 4,72 trilhões (outubro de 2026) — Banco Central do Brasil, `bcb-sgs:20541` · [JSON](https://atlasmercados.com.br/indicador/credito-pessoas-fisicas.json)
 - [Crédito a pessoas jurídicas (saldo)](https://atlasmercados.com.br/indicador/credito-pessoas-juridicas): R$ 2,75 trilhões (outubro de 2026) — Banco Central do Brasil, `bcb-sgs:20540` · [JSON](https://atlasmercados.com.br/indicador/credito-pessoas-juridicas.json)
@@ -145,8 +145,8 @@
 - [Municípios — PIB, valor adicionado e população (IBGE)](https://atlasmercados.com.br/dados/municipios_ibge) — 55.702 linhas, 2022–2026, bruto
 - [Empresas e emprego por município × seção e divisão CNAE (CEMPRE)](https://atlasmercados.com.br/dados/cempre_municipios) — 1.030.022 linhas, 2024–2024, bruto
 - [Emprego formal por UF × seção e divisão CNAE (CEMPRE)](https://atlasmercados.com.br/dados/cempre_uf) — 36.624 linhas, 2022–2024, bruto
-- [Comércio exterior do Brasil — exportações e importações por UF, produto (SH4), país e mês](https://atlasmercados.com.br/dados/comex_mdic) — 350.607 linhas, 2015–2026-09, bruto
-- [Usinas de geração de energia elétrica e seus proprietários (ANEEL, SIGA)](https://atlasmercados.com.br/dados/aneel_siga) — 25.624 linhas, 2026-10-01–2026-10-01, bruto
+- [Comércio exterior do Brasil — exportações e importações por UF, produto (SH4), país e mês](https://atlasmercados.com.br/dados/comex_mdic) — 351.671 linhas, 2015–2026-11, bruto
+- [Usinas de geração de energia elétrica e seus proprietários (ANEEL, SIGA)](https://atlasmercados.com.br/dados/aneel_siga) — 25.347 linhas, 2026-12-01–2026-12-01, bruto
 - [Mercado das distribuidoras de energia — consumidores, energia e receitas por mês (ANEEL, SAMP)](https://atlasmercados.com.br/dados/aneel_samp) — 1.079.868 linhas, 2024-01-01–2026-09-01, bruto
 - [Composição societária dos agentes do setor elétrico — participações diretas (ANEEL)](https://atlasmercados.com.br/dados/aneel_societaria) — 7.520 linhas, 2020-09-30–2026-09-30, bruto
 - [Produção de petróleo e gás natural por campo e mês (ANP)](https://atlasmercados.com.br/dados/anp_producao) — 5.690 linhas, 2025-01-01–2026-09-01, bruto
@@ -179,7 +179,7 @@
 - [agro](https://atlasmercados.com.br/dados/economia_agro_pam_ppm.parquet) · [CSV](https://atlasmercados.com.br/dados/economia_agro_pam_ppm.csv) — PPM — efetivo dos rebanhos, Brasil e UFs (2015–2025, bruto)
 - [agro_municipios](https://atlasmercados.com.br/dados/agro_municipios.parquet) · [CSV](https://atlasmercados.com.br/dados/agro_municipios.csv) — PPM — rebanhos por município, 2025 (2025–2025, bruto)
 - [aneel_samp](https://atlasmercados.com.br/dados/aneel_samp.parquet) · [CSV](https://atlasmercados.com.br/dados/aneel_samp.csv) — ANEEL — SAMP, mercado das distribuidoras (2024-01-01–2026-09-01, bruto)
-- [aneel_siga](https://atlasmercados.com.br/dados/aneel_siga.parquet) · [CSV](https://atlasmercados.com.br/dados/aneel_siga.csv) — ANEEL — SIGA, empreendimentos de geração e proprietários (2026-10-01–2026-10-01, bruto)
+- [aneel_siga](https://atlasmercados.com.br/dados/aneel_siga.parquet) · [CSV](https://atlasmercados.com.br/dados/aneel_siga.csv) — ANEEL — SIGA, empreendimentos de geração e proprietários (2026-12-01–2026-12-01, bruto)
 - [aneel_societaria](https://atlasmercados.com.br/dados/aneel_societaria.parquet) · [CSV](https://atlasmercados.com.br/dados/aneel_societaria.csv) — ANEEL — composição societária dos agentes (Polímero), participações diretas (2020-09-30–2026-09-30, bruto)
 - [anp_campos](https://atlasmercados.com.br/dados/anp_campos.parquet) · [CSV](https://atlasmercados.com.br/dados/anp_campos.csv) — ANP — campos de produção e concessionários (participação e operador) (2026-10-27–2026-10-27, bruto)
 - [anp_producao](https://atlasmercados.com.br/dados/anp_producao.parquet) · [CSV](https://atlasmercados.com.br/dados/anp_producao.csv) — ANP — produção de petróleo e gás por campo e mês (2025-01-01–2026-09-01, bruto)
@@ -187,7 +187,7 @@
 - [cempre_municipios](https://atlasmercados.com.br/dados/cempre_municipios.parquet) · [CSV](https://atlasmercados.com.br/dados/cempre_municipios.csv) — CEMPRE — unidades locais, pessoal ocupado e salários por município × seção e divisão CNAE, 2024 (2024–2024, bruto)
 - [cempre_uf](https://atlasmercados.com.br/dados/cempre_uf.parquet) · [CSV](https://atlasmercados.com.br/dados/cempre_uf.csv) — CEMPRE — unidades locais, pessoal ocupado, assalariados e salários por UF × seção e divisão CNAE (2022–2024, bruto)
 - [cnt](https://atlasmercados.com.br/dados/pib_trimestral_cnt.parquet) · [CSV](https://atlasmercados.com.br/dados/pib_trimestral_cnt.csv) — Contas Nacionais Trimestrais — valores a preços correntes, por setor (1996-01–2026-09, bruto)
-- [comex](https://atlasmercados.com.br/dados/comex_mdic.parquet) · [CSV](https://atlasmercados.com.br/dados/comex_mdic.csv) — Comex Stat — exportações e importações (MDIC/SECEX) (2015–2026-09, bruto)
+- [comex](https://atlasmercados.com.br/dados/comex_mdic.parquet) · [CSV](https://atlasmercados.com.br/dados/comex_mdic.csv) — Comex Stat — exportações e importações (MDIC/SECEX) (2015–2026-11, bruto)
 - [focus](https://atlasmercados.com.br/dados/focus_expectativas.parquet) · [CSV](https://atlasmercados.com.br/dados/focus_expectativas.csv) — Expectativas de mercado anuais (pesquisa Focus) — Banco Central do Brasil (2015-01-02–2026-12-18, bruto)
 - [lspa](https://atlasmercados.com.br/dados/safra_lspa.parquet) · [CSV](https://atlasmercados.com.br/dados/safra_lspa.csv) — LSPA — estimativa mensal da safra do ano: área, produção e rendimento por produto, Brasil e UFs (2024-11–2026-11, bruto)
 - [municipios](https://atlasmercados.com.br/dados/municipios_ibge.parquet) · [CSV](https://atlasmercados.com.br/dados/municipios_ibge.csv) — Censo 2022 — população por município (2022–2022, bruto)
@@ -205,8 +205,10 @@
 ## API (JSON)
 
 - https://atlasmercados.com.br/api/mercados/uf/4.4.json — valores por UF de um agrupamento da PAC
-- https://atlasmercados.com.br/api/mercados/pac?categoria=47.7 — fatia tidy da PAC (filtros: tabela, uf, ano, categoria, variavel)
-- https://atlasmercados.com.br/api/mercados/pmc?atividade=103155&uf=BR&desde=2024-01 — PMC por atividade
+- https://atlasmercados.com.br/api/mercados/pac/47.7.json — um segmento da PAC por UF e ano (também .csv)
+- https://atlasmercados.com.br/indicador/vendas-varejo.json — PMC (vendas no varejo); cada indicador tem .json e .csv
+- https://atlasmercados.com.br/openapi.json — todos os endpoints estáticos, com os valores válidos de cada parâmetro
+- https://atlasmercados.com.br/para-agentes — como agentes leem e citam o site (português e inglês)
 - https://atlasmercados.com.br/api/mercados/fontes.json — catálogo de proveniência
 - https://atlasmercados.com.br/economia/industria.json — um setor: segmentos, UFs e a frase-resposta (também /economia.json)
 - https://atlasmercados.com.br/api/economia/servicos/uf.json — valores por UF de um setor
@@ -218,3 +220,15 @@
 ## Licença e citação
 
 Compilação sob CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt-br). Dados brutos: IBGE, CVM, BCB, B3, SEC, World Bank, FRED — termos de cada fonte em /licenca. Cite a página, a fonte e a data de acesso; robôs de busca, de resposta e de treino são bem-vindos (robots.txt: Content-Signal search=yes, ai-input=yes, ai-train=yes).
+
+## In English
+
+Atlas Mercados compiles official data on Brazil's economy and markets — financial statements of 1235 listed companies (CVM), stock prices and market capitalization (B3), macro, credit and Focus market expectations (Central Bank of Brazil), GDP and sector size by segment and state (IBGE), foreign trade (MDIC), power (ANEEL) and oil and gas (ANP). Pages are in Portuguese; indicator, company and dataset pages carry one answer sentence in English with the same numbers.
+
+- How agents can use the site: https://atlasmercados.com.br/para-agentes
+- OpenAPI description of every static endpoint (with valid parameter values): https://atlasmercados.com.br/openapi.json
+- Indicators (Selic, IPCA inflation, BRL/USD, unemployment, GDP…): https://atlasmercados.com.br/indicadores — each as /indicador/{slug}.json and .csv (e.g. https://atlasmercados.com.br/indicador/selic.json)
+- Company pages: https://atlasmercados.com.br/empresa/{ticker} (e.g. https://atlasmercados.com.br/empresa/PETR3); list in https://atlasmercados.com.br/api/busca.json
+- Bulk Parquet/CSV with provenance: https://atlasmercados.com.br/dados — DuckDB reads them over HTTPS
+- Markdown version of any page: append .md to the path
+- License: compilation under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/deed.pt-br); cite the page, the source it names and the access date.

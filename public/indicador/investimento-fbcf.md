@@ -11,6 +11,8 @@ IBGE · trimestral · 2º trimestre de 1996 a 3º trimestre de 2026 · 122 obser
 
 > A formação bruta de capital fixo (investimento) variou -0,7% no 3º trimestre de 2026 em relação ao trimestre anterior, com ajuste sazonal, segundo as Contas Nacionais Trimestrais do IBGE (SIDRA, tabela 5932); contra o mesmo trimestre do ano anterior, a variação foi de -0,4%, e no acumulado de quatro trimestres, de -1,0%. No 2º trimestre de 2026, a variação contra o trimestre anterior havia sido de 1,3%.
 
+EN Brazil's investment (gross fixed capital formation), change vs. previous quarter: -0.7% in Q3 2026, according to IBGE, Brazil's statistics office (SIDRA table 5932). A year earlier (Q3 2025): 1.3%.
+
 - Último · -0,7% · 3º trimestre de 2026
 
 - Anterior · 1,3% · 2º trimestre de 2026

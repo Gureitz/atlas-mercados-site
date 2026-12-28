@@ -1,0 +1,18 @@
+{
+ "versao": 1,
+ "usuarios": {
+  "admin": {
+   "sal": "c015b51408777c590bce863550949e5e",
+   "iteracoes": 300,
+   "papel": "admin",
+   "areas": {
+    "conta": "QU0xiPRzYNouK0sA6Czzzsr8lUCpuvkxZ_10DGtil0ddptdKz9EPbflNfMQlbgfRPwOt5O6p9RTPaYjwHjLwQgVpZeHAKgqKpwPl6F1ZO3uYbsO0HG5hgbDh_qlOtQ",
+    "admin": "QU0xfbgJW--nyc_7WkVHhkKF8HIh03RNcsBh2budpoFVeJBurYehOPa7Z8sDSkMPLdf92IiSFCXPJwztVTWuetJ01HjDR9DYbB0YFa7gDGxaWjrKlQB5I-q9WbY"
+   }
+  }
+ },
+ "paginas": {
+  "/conta": "conta",
+  "/admin/manutencao": "admin"
+ }
+}

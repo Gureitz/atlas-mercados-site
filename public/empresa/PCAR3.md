@@ -1,6 +1,6 @@
 ---
 title: COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO (PCAR3) — análise financeira | Atlas Mercados
-description: COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO (PCAR3) teve receita líquida de R$ 19,1 bilhões e prejuízo líquido de R$ 815,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 984,0 milhões, margem EBITDA de 5,1% sobre a receita. O valor de mercado era de R$ 1,9 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,90 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 17 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO (PCAR3) teve receita líquida de R$ 19,1 bilhões e prejuízo líquido de R$ 815,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 984,0 milhões, margem EBITDA de 5,1% sobre a receita. O valor de mercado era de R$ 1,9 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,90 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 17 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/PCAR3
 ---
 <!-- https://atlasmercados.com.br/empresa/PCAR3 — versão Markdown da página -->
@@ -13,7 +13,9 @@ PCAR3, PCAR4 · CD_CVM 14826 · Comércio (Atacado e Varejo) · SP · DFP 16a ·
 
 [Consolidado](https://atlasmercados.com.br/empresa/PCAR3?base=con) [Individual](https://atlasmercados.com.br/empresa/PCAR3?base=ind)
 
-> COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO (PCAR3) teve receita líquida de R$ 19,1 bilhões e prejuízo líquido de R$ 815,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 984,0 milhões, margem EBITDA de 5,1% sobre a receita. O valor de mercado era de R$ 1,9 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,90 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 17 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO (PCAR3) teve receita líquida de R$ 19,1 bilhões e prejuízo líquido de R$ 815,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 984,0 milhões, margem EBITDA de 5,1% sobre a receita. O valor de mercado era de R$ 1,9 bilhão em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,90 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 17 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+
+EN COMPANHIA BRASILEIRA DE DISTRIBUIÇÃO (PCAR3), a Brazilian listed company, reported net revenue of BRL 19.1 billion and a net loss of BRL 815.0 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 1.9 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/B of 0.90 on the latest fiscal year.
 
 - Receita líq. · R$ 19,1 bi · 2025
 
@@ -57,7 +59,7 @@ PCAR3, PCAR4 · CD_CVM 14826 · Comércio (Atacado e Varejo) · SP · DFP 16a ·
 | GPA - Loja1370 | Fóssil | SP | 1 MW | 100,0% | 1 |
 | GPA - Loja1382 | Fóssil | SP | 1 MW | 100,0% | 1 |
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

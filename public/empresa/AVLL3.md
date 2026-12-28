@@ -15,6 +15,8 @@ AVLL3 · CD_CVM 25275 · Construção Civil, Mat. Constr. e Decoração · SP ·
 
 > ALPHAVILLE S.A. (AVLL3) teve receita líquida de R$ 584,9 milhões e prejuízo líquido de R$ 105,5 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 137,7 milhões, margem EBITDA de 23,5% sobre a receita. O valor de mercado era de R$ 34,4 milhões em 17/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2019 a 2025.
 
+EN ALPHAVILLE S.A. (AVLL3), a Brazilian listed company, reported net revenue of BRL 584.9 million and a net loss of BRL 105.5 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 34.4 million on Dec 17, 2026 (B3 price × shares reported to CVM).
+
 - Receita líq. · R$ 584,9 mi · 2025
 
 - Lucro líq. · -R$ 105,5 mi · 2025

@@ -15,6 +15,8 @@ CCXC3 · CD_CVM 20184 · Emp. Adm. Part. - Extração Mineral · RJ · DFP 13a �
 
 > CCX CARVÃO DA COLOMBIA S.A. - EM LIQUIDAÇÃO (CCXC3) teve receita líquida de R$ 0 e prejuízo líquido de R$ 8,0 milhões no exercício de 2022 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2012 a 2022. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN CCX CARVÃO DA COLOMBIA S.A. - EM LIQUIDAÇÃO (CCXC3), a Brazilian listed company, reported net revenue of BRL 0 and a net loss of BRL 8.0 million in fiscal year 2022 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 0 · 2022
 
 - Lucro líq. · -R$ 8,0 mi · 2022

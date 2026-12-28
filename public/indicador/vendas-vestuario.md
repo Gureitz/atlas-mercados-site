@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > O volume de vendas de tecidos, vestuário e calçados variou -1,4% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de -0,8%. Um ano antes, até outubro de 2025, o acumulado era 3,3%.
 
+EN Brazil apparel and footwear sales volume, 12-month change: -1.4% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8882). A year earlier (October 2025): 3.3%.
+
 - Último · -1,4% · outubro de 2026
 
 - Anterior · -1,5% · setembro de 2026

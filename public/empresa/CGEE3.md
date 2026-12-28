@@ -15,6 +15,8 @@ CGEE3, CGEE4 · CD_CVM 27154 · Energia Elétrica · RS · DFP 5a · ITR 5a
 
 > COMPANHIA ESTADUAL DE GERAÇÃO DE ENERGIA ELÉTRICA - CEEE-G (CGEE3) teve receita líquida de R$ 364,0 milhões e prejuízo líquido de R$ 3,6 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 195,3 milhões, margem EBITDA de 53,6% sobre a receita. Em 2025, distribuiu R$ 296.000 em dividendos (DMPL). A série anual disponível vai de 2021 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN COMPANHIA ESTADUAL DE GERAÇÃO DE ENERGIA ELÉTRICA - CEEE-G (CGEE3), a Brazilian listed company, reported net revenue of BRL 364.0 million and a net loss of BRL 3.6 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 364,0 mi · 2025
 
 - Lucro líq. · -R$ 3,6 mi · 2025

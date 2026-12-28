@@ -15,6 +15,8 @@ SEDU3 · CD_CVM 22551 · Gráficas e Editoras · SP · DFP 9a · ITR 9a
 
 > SOMOS EDUCAÇÃO S.A. (SEDU3) teve receita líquida de R$ 1,9 bilhão e prejuízo líquido de R$ 398,4 milhões no exercício de 2018 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 56,1 milhões, margem EBITDA de -3,0% sobre a receita. A série anual disponível vai de 2010 a 2018. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN SOMOS EDUCAÇÃO S.A. (SEDU3), a Brazilian listed company, reported net revenue of BRL 1.9 billion and a net loss of BRL 398.4 million in fiscal year 2018 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 1,9 bi · 2018
 
 - Lucro líq. · -R$ 398,4 mi · 2018

@@ -15,6 +15,8 @@ IVPR3, IVPR4 · CD_CVM 18775 · Emp. Adm. Part. - Serviços Transporte e Logíst
 
 > INVESTIMENTOS E PARTICIP EM INFRA SA INVEPAR (IVPR3) teve receita líquida de R$ 3,8 bilhões e lucro líquido de R$ 741,5 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 3,0 bilhões, margem EBITDA de 79,8% sobre a receita. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN INVESTIMENTOS E PARTICIP EM INFRA SA INVEPAR (IVPR3), a Brazilian listed company, reported net revenue of BRL 3.8 billion and net income of BRL 741.5 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 3,8 bi · 2025
 
 - Lucro líq. · R$ 741,5 mi · 2025

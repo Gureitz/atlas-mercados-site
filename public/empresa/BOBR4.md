@@ -15,6 +15,8 @@ BOBR4, BOBR3 · CD_CVM 12190 · Farmacêutico e Higiene · SP · DFP 16a · ITR 
 
 > BOMBRIL S.A. - EM RECUPERAÇÃO JUDICIAL (BOBR4) teve receita líquida de R$ 1,7 bilhão e lucro líquido de R$ 68,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 215,5 milhões, margem EBITDA de 12,5% sobre a receita. O valor de mercado era de R$ 325,6 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 4,8 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN BOMBRIL S.A. - EM RECUPERAÇÃO JUDICIAL (BOBR4), a Brazilian listed company, reported net revenue of BRL 1.7 billion and net income of BRL 68.0 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 325.6 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 4.8 on the latest fiscal year.
+
 - Receita líq. · R$ 1,7 bi · 2025
 
 - Lucro líq. · R$ 68,0 mi · 2025

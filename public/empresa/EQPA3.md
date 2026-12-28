@@ -1,6 +1,6 @@
 ---
 title: EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3) — análise financeira | Atlas Mercados
-description: EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3) teve receita líquida de R$ 12,2 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 10,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,4 e P/VPA de 1,93 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 14 MW de potência fiscalizada (SIGA, 01/10/2026) e a distribuidora controlada atendia 3,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3) teve receita líquida de R$ 12,2 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 10,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,4 e P/VPA de 1,93 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 14 MW de potência fiscalizada (SIGA, 01/12/2026) e a distribuidora controlada atendia 3,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/EQPA3
 ---
 <!-- https://atlasmercados.com.br/empresa/EQPA3 — versão Markdown da página -->
@@ -13,7 +13,9 @@ EQPA3, EQPA5, CELP3, CELP5, CELP6, CELP7 · CD_CVM 18309 · Energia Elétrica ·
 
 [Consolidado](https://atlasmercados.com.br/empresa/EQPA3?base=con) [Individual](https://atlasmercados.com.br/empresa/EQPA3?base=ind)
 
-> EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3) teve receita líquida de R$ 12,2 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 10,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,4 e P/VPA de 1,93 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 14 MW de potência fiscalizada (SIGA, 01/10/2026) e a distribuidora controlada atendia 3,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3) teve receita líquida de R$ 12,2 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 10,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,4 e P/VPA de 1,93 sobre o último exercício. Em 2025, distribuiu R$ 1,4 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 14 MW de potência fiscalizada (SIGA, 01/12/2026) e a distribuidora controlada atendia 3,1 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+
+EN EQUATORIAL PARÁ DISTRIBUIDORA DE ENERGIA S.A. (EQPA3), a Brazilian listed company, reported net revenue of BRL 12.2 billion and net income of BRL 1.6 billion in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 10.0 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 6.4 and P/B of 1.93 on the latest fiscal year.
 
 - Receita líq. · R$ 12,2 bi · 2025
 
@@ -53,7 +55,7 @@ EQPA3, EQPA5, CELP3, CELP5, CELP6, CELP7 · CD_CVM 18309 · Energia Elétrica ·
 |---|---|---|---|---|
 | EQUATORIAL PA EQUATORIAL PARA DISTRIBUIDORA DE ENERGIA | 100,0% | 3.105.340 | 10.131 GWh | 08/2026 |
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

@@ -1,6 +1,6 @@
 ---
 title: ENEVA S.A. (ENEV3) — análise financeira | Atlas Mercados
-description: ENEVA S.A. (ENEV3) teve receita líquida de R$ 18,4 bilhões e lucro líquido de R$ 1,7 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 6,5 bilhões, margem EBITDA de 35,3% sobre a receita. O valor de mercado era de R$ 52,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 45,5 e P/VPA de 2,65 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 6,3 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site. Pela participação nos contratos dos campos, produziu em média 38,2 mil de barris de óleo equivalente por dia de 10/2025 a 09/2026 (0,3 mil de barris de petróleo e 6,03 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
+description: ENEVA S.A. (ENEV3) teve receita líquida de R$ 18,4 bilhões e lucro líquido de R$ 1,7 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 6,5 bilhões, margem EBITDA de 35,3% sobre a receita. O valor de mercado era de R$ 52,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 45,5 e P/VPA de 2,65 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 6,3 GW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site. Pela participação nos contratos dos campos, produziu em média 38,2 mil de barris de óleo equivalente por dia de 10/2025 a 09/2026 (0,3 mil de barris de petróleo e 6,03 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
 url: https://atlasmercados.com.br/empresa/ENEV3
 ---
 <!-- https://atlasmercados.com.br/empresa/ENEV3 — versão Markdown da página -->
@@ -13,7 +13,9 @@ ENEV3 · CD_CVM 21237 · Energia Elétrica · RJ · DFP 16a · ITR 16a · últim
 
 [Consolidado](https://atlasmercados.com.br/empresa/ENEV3?base=con) [Individual](https://atlasmercados.com.br/empresa/ENEV3?base=ind)
 
-> ENEVA S.A. (ENEV3) teve receita líquida de R$ 18,4 bilhões e lucro líquido de R$ 1,7 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 6,5 bilhões, margem EBITDA de 35,3% sobre a receita. O valor de mercado era de R$ 52,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 45,5 e P/VPA de 2,65 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 6,3 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site. Pela participação nos contratos dos campos, produziu em média 38,2 mil de barris de óleo equivalente por dia de 10/2025 a 09/2026 (0,3 mil de barris de petróleo e 6,03 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
+> ENEVA S.A. (ENEV3) teve receita líquida de R$ 18,4 bilhões e lucro líquido de R$ 1,7 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 6,5 bilhões, margem EBITDA de 35,3% sobre a receita. O valor de mercado era de R$ 52,6 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 45,5 e P/VPA de 2,65 sobre o último exercício. A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 6,3 GW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site. Pela participação nos contratos dos campos, produziu em média 38,2 mil de barris de óleo equivalente por dia de 10/2025 a 09/2026 (0,3 mil de barris de petróleo e 6,03 milhões de m³ de gás por dia), segundo a produção por poço e a relação de concessionários da ANP — produção total do poço, cálculo do site.
+
+EN ENEVA S.A. (ENEV3), a Brazilian listed company, reported net revenue of BRL 18.4 billion and net income of BRL 1.7 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 52.6 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 45.5 and P/B of 2.65 on the latest fiscal year.
 
 - Receita líq. · R$ 18,4 bi · 2025
 
@@ -39,9 +41,9 @@ ENEV3 · CD_CVM 21237 · Energia Elétrica · RJ · DFP 16a · ITR 16a · últim
 
 ## Setor elétrico — ANEEL · usinas (SIGA) e distribuidoras (SAMP) · atribuição pela composição societária (calc.)
 
-- Capacidade em controladas · 6.332 MW · 28 usinas ≥ 1 MW
+- Capacidade em controladas · 6.337 MW · 28 usinas ≥ 1 MW
 
-- Capacidade proporcional · 5.968 MW · inclui coligadas
+- Capacidade proporcional · 6.117 MW · inclui coligadas
 
 - Garantia física · 2.720 MWm · controladas
 
@@ -52,15 +54,15 @@ ENEV3 · CD_CVM 21237 · Energia Elétrica · RJ · DFP 16a · ITR 16a · últim
 | Usina (maiores pela fatia do grupo) | Fonte | UF | Potência da usina | Participação efetiva | MW proporcionais |
 |---|---|---|---|---|---|
 | Porto de Sergipe I | Fóssil | SE | 1.593 MW | 100,0% | 1.593 |
-| Maranhão III | Fóssil | MA | 519 MW | 82,9% | 430 |
+| Maranhão III | Fóssil | MA | 519 MW | 100,0% | 519 |
 | Azulão | Fóssil | AM | 362 MW | 100,0% | 362 |
 | Porto do Itaqui (Antiga Termomaranhão) | Fóssil | MA | 360 MW | 100,0% | 360 |
 | Porto do Pecém II | Fóssil | CE | 360 MW | 100,0% | 360 |
 | Parnaíba V (Antiga Parnaíba 5A e 5B) | Fóssil | MA | 365 MW | 82,9% | 303 |
 | Maranhão IV (Antiga MC2 Joinville) | Fóssil | MA | 338 MW | 82,9% | 280 |
 | Maranhão V (Antiga MC2 João Neiva) | Fóssil | MA | 338 MW | 82,9% | 280 |
+| MC2 Nova Venécia 2 | Fóssil | MA | 270 MW | 100,0% | 270 |
 | Luiz Oscar Rodrigues de Melo (Antiga Linhares) | Fóssil | ES | 240 MW | 100,0% | 240 |
-| MC2 Nova Venécia 2 | Fóssil | MA | 265 MW | 82,9% | 220 |
 | Viana | Fóssil | ES | 175 MW | 100,0% | 175 |
 | Geramar II (Antiga Nova Olinda) | Fóssil | MA | 166 MW | 100,0% | 166 |
 | Geramar I (Antiga Tocantinópolis) | Fóssil | MA | 166 MW | 100,0% | 166 |
@@ -69,7 +71,7 @@ ENEV3 · CD_CVM 21237 · Energia Elétrica · RJ · DFP 16a · ITR 16a · últim
 
 15 de 47 usinas de 1 MW ou mais com participação do grupo.
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 ## Produção de petróleo e gás — ANP · produção por poço × participação nos contratos (calc.) · 10/2025 a 09/2026
 

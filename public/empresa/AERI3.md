@@ -15,6 +15,8 @@ AERI3 · CD_CVM 25283 · Máquinas, Equipamentos, Veículos e Peças · CE · DF
 
 > AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A. (AERI3) teve receita líquida de R$ 746,0 milhões e prejuízo líquido de R$ 901,2 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 414,0 milhões, margem EBITDA de -55,5% sobre a receita. O valor de mercado era de R$ 93,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2019 a 2025.
 
+EN AERIS IND. E COM. DE EQUIP. PARA GER. DE ENG. S.A. (AERI3), a Brazilian listed company, reported net revenue of BRL 746.0 million and a net loss of BRL 901.2 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 93.8 million on Dec 23, 2026 (B3 price × shares reported to CVM).
+
 - Receita líq. · R$ 746,0 mi · 2025
 
 - Lucro líq. · -R$ 901,2 mi · 2025

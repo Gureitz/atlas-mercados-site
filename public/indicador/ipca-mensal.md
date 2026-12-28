@@ -11,6 +11,8 @@ IBGE · mensal · janeiro de 2015 a novembro de 2026 · 143 observações · col
 
 > O IPCA de novembro de 2026 foi de 0,36%, segundo o IBGE (série 433 do SGS do Banco Central). Em outubro de 2026 havia sido 0,14%; em novembro de 2025, 0,18%.
 
+EN Brazil's IPCA consumer inflation, monthly: 0.36% in November 2026, according to IBGE, Brazil's statistics office, via the Central Bank of Brazil (SGS series 433). A year earlier (November 2025): 0.18%.
+
 - Último · 0,36% · novembro de 2026
 
 - Anterior · 0,14% · outubro de 2026

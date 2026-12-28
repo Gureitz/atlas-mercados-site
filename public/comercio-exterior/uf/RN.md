@@ -58,7 +58,7 @@ Comércio exterior do Rio Grande do Norte
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 1,0 bi | US$ 341,4 mi | jan–set |
+| 2026 | US$ 1,4 bi | US$ 420,6 mi | jan–nov |
 | 2025 | US$ 1,1 bi | US$ 436,7 mi | ano |
 | 2024 | US$ 1,1 bi | US$ 595,4 mi | ano |
 | 2023 | US$ 781,4 mi | US$ 687,9 mi | ano |

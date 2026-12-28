@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2011 a outubro de 2026 · 190 ob
 
 > O saldo da carteira de crédito a pessoas jurídicas era de R$ 2,75 trilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20540); um ano antes, em outubro de 2025, era de R$ 2,60 trilhões.
 
+EN Credit to companies (outstanding): BRL 2.75 trillion in October 2026, according to the Central Bank of Brazil (SGS series 20540). A year earlier (October 2025): BRL 2.60 trillion.
+
 - Último · R$ 2,75 trilhões · outubro de 2026
 
 - Anterior · R$ 2,75 trilhões · setembro de 2026

@@ -15,6 +15,8 @@ PTNT3, PTNT4 · CD_CVM 9539 · Têxtil e Vestuário · RS · DFP 16a · ITR 16a 
 
 > PETTENATI S.A. INDUSTRIA TEXTIL (PTNT3) teve receita líquida de R$ 815,1 milhões e lucro líquido de R$ 36,6 milhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 313,9 milhões em 27/05/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,7 e P/VPA de 0,91 sobre o último exercício. Em 2026, distribuiu R$ 6,9 milhões em dividendos (DMPL). A série anual disponível vai de 2011 a 2026. Não teve negociação na B3 nos últimos 90 dias (último pregão em 27/05/2026, segundo o COTAHIST).
 
+EN PETTENATI S.A. INDUSTRIA TEXTIL (PTNT3), a Brazilian listed company, reported net revenue of BRL 815.1 million and net income of BRL 36.6 million in fiscal year 2026 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 313.9 million on May 27, 2026 (B3 price × shares reported to CVM), with P/E of 13.7 and P/B of 0.91 on the latest fiscal year.
+
 - Receita líq. · R$ 815,1 mi · 2026
 
 - Lucro líq. · R$ 36,6 mi · 2026

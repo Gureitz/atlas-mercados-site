@@ -15,6 +15,8 @@ BMGB4, BMGB11 · CD_CVM 24600 · Bancos · SP · DFP 9a · ITR 9a · último pre
 
 > BANCO BMG S/A (BMGB4) teve receitas da intermediação financeira de R$ 8,7 bilhões e lucro líquido de R$ 587,3 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,2 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 5,5 e P/VPA de 0,69 sobre o último exercício. Em 2025, distribuiu R$ 323,6 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2017 a 2025.
 
+EN BANCO BMG S/A (BMGB4), a Brazilian listed company, reported financial intermediation revenue of BRL 8.7 billion and net income of BRL 587.3 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 3.2 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 5.5 and P/B of 0.69 on the latest fiscal year.
+
 - Receita líq. · R$ 8,7 bi · 2025
 
 - Lucro líq. · R$ 587,3 mi · 2025

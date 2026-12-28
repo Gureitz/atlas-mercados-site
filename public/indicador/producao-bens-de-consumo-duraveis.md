@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > A produção de bens de consumo duráveis variou -2,6% em outubro de 2026 em relação ao mês anterior, com ajuste sazonal, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8887); contra o mesmo mês do ano anterior, a variação foi de -2,9%, e no acumulado de 12 meses, de 0,8%.
 
+EN Brazil's durable consumer goods output, change vs. previous month: -2.6% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8887). A year earlier (October 2025): 3.6%.
+
 - Último · -2,6% · outubro de 2026
 
 - Anterior · 0,5% · setembro de 2026

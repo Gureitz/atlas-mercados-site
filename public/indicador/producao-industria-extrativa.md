@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > A produção da indústria extrativa variou -0,3% em outubro de 2026 em relação ao mês anterior, com ajuste sazonal, segundo a Pesquisa Industrial Mensal – Produção Física (PIM-PF) do IBGE (SIDRA, tabela 8888); contra o mesmo mês do ano anterior, a variação foi de 1,6%, e no acumulado de 12 meses, de 5,5%.
 
+EN Brazil's mining and extraction output, change vs. previous month: -0.3% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8888). A year earlier (October 2025): 3.7%.
+
 - Último · -0,3% · outubro de 2026
 
 - Anterior · 1,6% · setembro de 2026

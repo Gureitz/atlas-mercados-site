@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2011 a outubro de 2026 · 190 ob
 
 > O saldo da carteira de crédito do sistema financeiro equivalia a 55,18% do PIB em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20622); um ano antes, em outubro de 2025, era 54,72% do PIB.
 
+EN Credit as a share of GDP: 55.18% of GDP in October 2026, according to the Central Bank of Brazil (SGS series 20622). A year earlier (October 2025): 54.72% of GDP.
+
 - Último · 55,18% do PIB · outubro de 2026
 
 - Anterior · 55,19% do PIB · setembro de 2026

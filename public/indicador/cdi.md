@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2015 a dezembro de 2026 · 144 o
 
 > O CDI acumulou 0,97% em novembro de 2026, segundo o Banco Central do Brasil (SGS, série 4391). Em novembro de 2025 havia acumulado 1,05%. No mês em curso, o acumulado parcial até a coleta de 28/12/2026 é 0,87%.
 
+EN CDI interbank rate, accumulated in the month: 0.97% in November 2026, according to the Central Bank of Brazil (SGS series 4391). A year earlier (November 2025): 1.05%.
+
 - Último (parcial) · 0,87% · dezembro de 2026
 
 - Anterior · 0,97% · novembro de 2026

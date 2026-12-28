@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · março de 2011 a outubro de 2026 · 188 obs
 
 > As concessões de crédito (novas operações contratadas no sistema financeiro) somaram R$ 703,9 bilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20631); em outubro de 2025, haviam somado R$ 691,7 bilhões.
 
+EN New credit operations in the month: BRL 703.9 billion in October 2026, according to the Central Bank of Brazil (SGS series 20631). A year earlier (October 2025): BRL 691.7 billion.
+
 - Último · R$ 703,9 bilhões · outubro de 2026
 
 - Anterior · R$ 735,4 bilhões · setembro de 2026

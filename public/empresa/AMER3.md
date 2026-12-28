@@ -15,6 +15,8 @@ AMER3, BTOW3 · CD_CVM 20990 · Comércio (Atacado e Varejo) · RJ · DFP 16a ·
 
 > AMERICANAS S.A. - EM RECUPERAÇÃO JUDICIAL (AMER3) teve receita líquida de R$ 12,3 bilhões e prejuízo líquido de R$ 271,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 1,1 bilhão, margem EBITDA de 9,3% sobre a receita. O valor de mercado era de R$ 696,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 0,15 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN AMERICANAS S.A. - EM RECUPERAÇÃO JUDICIAL (AMER3), a Brazilian listed company, reported net revenue of BRL 12.3 billion and a net loss of BRL 271.0 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 696.9 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/B of 0.15 on the latest fiscal year.
+
 - Receita líq. · R$ 12,3 bi · 2025
 
 - Lucro líq. · -R$ 271,0 mi · 2025

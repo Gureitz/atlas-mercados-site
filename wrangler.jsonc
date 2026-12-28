@@ -1,9 +1,25 @@
 {
   "name": "atlas-mercados-site",
-  "compatibility_date": "2026-10-01",
+  "main": "worker/entry.py",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": [
+    "python_workers",
+    "disable_python_external_sdk"
+  ],
   "assets": {
     "directory": "./public",
+    "binding": "ASSETS",
     "html_handling": "drop-trailing-slash",
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    "run_worker_first": [
+      "/entrar",
+      "/entrar/*",
+      "/sair",
+      "/conta",
+      "/conta/*",
+      "/admin",
+      "/admin/*",
+      "/_cofre/*"
+    ]
   }
 }

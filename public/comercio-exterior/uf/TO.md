@@ -58,7 +58,7 @@ Comércio exterior do Tocantins
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 2,6 bi | US$ 302,7 mi | jan–set |
+| 2026 | US$ 3,0 bi | US$ 385,3 mi | jan–nov |
 | 2025 | US$ 3,0 bi | US$ 348,1 mi | ano |
 | 2024 | US$ 2,5 bi | US$ 125,9 mi | ano |
 | 2023 | US$ 3,0 bi | US$ 271,9 mi | ano |

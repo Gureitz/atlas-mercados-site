@@ -15,6 +15,8 @@ PSSA3 · CD_CVM 16659 · Seguradoras e Corretoras · SP · DFP 16a · ITR 16a ·
 
 > PORTO SEGURO SA (PSSA3) teve receitas operacionais de R$ 40,9 bilhões e lucro líquido de R$ 3,4 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 25,8 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,6 e P/VPA de 1,64 sobre o último exercício. Em 2025, distribuiu R$ 1,5 bilhão em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN PORTO SEGURO SA (PSSA3), a Brazilian listed company, reported operating revenue of BRL 40.9 billion and net income of BRL 3.4 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 25.8 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 7.6 and P/B of 1.64 on the latest fiscal year.
+
 - Receita líq. · R$ 40,9 bi · 2025
 
 - Lucro líq. · R$ 3,4 bi · 2025

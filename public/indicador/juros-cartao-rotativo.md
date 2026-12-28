@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · março de 2011 a outubro de 2026 · 188 obs
 
 > A taxa média de juros das novas operações de crédito do cartão de crédito rotativo de pessoas físicas foi de 445,99% ao ano em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 22022); um ano antes, em outubro de 2025, era de 447,09% ao ano.
 
+EN Revolving credit card rate: 445.99% per year in October 2026, according to the Central Bank of Brazil (SGS series 22022). A year earlier (October 2025): 447.09% per year.
+
 - Último · 445,99% ao ano · outubro de 2026
 
 - Anterior · 451,57% ao ano · setembro de 2026

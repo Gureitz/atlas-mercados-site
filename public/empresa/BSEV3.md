@@ -15,6 +15,8 @@ BSEV3 · CD_CVM 22845 · Agricultura (Açúcar, Álcool e Cana) · SP · DFP 10a
 
 > BIOSEV S.A. (BSEV3) teve receita líquida de R$ 10,3 bilhões e lucro líquido de R$ 163,0 milhões no exercício de 2021 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2012 a 2021. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN BIOSEV S.A. (BSEV3), a Brazilian listed company, reported net revenue of BRL 10.3 billion and net income of BRL 163.0 million in fiscal year 2021 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 10,3 bi · 2021
 
 - Lucro líq. · R$ 163,0 mi · 2021

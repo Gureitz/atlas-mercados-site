@@ -11,6 +11,8 @@ IBGE · mensal · janeiro de 2015 a dezembro de 2026 · 144 observações · col
 
 > O IPCA-15 de dezembro de 2026 foi de 0,67%, segundo o IBGE (série 7478 do SGS do Banco Central). Em novembro de 2026 havia sido 0,22%.
 
+EN Brazil's IPCA-15 consumer inflation, monthly: 0.67% in December 2026, according to IBGE, Brazil's statistics office, via the Central Bank of Brazil (SGS series 7478). A year earlier (December 2025): 0.25%.
+
 - Último · 0,67% · dezembro de 2026
 
 - Anterior · 0,22% · novembro de 2026

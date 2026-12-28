@@ -15,6 +15,8 @@ FRTA3 · CD_CVM 19658 · Agricultura (Açúcar, Álcool e Cana) · SC · DFP 14a
 
 > MASSA FALIDA DE POMIFRUTAS S/A (FRTA3) teve receita líquida de R$ 7,5 milhões e prejuízo líquido de R$ 5,4 milhões no exercício de 2023 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 1,0 milhão, margem EBITDA de -13,6% sobre a receita. A série anual disponível vai de 2010 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN MASSA FALIDA DE POMIFRUTAS S/A (FRTA3), a Brazilian listed company, reported net revenue of BRL 7.5 million and a net loss of BRL 5.4 million in fiscal year 2023 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 7,5 mi · 2023
 
 - Lucro líq. · -R$ 5,4 mi · 2023

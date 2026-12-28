@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > O volume dos serviços profissionais, administrativos e complementares variou 0,5% em outubro de 2026 contra o mesmo mês do ano anterior, segundo a Pesquisa Mensal de Serviços (PMS) do IBGE (SIDRA, tabela 8688); no acumulado de 12 meses, a variação foi de 2,6%. Um ano antes, em outubro de 2025, a variação contra o mesmo mês era de 0,3%.
 
+EN Brazil's professional and administrative services, change vs. same month a year earlier: 0.5% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8688). A year earlier (October 2025): 0.3%.
+
 - Último · 0,5% · outubro de 2026
 
 - Anterior · 2,8% · setembro de 2026

@@ -1,6 +1,6 @@
 ---
 title: RAÍZEN S.A. (RAIZ4) — análise financeira | Atlas Mercados
-description: RAÍZEN S.A. (RAIZ4) teve receita líquida de R$ 225,8 bilhões e prejuízo líquido de R$ 27,1 bilhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,1 bilhões em 30/10/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,3 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: RAÍZEN S.A. (RAIZ4) teve receita líquida de R$ 225,8 bilhões e prejuízo líquido de R$ 27,1 bilhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,1 bilhões em 30/10/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,4 GW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/RAIZ4
 ---
 <!-- https://atlasmercados.com.br/empresa/RAIZ4 — versão Markdown da página -->
@@ -13,7 +13,9 @@ RAIZ4 · CD_CVM 25917 · Comércio (Atacado e Varejo) · RJ · DFP 7a · ITR 7a 
 
 [Consolidado](https://atlasmercados.com.br/empresa/RAIZ4?base=con) [Individual](https://atlasmercados.com.br/empresa/RAIZ4?base=ind)
 
-> RAÍZEN S.A. (RAIZ4) teve receita líquida de R$ 225,8 bilhões e prejuízo líquido de R$ 27,1 bilhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,1 bilhões em 30/10/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,3 GW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> RAÍZEN S.A. (RAIZ4) teve receita líquida de R$ 225,8 bilhões e prejuízo líquido de R$ 27,1 bilhões no exercício de 2026 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 3,1 bilhões em 30/10/2026 (cotação da B3 × ações informadas à CVM). A série anual disponível vai de 2020 a 2026. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 1,4 GW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+
+EN RAÍZEN S.A. (RAIZ4), a Brazilian listed company, reported net revenue of BRL 225.8 billion and a net loss of BRL 27.1 billion in fiscal year 2026 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 3.1 billion on Oct 30, 2026 (B3 price × shares reported to CVM).
 
 - Receita líq. · R$ 225,8 bi · 2026
 
@@ -39,9 +41,9 @@ RAIZ4 · CD_CVM 25917 · Comércio (Atacado e Varejo) · RJ · DFP 7a · ITR 7a 
 
 ## Setor elétrico — ANEEL · usinas (SIGA) e distribuidoras (SAMP) · atribuição pela composição societária (calc.)
 
-- Capacidade em controladas · 1.325 MW · 29 usinas ≥ 1 MW
+- Capacidade em controladas · 1.366 MW · 30 usinas ≥ 1 MW
 
-- Capacidade proporcional · 1.380 MW · inclui coligadas
+- Capacidade proporcional · 1.421 MW · inclui coligadas
 
 - Garantia física · 210 MWm · controladas
 
@@ -52,10 +54,10 @@ RAIZ4 · CD_CVM 25917 · Comércio (Atacado e Varejo) · RJ · DFP 7a · ITR 7a 
 | Usina (maiores pela fatia do grupo) | Fonte | UF | Potência da usina | Participação efetiva | MW proporcionais |
 |---|---|---|---|---|---|
 | Barra Bioenergia | Biomassa | SP | 136 MW | 100,0% | 136 |
+| Vale do Rosário | Biomassa | SP | 124 MW | 100,0% | 124 |
 | Caarapó | Biomassa | MS | 114 MW | 100,0% | 114 |
 | Bonfim | Biomassa | SP | 111 MW | 100,0% | 111 |
 | Jataí | Biomassa | GO | 105 MW | 100,0% | 105 |
-| Vale do Rosário | Biomassa | SP | 97 MW | 100,0% | 97 |
 | LDC Bioenergia Lagoa da Prata (Antiga Louis Dreyfus Lagoa da Prata) | Biomassa | MG | 85 MW | 100,0% | 85 |
 | Gasa | Biomassa | SP | 78 MW | 100,0% | 78 |
 | Ipaussu Bioenergia | Biomassa | SP | 76 MW | 100,0% | 76 |
@@ -67,9 +69,9 @@ RAIZ4 · CD_CVM 25917 · Comércio (Atacado e Varejo) · RJ · DFP 7a · ITR 7a 
 | Maracaí | Biomassa | SP | 47 MW | 100,0% | 47 |
 | Tarumã (Antiga Nova América) | Biomassa | SP | 28 MW | 100,0% | 28 |
 
-15 de 33 usinas de 1 MW ou mais com participação do grupo.
+15 de 34 usinas de 1 MW ou mais com participação do grupo.
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

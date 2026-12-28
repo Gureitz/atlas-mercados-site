@@ -15,6 +15,8 @@ MMAQ3, MMAQ4 · CD_CVM 8818 · Máquinas, Equipamentos, Veículos e Peças · MG
 
 > MINASMAQUINAS SA (MMAQ3) teve receita líquida de R$ 1,3 bilhão e lucro líquido de R$ 41,1 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 53,3 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos 90 dias (último pregão em 10/01/2025, segundo o COTAHIST).
 
+EN MINASMAQUINAS SA (MMAQ3), a Brazilian listed company, reported net revenue of BRL 1.3 billion and net income of BRL 41.1 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 1,3 bi · 2025
 
 - Lucro líq. · R$ 41,1 mi · 2025

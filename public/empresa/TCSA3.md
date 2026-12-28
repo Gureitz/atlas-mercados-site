@@ -15,6 +15,8 @@ TCSA3 · CD_CVM 20435 · Construção Civil, Mat. Constr. e Decoração · SP ·
 
 > TECNISA S/A (TCSA3) teve receita líquida de R$ 214,5 milhões e prejuízo líquido de R$ 100,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de -R$ 10,5 milhões, margem EBITDA de -4,9% sobre a receita. O valor de mercado era de R$ 438,8 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 1,54 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN TECNISA S/A (TCSA3), a Brazilian listed company, reported net revenue of BRL 214.5 million and a net loss of BRL 100.1 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 438.8 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/B of 1.54 on the latest fiscal year.
+
 - Receita líq. · R$ 214,5 mi · 2025
 
 - Lucro líq. · -R$ 100,1 mi · 2025

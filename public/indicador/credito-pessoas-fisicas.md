@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2011 a outubro de 2026 · 190 ob
 
 > O saldo da carteira de crédito a pessoas físicas era de R$ 4,72 trilhões em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20541); um ano antes, em outubro de 2025, era de R$ 4,33 trilhões.
 
+EN Credit to households (outstanding): BRL 4.72 trillion in October 2026, according to the Central Bank of Brazil (SGS series 20541). A year earlier (October 2025): BRL 4.33 trillion.
+
 - Último · R$ 4,72 trilhões · outubro de 2026
 
 - Anterior · R$ 4,69 trilhões · setembro de 2026

@@ -15,6 +15,8 @@ MSRO3 · CD_CVM 23612 · Serviços Transporte e Logística · SP · DFP 12a · I
 
 > MAESTRO LOCADORA DE VEÍCULOS S.A. (MSRO3) teve receita líquida de R$ 110,5 milhões e prejuízo líquido de R$ 10,9 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2024, distribuiu R$ 427.000 em dividendos (DMPL). A série anual disponível vai de 2014 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN MAESTRO LOCADORA DE VEÍCULOS S.A. (MSRO3), a Brazilian listed company, reported net revenue of BRL 110.5 million and a net loss of BRL 10.9 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 110,5 mi · 2025
 
 - Lucro líq. · -R$ 10,9 mi · 2025

@@ -11,6 +11,8 @@ Banco Central do Brasil · dado oficial como publicado · credito_bcb
 
 > Banco Central do Brasil — crédito: saldos, juros, inadimplência e concessões: 3.784 linhas, de 2011-01-01 a 2026-10-01, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Central Bank of Brazil — credit balances, interest rates, delinquency and new loans: 3,784 rows, from 2011-01-01 to 2026-10-01, in Parquet and CSV (official data as published, source: the Central Bank of Brazil), collected on Dec 28, 2026.
+
 - Linhas · 3.784 · 6 colunas
 
 - Período · 2011-01-01 – 2026-10-01 · cobertura temporal

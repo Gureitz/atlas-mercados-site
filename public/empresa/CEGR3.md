@@ -15,6 +15,8 @@ CEGR3 · CD_CVM 16616 · Saneamento, Serv. Água e Gás · RJ · DFP 16a · ITR 
 
 > CIA. DISTRIB. DE GÁS DO RIO DE JANEIRO (CEGR3) teve receita líquida de R$ 4,8 bilhões e lucro líquido de R$ 615,3 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 169,1 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN CIA. DISTRIB. DE GÁS DO RIO DE JANEIRO (CEGR3), a Brazilian listed company, reported net revenue of BRL 4.8 billion and net income of BRL 615.3 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 4,8 bi · 2025
 
 - Lucro líq. · R$ 615,3 mi · 2025

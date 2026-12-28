@@ -1,6 +1,6 @@
 ---
 title: CIA ENERG MINAS GERAIS - CEMIG (CMIG3) — análise financeira | Atlas Mercados
-description: CIA ENERG MINAS GERAIS - CEMIG (CMIG3) teve receita líquida de R$ 42,8 bilhões e lucro líquido de R$ 4,9 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,3 bilhões, margem EBITDA de 19,4% sobre a receita. O valor de mercado era de R$ 37,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,6 e P/VPA de 1,30 sobre o último exercício. Em 2025, distribuiu R$ 3,5 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 3,5 GW de potência fiscalizada (SIGA, 01/10/2026) e a distribuidora controlada atendia 9,9 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: CIA ENERG MINAS GERAIS - CEMIG (CMIG3) teve receita líquida de R$ 42,8 bilhões e lucro líquido de R$ 4,9 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,3 bilhões, margem EBITDA de 19,4% sobre a receita. O valor de mercado era de R$ 37,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,6 e P/VPA de 1,30 sobre o último exercício. Em 2025, distribuiu R$ 3,5 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 3,6 GW de potência fiscalizada (SIGA, 01/12/2026) e a distribuidora controlada atendia 9,9 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/CMIG3
 ---
 <!-- https://atlasmercados.com.br/empresa/CMIG3 — versão Markdown da página -->
@@ -13,7 +13,9 @@ CMIG3, CMIG4 · CD_CVM 2453 · Energia Elétrica · MG · DFP 16a · ITR 16a · 
 
 [Consolidado](https://atlasmercados.com.br/empresa/CMIG3?base=con) [Individual](https://atlasmercados.com.br/empresa/CMIG3?base=ind)
 
-> CIA ENERG MINAS GERAIS - CEMIG (CMIG3) teve receita líquida de R$ 42,8 bilhões e lucro líquido de R$ 4,9 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,3 bilhões, margem EBITDA de 19,4% sobre a receita. O valor de mercado era de R$ 37,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,6 e P/VPA de 1,30 sobre o último exercício. Em 2025, distribuiu R$ 3,5 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 3,5 GW de potência fiscalizada (SIGA, 01/10/2026) e a distribuidora controlada atendia 9,9 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> CIA ENERG MINAS GERAIS - CEMIG (CMIG3) teve receita líquida de R$ 42,8 bilhões e lucro líquido de R$ 4,9 bilhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 8,3 bilhões, margem EBITDA de 19,4% sobre a receita. O valor de mercado era de R$ 37,0 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 7,6 e P/VPA de 1,30 sobre o último exercício. Em 2025, distribuiu R$ 3,5 bilhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 3,6 GW de potência fiscalizada (SIGA, 01/12/2026) e a distribuidora controlada atendia 9,9 milhões de consumidores em 08/2026 (SAMP) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+
+EN CIA ENERG MINAS GERAIS - CEMIG (CMIG3), a Brazilian listed company, reported net revenue of BRL 42.8 billion and net income of BRL 4.9 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 37.0 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 7.6 and P/B of 1.30 on the latest fiscal year.
 
 - Receita líq. · R$ 42,8 bi · 2025
 
@@ -39,11 +41,11 @@ CMIG3, CMIG4 · CD_CVM 2453 · Energia Elétrica · MG · DFP 16a · ITR 16a · 
 
 ## Setor elétrico — ANEEL · usinas (SIGA) e distribuidoras (SAMP) · atribuição pela composição societária (calc.)
 
-- Capacidade em controladas · 3.535 MW · 51 usinas ≥ 1 MW
+- Capacidade em controladas · 3.555 MW · 94 usinas ≥ 1 MW
 
-- Capacidade proporcional · 4.891 MW · inclui coligadas
+- Capacidade proporcional · 4.903 MW · inclui coligadas
 
-- Garantia física · 1.720 MWm · controladas
+- Garantia física · 1.732 MWm · controladas
 
 - Consumidores · 9.908.893 · distribuidoras controladas
 
@@ -71,9 +73,9 @@ CMIG3, CMIG4 · CD_CVM 2453 · Energia Elétrica · MG · DFP 16a · ITR 16a · 
 | Praias de Parajuru | Eólica | CE | 29 MW | 100,0% | 29 |
 | Abil | Eólica | BA | 24 MW | 100,0% | 24 |
 
-15 de 58 usinas de 1 MW ou mais com participação do grupo.
+15 de 100 usinas de 1 MW ou mais com participação do grupo.
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

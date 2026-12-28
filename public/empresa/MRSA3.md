@@ -15,6 +15,8 @@ MRSA3, MRSA5, MRSA6 · CD_CVM 17949 · Serviços Transporte e Logística · RJ �
 
 > MRS LOGÍSTICA S/A (MRSA3) teve receita líquida de R$ 7,6 bilhões e lucro líquido de R$ 1,6 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 4,0 bilhões, margem EBITDA de 53,2% sobre a receita. Em 2025, distribuiu R$ 369,3 milhões em dividendos (DMPL). A série anual disponível vai de 2024 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN MRS LOGÍSTICA S/A (MRSA3), a Brazilian listed company, reported net revenue of BRL 7.6 billion and net income of BRL 1.6 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 7,6 bi · 2025
 
 - Lucro líq. · R$ 1,6 bi · 2025

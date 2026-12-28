@@ -15,6 +15,8 @@ JHSF3 · CD_CVM 20605 · Emp. Adm. Part. - Const. Civil, Mat. Const. e Decoraç�
 
 > JHSF PARTICIPAÇÕES SA (JHSF3) teve receita líquida de R$ 3,5 bilhões e lucro líquido de R$ 1,9 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 6,7 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,5 e P/VPA de 0,99 sobre o último exercício. Em 2025, distribuiu R$ 534,6 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN JHSF PARTICIPAÇÕES SA (JHSF3), a Brazilian listed company, reported net revenue of BRL 3.5 billion and net income of BRL 1.9 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 6.7 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 3.5 and P/B of 0.99 on the latest fiscal year.
+
 - Receita líq. · R$ 3,5 bi · 2025
 
 - Lucro líq. · R$ 1,9 bi · 2025

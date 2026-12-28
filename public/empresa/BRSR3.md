@@ -15,6 +15,8 @@ BRSR3, BRSR5, BRSR6 · CD_CVM 1210 · Bancos · RS · DFP 16a · ITR 16a · últ
 
 > BANCO DO ESTADO DO RIO GRANDE DO SUL SA (BRSR3) teve receitas da intermediação financeira de R$ 21,7 bilhões e lucro líquido de R$ 1,7 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 5,9 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,4 e P/VPA de 0,51 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN BANCO DO ESTADO DO RIO GRANDE DO SUL SA (BRSR3), a Brazilian listed company, reported financial intermediation revenue of BRL 21.7 billion and net income of BRL 1.7 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 5.9 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 3.4 and P/B of 0.51 on the latest fiscal year.
+
 - Receita líq. · R$ 21,7 bi · 2025
 
 - Lucro líq. · R$ 1,7 bi · 2025

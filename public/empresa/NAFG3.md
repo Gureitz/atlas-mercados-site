@@ -15,6 +15,8 @@ NAFG3, NAFG4 · CD_CVM 9040 · Comércio (Atacado e Varejo) · SP · DFP 10a · 
 
 > NADIR FIGUEIREDO S.A (NAFG3) teve receita líquida de R$ 793,3 milhões e lucro líquido de R$ 73,6 milhões no exercício de 2019 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 168,3 milhões, margem EBITDA de 21,2% sobre a receita. Em 2019, distribuiu R$ 18,2 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2019. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN NADIR FIGUEIREDO S.A (NAFG3), a Brazilian listed company, reported net revenue of BRL 793.3 million and net income of BRL 73.6 million in fiscal year 2019 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 793,3 mi · 2019
 
 - Lucro líq. · R$ 73,6 mi · 2019

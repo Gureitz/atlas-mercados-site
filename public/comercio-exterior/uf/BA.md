@@ -58,7 +58,7 @@ Comércio exterior da Bahia
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 10,2 bi | US$ 8,4 bi | jan–set |
+| 2026 | US$ 12,9 bi | US$ 10,5 bi | jan–nov |
 | 2025 | US$ 11,6 bi | US$ 9,3 bi | ano |
 | 2024 | US$ 11,9 bi | US$ 10,7 bi | ano |
 | 2023 | US$ 11,3 bi | US$ 8,5 bi | ano |

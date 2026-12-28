@@ -11,6 +11,8 @@ IBGE · mensal · novembro de 2024 a outubro de 2026 · 24 observações · cole
 
 > O volume de vendas de combustíveis e lubrificantes variou 1,7% no acumulado de 12 meses até outubro de 2026, segundo a Pesquisa Mensal de Comércio do IBGE (SIDRA, tabela 8882); contra o mesmo mês do ano anterior, a variação foi de 1,9%. Um ano antes, até outubro de 2025, o acumulado era 0,5%.
 
+EN Brazil fuel sales volume, 12-month change: 1.7% in October 2026, according to IBGE, Brazil's statistics office (SIDRA table 8882). A year earlier (October 2025): 0.5%.
+
 - Último · 1,7% · outubro de 2026
 
 - Anterior · 1,6% · setembro de 2026

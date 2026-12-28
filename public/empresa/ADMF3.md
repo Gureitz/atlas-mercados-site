@@ -15,6 +15,8 @@ ADMF3 · CD_CVM 27634 · Intermediação Financeira · SP · DFP 3a · ITR 3a ·
 
 > B100 S.A. (ADMF3) teve receitas da intermediação financeira de R$ 0 e prejuízo líquido de R$ 465,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 589,2 milhões em 01/04/2026 (cotação da B3 × ações informadas à CVM). Não teve negociação na B3 nos últimos 90 dias (último pregão em 01/04/2026, segundo o COTAHIST).
 
+EN B100 S.A. (ADMF3), a Brazilian listed company, reported financial intermediation revenue of BRL 0 and a net loss of BRL 465.1 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 589.2 million on Apr 1, 2026 (B3 price × shares reported to CVM).
+
 - Receita líq. · R$ 0 · 2025
 
 - Lucro líq. · -R$ 465,1 mi · 2025

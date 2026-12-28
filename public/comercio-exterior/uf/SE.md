@@ -58,7 +58,7 @@ Comércio exterior de Sergipe
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 315,3 mi | US$ 237,2 mi | jan–set |
+| 2026 | US$ 405,9 mi | US$ 272,1 mi | jan–nov |
 | 2025 | US$ 446,1 mi | US$ 382,8 mi | ano |
 | 2024 | US$ 421,8 mi | US$ 398,8 mi | ano |
 | 2023 | US$ 337,2 mi | US$ 241,3 mi | ano |

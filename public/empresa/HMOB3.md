@@ -15,6 +15,8 @@ HMOB3 · CD_CVM 25674 · Emp. Adm. Part. - Sem Setor Principal · RJ · DFP 6a �
 
 > HMOBI PARTICIPAÇÕES S.A (HMOB3) teve receita líquida de R$ 1,3 bilhão e prejuízo líquido de R$ 23,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 637,5 milhões, margem EBITDA de 50,8% sobre a receita. Em 2025, distribuiu R$ 317,2 milhões em dividendos (DMPL). A série anual disponível vai de 2021 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN HMOBI PARTICIPAÇÕES S.A (HMOB3), a Brazilian listed company, reported net revenue of BRL 1.3 billion and a net loss of BRL 23.1 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 1,3 bi · 2025
 
 - Lucro líq. · -R$ 23,1 mi · 2025

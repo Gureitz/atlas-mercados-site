@@ -58,7 +58,7 @@ Comércio exterior de Alagoas
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 482,0 mi | US$ 949,2 mi | jan–set |
+| 2026 | US$ 624,0 mi | US$ 1,2 bi | jan–nov |
 | 2025 | US$ 823,4 mi | US$ 1,1 bi | ano |
 | 2024 | US$ 901,8 mi | US$ 868,1 mi | ano |
 | 2023 | US$ 943,5 mi | US$ 713,4 mi | ano |

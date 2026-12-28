@@ -15,6 +15,8 @@ SOND3, SOND5, SOND6 · CD_CVM 10880 · Construção Civil, Mat. Constr. e Decora
 
 > SONDOTECNICA ENGENHARIA SOLOS S.A. (SOND3) teve receita líquida de R$ 226,4 milhões e lucro líquido de R$ 35,7 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 56,1 milhões, margem EBITDA de 24,8% sobre a receita. O valor de mercado era de R$ 159,7 milhões em 21/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 4,5 e P/VPA de 2,36 sobre o último exercício. Em 2025, distribuiu R$ 33,2 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN SONDOTECNICA ENGENHARIA SOLOS S.A. (SOND3), a Brazilian listed company, reported net revenue of BRL 226.4 million and net income of BRL 35.7 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 159.7 million on Dec 21, 2026 (B3 price × shares reported to CVM), with P/E of 4.5 and P/B of 2.36 on the latest fiscal year.
+
 - Receita líq. · R$ 226,4 mi · 2025
 
 - Lucro líq. · R$ 35,7 mi · 2025

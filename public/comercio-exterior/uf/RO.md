@@ -58,7 +58,7 @@ Comércio exterior de Rondônia
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 2,9 bi | US$ 2,3 bi | jan–set |
+| 2026 | US$ 3,3 bi | US$ 2,8 bi | jan–nov |
 | 2025 | US$ 3,1 bi | US$ 2,2 bi | ano |
 | 2024 | US$ 2,6 bi | US$ 1,4 bi | ano |
 | 2023 | US$ 2,5 bi | US$ 1,1 bi | ano |

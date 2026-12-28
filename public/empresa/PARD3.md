@@ -15,6 +15,8 @@ PARD3 · CD_CVM 24090 · Serviços Médicos · MG · DFP 7a · ITR 8a
 
 > INSTITUTO HERMES PARDINI S/A (PARD3) teve receita líquida de R$ 2,1 bilhões e lucro líquido de R$ 173,0 milhões no exercício de 2022 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 458,8 milhões, margem EBITDA de 21,9% sobre a receita. Em 2022, distribuiu R$ 61,7 milhões em juros sobre capital próprio (DMPL). A série anual disponível vai de 2016 a 2022. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN INSTITUTO HERMES PARDINI S/A (PARD3), a Brazilian listed company, reported net revenue of BRL 2.1 billion and net income of BRL 173.0 million in fiscal year 2022 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 2,1 bi · 2022
 
 - Lucro líq. · R$ 173,0 mi · 2022

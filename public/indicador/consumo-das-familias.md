@@ -11,6 +11,8 @@ IBGE · trimestral · 2º trimestre de 1996 a 3º trimestre de 2026 · 122 obser
 
 > O consumo das famílias variou -0,1% no 3º trimestre de 2026 em relação ao trimestre anterior, com ajuste sazonal, segundo as Contas Nacionais Trimestrais do IBGE (SIDRA, tabela 5932); contra o mesmo trimestre do ano anterior, a variação foi de 0,6%, e no acumulado de quatro trimestres, de 1,2%. No 2º trimestre de 2026, a variação contra o trimestre anterior havia sido de -0,2%.
 
+EN Brazil's household consumption, change vs. previous quarter: -0.1% in Q3 2026, according to IBGE, Brazil's statistics office (SIDRA table 5932). A year earlier (Q3 2025): 0.3%.
+
 - Último · -0,1% · 3º trimestre de 2026
 
 - Anterior · -0,2% · 2º trimestre de 2026

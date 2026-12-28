@@ -15,6 +15,8 @@ CAMB3, CAMB4 · CD_CVM 2100 · Têxtil e Vestuário · SP · DFP 16a · ITR 16a 
 
 > CAMBUCI SA (CAMB3) teve receita líquida de R$ 383,1 milhões e lucro líquido de R$ 68,4 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 82,1 milhões, margem EBITDA de 21,4% sobre a receita. O valor de mercado era de R$ 264,6 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 3,9 e P/VPA de 0,87 sobre o último exercício. Em 2025, distribuiu R$ 44,2 milhões em dividendos e juros sobre capital próprio (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN CAMBUCI SA (CAMB3), a Brazilian listed company, reported net revenue of BRL 383.1 million and net income of BRL 68.4 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 264.6 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 3.9 and P/B of 0.87 on the latest fiscal year.
+
 - Receita líq. · R$ 383,1 mi · 2025
 
 - Lucro líq. · R$ 68,4 mi · 2025

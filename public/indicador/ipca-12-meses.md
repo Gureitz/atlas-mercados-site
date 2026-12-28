@@ -11,6 +11,8 @@ IBGE · mensal · janeiro de 2015 a novembro de 2026 · 143 observações · col
 
 > O IPCA acumulado em 12 meses até novembro de 2026 foi de 4,82%, segundo o IBGE (série 13522 do SGS do Banco Central). Um ano antes, até novembro de 2025, era 4,46%.
 
+EN Brazil's IPCA consumer inflation, 12-month: 4.82% in November 2026, according to IBGE, Brazil's statistics office, via the Central Bank of Brazil (SGS series 13522). A year earlier (November 2025): 4.46%.
+
 - Último · 4,82% · novembro de 2026
 
 - Anterior · 4,63% · outubro de 2026

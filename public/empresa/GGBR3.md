@@ -1,6 +1,6 @@
 ---
 title: GERDAU S.A. (GGBR3) — análise financeira | Atlas Mercados
-description: GERDAU S.A. (GGBR3) teve receita líquida de R$ 69,9 bilhões e lucro líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 7,4 bilhões, margem EBITDA de 10,6% sobre a receita. O valor de mercado era de R$ 46,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 33,4 e P/VPA de 0,86 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 756 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: GERDAU S.A. (GGBR3) teve receita líquida de R$ 69,9 bilhões e lucro líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 7,4 bilhões, margem EBITDA de 10,6% sobre a receita. O valor de mercado era de R$ 46,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 33,4 e P/VPA de 0,86 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 756 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
 url: https://atlasmercados.com.br/empresa/GGBR3
 ---
 <!-- https://atlasmercados.com.br/empresa/GGBR3 — versão Markdown da página -->
@@ -13,7 +13,9 @@ GGBR3, GGBR4 · CD_CVM 3980 · Metalurgia e Siderurgia · SP · DFP 16a · ITR 1
 
 [Consolidado](https://atlasmercados.com.br/empresa/GGBR3?base=con) [Individual](https://atlasmercados.com.br/empresa/GGBR3?base=ind)
 
-> GERDAU S.A. (GGBR3) teve receita líquida de R$ 69,9 bilhões e lucro líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 7,4 bilhões, margem EBITDA de 10,6% sobre a receita. O valor de mercado era de R$ 46,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 33,4 e P/VPA de 0,86 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 756 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> GERDAU S.A. (GGBR3) teve receita líquida de R$ 69,9 bilhões e lucro líquido de R$ 1,4 bilhão no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 7,4 bilhões, margem EBITDA de 10,6% sobre a receita. O valor de mercado era de R$ 46,3 bilhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 33,4 e P/VPA de 0,86 sobre o último exercício. Em 2025, distribuiu R$ 1,2 bilhão em proventos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 756 MW de potência fiscalizada (SIGA, 01/12/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+
+EN GERDAU S.A. (GGBR3), a Brazilian listed company, reported net revenue of BRL 69.9 billion and net income of BRL 1.4 billion in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 46.3 billion on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 33.4 and P/B of 0.86 on the latest fiscal year.
 
 - Receita líq. · R$ 69,9 bi · 2025
 
@@ -69,7 +71,7 @@ GGBR3, GGBR4 · CD_CVM 3980 · Metalurgia e Siderurgia · SP · DFP 16a · ITR 1
 
 15 de 19 usinas de 1 MW ou mais com participação do grupo.
 
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
+Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-12-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

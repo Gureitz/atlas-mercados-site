@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2011 a outubro de 2026 · 190 ob
 
 > O saldo da carteira de crédito em financiamento imobiliário a pessoas físicas era de R$ 1,46 trilhão em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 20612); um ano antes, em outubro de 2025, era de R$ 1,28 trilhão.
 
+EN Housing finance (outstanding): BRL 1.46 trillion in October 2026, according to the Central Bank of Brazil (SGS series 20612). A year earlier (October 2025): BRL 1.28 trillion.
+
 - Último · R$ 1,46 trilhão · outubro de 2026
 
 - Anterior · R$ 1,44 trilhão · setembro de 2026

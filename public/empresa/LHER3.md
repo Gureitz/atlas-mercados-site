@@ -15,6 +15,8 @@ LHER3, LHER4 · CD_CVM 8117 · Têxtil e Vestuário · SC · DFP 9a · ITR 8a
 
 > LOJAS HERING SA (LHER3) teve receita líquida de R$ 3,3 milhões e lucro líquido de R$ 362.000 no exercício de 2018 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2018. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN LOJAS HERING SA (LHER3), a Brazilian listed company, reported net revenue of BRL 3.3 million and net income of BRL 362,000 in fiscal year 2018 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 3,3 mi · 2018
 
 - Lucro líq. · R$ 362 mil · 2018

@@ -1,6 +1,6 @@
 ---
 title: COMPANHIA CELG DE PARTICIPAÇÕES - CELGPAR (GPAR3) — análise financeira | Atlas Mercados
-description: COMPANHIA CELG DE PARTICIPAÇÕES - CELGPAR (GPAR3) teve receita líquida de R$ 0 e lucro líquido de R$ 0 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,6 bilhão em 09/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 2,69 sobre o último exercício. Em 2024, distribuiu R$ 2.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 18 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+description: COMPANHIA CELG DE PARTICIPAÇÕES - CELGPAR (GPAR3) teve receita líquida de R$ 0 e lucro líquido de R$ 0 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,6 bilhão em 09/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 2,69 sobre o último exercício. Em 2024, distribuiu R$ 2.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 url: https://atlasmercados.com.br/empresa/GPAR3
 ---
 <!-- https://atlasmercados.com.br/empresa/GPAR3 — versão Markdown da página -->
@@ -13,7 +13,9 @@ GPAR3 · CD_CVM 21393 · Emp. Adm. Part. - Energia Elétrica · GO · DFP 16a ·
 
 [Consolidado](https://atlasmercados.com.br/empresa/GPAR3?base=con) [Individual](https://atlasmercados.com.br/empresa/GPAR3?base=ind)
 
-> COMPANHIA CELG DE PARTICIPAÇÕES - CELGPAR (GPAR3) teve receita líquida de R$ 0 e lucro líquido de R$ 0 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,6 bilhão em 09/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 2,69 sobre o último exercício. Em 2024, distribuiu R$ 2.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2025. Pelos dados abertos da ANEEL, as usinas em operação de suas controladas somam 18 MW de potência fiscalizada (SIGA, 01/10/2026) — controlada = participação efetiva de 50% ou mais pela composição societária declarada à ANEEL, cálculo do site.
+> COMPANHIA CELG DE PARTICIPAÇÕES - CELGPAR (GPAR3) teve receita líquida de R$ 0 e lucro líquido de R$ 0 no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 1,6 bilhão em 09/10/2026 (cotação da B3 × ações informadas à CVM), com P/VPA de 2,69 sobre o último exercício. Em 2024, distribuiu R$ 2.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
+
+EN COMPANHIA CELG DE PARTICIPAÇÕES - CELGPAR (GPAR3), a Brazilian listed company, reported net revenue of BRL 0 and net income of BRL 0 in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 1.6 billion on Oct 9, 2026 (B3 price × shares reported to CVM), with P/B of 2.69 on the latest fiscal year.
 
 - Receita líq. · R$ 0 · 2025
 
@@ -36,25 +38,6 @@ GPAR3 · CD_CVM 21393 · Emp. Adm. Part. - Energia Elétrica · GO · DFP 16a ·
 ## Lucro líquido — por exercício (DFP, R$)
 
 201420152016201720182019202020212022202320242025
-
-## Setor elétrico — ANEEL · usinas (SIGA) e distribuidoras (SAMP) · atribuição pela composição societária (calc.)
-
-- Capacidade em controladas · 18 MW · 2 usinas ≥ 1 MW
-
-- Capacidade proporcional · 18 MW · inclui coligadas
-
-- Garantia física · 10 MWm · controladas
-
-- Consumidores · — · distribuidoras controladas
-
-- Energia faturada 12m · — · TUSD · controladas
-
-| Usina (maiores pela fatia do grupo) | Fonte | UF | Potência da usina | Participação efetiva | MW proporcionais |
-|---|---|---|---|---|---|
-| São Domingos | Hídrica | GO | 14 MW | 100,0% | 14 |
-| Rochedo | Hídrica | GO | 4 MW | 100,0% | 4 |
-
-Participação efetiva = produto das fatias pela cadeia societária declarada à ANEEL; controlada (≥ 50%) conta 100%, como nas demonstrações consolidadas. Capacidade = potência fiscalizada (SIGA, 2026-10-01). [Setor elétrico no Brasil](https://atlasmercados.com.br/energia).
 
 Metodologia & fonte. Dados das demonstrações oficiais (DFP anual e ITR trimestral) da CVM Dados Abertos, normalizados: escala monetária convertida para R$, apenas o exercício corrente (ORDEM = ÚLTIMO) e a maior versão por período (reapresentações resolvidas). Plano de contas padrão — bancos e seguradoras usam plano próprio, então comparações entre setores diferentes exigem cautela. Não é recomendação de investimento.
 

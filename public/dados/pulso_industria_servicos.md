@@ -11,6 +11,8 @@ IBGE · dado oficial como publicado · pulso_industria_servicos
 
 > Pulso mensal da indústria e dos serviços — PIM-PF e PMS por atividade e UF: 301.326 linhas, de 2002-01 a 2026-10, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Monthly industry and services pulse — PIM-PF and PMS by activity and state: 301,326 rows, from 2002-01 to 2026-10, in Parquet and CSV (official data as published, source: IBGE, Brazil's statistics office), collected on Dec 28, 2026.
+
 - Linhas · 301.326 · 19 colunas
 
 - Período · 2002-01 – 2026-10 · cobertura temporal

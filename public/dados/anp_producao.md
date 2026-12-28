@@ -11,6 +11,8 @@ ANP · dado oficial como publicado · anp_producao
 
 > Produção de petróleo e gás natural por campo e mês (ANP): 5.690 linhas, de 2025-01-01 a 2026-09-01, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
+EN Oil and natural gas production by field and month (ANP): 5,690 rows, from 2025-01-01 to 2026-09-01, in Parquet and CSV (official data as published, source: ANP (Brazil's oil and gas regulator)), collected on Dec 28, 2026.
+
 - Linhas · 5.690 · 11 colunas
 
 - Período · 2025-01-01 – 2026-09-01 · cobertura temporal

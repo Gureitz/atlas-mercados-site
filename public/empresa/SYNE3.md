@@ -15,6 +15,8 @@ SYNE3, CCPR3 · CD_CVM 21040 · Emp. Adm. Part. - Const. Civil, Mat. Const. e De
 
 > SYN PROP & TECH S.A. (SYNE3) teve receita líquida de R$ 327,7 milhões e lucro líquido de R$ 74,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 196,8 milhões, margem EBITDA de 60,1% sobre a receita. O valor de mercado era de R$ 398,4 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,2 e P/VPA de 0,59 sobre o último exercício. Em 2025, distribuiu R$ 134,0 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN SYN PROP & TECH S.A. (SYNE3), a Brazilian listed company, reported net revenue of BRL 327.7 million and net income of BRL 74.9 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 398.4 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 6.2 and P/B of 0.59 on the latest fiscal year.
+
 - Receita líq. · R$ 327,7 mi · 2025
 
 - Lucro líq. · R$ 74,9 mi · 2025

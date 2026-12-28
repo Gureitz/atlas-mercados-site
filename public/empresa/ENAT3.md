@@ -15,6 +15,8 @@ ENAT3, QGEP3 · CD_CVM 22365 · Emp. Adm. Part. - Petróleo e Gás · RJ · DFP 
 
 > ENAUTA PARTICIPAÇÕES S.A. (ENAT3) teve receita líquida de R$ 1,4 bilhão e prejuízo líquido de R$ 45,4 milhões no exercício de 2023 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 680,7 milhões, margem EBITDA de 49,0% sobre a receita. Em 2023, distribuiu R$ 39,5 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2023. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN ENAUTA PARTICIPAÇÕES S.A. (ENAT3), a Brazilian listed company, reported net revenue of BRL 1.4 billion and a net loss of BRL 45.4 million in fiscal year 2023 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 1,4 bi · 2023
 
 - Lucro líq. · -R$ 45,4 mi · 2023

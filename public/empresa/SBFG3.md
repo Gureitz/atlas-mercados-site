@@ -15,6 +15,8 @@ SBFG3, CNTO3 · CD_CVM 24694 · Comércio (Atacado e Varejo) · SP · DFP 8a · 
 
 > GRUPO SBF S.A. (SBFG3) teve receita líquida de R$ 7,7 bilhões e lucro líquido de R$ 328,0 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 992,2 milhões, margem EBITDA de 12,8% sobre a receita. O valor de mercado era de R$ 862,7 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 2,6 e P/VPA de 0,28 sobre o último exercício. Em 2025, distribuiu R$ 77,9 milhões em dividendos (DMPL). A série anual disponível vai de 2018 a 2025.
 
+EN GRUPO SBF S.A. (SBFG3), a Brazilian listed company, reported net revenue of BRL 7.7 billion and net income of BRL 328.0 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 862.7 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 2.6 and P/B of 0.28 on the latest fiscal year.
+
 - Receita líq. · R$ 7,7 bi · 2025
 
 - Lucro líq. · R$ 328,0 mi · 2025

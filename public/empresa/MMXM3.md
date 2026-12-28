@@ -15,6 +15,8 @@ MMXM3 · CD_CVM 17914 · Extração Mineral · RJ · DFP 11a · ITR 11a
 
 > MASSA FALIDA DA MMX MINERACAO E METALICOS S.A. (MMXM3) teve receita líquida de R$ 256.000 e prejuízo líquido de R$ 81,0 milhões no exercício de 2020 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2020. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST. O registro de companhia aberta consta como cancelado no cadastro da CVM.
 
+EN MASSA FALIDA DA MMX MINERACAO E METALICOS S.A. (MMXM3), a Brazilian listed company, reported net revenue of BRL 256,000 and a net loss of BRL 81.0 million in fiscal year 2020 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 256 mil · 2020
 
 - Lucro líq. · -R$ 81,0 mi · 2020

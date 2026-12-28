@@ -1,6 +1,6 @@
 ---
 title: Comércio exterior do Brasil — exportações e importações por UF, produto (SH4), país e mês — dados em Parquet e CSV — Atlas Mercados
-description: Comércio exterior do Brasil — exportações e importações por UF, produto (SH4), país e mês: 350.607 linhas, de 2015 a 2026-09, em Parquet e CSV (dado oficial como publicado), coletado em 18/10/2026.
+description: Comércio exterior do Brasil — exportações e importações por UF, produto (SH4), país e mês: 351.671 linhas, de 2015 a 2026-11, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 url: https://atlasmercados.com.br/dados/comex_mdic
 ---
 <!-- https://atlasmercados.com.br/dados/comex_mdic — versão Markdown da página -->
@@ -9,13 +9,15 @@ url: https://atlasmercados.com.br/dados/comex_mdic
 
 MDIC/SECEX · dado oficial como publicado · comex_mdic
 
-> Comércio exterior do Brasil — exportações e importações por UF, produto (SH4), país e mês: 350.607 linhas, de 2015 a 2026-09, em Parquet e CSV (dado oficial como publicado), coletado em 18/10/2026.
+> Comércio exterior do Brasil — exportações e importações por UF, produto (SH4), país e mês: 351.671 linhas, de 2015 a 2026-11, em Parquet e CSV (dado oficial como publicado), coletado em 28/12/2026.
 
-- Linhas · 350.607 · 14 colunas
+EN Brazil's foreign trade — exports and imports by state, product (HS4), country and month: 351,671 rows, from 2015 to 2026-11, in Parquet and CSV (official data as published, source: MDIC/SECEX), collected on Dec 28, 2026.
 
-- Período · 2015 – 2026-09 · cobertura temporal
+- Linhas · 351.671 · 14 colunas
 
-- Coletado em · 2026-10-18 · última ingestão
+- Período · 2015 – 2026-11 · cobertura temporal
+
+- Coletado em · 2026-12-28 · última ingestão
 
 - Parquet · 5,0 MB · baixar
 
@@ -54,7 +56,7 @@ import pandas as pd df = pd.read_csv("https://atlasmercados.com.br/dados/comex_m
 
 | Fonte | Período | Linhas |
 |---|---|---|
-| t/general Comex Stat — exportações e importações (MDIC/SECEX) | 2015–2026-09 | 350.433 |
+| t/general Comex Stat — exportações e importações (MDIC/SECEX) | 2015–2026-11 | 351.671 |
 
 ## Como citar
 

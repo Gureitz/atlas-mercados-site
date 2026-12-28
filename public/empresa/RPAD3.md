@@ -15,6 +15,8 @@ RPAD3, RPAD5, RPAD6 · CD_CVM 9954 · Emp. Adm. Part. - Intermediação Financei
 
 > ALFA HOLDINGS S.A. (RPAD3) teve receitas da intermediação financeira de R$ 0 e lucro líquido de R$ 82,2 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 739,1 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 9,0 e P/VPA de 0,73 sobre o último exercício. Em 2025, distribuiu R$ 432.000 em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN ALFA HOLDINGS S.A. (RPAD3), a Brazilian listed company, reported financial intermediation revenue of BRL 0 and net income of BRL 82.2 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 739.1 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 9.0 and P/B of 0.73 on the latest fiscal year.
+
 - Receita líq. · R$ 0 · 2025
 
 - Lucro líq. · R$ 82,2 mi · 2025

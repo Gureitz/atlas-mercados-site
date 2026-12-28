@@ -11,6 +11,8 @@ Banco Central do Brasil · semanal · 02/01/2015 a 18/12/2026 · 625 observaçõ
 
 > A mediana das expectativas do mercado para o resultado primário de 2026 era de -0,5% do PIB com dados até 18/12/2026, segundo a pesquisa Focus do Banco Central (63 respondentes); quatro semanas antes, em 19/11/2026, era de -0,5% do PIB. Para o resultado primário de 2027, a mediana era de -0,2% do PIB.
 
+EN Market expectation for Brazil's primary fiscal balance (Focus median) for 2026: -0.5% of GDP as of Dec 18, 2026, according to the Central Bank of Brazil's Focus market survey; four weeks earlier (Nov 19, 2026) it was -0.5% of GDP.
+
 - Último · -0,5% do PIB · 18/12/2026
 
 - Anterior · -0,5% do PIB · 11/12/2026

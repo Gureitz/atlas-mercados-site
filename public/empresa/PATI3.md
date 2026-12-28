@@ -15,6 +15,8 @@ PATI3, PATI4 · CD_CVM 94 · Metalurgia e Siderurgia · RS · DFP 16a · ITR 16a
 
 > PANATLANTICA SA (PATI3) teve receita líquida de R$ 1,9 bilhão e lucro líquido de R$ 49,9 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O EBITDA — lucro operacional (EBIT) mais depreciação e amortização do fluxo de caixa, cálculo do site — foi de R$ 102,5 milhões, margem EBITDA de 5,3% sobre a receita. O valor de mercado era de R$ 673,7 milhões em 22/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 13,5 e P/VPA de 0,91 sobre o último exercício. Em 2025, distribuiu R$ 56,8 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN PANATLANTICA SA (PATI3), a Brazilian listed company, reported net revenue of BRL 1.9 billion and net income of BRL 49.9 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 673.7 million on Dec 22, 2026 (B3 price × shares reported to CVM), with P/E of 13.5 and P/B of 0.91 on the latest fiscal year.
+
 - Receita líq. · R$ 1,9 bi · 2025
 
 - Lucro líq. · R$ 49,9 mi · 2025

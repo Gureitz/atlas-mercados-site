@@ -11,6 +11,8 @@ IBGE · mensal · janeiro de 2015 a novembro de 2026 · 143 observações · col
 
 > O INPC de novembro de 2026 foi de 0,41%, segundo o IBGE (série 188 do SGS do Banco Central). Em outubro de 2026 havia sido 0,22%.
 
+EN Brazil's INPC consumer inflation, monthly: 0.41% in November 2026, according to IBGE, Brazil's statistics office, via the Central Bank of Brazil (SGS series 188). A year earlier (November 2025): 0.03%.
+
 - Último · 0,41% · novembro de 2026
 
 - Anterior · 0,22% · outubro de 2026

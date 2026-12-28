@@ -15,6 +15,8 @@ BMKS3 · CD_CVM 1694 · Brinquedos e Lazer · SP · DFP 16a · ITR 16a · últim
 
 > BICICLETAS MONARK SA (BMKS3) teve receita líquida de R$ 14,5 milhões e lucro líquido de R$ 59,0 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. Em 2025, distribuiu R$ 70,4 milhões em dividendos (DMPL). A série anual disponível vai de 2010 a 2025.
 
+EN BICICLETAS MONARK SA (BMKS3), a Brazilian listed company, reported net revenue of BRL 14.5 million and net income of BRL 59.0 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 14,5 mi · 2025
 
 - Lucro líq. · R$ 59,0 mi · 2025

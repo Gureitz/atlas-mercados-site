@@ -15,6 +15,8 @@ BGIP3, BGIP4 · CD_CVM 1120 · Bancos · SE · DFP 16a · ITR 16a · último pre
 
 > BANCO DO ESTADO DE SERGIPE SA (BGIP3) teve receitas da intermediação financeira de R$ 1,9 bilhão e lucro líquido de R$ 151,5 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 943,9 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 6,2 e P/VPA de 1,04 sobre o último exercício. A série anual disponível vai de 2010 a 2025.
 
+EN BANCO DO ESTADO DE SERGIPE SA (BGIP3), a Brazilian listed company, reported financial intermediation revenue of BRL 1.9 billion and net income of BRL 151.5 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 943.9 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 6.2 and P/B of 1.04 on the latest fiscal year.
+
 - Receita líq. · R$ 1,9 bi · 2025
 
 - Lucro líq. · R$ 151,5 mi · 2025

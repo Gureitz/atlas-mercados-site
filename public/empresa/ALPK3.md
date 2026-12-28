@@ -15,6 +15,8 @@ ALPK3 · CD_CVM 24953 · Serviços Transporte e Logística · SP · DFP 7a · IT
 
 > ALLPARK EMPREENDIMENTOS, PARTICIPAÇÕES E SERVIÇOS S.A. (ALPK3) teve receita líquida de R$ 1,9 bilhão e lucro líquido de R$ 14,1 milhões no exercício de 2025 (consolidado), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. O valor de mercado era de R$ 844,3 milhões em 23/12/2026 (cotação da B3 × ações informadas à CVM), com P/L de 119,7 e P/VPA de 2,37 sobre o último exercício. Em 2025, distribuiu R$ 1,7 milhão em dividendos (DMPL). A série anual disponível vai de 2019 a 2025.
 
+EN ALLPARK EMPREENDIMENTOS, PARTICIPAÇÕES E SERVIÇOS S.A. (ALPK3), a Brazilian listed company, reported net revenue of BRL 1.9 billion and net income of BRL 14.1 million in fiscal year 2025 (consolidated), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator. Market capitalization was BRL 844.3 million on Dec 23, 2026 (B3 price × shares reported to CVM), with P/E of 119.7 and P/B of 2.37 on the latest fiscal year.
+
 - Receita líq. · R$ 1,9 bi · 2025
 
 - Lucro líq. · R$ 14,1 mi · 2025

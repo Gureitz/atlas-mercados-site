@@ -11,6 +11,8 @@ Banco Central do Brasil · mensal · janeiro de 2015 a outubro de 2026 · 142 ob
 
 > A dívida bruta do governo geral estava em 83,28% do PIB em outubro de 2026, segundo o Banco Central do Brasil (SGS, série 13762). Um ano antes, em outubro de 2025, era 77,89% do PIB.
 
+EN Brazil's general government gross debt: 83.28% of GDP in October 2026, according to the Central Bank of Brazil (SGS series 13762). A year earlier (October 2025): 77.89% of GDP.
+
 - Último · 83,28% do PIB · outubro de 2026
 
 - Anterior · 82,46% do PIB · setembro de 2026

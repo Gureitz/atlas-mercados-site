@@ -15,6 +15,8 @@ PRBC4 · CD_CVM 20729 · Bancos · PR · DFP 16a · ITR 16a
 
 > PARANA BANCO S.A. (PRBC4) teve receitas da intermediação financeira de R$ 2,1 bilhões e lucro líquido de R$ 125,3 milhões no exercício de 2025 (individual), segundo as demonstrações financeiras padronizadas (DFP) entregues à CVM. A série anual disponível vai de 2010 a 2025. Não teve negociação na B3 nos últimos dois anos, segundo o COTAHIST.
 
+EN PARANA BANCO S.A. (PRBC4), a Brazilian listed company, reported financial intermediation revenue of BRL 2.1 billion and net income of BRL 125.3 million in fiscal year 2025 (parent company), according to the standardized financial statements (DFP) filed with CVM, Brazil's securities regulator.
+
 - Receita líq. · R$ 2,1 bi · 2025
 
 - Lucro líq. · R$ 125,3 mi · 2025

@@ -58,7 +58,7 @@ Comércio exterior do Distrito Federal
 
 | Ano | Exportações | Importações | Meses |
 |---|---|---|---|
-| 2026 | US$ 309,7 mi | US$ 1,7 bi | jan–set |
+| 2026 | US$ 382,4 mi | US$ 2,0 bi | jan–nov |
 | 2025 | US$ 316,8 mi | US$ 2,3 bi | ano |
 | 2024 | US$ 298,8 mi | US$ 1,6 bi | ano |
 | 2023 | US$ 369,6 mi | US$ 2,2 bi | ano |
